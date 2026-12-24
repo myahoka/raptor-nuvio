@@ -7,7 +7,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-a-haber",
@@ -16,7 +18,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-haberturk",
@@ -25,7 +29,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/6Tw3rUp.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-ntv",
@@ -34,7 +40,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-cnn-turk",
@@ -43,7 +51,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-haber-global",
@@ -52,7 +62,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/fu6XeGS.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tv100",
@@ -61,7 +73,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-halk-tv",
@@ -70,7 +84,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/xM0HA30.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-sozcu-tv",
@@ -79,7 +95,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/BxpdvsG.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tele1",
@@ -88,7 +106,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tgrt-haber",
@@ -97,7 +117,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/PrxwKDw.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bengu-turk",
@@ -106,7 +128,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/p3ON1oX.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-krt",
@@ -115,7 +139,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/9ZKqdQJ.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-ulusal-kanal",
@@ -124,7 +150,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/EwSg612.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-trt-world",
@@ -133,7 +161,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bloomberg-ht",
@@ -142,7 +172,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/bmkXfIE.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-cnbc-e",
@@ -151,7 +183,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/CNBC-e_2025.svg/960px-CNBC-e_2025.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-ekoturk",
@@ -160,7 +194,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-a-para",
@@ -169,7 +205,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/GjHnq0c.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-ntv-spor",
@@ -178,7 +216,9 @@
       "genres": [
         "Haber"
       ],
-      "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/5pvsIsL.png",
+      "posterShape": "landscape"
     }
   ]
 }

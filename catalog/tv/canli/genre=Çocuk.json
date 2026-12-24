@@ -7,7 +7,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-cartoon-network",
@@ -16,7 +18,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-minika-cocuk",
@@ -25,7 +29,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/VCywMTv.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-minika-go",
@@ -34,7 +40,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/qIoipDq.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-disney-channel",
@@ -43,7 +51,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-nickelodeon",
@@ -52,7 +62,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nickelodeon_2023_logo_%28outline%29.svg/1280px-Nickelodeon_2023_logo_%28outline%29.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-cartoonito",
@@ -61,7 +73,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/6vYWCD0.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-boomerang",
@@ -70,7 +84,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-disney-junior",
@@ -79,7 +95,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-nick-jr",
@@ -88,7 +106,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-babytv",
@@ -97,7 +117,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/4BDJ5FT.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-duck-tv",
@@ -106,7 +128,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-jimjam",
@@ -115,7 +139,9 @@
       "genres": [
         "Çocuk"
       ],
-      "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/ODhkYyx.png",
+      "posterShape": "landscape"
     }
   ]
 }

@@ -7,7 +7,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/JgUzRH8.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kral-pop",
@@ -16,7 +18,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/ch365lh.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-powerturk",
@@ -25,7 +29,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/9OPoXQG.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-number-one",
@@ -34,7 +40,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/02cDIBi.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-dream-turk",
@@ -43,7 +51,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/vJ8VaZi.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kral-tv",
@@ -52,7 +62,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/GeEDOPN.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-mtv",
@@ -61,7 +73,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-vh1",
@@ -70,7 +84,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/0/0a/MTV_Classic_2021.svg",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-mezzo",
@@ -79,7 +95,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/auNdGeW.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kral-world",
@@ -88,7 +106,9 @@
       "genres": [
         "Müzik"
       ],
-      "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/GeEDOPN.png",
+      "posterShape": "landscape"
     }
   ]
 }

@@ -7,7 +7,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-dmax",
@@ -16,7 +18,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tlc",
@@ -25,7 +29,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-national-geographic",
@@ -34,7 +40,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-discovery-channel",
@@ -43,7 +51,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-animal-planet",
@@ -52,7 +62,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-da-vinci",
@@ -61,7 +73,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/iBx7K1M.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-viasat-nature",
@@ -70,7 +84,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-viasat-history",
@@ -79,7 +95,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/wRP9XA7.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-love-nature",
@@ -88,7 +106,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-docubox",
@@ -97,7 +117,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/pX4U9OG.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-fashionbox",
@@ -106,7 +128,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/Taqj4yi.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-360-tunebox",
@@ -115,7 +139,9 @@
       "genres": [
         "Belgesel & Yaşam"
       ],
-      "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/1Fyezng.png",
+      "posterShape": "landscape"
     }
   ]
 }

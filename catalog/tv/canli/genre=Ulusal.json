@@ -7,7 +7,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-trt-2",
@@ -16,7 +18,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/iOCQdyD.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-atv",
@@ -25,7 +29,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/HyVUwFC.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-show-tv",
@@ -34,7 +40,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/1l7SCCu.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kanal-d",
@@ -43,7 +51,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/9o1atM6.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-star-tv",
@@ -52,7 +62,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/9O3DHRB.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-now",
@@ -61,7 +73,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/5EYjWK7.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tv8",
@@ -70,7 +84,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kanal-7",
@@ -79,7 +95,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/0gq9xOm.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-beyaz-tv",
@@ -88,7 +106,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/uykIdML.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-trt-turk",
@@ -97,7 +117,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-trt-avaz",
@@ -106,7 +128,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-trt-4k",
@@ -115,7 +139,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/TRT_4K.svg/960px-TRT_4K.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-tv-360",
@@ -124,7 +150,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TV 360 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "TV 360 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/agn47sQ.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-kanal-24",
@@ -133,7 +161,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "Kanal 24 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Kanal 24 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/8FO41es.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-a2",
@@ -142,7 +172,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/NqHla2V.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-360-tv",
@@ -151,7 +183,9 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/VTJqdoX.png",
+      "posterShape": "landscape"
     }
   ]
 }

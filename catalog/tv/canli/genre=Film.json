@@ -7,7 +7,9 @@
       "genres": [
         "Film"
       ],
-      "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/SVwK50e.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bein-movies-action",
@@ -16,7 +18,9 @@
       "genres": [
         "Film"
       ],
-      "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/AUWa7bk.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bein-movies-family",
@@ -25,7 +29,9 @@
       "genres": [
         "Film"
       ],
-      "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/PVUclcU.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-moviesmart",
@@ -34,7 +40,9 @@
       "genres": [
         "Film"
       ],
-      "description": "MovieSmart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "MovieSmart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/R8tNn0G.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-sinema-tv",
@@ -43,7 +51,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/qstBXDP.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-fx",
@@ -52,7 +62,9 @@
       "genres": [
         "Film"
       ],
-      "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-fox-life",
@@ -61,7 +73,9 @@
       "genres": [
         "Film"
       ],
-      "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/O2miSLA.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bein-movies-stars",
@@ -70,7 +84,9 @@
       "genres": [
         "Film"
       ],
-      "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/eryPkrT.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-bein-movies-turk",
@@ -79,7 +95,9 @@
       "genres": [
         "Film"
       ],
-      "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/nw8Sa2z.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-dizi-smart",
@@ -88,7 +106,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Dizi Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Dizi Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/geku2QD.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-movie-smart-turk",
@@ -97,7 +117,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/DWN9ulT.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-filmbox",
@@ -106,7 +128,9 @@
       "genres": [
         "Film"
       ],
-      "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/VyaslIY.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-epic-drama",
@@ -115,7 +139,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Epic-Drama-TV.jpg/960px-Epic-Drama-TV.jpg",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-fox-crime",
@@ -124,7 +150,9 @@
       "genres": [
         "Film"
       ],
-      "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://i.imgur.com/htrPojY.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-13th-street",
@@ -133,7 +161,9 @@
       "genres": [
         "Film"
       ],
-      "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/13th_street_logo_uk_master_rgb_black.png/960px-13th_street_logo_uk_master_rgb_black.png",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-syfy",
@@ -142,7 +172,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
+      "posterShape": "landscape"
     },
     {
       "id": "raptor-tv-comedy-central",
@@ -151,7 +183,9 @@
       "genres": [
         "Film"
       ],
-      "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+      "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/3/33/Comedy_Central_Austria_2018.svg",
+      "posterShape": "landscape"
     }
   ]
 }
