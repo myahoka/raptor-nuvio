@@ -1,87 +1,87 @@
 {
-  "id": "io.github.myahoka.raptor2",
-  "version": "1.6.0",
-  "name": "Raptor",
-  "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
-  "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
-  "resources": [
-    "catalog"
-  ],
-  "types": [
-    "movie",
-    "series",
-    "tv"
-  ],
-  "catalogs": [
+ "id": "io.github.myahoka.raptor2",
+ "version": "1.6.1",
+ "name": "Raptor",
+ "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
+ "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series",
+  "tv"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "son-eklenen-populer",
+   "name": "Son Çıkan Popüler Filmler",
+   "extra": [
     {
-      "type": "movie",
-      "id": "son-eklenen-populer",
-      "name": "Son Çıkan Popüler Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "diziler",
-      "name": "Popüler Diziler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "imdb",
-      "name": "IMDb Yüksek Puanlı Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "imdb",
-      "name": "IMDb Yüksek Puanlı Diziler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "yerli",
-      "name": "Yerli Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "yerli",
-      "name": "Yerli Diziler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
+     "name": "skip",
+     "isRequired": false
     }
-  ],
-  "behaviorHints": {
-    "configurable": false,
-    "adult": false
+   ]
+  },
+  {
+   "type": "series",
+   "id": "diziler",
+   "name": "Popüler Diziler",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "imdb",
+   "name": "IMDb Yüksek Puanlı Filmler",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "series",
+   "id": "imdb",
+   "name": "IMDb Yüksek Puanlı Diziler",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "movie",
+   "id": "yerli",
+   "name": "Yerli Filmler",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "series",
+   "id": "yerli",
+   "name": "Yerli Diziler",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
   }
+ ],
+ "behaviorHints": {
+  "configurable": false,
+  "adult": false
+ }
 }

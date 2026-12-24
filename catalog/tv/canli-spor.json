@@ -1,400 +1,422 @@
 {
-  "metas": [
-    {
-      "id": "raptor-tv-trt-spor",
-      "type": "tv",
-      "name": "TRT Spor",
-      "genres": [
-        "Spor"
-      ],
-      "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-a-spor",
-      "type": "tv",
-      "name": "A Spor",
-      "genres": [
-        "Spor"
-      ],
-      "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/ZhkZzLf.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-s-sports",
-      "type": "tv",
-      "name": "S Sports",
-      "genres": [
-        "Spor"
-      ],
-      "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-eurosport-1",
-      "type": "tv",
-      "name": "Eurosport 1",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/olQJgm7.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-eurosport-2",
-      "type": "tv",
-      "name": "Eurosport 2",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/f56dHgR.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-1",
-      "type": "tv",
-      "name": "beIN Sports 1",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/Vtk2cGI.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-2",
-      "type": "tv",
-      "name": "beIN Sports 2",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/vUJZSvs.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-3",
-      "type": "tv",
-      "name": "beIN Sports 3",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/UYSMao3.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-4",
-      "type": "tv",
-      "name": "beIN Sports 4",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/vwAgJNi.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-tivibu-spor-1",
-      "type": "tv",
-      "name": "Tivibu Spor 1",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Tivibu Spor 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tivibu-spor-1.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-tivibu-spor-2",
-      "type": "tv",
-      "name": "Tivibu Spor 2",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/fZMSjNE.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-s-sport-plus",
-      "type": "tv",
-      "name": "S Sport Plus",
-      "genres": [
-        "Spor"
-      ],
-      "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-5",
-      "type": "tv",
-      "name": "beIN Sports 5",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports 5 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/2Rha5aY.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-max-1",
-      "type": "tv",
-      "name": "beIN Max 1",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Max 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-max-1.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-max-2",
-      "type": "tv",
-      "name": "beIN Max 2",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Max 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-max-2.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-tivibu-spor-3",
-      "type": "tv",
-      "name": "Tivibu Spor 3",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Tivibu Spor 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/xLrgt2O.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-tivibu-spor-4",
-      "type": "tv",
-      "name": "Tivibu Spor 4",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Tivibu Spor 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/LgGxe7z.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-spor-smart",
-      "type": "tv",
-      "name": "Spor Smart",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Spor Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/blu6v6P.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-smart-spor",
-      "type": "tv",
-      "name": "Smart Spor",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Smart Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-smart-spor.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-nba-tv",
-      "type": "tv",
-      "name": "NBA TV",
-      "genres": [
-        "Spor"
-      ],
-      "description": "NBA TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-fight-network",
-      "type": "tv",
-      "name": "Fight Network",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Fight Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/vlKPZHR.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-bein-sports-haber",
-      "type": "tv",
-      "name": "beIN Sports Haber",
-      "genres": [
-        "Spor"
-      ],
-      "description": "beIN Sports Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/QWo0x7S.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 1",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 1 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 2",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 2 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 3",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 3 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 4",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 4 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 5",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 5 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 6",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 6 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 7",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 7 canlı TV kanalı"
-    },
-    {
-      "id": "tv:tv8",
-      "type": "tv",
-      "name": "Exxen Sports 8",
-      "poster": "https://i.imgur.com/nM9iIYX.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "Exxen Sports 8 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 1",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 1 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 2",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 2 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 3",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 3 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 4",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 4 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 5",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 5 canlı TV kanalı"
-    },
-    {
-      "id": "tv:trt-spor",
-      "type": "tv",
-      "name": "tabii Spor 6",
-      "poster": "https://i.imgur.com/6tv0zxh.png",
-      "posterShape": "landscape",
-      "genres": [
-        "Spor"
-      ],
-      "description": "tabii Spor 6 canlı TV kanalı"
-    }
-  ]
+ "metas": [
+  {
+   "id": "raptor-tv-trt-spor",
+   "type": "tv",
+   "name": "TRT Spor",
+   "genres": [
+    "Spor"
+   ],
+   "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/trt-spor.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-a-spor",
+   "type": "tv",
+   "name": "A Spor",
+   "genres": [
+    "Spor"
+   ],
+   "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/a-spor.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-s-sports",
+   "type": "tv",
+   "name": "S Sports",
+   "genres": [
+    "Spor"
+   ],
+   "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/s-sports.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-eurosport-1",
+   "type": "tv",
+   "name": "Eurosport 1",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/eurosport-1.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-eurosport-2",
+   "type": "tv",
+   "name": "Eurosport 2",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/eurosport-2.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-1",
+   "type": "tv",
+   "name": "beIN Sports 1",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-1.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-2",
+   "type": "tv",
+   "name": "beIN Sports 2",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-2.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-3",
+   "type": "tv",
+   "name": "beIN Sports 3",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-3.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-4",
+   "type": "tv",
+   "name": "beIN Sports 4",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-4.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tivibu-spor-1",
+   "type": "tv",
+   "name": "Tivibu Spor 1",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Tivibu Spor 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tivibu-spor-1.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tivibu-spor-2",
+   "type": "tv",
+   "name": "Tivibu Spor 2",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tivibu-spor-2.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-s-sport-plus",
+   "type": "tv",
+   "name": "S Sport Plus",
+   "genres": [
+    "Spor"
+   ],
+   "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/s-sport-plus.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-5",
+   "type": "tv",
+   "name": "beIN Sports 5",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports 5 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-5.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-max-1",
+   "type": "tv",
+   "name": "beIN Max 1",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Max 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-max-1.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-max-2",
+   "type": "tv",
+   "name": "beIN Max 2",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Max 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-max-2.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tivibu-spor-3",
+   "type": "tv",
+   "name": "Tivibu Spor 3",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Tivibu Spor 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tivibu-spor-3.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tivibu-spor-4",
+   "type": "tv",
+   "name": "Tivibu Spor 4",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Tivibu Spor 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tivibu-spor-4.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-spor-smart",
+   "type": "tv",
+   "name": "Spor Smart",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Spor Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/spor-smart.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-smart-spor",
+   "type": "tv",
+   "name": "Smart Spor",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Smart Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/smart-spor.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-nba-tv",
+   "type": "tv",
+   "name": "NBA TV",
+   "genres": [
+    "Spor"
+   ],
+   "description": "NBA TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/nba-tv.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-fight-network",
+   "type": "tv",
+   "name": "Fight Network",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Fight Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/fight-network.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-sports-haber",
+   "type": "tv",
+   "name": "beIN Sports Haber",
+   "genres": [
+    "Spor"
+   ],
+   "description": "beIN Sports Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-sports-haber.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-1",
+   "type": "tv",
+   "name": "Exxen Sports 1",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-1.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 1 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-2",
+   "type": "tv",
+   "name": "Exxen Sports 2",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-2.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 2 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-3",
+   "type": "tv",
+   "name": "Exxen Sports 3",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-3.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 3 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-4",
+   "type": "tv",
+   "name": "Exxen Sports 4",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-4.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 4 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-5",
+   "type": "tv",
+   "name": "Exxen Sports 5",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-5.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 5 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-6",
+   "type": "tv",
+   "name": "Exxen Sports 6",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-6.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 6 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-7",
+   "type": "tv",
+   "name": "Exxen Sports 7",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-7.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 7 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-exxen-sports-8",
+   "type": "tv",
+   "name": "Exxen Sports 8",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-8.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "Exxen Sports 8 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-1",
+   "type": "tv",
+   "name": "tabii Spor 1",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-1.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 1 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-2",
+   "type": "tv",
+   "name": "tabii Spor 2",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-2.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 2 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-3",
+   "type": "tv",
+   "name": "tabii Spor 3",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-3.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 3 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-4",
+   "type": "tv",
+   "name": "tabii Spor 4",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-4.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 4 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-5",
+   "type": "tv",
+   "name": "tabii Spor 5",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-5.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 5 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor-6",
+   "type": "tv",
+   "name": "tabii Spor 6",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-6.jpg",
+   "posterShape": "landscape",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor 6 canlı TV kanalı"
+  },
+  {
+   "id": "raptor-tv-tabii-spor",
+   "type": "tv",
+   "name": "tabii Spor",
+   "genres": [
+    "Spor"
+   ],
+   "description": "tabii Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-trt-spor-yildiz",
+   "type": "tv",
+   "name": "TRT Spor Yıldız",
+   "genres": [
+    "Spor"
+   ],
+   "description": "TRT Spor Yıldız canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/trt-spor-yldz.jpg",
+   "posterShape": "landscape"
+  }
+ ]
 }

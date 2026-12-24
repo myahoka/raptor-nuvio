@@ -1,147 +1,180 @@
 {
-  "metas": [
-    {
-      "id": "raptor-tv-trt-belgesel",
-      "type": "tv",
-      "name": "TRT Belgesel",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-dmax",
-      "type": "tv",
-      "name": "DMAX",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-tlc",
-      "type": "tv",
-      "name": "TLC",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/UdLeLar.jpg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-national-geographic",
-      "type": "tv",
-      "name": "National Geographic",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-discovery-channel",
-      "type": "tv",
-      "name": "Discovery Channel",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-animal-planet",
-      "type": "tv",
-      "name": "Animal Planet",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-da-vinci",
-      "type": "tv",
-      "name": "Da Vinci",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/iBx7K1M.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-viasat-nature",
-      "type": "tv",
-      "name": "Viasat Nature",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-viasat-history",
-      "type": "tv",
-      "name": "Viasat History",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-love-nature",
-      "type": "tv",
-      "name": "Love Nature",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-docubox",
-      "type": "tv",
-      "name": "DocuBox",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/pX4U9OG.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-fashionbox",
-      "type": "tv",
-      "name": "FashionBox",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/Taqj4yi.png",
-      "posterShape": "landscape"
-    },
-    {
-      "id": "raptor-tv-360-tunebox",
-      "type": "tv",
-      "name": "360 TuneBox",
-      "genres": [
-        "Belgesel & Yaşam"
-      ],
-      "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/1Fyezng.png",
-      "posterShape": "landscape"
-    }
-  ]
+ "metas": [
+  {
+   "id": "raptor-tv-trt-belgesel",
+   "type": "tv",
+   "name": "TRT Belgesel",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/trt-belgesel.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-dmax",
+   "type": "tv",
+   "name": "DMAX",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/dmax.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tlc",
+   "type": "tv",
+   "name": "TLC",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tlc.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-national-geographic",
+   "type": "tv",
+   "name": "National Geographic",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/national-geographic.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-discovery-channel",
+   "type": "tv",
+   "name": "Discovery Channel",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/discovery-channel.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-animal-planet",
+   "type": "tv",
+   "name": "Animal Planet",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/animal-planet.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-da-vinci",
+   "type": "tv",
+   "name": "Da Vinci",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/da-vinci.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-viasat-nature",
+   "type": "tv",
+   "name": "Viasat Nature",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/viasat-nature.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-viasat-history",
+   "type": "tv",
+   "name": "Viasat History",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/viasat-history.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-love-nature",
+   "type": "tv",
+   "name": "Love Nature",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/love-nature.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-docubox",
+   "type": "tv",
+   "name": "DocuBox",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/docubox.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-fashionbox",
+   "type": "tv",
+   "name": "FashionBox",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/fashionbox.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-360-tunebox",
+   "type": "tv",
+   "name": "360 TuneBox",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/360-tunebox.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-iz",
+   "type": "tv",
+   "name": "beIN İZ",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "beIN İZ canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-iz.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-gurme",
+   "type": "tv",
+   "name": "beIN Gurme",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "beIN Gurme canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-gurme.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-bein-home-entertainment",
+   "type": "tv",
+   "name": "beIN Home & Entertainment",
+   "genres": [
+    "Belgesel & Yaşam"
+   ],
+   "description": "beIN Home & Entertainment canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/bein-home-entertainment.jpg",
+   "posterShape": "landscape"
+  }
+ ]
 }
