@@ -8,7 +8,7 @@
         "Ulusal"
       ],
       "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-1.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Ulusal"
       ],
       "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-2.jpg",
+      "poster": "https://i.imgur.com/iOCQdyD.png",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Ulusal"
       ],
       "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-atv.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Ulusal"
       ],
       "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-show-tv.jpg",
+      "poster": "https://i.imgur.com/1l7SCCu.png",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Ulusal"
       ],
       "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kanal-d.jpg",
+      "poster": "https://i.imgur.com/15ILp0P.png",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Ulusal"
       ],
       "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-star-tv.jpg",
+      "poster": "https://i.imgur.com/F2jXFWK.jpg",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Ulusal"
       ],
       "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-now.jpg",
+      "poster": "https://i.imgur.com/5EYjWK7.png",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Ulusal"
       ],
       "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Ulusal"
       ],
       "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kanal-7.jpg",
+      "poster": "https://i.imgur.com/mwajD2X.png",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Ulusal"
       ],
       "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-beyaz-tv.jpg",
+      "poster": "https://i.imgur.com/uykIdML.png",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +118,7 @@
         "Ulusal"
       ],
       "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-turk.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -129,7 +129,7 @@
         "Ulusal"
       ],
       "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-avaz.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +140,7 @@
         "Haber"
       ],
       "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-haber.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -151,7 +151,7 @@
         "Haber"
       ],
       "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a-haber.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
       "posterShape": "landscape"
     },
     {
@@ -173,7 +173,7 @@
         "Haber"
       ],
       "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ntv.jpg",
+      "poster": "https://i.imgur.com/HIyUzLM.png",
       "posterShape": "landscape"
     },
     {
@@ -184,7 +184,7 @@
         "Haber"
       ],
       "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cnn-turk.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -195,7 +195,7 @@
         "Haber"
       ],
       "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-haber-global.jpg",
+      "poster": "https://i.imgur.com/fu6XeGS.png",
       "posterShape": "landscape"
     },
     {
@@ -206,7 +206,7 @@
         "Haber"
       ],
       "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv100.jpg",
+      "poster": "https://i.imgur.com/OBH2DfE.png",
       "posterShape": "landscape"
     },
     {
@@ -217,7 +217,7 @@
         "Haber"
       ],
       "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-halk-tv.jpg",
+      "poster": "https://i.imgur.com/xM0HA30.png",
       "posterShape": "landscape"
     },
     {
@@ -228,7 +228,7 @@
         "Haber"
       ],
       "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-sozcu-tv.jpg",
+      "poster": "https://i.imgur.com/BxpdvsG.png",
       "posterShape": "landscape"
     },
     {
@@ -239,7 +239,7 @@
         "Haber"
       ],
       "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tele1.jpg",
+      "poster": "https://i.imgur.com/WIfBbLj.png",
       "posterShape": "landscape"
     },
     {
@@ -250,7 +250,7 @@
         "Haber"
       ],
       "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tgrt-haber.jpg",
+      "poster": "https://i.imgur.com/PrxwKDw.png",
       "posterShape": "landscape"
     },
     {
@@ -272,7 +272,7 @@
         "Haber"
       ],
       "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-krt.jpg",
+      "poster": "https://i.imgur.com/9ZKqdQJ.png",
       "posterShape": "landscape"
     },
     {
@@ -283,7 +283,7 @@
         "Haber"
       ],
       "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ulusal-kanal.jpg",
+      "poster": "https://i.imgur.com/EwSg612.png",
       "posterShape": "landscape"
     },
     {
@@ -294,7 +294,7 @@
         "Haber"
       ],
       "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-world.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -305,7 +305,7 @@
         "Spor"
       ],
       "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape"
     },
     {
@@ -316,7 +316,7 @@
         "Spor"
       ],
       "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a-spor.jpg",
+      "poster": "https://i.imgur.com/ZhkZzLf.png",
       "posterShape": "landscape"
     },
     {
@@ -327,7 +327,7 @@
         "Spor"
       ],
       "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-s-sports.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
       "posterShape": "landscape"
     },
     {
@@ -338,7 +338,7 @@
         "Spor"
       ],
       "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-eurosport-1.jpg",
+      "poster": "https://i.imgur.com/olQJgm7.png",
       "posterShape": "landscape"
     },
     {
@@ -349,7 +349,7 @@
         "Spor"
       ],
       "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-eurosport-2.jpg",
+      "poster": "https://i.imgur.com/f56dHgR.png",
       "posterShape": "landscape"
     },
     {
@@ -360,7 +360,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-belgesel.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -371,7 +371,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-dmax.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -382,7 +382,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tlc.jpg",
+      "poster": "https://i.imgur.com/UdLeLar.jpg",
       "posterShape": "landscape"
     },
     {
@@ -393,7 +393,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-national-geographic.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -404,7 +404,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-discovery-channel.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -415,7 +415,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-animal-planet.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -426,7 +426,7 @@
         "Çocuk"
       ],
       "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-cocuk.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -437,7 +437,7 @@
         "Çocuk"
       ],
       "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cartoon-network.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -448,7 +448,7 @@
         "Çocuk"
       ],
       "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-minika-cocuk.jpg",
+      "poster": "https://i.imgur.com/VCywMTv.png",
       "posterShape": "landscape"
     },
     {
@@ -459,7 +459,7 @@
         "Çocuk"
       ],
       "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-minika-go.jpg",
+      "poster": "https://i.imgur.com/qIoipDq.png",
       "posterShape": "landscape"
     },
     {
@@ -470,7 +470,7 @@
         "Çocuk"
       ],
       "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-disney-channel.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
       "posterShape": "landscape"
     },
     {
@@ -481,7 +481,7 @@
         "Çocuk"
       ],
       "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-nickelodeon.jpg",
+      "poster": "https://i.imgur.com/lf34V3Y.png",
       "posterShape": "landscape"
     },
     {
@@ -492,7 +492,7 @@
         "Müzik"
       ],
       "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-muzik.jpg",
+      "poster": "https://i.imgur.com/JgUzRH8.png",
       "posterShape": "landscape"
     },
     {
@@ -536,7 +536,7 @@
         "Müzik"
       ],
       "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-dream-turk.jpg",
+      "poster": "https://i.imgur.com/vJ8VaZi.png",
       "posterShape": "landscape"
     },
     {
@@ -547,7 +547,7 @@
         "Müzik"
       ],
       "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kral-tv.jpg",
+      "poster": "https://i.imgur.com/GeEDOPN.png",
       "posterShape": "landscape"
     },
     {
@@ -558,7 +558,7 @@
         "Spor"
       ],
       "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-1.jpg",
+      "poster": "https://i.imgur.com/Vtk2cGI.png",
       "posterShape": "landscape"
     },
     {
@@ -569,7 +569,7 @@
         "Spor"
       ],
       "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-2.jpg",
+      "poster": "https://i.imgur.com/vUJZSvs.png",
       "posterShape": "landscape"
     },
     {
@@ -580,7 +580,7 @@
         "Spor"
       ],
       "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-3.jpg",
+      "poster": "https://i.imgur.com/UYSMao3.png",
       "posterShape": "landscape"
     },
     {
@@ -591,7 +591,7 @@
         "Spor"
       ],
       "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-4.jpg",
+      "poster": "https://i.imgur.com/vwAgJNi.png",
       "posterShape": "landscape"
     },
     {
@@ -613,7 +613,7 @@
         "Spor"
       ],
       "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tivibu-spor-2.jpg",
+      "poster": "https://i.imgur.com/fZMSjNE.png",
       "posterShape": "landscape"
     },
     {
@@ -624,7 +624,7 @@
         "Spor"
       ],
       "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-s-sport-plus.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/a/a9/S_Sport_logo1.png",
       "posterShape": "landscape"
     },
     {
@@ -635,7 +635,7 @@
         "Film"
       ],
       "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-premiere.jpg",
+      "poster": "https://i.imgur.com/SVwK50e.png",
       "posterShape": "landscape"
     },
     {
@@ -646,7 +646,7 @@
         "Film"
       ],
       "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-action.jpg",
+      "poster": "https://i.imgur.com/AUWa7bk.png",
       "posterShape": "landscape"
     },
     {
@@ -657,7 +657,7 @@
         "Film"
       ],
       "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-family.jpg",
+      "poster": "https://i.imgur.com/PVUclcU.png",
       "posterShape": "landscape"
     },
     {
@@ -679,7 +679,7 @@
         "Film"
       ],
       "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-sinema-tv.jpg",
+      "poster": "https://i.imgur.com/qstBXDP.png",
       "posterShape": "landscape"
     },
     {
@@ -690,7 +690,7 @@
         "Film"
       ],
       "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fx.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -701,7 +701,7 @@
         "Film"
       ],
       "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fox-life.jpg",
+      "poster": "https://i.imgur.com/O2miSLA.png",
       "posterShape": "landscape"
     },
     {
@@ -712,7 +712,7 @@
         "Spor"
       ],
       "description": "beIN Sports 5 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-5.jpg",
+      "poster": "https://i.imgur.com/2Rha5aY.png",
       "posterShape": "landscape"
     },
     {
@@ -745,7 +745,7 @@
         "Spor"
       ],
       "description": "Tivibu Spor 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tivibu-spor-3.jpg",
+      "poster": "https://i.imgur.com/xLrgt2O.png",
       "posterShape": "landscape"
     },
     {
@@ -756,7 +756,7 @@
         "Spor"
       ],
       "description": "Tivibu Spor 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tivibu-spor-4.jpg",
+      "poster": "https://i.imgur.com/LgGxe7z.png",
       "posterShape": "landscape"
     },
     {
@@ -767,7 +767,7 @@
         "Spor"
       ],
       "description": "Spor Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-spor-smart.jpg",
+      "poster": "https://i.imgur.com/blu6v6P.png",
       "posterShape": "landscape"
     },
     {
@@ -789,7 +789,7 @@
         "Spor"
       ],
       "description": "NBA TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-nba-tv.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -800,7 +800,7 @@
         "Spor"
       ],
       "description": "Fight Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fight-network.jpg",
+      "poster": "https://i.imgur.com/vlKPZHR.png",
       "posterShape": "landscape"
     },
     {
@@ -811,7 +811,7 @@
         "Spor"
       ],
       "description": "beIN Sports Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-sports-haber.jpg",
+      "poster": "https://i.imgur.com/QWo0x7S.jpg",
       "posterShape": "landscape"
     },
     {
@@ -822,7 +822,7 @@
         "Film"
       ],
       "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-stars.jpg",
+      "poster": "https://i.imgur.com/eryPkrT.png",
       "posterShape": "landscape"
     },
     {
@@ -833,7 +833,7 @@
         "Film"
       ],
       "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-turk.jpg",
+      "poster": "https://i.imgur.com/nw8Sa2z.png",
       "posterShape": "landscape"
     },
     {
@@ -855,7 +855,7 @@
         "Film"
       ],
       "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-movie-smart-turk.jpg",
+      "poster": "https://i.imgur.com/DWN9ulT.png",
       "posterShape": "landscape"
     },
     {
@@ -866,7 +866,7 @@
         "Film"
       ],
       "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-filmbox.jpg",
+      "poster": "https://i.imgur.com/VyaslIY.png",
       "posterShape": "landscape"
     },
     {
@@ -877,7 +877,7 @@
         "Film"
       ],
       "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-epic-drama.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Epic-Drama-TV.jpg/960px-Epic-Drama-TV.jpg",
       "posterShape": "landscape"
     },
     {
@@ -888,7 +888,7 @@
         "Film"
       ],
       "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fox-crime.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/FoxCrimeAU-Logo.svg/960px-FoxCrimeAU-Logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -899,7 +899,7 @@
         "Film"
       ],
       "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-13th-street.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/13th_street_logo_uk_master_rgb_black.png/960px-13th_street_logo_uk_master_rgb_black.png",
       "posterShape": "landscape"
     },
     {
@@ -910,7 +910,7 @@
         "Film"
       ],
       "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-syfy.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
       "posterShape": "landscape"
     },
     {
@@ -921,7 +921,7 @@
         "Film"
       ],
       "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-comedy-central.jpg",
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/3/33/Comedy_Central_Austria_2018.svg",
       "posterShape": "landscape"
     },
     {
@@ -932,7 +932,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-da-vinci.jpg",
+      "poster": "https://i.imgur.com/iBx7K1M.png",
       "posterShape": "landscape"
     },
     {
@@ -943,7 +943,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-viasat-nature.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png",
       "posterShape": "landscape"
     },
     {
@@ -954,7 +954,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-viasat-history.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
       "posterShape": "landscape"
     },
     {
@@ -965,7 +965,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-love-nature.jpg",
+      "poster": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
       "posterShape": "landscape"
     },
     {
@@ -976,7 +976,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-docubox.jpg",
+      "poster": "https://i.imgur.com/pX4U9OG.png",
       "posterShape": "landscape"
     },
     {
@@ -987,7 +987,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fashionbox.jpg",
+      "poster": "https://i.imgur.com/Taqj4yi.png",
       "posterShape": "landscape"
     },
     {
@@ -998,7 +998,7 @@
         "Belgesel & Yaşam"
       ],
       "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-360-tunebox.jpg",
+      "poster": "https://i.imgur.com/1Fyezng.png",
       "posterShape": "landscape"
     },
     {
@@ -1009,7 +1009,7 @@
         "Çocuk"
       ],
       "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cartoonito.jpg",
+      "poster": "https://i.imgur.com/6vYWCD0.png",
       "posterShape": "landscape"
     },
     {
@@ -1020,7 +1020,7 @@
         "Çocuk"
       ],
       "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-boomerang.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -1031,7 +1031,7 @@
         "Çocuk"
       ],
       "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-disney-junior.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
       "posterShape": "landscape"
     },
     {
@@ -1042,7 +1042,7 @@
         "Çocuk"
       ],
       "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-nick-jr.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
       "posterShape": "landscape"
     },
     {
@@ -1053,7 +1053,7 @@
         "Çocuk"
       ],
       "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-babytv.jpg",
+      "poster": "https://i.imgur.com/4BDJ5FT.png",
       "posterShape": "landscape"
     },
     {
@@ -1064,7 +1064,7 @@
         "Çocuk"
       ],
       "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-duck-tv.jpg",
+      "poster": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
       "posterShape": "landscape"
     },
     {
@@ -1075,7 +1075,7 @@
         "Çocuk"
       ],
       "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-jimjam.jpg",
+      "poster": "https://i.imgur.com/ODhkYyx.png",
       "posterShape": "landscape"
     },
     {
@@ -1086,7 +1086,7 @@
         "Müzik"
       ],
       "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-mtv.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -1097,7 +1097,7 @@
         "Müzik"
       ],
       "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-vh1.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/0/0a/MTV_Classic_2021.svg",
       "posterShape": "landscape"
     },
     {
@@ -1108,7 +1108,7 @@
         "Müzik"
       ],
       "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-mezzo.jpg",
+      "poster": "https://i.imgur.com/auNdGeW.png",
       "posterShape": "landscape"
     },
     {
@@ -1130,7 +1130,7 @@
         "Ulusal"
       ],
       "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-4k.jpg",
+      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/TRT_4K.svg/960px-TRT_4K.svg.png",
       "posterShape": "landscape"
     },
     {
@@ -1163,7 +1163,7 @@
         "Ulusal"
       ],
       "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a2.jpg",
+      "poster": "https://i.imgur.com/NqHla2V.png",
       "posterShape": "landscape"
     },
     {
@@ -1174,7 +1174,7 @@
         "Ulusal"
       ],
       "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-360-tv.jpg",
+      "poster": "https://i.imgur.com/VTJqdoX.png",
       "posterShape": "landscape"
     },
     {
@@ -1185,7 +1185,7 @@
         "Haber"
       ],
       "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bloomberg-ht.jpg",
+      "poster": "https://i.imgur.com/bmkXfIE.png",
       "posterShape": "landscape"
     },
     {
@@ -1196,7 +1196,7 @@
         "Haber"
       ],
       "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cnbc-e.jpg",
+      "poster": "https://s.cnbce.com/dist/images/logo-nav.png",
       "posterShape": "landscape"
     },
     {
@@ -1207,7 +1207,7 @@
         "Haber"
       ],
       "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ekoturk.jpg",
+      "poster": "https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",
       "posterShape": "landscape"
     },
     {
@@ -1218,7 +1218,7 @@
         "Haber"
       ],
       "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a-para.jpg",
+      "poster": "https://i.imgur.com/GjHnq0c.png",
       "posterShape": "landscape"
     },
     {
@@ -1229,14 +1229,14 @@
         "Haber"
       ],
       "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ntv-spor.jpg",
+      "poster": "https://i.imgur.com/5pvsIsL.png",
       "posterShape": "landscape"
     },
     {
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 1",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1247,7 +1247,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 2",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1258,7 +1258,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 3",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1269,7 +1269,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 4",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1280,7 +1280,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 5",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1291,7 +1291,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 6",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1302,7 +1302,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 7",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1313,7 +1313,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "Exxen Sports 8",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1324,7 +1324,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 1",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1335,7 +1335,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 2",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1346,7 +1346,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 3",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1357,7 +1357,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 4",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1368,7 +1368,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 5",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1379,7 +1379,7 @@
       "id": "tv:trt-spor",
       "type": "tv",
       "name": "tabii Spor 6",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-spor.jpg",
+      "poster": "https://i.imgur.com/6tv0zxh.png",
       "posterShape": "landscape",
       "genres": [
         "Spor"
@@ -1390,7 +1390,7 @@
       "id": "tv:tv8",
       "type": "tv",
       "name": "TV8.5",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "poster": "https://i.imgur.com/nM9iIYX.png",
       "posterShape": "landscape",
       "genres": [
         "Ulusal"
