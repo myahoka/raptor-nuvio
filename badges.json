@@ -1,0 +1,216 @@
+{
+  "groups": [
+    {
+      "id": "kalite",
+      "name": "Kalite",
+      "color": "#FFB45309",
+      "isExpanded": true
+    },
+    {
+      "id": "dil",
+      "name": "Dil",
+      "color": "#FF15803D",
+      "isExpanded": true
+    },
+    {
+      "id": "goruntu",
+      "name": "Görüntü",
+      "color": "#FF7C3AED",
+      "isExpanded": true
+    },
+    {
+      "id": "ses",
+      "name": "Ses",
+      "color": "#FFEA580C",
+      "isExpanded": true
+    },
+    {
+      "id": "kaynak",
+      "name": "Kaynak",
+      "color": "#FF1D4ED8",
+      "isExpanded": true
+    }
+  ],
+  "filters": [
+    {
+      "id": "4k",
+      "groupId": "kalite",
+      "name": "4K",
+      "pattern": "(?i)\\b(2160p|4k|uhd)\\b",
+      "tagColor": "#FFB45309",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "1080p",
+      "groupId": "kalite",
+      "name": "1080p",
+      "pattern": "(?i)\\b(1080p|full\\s*hd|fhd)\\b",
+      "tagColor": "#FF2563EB",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "720p",
+      "groupId": "kalite",
+      "name": "720p",
+      "pattern": "(?i)\\b720p\\b",
+      "tagColor": "#FF6B7280",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "480p",
+      "groupId": "kalite",
+      "name": "480p",
+      "pattern": "(?i)\\b(480p|360p|sd)\\b",
+      "tagColor": "#FF9CA3AF",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "tr-dublaj",
+      "groupId": "dil",
+      "name": "TR Dublaj",
+      "pattern": "(?i)(türkçe\\s*dublaj|turkce\\s*dublaj|tr\\s*dublaj|dublaj|turkish\\s*audio)",
+      "tagColor": "#FF15803D",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "tr-altyazi",
+      "groupId": "dil",
+      "name": "TR Altyazı",
+      "pattern": "(?i)(türkçe\\s*altyazı|turkce\\s*altyazi|tr\\s*altyazı|tr\\s*sub|turkish\\s*sub)",
+      "tagColor": "#FF0F766E",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "dual",
+      "groupId": "dil",
+      "name": "Dual Audio",
+      "pattern": "(?i)\\b(dual\\s*audio|dual)\\b",
+      "tagColor": "#FF65A30D",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "hdr",
+      "groupId": "goruntu",
+      "name": "HDR",
+      "pattern": "(?i)\\b(hdr10\\+?|hdr)\\b",
+      "tagColor": "#FF7C3AED",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "dv",
+      "groupId": "goruntu",
+      "name": "Dolby Vision",
+      "pattern": "(?i)\\b(dolby\\s*vision|dovi|dv)\\b",
+      "tagColor": "#FF9333EA",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "10bit",
+      "groupId": "goruntu",
+      "name": "10-bit",
+      "pattern": "(?i)\\b10\\s*-?\\s*bit\\b",
+      "tagColor": "#FF6D28D9",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "atmos",
+      "groupId": "ses",
+      "name": "Atmos",
+      "pattern": "(?i)\\batmos\\b",
+      "tagColor": "#FFEA580C",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "51",
+      "groupId": "ses",
+      "name": "5.1",
+      "pattern": "(?i)\\b(5\\.1|ddp5|dd5|ac3)\\b",
+      "tagColor": "#FF374151",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "71",
+      "groupId": "ses",
+      "name": "7.1",
+      "pattern": "(?i)\\b(7\\.1|truehd|dts[-\\s]?hd)\\b",
+      "tagColor": "#FF9A3412",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "bluray",
+      "groupId": "kaynak",
+      "name": "BluRay",
+      "pattern": "(?i)\\b(blu-?ray|bdrip|brrip|remux)\\b",
+      "tagColor": "#FF1D4ED8",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "webdl",
+      "groupId": "kaynak",
+      "name": "WEB-DL",
+      "pattern": "(?i)\\bweb[-\\s.]?dl\\b",
+      "tagColor": "#FF0891B2",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "webrip",
+      "groupId": "kaynak",
+      "name": "WEBRip",
+      "pattern": "(?i)\\bweb[-\\s.]?rip\\b",
+      "tagColor": "#FF0E7490",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "hdtv",
+      "groupId": "kaynak",
+      "name": "HDTV",
+      "pattern": "(?i)\\bhdtv\\b",
+      "tagColor": "#FF475569",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "cam",
+      "groupId": "kaynak",
+      "name": "CAM",
+      "pattern": "(?i)\\b(cam|hdcam|ts|telesync|hdts)\\b",
+      "tagColor": "#FFDC2626",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "x265",
+      "groupId": "kaynak",
+      "name": "x265",
+      "pattern": "(?i)\\b(x265|h\\.?265|hevc)\\b",
+      "tagColor": "#FF374151",
+      "tagStyle": "filled",
+      "isEnabled": true
+    },
+    {
+      "id": "x264",
+      "groupId": "kaynak",
+      "name": "x264",
+      "pattern": "(?i)\\b(x264|h\\.?264|avc)\\b",
+      "tagColor": "#FF4B5563",
+      "tagStyle": "filled",
+      "isEnabled": true
+    }
+  ]
+}
