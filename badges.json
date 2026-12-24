@@ -1,216 +1,423 @@
 {
-  "groups": [
-    {
-      "id": "kalite",
-      "name": "Kalite",
-      "color": "#FFB45309",
-      "isExpanded": true
-    },
-    {
-      "id": "dil",
-      "name": "Dil",
-      "color": "#FF15803D",
-      "isExpanded": true
-    },
-    {
-      "id": "goruntu",
-      "name": "Görüntü",
-      "color": "#FF7C3AED",
-      "isExpanded": true
-    },
-    {
-      "id": "ses",
-      "name": "Ses",
-      "color": "#FFEA580C",
-      "isExpanded": true
-    },
-    {
-      "id": "kaynak",
-      "name": "Kaynak",
-      "color": "#FF1D4ED8",
-      "isExpanded": true
-    }
-  ],
-  "filters": [
-    {
-      "id": "4k",
-      "groupId": "kalite",
-      "name": "4K",
-      "pattern": "(?i)\\b(2160p|4k|uhd)\\b",
-      "tagColor": "#FFB45309",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "1080p",
-      "groupId": "kalite",
-      "name": "1080p",
-      "pattern": "(?i)\\b(1080p|full\\s*hd|fhd)\\b",
-      "tagColor": "#FF2563EB",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "720p",
-      "groupId": "kalite",
-      "name": "720p",
-      "pattern": "(?i)\\b720p\\b",
-      "tagColor": "#FF6B7280",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "480p",
-      "groupId": "kalite",
-      "name": "480p",
-      "pattern": "(?i)\\b(480p|360p|sd)\\b",
-      "tagColor": "#FF9CA3AF",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "tr-dublaj",
-      "groupId": "dil",
-      "name": "TR Dublaj",
-      "pattern": "(?i)(türkçe\\s*dublaj|turkce\\s*dublaj|tr\\s*dublaj|dublaj|turkish\\s*audio)",
-      "tagColor": "#FF15803D",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "tr-altyazi",
-      "groupId": "dil",
-      "name": "TR Altyazı",
-      "pattern": "(?i)(türkçe\\s*altyazı|turkce\\s*altyazi|tr\\s*altyazı|tr\\s*sub|turkish\\s*sub)",
-      "tagColor": "#FF0F766E",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "dual",
-      "groupId": "dil",
-      "name": "Dual Audio",
-      "pattern": "(?i)\\b(dual\\s*audio|dual)\\b",
-      "tagColor": "#FF65A30D",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "hdr",
-      "groupId": "goruntu",
-      "name": "HDR",
-      "pattern": "(?i)\\b(hdr10\\+?|hdr)\\b",
-      "tagColor": "#FF7C3AED",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "dv",
-      "groupId": "goruntu",
-      "name": "Dolby Vision",
-      "pattern": "(?i)\\b(dolby\\s*vision|dovi|dv)\\b",
-      "tagColor": "#FF9333EA",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "10bit",
-      "groupId": "goruntu",
-      "name": "10-bit",
-      "pattern": "(?i)\\b10\\s*-?\\s*bit\\b",
-      "tagColor": "#FF6D28D9",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "atmos",
-      "groupId": "ses",
-      "name": "Atmos",
-      "pattern": "(?i)\\batmos\\b",
-      "tagColor": "#FFEA580C",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "51",
-      "groupId": "ses",
-      "name": "5.1",
-      "pattern": "(?i)\\b(5\\.1|ddp5|dd5|ac3)\\b",
-      "tagColor": "#FF374151",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "71",
-      "groupId": "ses",
-      "name": "7.1",
-      "pattern": "(?i)\\b(7\\.1|truehd|dts[-\\s]?hd)\\b",
-      "tagColor": "#FF9A3412",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "bluray",
-      "groupId": "kaynak",
-      "name": "BluRay",
-      "pattern": "(?i)\\b(blu-?ray|bdrip|brrip|remux)\\b",
-      "tagColor": "#FF1D4ED8",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "webdl",
-      "groupId": "kaynak",
-      "name": "WEB-DL",
-      "pattern": "(?i)\\bweb[-\\s.]?dl\\b",
-      "tagColor": "#FF0891B2",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "webrip",
-      "groupId": "kaynak",
-      "name": "WEBRip",
-      "pattern": "(?i)\\bweb[-\\s.]?rip\\b",
-      "tagColor": "#FF0E7490",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "hdtv",
-      "groupId": "kaynak",
-      "name": "HDTV",
-      "pattern": "(?i)\\bhdtv\\b",
-      "tagColor": "#FF475569",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "cam",
-      "groupId": "kaynak",
-      "name": "CAM",
-      "pattern": "(?i)\\b(cam|hdcam|ts|telesync|hdts)\\b",
-      "tagColor": "#FFDC2626",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "x265",
-      "groupId": "kaynak",
-      "name": "x265",
-      "pattern": "(?i)\\b(x265|h\\.?265|hevc)\\b",
-      "tagColor": "#FF374151",
-      "tagStyle": "filled",
-      "isEnabled": true
-    },
-    {
-      "id": "x264",
-      "groupId": "kaynak",
-      "name": "x264",
-      "pattern": "(?i)\\b(x264|h\\.?264|avc)\\b",
-      "tagColor": "#FF4B5563",
-      "tagStyle": "filled",
-      "isEnabled": true
-    }
-  ]
+ "groups": [
+  {
+   "id": "kalite",
+   "name": "Kalite",
+   "color": "#FFB45309",
+   "isExpanded": true
+  },
+  {
+   "id": "dil",
+   "name": "Dil",
+   "color": "#FF15803D",
+   "isExpanded": true
+  },
+  {
+   "id": "goruntu",
+   "name": "Görüntü",
+   "color": "#FF7C3AED",
+   "isExpanded": true
+  },
+  {
+   "id": "ses",
+   "name": "Ses",
+   "color": "#FFEA580C",
+   "isExpanded": true
+  },
+  {
+   "id": "kaynak",
+   "name": "Kaynak",
+   "color": "#FF1D4ED8",
+   "isExpanded": true
+  }
+ ],
+ "filters": [
+  {
+   "id": "4k",
+   "groupId": "kalite",
+   "name": "4K",
+   "pattern": "(?i)\\b(2160p|4k|uhd)\\b",
+   "tagColor": "#FFB45309",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "1080p",
+   "groupId": "kalite",
+   "name": "1080p",
+   "pattern": "(?i)\\b(1080p|full\\s*hd|fhd)\\b",
+   "tagColor": "#FF2563EB",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "720p",
+   "groupId": "kalite",
+   "name": "720p",
+   "pattern": "(?i)\\b720p\\b",
+   "tagColor": "#FF6B7280",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "480p",
+   "groupId": "kalite",
+   "name": "480p",
+   "pattern": "(?i)\\b(480p|360p|sd)\\b",
+   "tagColor": "#FF9CA3AF",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-tr-en",
+   "groupId": "dil",
+   "name": "🎙️ 🇹🇷🇬🇧",
+   "pattern": "(?i)^(?!.*dublaj\\s*yok)(?=.*(türkçe\\s*(dublaj|ses)|turkce\\s*(dublaj|ses)|tr\\s*(dublaj|dub)|turkish\\s*(audio|dubbed|dub)|dublajlı(?!\\s*yok)|türkçe\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(türkçe|turkish|tr)\\b))(?=.*(ingilizce\\s*(dublaj|ses)|english\\s*(audio|dubbed|dub)|en\\s*dub|ingilizce\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(ingilizce|english|en)\\b)).*",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-tr",
+   "groupId": "dil",
+   "name": "🎙️ 🇹🇷",
+   "pattern": "(?i)^(?!.*dublaj\\s*yok)(?!.*(ingilizce\\s*(dublaj|ses)|english\\s*(audio|dubbed|dub)|en\\s*dub|ingilizce\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(ingilizce|english|en)\\b))(?=.*(türkçe\\s*(dublaj|ses)|turkce\\s*(dublaj|ses)|tr\\s*(dublaj|dub)|turkish\\s*(audio|dubbed|dub)|dublajlı(?!\\s*yok)|türkçe\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(türkçe|turkish|tr)\\b)).*",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-en",
+   "groupId": "dil",
+   "name": "🎙️ 🇬🇧",
+   "pattern": "(?i)^(?!.*(türkçe\\s*(dublaj|ses)|turkce\\s*(dublaj|ses)|tr\\s*(dublaj|dub)|turkish\\s*(audio|dubbed|dub)|dublajlı(?!\\s*yok)|türkçe\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(türkçe|turkish|tr)\\b))(?=.*(ingilizce\\s*(dublaj|ses)|english\\s*(audio|dubbed|dub)|en\\s*dub|ingilizce\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(ingilizce|english|en)\\b)).*",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-hi",
+   "groupId": "dil",
+   "name": "🎙️ 🇮🇳",
+   "pattern": "(?i)(hintçe\\s*(dublaj|ses)|hindi\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-de",
+   "groupId": "dil",
+   "name": "🎙️ 🇩🇪",
+   "pattern": "(?i)(almanca\\s*(dublaj|ses)|german|deutsch\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-fr",
+   "groupId": "dil",
+   "name": "🎙️ 🇫🇷",
+   "pattern": "(?i)(fransızca\\s*(dublaj|ses)|french\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-es",
+   "groupId": "dil",
+   "name": "🎙️ 🇪🇸",
+   "pattern": "(?i)(ispanyolca\\s*(dublaj|ses)|spanish\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-ko",
+   "groupId": "dil",
+   "name": "🎙️ 🇰🇷",
+   "pattern": "(?i)(korece\\s*(dublaj|ses)|korean\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-ja",
+   "groupId": "dil",
+   "name": "🎙️ 🇯🇵",
+   "pattern": "(?i)(japonca\\s*(dublaj|ses)|japanese\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-ar",
+   "groupId": "dil",
+   "name": "🎙️ 🇸🇦",
+   "pattern": "(?i)(arapça\\s*(dublaj|ses)|arabic\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-ru",
+   "groupId": "dil",
+   "name": "🎙️ 🇷🇺",
+   "pattern": "(?i)(rusça\\s*(dublaj|ses)|russian\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-it",
+   "groupId": "dil",
+   "name": "🎙️ 🇮🇹",
+   "pattern": "(?i)(italyanca\\s*(dublaj|ses)|italian\\s*(audio|dubbed|dub))",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "ses-dual",
+   "groupId": "dil",
+   "name": "🎙️ 🌐",
+   "pattern": "(?i)^(?!.*((türkçe\\s*(dublaj|ses)|turkce\\s*(dublaj|ses)|tr\\s*(dublaj|dub)|turkish\\s*(audio|dubbed|dub)|dublajlı(?!\\s*yok)|türkçe\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(türkçe|turkish|tr)\\b)|(ingilizce\\s*(dublaj|ses)|english\\s*(audio|dubbed|dub)|en\\s*dub|ingilizce\\s*\\+[^|•]{0,20}(dublaj|ses|audio)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*(dublaj|ses|audio)|dual[-\\s]*audio[^|•]{0,30}\\b(ingilizce|english|en)\\b)|(hintçe\\s*(dublaj|ses)|hindi\\s*(audio|dubbed|dub)))).*(dual[-\\s]*audio|multi[-\\s]*audio|çoklu\\s*ses)",
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-tr-en",
+   "groupId": "dil",
+   "name": "💬 🇹🇷🇬🇧",
+   "pattern": "(?i)^(?=.*(türkçe(\\s*\\+\\s*(ingilizce|english))?\\s*altyazı|turkce\\s*altyazi|tr\\s*(altyazı|altyazi|sub|subs)|turkish\\s*(sub|subs|subtitle|subtitles)|altyazılı|altyazı\\s*:\\s*(türkçe|turkish)))(?=.*(ingilizce(\\s*\\+\\s*(türkçe|turkish))?\\s*altyazı|english\\s*(sub|subs|subtitle|subtitles)|en\\s*(sub|subs)|altyazı\\s*:\\s*(ingilizce|english)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*altyazı)).*",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-tr",
+   "groupId": "dil",
+   "name": "💬 🇹🇷",
+   "pattern": "(?i)^(?!.*(ingilizce(\\s*\\+\\s*(türkçe|turkish))?\\s*altyazı|english\\s*(sub|subs|subtitle|subtitles)|en\\s*(sub|subs)|altyazı\\s*:\\s*(ingilizce|english)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*altyazı))(?=.*(türkçe(\\s*\\+\\s*(ingilizce|english))?\\s*altyazı|turkce\\s*altyazi|tr\\s*(altyazı|altyazi|sub|subs)|turkish\\s*(sub|subs|subtitle|subtitles)|altyazılı|altyazı\\s*:\\s*(türkçe|turkish))).*",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-en",
+   "groupId": "dil",
+   "name": "💬 🇬🇧",
+   "pattern": "(?i)^(?!.*(türkçe(\\s*\\+\\s*(ingilizce|english))?\\s*altyazı|turkce\\s*altyazi|tr\\s*(altyazı|altyazi|sub|subs)|turkish\\s*(sub|subs|subtitle|subtitles)|altyazılı|altyazı\\s*:\\s*(türkçe|turkish)))(?=.*(ingilizce(\\s*\\+\\s*(türkçe|turkish))?\\s*altyazı|english\\s*(sub|subs|subtitle|subtitles)|en\\s*(sub|subs)|altyazı\\s*:\\s*(ingilizce|english)|\\+[^|•]{0,5}\\b(ingilizce|english)\\s*altyazı)).*",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-hi",
+   "groupId": "dil",
+   "name": "💬 🇮🇳",
+   "pattern": "(?i)(hintçe\\s*altyazı|hindi\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-de",
+   "groupId": "dil",
+   "name": "💬 🇩🇪",
+   "pattern": "(?i)(almanca\\s*altyazı|(german|deutsch)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-fr",
+   "groupId": "dil",
+   "name": "💬 🇫🇷",
+   "pattern": "(?i)(fransızca\\s*altyazı|(french)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-es",
+   "groupId": "dil",
+   "name": "💬 🇪🇸",
+   "pattern": "(?i)(ispanyolca\\s*altyazı|(spanish)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-ko",
+   "groupId": "dil",
+   "name": "💬 🇰🇷",
+   "pattern": "(?i)(korece\\s*altyazı|(korean)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-ja",
+   "groupId": "dil",
+   "name": "💬 🇯🇵",
+   "pattern": "(?i)(japonca\\s*altyazı|(japanese)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-ar",
+   "groupId": "dil",
+   "name": "💬 🇸🇦",
+   "pattern": "(?i)(arapça\\s*altyazı|(arabic)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-ru",
+   "groupId": "dil",
+   "name": "💬 🇷🇺",
+   "pattern": "(?i)(rusça\\s*altyazı|(russian)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "altyazi-it",
+   "groupId": "dil",
+   "name": "💬 🇮🇹",
+   "pattern": "(?i)(italyanca\\s*altyazı|(italian)\\s*(sub|subs|subtitle|subtitles))",
+   "tagColor": "#FF0F766E",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "onbellekli",
+   "groupId": "kaynak",
+   "name": "⚡",
+   "pattern": "(?i)\\b(cached|önbellekli|onbellekli|debrid|rd\\+|real-?debrid)\\b",
+   "tagColor": "#FFCA8A04",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "hdr",
+   "groupId": "goruntu",
+   "name": "HDR",
+   "pattern": "(?i)\\b(hdr10\\+?|hdr)\\b",
+   "tagColor": "#FF7C3AED",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "dv",
+   "groupId": "goruntu",
+   "name": "Dolby Vision",
+   "pattern": "(?i)\\b(dolby\\s*vision|dovi|dv)\\b",
+   "tagColor": "#FF9333EA",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "10bit",
+   "groupId": "goruntu",
+   "name": "10-bit",
+   "pattern": "(?i)\\b10\\s*-?\\s*bit\\b",
+   "tagColor": "#FF6D28D9",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "atmos",
+   "groupId": "ses",
+   "name": "Atmos",
+   "pattern": "(?i)\\batmos\\b",
+   "tagColor": "#FFEA580C",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "51",
+   "groupId": "ses",
+   "name": "5.1",
+   "pattern": "(?i)\\b(5\\.1|ddp5|dd5|ac3)\\b",
+   "tagColor": "#FF374151",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "71",
+   "groupId": "ses",
+   "name": "7.1",
+   "pattern": "(?i)\\b(7\\.1|truehd|dts[-\\s]?hd)\\b",
+   "tagColor": "#FF9A3412",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "bluray",
+   "groupId": "kaynak",
+   "name": "BluRay",
+   "pattern": "(?i)\\b(blu-?ray|bdrip|brrip|remux)\\b",
+   "tagColor": "#FF1D4ED8",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "webdl",
+   "groupId": "kaynak",
+   "name": "WEB-DL",
+   "pattern": "(?i)\\bweb[-\\s.]?dl\\b",
+   "tagColor": "#FF0891B2",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "webrip",
+   "groupId": "kaynak",
+   "name": "WEBRip",
+   "pattern": "(?i)\\bweb[-\\s.]?rip\\b",
+   "tagColor": "#FF0E7490",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "hdtv",
+   "groupId": "kaynak",
+   "name": "HDTV",
+   "pattern": "(?i)\\bhdtv\\b",
+   "tagColor": "#FF475569",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "cam",
+   "groupId": "kaynak",
+   "name": "CAM",
+   "pattern": "(?i)\\b(cam|hdcam|ts|telesync|hdts)\\b",
+   "tagColor": "#FFDC2626",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "x265",
+   "groupId": "kaynak",
+   "name": "x265",
+   "pattern": "(?i)\\b(x265|h\\.?265|hevc)\\b",
+   "tagColor": "#FF374151",
+   "tagStyle": "filled",
+   "isEnabled": true
+  },
+  {
+   "id": "x264",
+   "groupId": "kaynak",
+   "name": "x264",
+   "pattern": "(?i)\\b(x264|h\\.?264|avc)\\b",
+   "tagColor": "#FF4B5563",
+   "tagStyle": "filled",
+   "isEnabled": true
+  }
+ ]
 }
