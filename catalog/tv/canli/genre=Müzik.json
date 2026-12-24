@@ -8,7 +8,7 @@
         "Müzik"
       ],
       "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/JgUzRH8.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-muzik.gif",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Müzik"
       ],
       "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/ch365lh.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-pop.gif",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Müzik"
       ],
       "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/9OPoXQG.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-powerturk.gif",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Müzik"
       ],
       "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/02cDIBi.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-number-one.gif",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Müzik"
       ],
       "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/vJ8VaZi.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dream-turk.gif",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Müzik"
       ],
       "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/GeEDOPN.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-tv.gif",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Müzik"
       ],
       "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mtv.gif",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Müzik"
       ],
       "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/0/0a/MTV_Classic_2021.svg",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-vh1.gif",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Müzik"
       ],
       "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/auNdGeW.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mezzo.gif",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Müzik"
       ],
       "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/GeEDOPN.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-world.gif",
       "posterShape": "landscape"
     }
   ]

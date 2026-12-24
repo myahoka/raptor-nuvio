@@ -1,1 +1,48 @@
-{"metas":[{"id":"tt9434968","type":"movie","name":"Bir Aşk İki Hayat","poster":"https://image.tmdb.org/t/p/w500/gIKxsA1pwv8m9ofpwGj69qfnluo.jpg","background":"https://image.tmdb.org/t/p/w780/20tHlgUYTIDno3ujPo1aOzkmK38.jpg","description":"Bir Aşk İki Hayat, basit bir konu hakkında yaptığı tercihlerle farklı yönlere savrulan bir adamın hikayesini konu ediyor. Umut, kendi filmlerini çekmeye çalışan, bağımsız bir yönetmendir. Moda'da köpeği ile birlikte yaşayan Umut'un hayatı, bir gece vereceği kararla bambaşka bir hal alır. Genç adam, hayatının değişeceğinden habersiz bir şekilde köpeği ile dışarı çıkmaya karar verdiğinde, hayatının aşkı ile tanışma fırsatı bulur. Aşk ve hayatın sonsuz seçenekleri arasında neyin doğru olduğunu bilmeden ilerleyen Umut, başarılı bir mimar olan Deniz ile tanışır. Diğer seçeneğe karar verdiğinde ise uçurumun kenarına sürüklenmesine neden olacak olaylar silsilesi başlar.","genres":[],"releaseInfo":"2019","imdbRating":"5.4"},{"id":"tt3142872","type":"movie","name":"Bi Küçük Eylül Meselesi","poster":"https://image.tmdb.org/t/p/w500/pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg","background":"https://image.tmdb.org/t/p/w780/iLVOwwgsO4vfqH7olBfGR23jf9n.jpg","description":"Eylül hayatta istediği her şeye sahip olan güzel ve neşeli bir kadındır. Ancak bir gün başına bir gelen şanssız bir olay sonucu son bir ayını unutur. Ailesi, arkadaşları her şeyin yolunda olduğunu söyleyip dururken, Eylül bir şeylerin ters gittiğini anlamaya başlar. Ve hatırlamadığı bir ayın peşinden Bozcaada'ya gider. Orada, daha önce hiç görmediği derbeder, garip bir adam, ona seslenir:  \"Eylül. Beni hatırlamıyor musun? Sen burada, bu adada bana aşık oldun.\"","genres":[],"releaseInfo":"2014","imdbRating":"7.0"},{"id":"tt9124428","type":"movie","name":"Bizim İçin Şampiyon","poster":"https://image.tmdb.org/t/p/w500/3XXhdO0l2aFCJxjckY0Yu1iVqL.jpg","background":"https://image.tmdb.org/t/p/w780/kf5zNvk0GL4FQ2bxEojIa2ZZ3zY.jpg","description":"Bizim İçin Şampiyon, efsane yarış atı Bold Pilot sayesinde bir araya gelen Halis Karataş ve Begüm Atman arasındaki büyük aşkın hikayesini konu ediyor. Gerçek bir hikayeden uyarlanan filmde, Türk atçılığının önemli ismi Özdemir Atman’ın sahibi olduğu Bold Pilot, at yarışı ile ilgilenmeyenlerin bile sevgisin kazanan bir attır. Bold Pilot ve onun daimi jokeyi Halis Karataş birlikte unutulmaz başarılara imza attı. İkilinin 1996 yılı Gazi Koşusu’ndaki 2:26:22’lik rekoru hala geçilemedi. Bold Pilot diğer bir başarısı da Halis Karataş ve Begüm Atman’ın bir araya gelmesine vesile olması. Ünlü jokey ve Begüm Atman arasındaki destansı aşkın konu edildiği filmin yönetmen koltuğunda Ahmet Katıksız oturuyor. Senaryosunu Katıksız ile Serkan Yörük’ün kaleme aldığı filmde ünlü jokey Halis Karataş’a Ekin Koç, Begüm Atman’a ise Farah Zeynep Abdullah hayat veriyor. Türkiye Jokey Kulübü eski başkanlarından Özdemir Atman’ı ise usta oyuncu Fikret Kuşkan canlandırıyor.","genres":[],"releaseInfo":"2018","imdbRating":"7.8"},{"id":"tt9308170","type":"movie","name":"Özgür Dünya","poster":"https://image.tmdb.org/t/p/w500/i1MJkNc7BCQyVYoSZvCTUwTmJVu.jpg","background":"https://image.tmdb.org/t/p/w780/9rtRCBWIYBp77YUSsRWpe8IxLRq.jpg","description":"Özgür Dünya, babası, arkadaşları ve özgürlüğü için mücadele etmek zorunda kalan genç bir kızın hikayesini konu ediyor.  Genç bir kadın olan Aslı, ülkenin teknolojik gelişimi açısından oldukça önemli bir evreye şahit olmak üzeredir. Yeni bir oyun ülkeye bomba gibi düşmüştür. Yapay zeka ile yönetilen oyun, oyuncusuyla bütünleşip onunla aynı zihinde var olmaktadır. Oyuncusuyla yaşayan, oyuncusunu anlayan ancak her zaman oyuncusundan birkaç adım önde olmakla tanıtılan oyun, aslında göründüğünden çok farklı bir şeydir. Özgür dünyanın kurtuluşu, babası, arkadaşları ve özgürlüğü için mücadele etmek zorunda kalan Aslı'nın ellerindedir. Aslı kişisel hayatındaki sorunları aşmalı, cinsiyetinin başarısız olması beklenen bir dalda kendini kanıtlamalı ve özgürlüğü koruyacak olan kahramana dönüşmelidir. Yoksa her şey için çok geç olacaktır.","genres":[],"releaseInfo":"2019","imdbRating":"1.7"}]}
+{
+  "metas": [
+    {
+      "id": "tt9434968",
+      "type": "movie",
+      "name": "Bir Aşk İki Hayat",
+      "poster": "https://image.tmdb.org/t/p/w500/gIKxsA1pwv8m9ofpwGj69qfnluo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/20tHlgUYTIDno3ujPo1aOzkmK38.jpg",
+      "description": "Bir Aşk İki Hayat, basit bir konu hakkında yaptığı tercihlerle farklı yönlere savrulan bir adamın hikayesini konu ediyor. Umut, kendi filmlerini çekmeye çalışan, bağımsız bir yönetmendir. Moda'da köpeği ile birlikte yaşayan Umut'un hayatı, bir gece vereceği kararla bambaşka bir hal alır. Genç adam, hayatının değişeceğinden habersiz bir şekilde köpeği ile dışarı çıkmaya karar verdiğinde, hayatının aşkı ile tanışma fırsatı bulur. Aşk ve hayatın sonsuz seçenekleri arasında neyin doğru olduğunu bilmeden ilerleyen Umut, başarılı bir mimar olan Deniz ile tanışır. Diğer seçeneğe karar verdiğinde ise uçurumun kenarına sürüklenmesine neden olacak olaylar silsilesi başlar.",
+      "genres": [],
+      "releaseInfo": "2019",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt3142872",
+      "type": "movie",
+      "name": "Bi Küçük Eylül Meselesi",
+      "poster": "https://image.tmdb.org/t/p/w500/pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iLVOwwgsO4vfqH7olBfGR23jf9n.jpg",
+      "description": "Eylül hayatta istediği her şeye sahip olan güzel ve neşeli bir kadındır. Ancak bir gün başına bir gelen şanssız bir olay sonucu son bir ayını unutur. Ailesi, arkadaşları her şeyin yolunda olduğunu söyleyip dururken, Eylül bir şeylerin ters gittiğini anlamaya başlar. Ve hatırlamadığı bir ayın peşinden Bozcaada'ya gider. Orada, daha önce hiç görmediği derbeder, garip bir adam, ona seslenir:  \"Eylül. Beni hatırlamıyor musun? Sen burada, bu adada bana aşık oldun.\"",
+      "genres": [],
+      "releaseInfo": "2014",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt9124428",
+      "type": "movie",
+      "name": "Bizim İçin Şampiyon",
+      "poster": "https://image.tmdb.org/t/p/w500/3XXhdO0l2aFCJxjckY0Yu1iVqL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kf5zNvk0GL4FQ2bxEojIa2ZZ3zY.jpg",
+      "description": "Bizim İçin Şampiyon, efsane yarış atı Bold Pilot sayesinde bir araya gelen Halis Karataş ve Begüm Atman arasındaki büyük aşkın hikayesini konu ediyor. Gerçek bir hikayeden uyarlanan filmde, Türk atçılığının önemli ismi Özdemir Atman’ın sahibi olduğu Bold Pilot, at yarışı ile ilgilenmeyenlerin bile sevgisin kazanan bir attır. Bold Pilot ve onun daimi jokeyi Halis Karataş birlikte unutulmaz başarılara imza attı. İkilinin 1996 yılı Gazi Koşusu’ndaki 2:26:22’lik rekoru hala geçilemedi. Bold Pilot diğer bir başarısı da Halis Karataş ve Begüm Atman’ın bir araya gelmesine vesile olması. Ünlü jokey ve Begüm Atman arasındaki destansı aşkın konu edildiği filmin yönetmen koltuğunda Ahmet Katıksız oturuyor. Senaryosunu Katıksız ile Serkan Yörük’ün kaleme aldığı filmde ünlü jokey Halis Karataş’a Ekin Koç, Begüm Atman’a ise Farah Zeynep Abdullah hayat veriyor. Türkiye Jokey Kulübü eski başkanlarından Özdemir Atman’ı ise usta oyuncu Fikret Kuşkan canlandırıyor.",
+      "genres": [],
+      "releaseInfo": "2018",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt9308170",
+      "type": "movie",
+      "name": "Özgür Dünya",
+      "poster": "https://image.tmdb.org/t/p/w500/i1MJkNc7BCQyVYoSZvCTUwTmJVu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9rtRCBWIYBp77YUSsRWpe8IxLRq.jpg",
+      "description": "Özgür Dünya, babası, arkadaşları ve özgürlüğü için mücadele etmek zorunda kalan genç bir kızın hikayesini konu ediyor.  Genç bir kadın olan Aslı, ülkenin teknolojik gelişimi açısından oldukça önemli bir evreye şahit olmak üzeredir. Yeni bir oyun ülkeye bomba gibi düşmüştür. Yapay zeka ile yönetilen oyun, oyuncusuyla bütünleşip onunla aynı zihinde var olmaktadır. Oyuncusuyla yaşayan, oyuncusunu anlayan ancak her zaman oyuncusundan birkaç adım önde olmakla tanıtılan oyun, aslında göründüğünden çok farklı bir şeydir. Özgür dünyanın kurtuluşu, babası, arkadaşları ve özgürlüğü için mücadele etmek zorunda kalan Aslı'nın ellerindedir. Aslı kişisel hayatındaki sorunları aşmalı, cinsiyetinin başarısız olması beklenen bir dalda kendini kanıtlamalı ve özgürlüğü koruyacak olan kahramana dönüşmelidir. Yoksa her şey için çok geç olacaktır.",
+      "genres": [],
+      "releaseInfo": "2019",
+      "imdbRating": "1.7"
+    }
+  ]
+}

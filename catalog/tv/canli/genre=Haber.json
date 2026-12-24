@@ -8,7 +8,7 @@
         "Haber"
       ],
       "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-haber.gif",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Haber"
       ],
       "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-haber.gif",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Haber"
       ],
       "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/6Tw3rUp.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haberturk.gif",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Haber"
       ],
       "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv.gif",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Haber"
       ],
       "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnn-turk.gif",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Haber"
       ],
       "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/fu6XeGS.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haber-global.gif",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Haber"
       ],
       "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/tr/thumb/0/0f/TV100_logo.png/960px-TV100_logo.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv100.gif",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Haber"
       ],
       "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/xM0HA30.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-halk-tv.gif",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Haber"
       ],
       "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/BxpdvsG.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-sozcu-tv.gif",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Haber"
       ],
       "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tele1.gif",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +118,7 @@
         "Haber"
       ],
       "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/PrxwKDw.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tgrt-haber.gif",
       "posterShape": "landscape"
     },
     {
@@ -129,7 +129,7 @@
         "Haber"
       ],
       "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/p3ON1oX.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bengu-turk.gif",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +140,7 @@
         "Haber"
       ],
       "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/9ZKqdQJ.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-krt.gif",
       "posterShape": "landscape"
     },
     {
@@ -151,7 +151,7 @@
         "Haber"
       ],
       "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/EwSg612.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ulusal-kanal.gif",
       "posterShape": "landscape"
     },
     {
@@ -162,7 +162,7 @@
         "Haber"
       ],
       "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-world.gif",
       "posterShape": "landscape"
     },
     {
@@ -173,7 +173,7 @@
         "Haber"
       ],
       "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/bmkXfIE.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bloomberg-ht.gif",
       "posterShape": "landscape"
     },
     {
@@ -184,7 +184,7 @@
         "Haber"
       ],
       "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/CNBC-e_2025.svg/960px-CNBC-e_2025.svg.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnbc-e.gif",
       "posterShape": "landscape"
     },
     {
@@ -195,7 +195,7 @@
         "Haber"
       ],
       "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ekoturk.gif",
       "posterShape": "landscape"
     },
     {
@@ -206,7 +206,7 @@
         "Haber"
       ],
       "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/GjHnq0c.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-para.gif",
       "posterShape": "landscape"
     },
     {
@@ -217,7 +217,7 @@
         "Haber"
       ],
       "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://i.imgur.com/5pvsIsL.png",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv-spor.gif",
       "posterShape": "landscape"
     }
   ]

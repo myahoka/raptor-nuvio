@@ -1,1 +1,59 @@
-{"metas":[{"id":"tt0118694","type":"movie","name":"Aşk Zamanı","poster":"https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg","background":"https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg","description":"1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve Bayan Chan,  eşlerinin kendilerini aldattığını öğrendikten sonra birbirlerine yakınlaşmaya başlarlar.","genres":[],"releaseInfo":"2000","imdbRating":"8.1"},{"id":"tt1504320","type":"movie","name":"Zoraki Kral","poster":"https://image.tmdb.org/t/p/w500/h8JVlHCM2C4WvqM5vxvzU5YTx9I.jpg","background":"https://image.tmdb.org/t/p/w780/m4MGxxEgAMqIX9x8MCg5pYeyYjU.jpg","description":"Babası 5.George'un ölümü ardından ve ağabeyi Edward'ın Amerikalı Wallis Simpson'a olan skandal aşkı yüzünden tahttan feragat etmesi üzerine, Bertie istemeye istemeye Krallık görevini devralmak zorunda kalır...  Aile içinde \"Bertie\" adıyla bilinen Albert, çocukluğundan beri büyük zorluklar yaşadığı, alay konusu olduğu kekemeliği yüzünden Krallık görevinden, yapmak zorunda kalacağı konuşmalardan dehşete düşmektedir.  Savaşın eşiğinde olan ve acilen bir lidere ihtiyaçları olduğunu bilen eşi Elizabeth Kraliyet düzeninin zorunlu kurallarına aldırış bile etmeyen Avustralyalı çılgın konuşma terapisti Lionel Logue'u takdim eder. Başta hiç uyuşamayan ikili daha sonra büyük bir aşama kaydedecektir.","genres":[],"releaseInfo":"2010","imdbRating":"7.7"},{"id":"tt6820256","type":"movie","name":"Arktik","poster":"https://image.tmdb.org/t/p/w500/2iPkmn32arkXXQhNh32N0Y9tUMk.jpg","background":"https://image.tmdb.org/t/p/w780/pRqnzllPyO3IO7PIvqJuvgH6kWJ.jpg","description":"Film, bir adamın Kuzey Kutup Bölgesi’nde hayatta kalma mücadelesini anlatıyor. Düşen uçağından sağ çıkmayı başaran Overgard, kurtarma ekibini beklemektedir. Fakat trajik bir kaza, umudunun tükenmesine yol açar. Overgard artık hiçliğin ortasında, sert doğa koşullarının karşısına çıkardığı engelleri yaratıcı yöntemlerle aşmak zorundadır. Kendine güvenli bir alan oluşturan Overgard’ın, yardım şansını son bir kez zorlamak için ölümcül bir yolculuğa çıkması gerekecektir.","genres":[],"releaseInfo":"2018","imdbRating":"6.6"},{"id":"tt6017756","type":"movie","name":"Radyoaktif","poster":"https://image.tmdb.org/t/p/w500/cp45tKxwAmSXzcX4tF0RwVZiRD9.jpg","background":"https://image.tmdb.org/t/p/w780/6okHq83M8mOPXrCi0VdBpl8WAV6.jpg","description":"Marie Curie, daha gençken 1893'de kendisi gibi bilim insanı olan Pierre Curie ile tanışır. Evlenip iki kız çocuğu büyüten çift, 1903'te radyumu keşfederek birlikte Nobel ödülü kazanır ve bilimin seyrini sonsuza dek değiştirir. Kocasının ölümünün ardından araştırmalarına devam eden Marie, bir diğer ünlü bilim insanı Paul Langevin ile ilişkisi olduğu için skandallara davetiye çıkarır. Ancak Marie'nin bilime olan bağlılığı ve dünyayı değiştiren keşiflerle birlikte gelen sorumluluk her şeyi gölgede bırakacaktır...","genres":[],"releaseInfo":"2020","imdbRating":"6.6"},{"id":"tt20258974","type":"movie","name":"Hayat","poster":"https://image.tmdb.org/t/p/w500/shpHqAeSuuBmMsYuKgrTtWfzIMh.jpg","background":"https://image.tmdb.org/t/p/w780/to0MAYz8Y27B4gq8X4EzzsFjG2N.jpg","description":"Babasının zoruyla nişanlanmak zorunda kalan Hicran evden kaçar. Hicran’ın zaten onu istemediğini düşünen Rıza, bu durumu önceleri pek umursamasa da durum giderek zoruna gitmeye başlar ve Hicran ile yüzleşmeye karar verir. Sadece bir kere gördüğü nişanlısının peşinden İstanbul’a gidip uzun sürecek büyük bir arayışa başlar.","genres":[],"releaseInfo":"2023","imdbRating":"6.9"}]}
+{
+  "metas": [
+    {
+      "id": "tt0118694",
+      "type": "movie",
+      "name": "Aşk Zamanı",
+      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "description": "1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve Bayan Chan,  eşlerinin kendilerini aldattığını öğrendikten sonra birbirlerine yakınlaşmaya başlarlar.",
+      "genres": [],
+      "releaseInfo": "2000",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt1504320",
+      "type": "movie",
+      "name": "Zoraki Kral",
+      "poster": "https://image.tmdb.org/t/p/w500/h8JVlHCM2C4WvqM5vxvzU5YTx9I.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m4MGxxEgAMqIX9x8MCg5pYeyYjU.jpg",
+      "description": "Babası 5.George'un ölümü ardından ve ağabeyi Edward'ın Amerikalı Wallis Simpson'a olan skandal aşkı yüzünden tahttan feragat etmesi üzerine, Bertie istemeye istemeye Krallık görevini devralmak zorunda kalır...  Aile içinde \"Bertie\" adıyla bilinen Albert, çocukluğundan beri büyük zorluklar yaşadığı, alay konusu olduğu kekemeliği yüzünden Krallık görevinden, yapmak zorunda kalacağı konuşmalardan dehşete düşmektedir.  Savaşın eşiğinde olan ve acilen bir lidere ihtiyaçları olduğunu bilen eşi Elizabeth Kraliyet düzeninin zorunlu kurallarına aldırış bile etmeyen Avustralyalı çılgın konuşma terapisti Lionel Logue'u takdim eder. Başta hiç uyuşamayan ikili daha sonra büyük bir aşama kaydedecektir.",
+      "genres": [],
+      "releaseInfo": "2010",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt6820256",
+      "type": "movie",
+      "name": "Arktik",
+      "poster": "https://image.tmdb.org/t/p/w500/2iPkmn32arkXXQhNh32N0Y9tUMk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pRqnzllPyO3IO7PIvqJuvgH6kWJ.jpg",
+      "description": "Film, bir adamın Kuzey Kutup Bölgesi’nde hayatta kalma mücadelesini anlatıyor. Düşen uçağından sağ çıkmayı başaran Overgard, kurtarma ekibini beklemektedir. Fakat trajik bir kaza, umudunun tükenmesine yol açar. Overgard artık hiçliğin ortasında, sert doğa koşullarının karşısına çıkardığı engelleri yaratıcı yöntemlerle aşmak zorundadır. Kendine güvenli bir alan oluşturan Overgard’ın, yardım şansını son bir kez zorlamak için ölümcül bir yolculuğa çıkması gerekecektir.",
+      "genres": [],
+      "releaseInfo": "2018",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt6017756",
+      "type": "movie",
+      "name": "Radyoaktif",
+      "poster": "https://image.tmdb.org/t/p/w500/cp45tKxwAmSXzcX4tF0RwVZiRD9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6okHq83M8mOPXrCi0VdBpl8WAV6.jpg",
+      "description": "Marie Curie, daha gençken 1893'de kendisi gibi bilim insanı olan Pierre Curie ile tanışır. Evlenip iki kız çocuğu büyüten çift, 1903'te radyumu keşfederek birlikte Nobel ödülü kazanır ve bilimin seyrini sonsuza dek değiştirir. Kocasının ölümünün ardından araştırmalarına devam eden Marie, bir diğer ünlü bilim insanı Paul Langevin ile ilişkisi olduğu için skandallara davetiye çıkarır. Ancak Marie'nin bilime olan bağlılığı ve dünyayı değiştiren keşiflerle birlikte gelen sorumluluk her şeyi gölgede bırakacaktır...",
+      "genres": [],
+      "releaseInfo": "2020",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt20258974",
+      "type": "movie",
+      "name": "Hayat",
+      "poster": "https://image.tmdb.org/t/p/w500/shpHqAeSuuBmMsYuKgrTtWfzIMh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/to0MAYz8Y27B4gq8X4EzzsFjG2N.jpg",
+      "description": "Babasının zoruyla nişanlanmak zorunda kalan Hicran evden kaçar. Hicran’ın zaten onu istemediğini düşünen Rıza, bu durumu önceleri pek umursamasa da durum giderek zoruna gitmeye başlar ve Hicran ile yüzleşmeye karar verir. Sadece bir kere gördüğü nişanlısının peşinden İstanbul’a gidip uzun sürecek büyük bir arayışa başlar.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.9"
+    }
+  ]
+}

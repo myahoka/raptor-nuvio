@@ -1,1 +1,15 @@
-{"metas":[{"id":"tt5247776","type":"movie","name":"Unutulmayan Aşk","poster":"https://image.tmdb.org/t/p/w500/vh0iFpiYMAQ8jWuOh1JfsXBpVtN.jpg","background":"https://image.tmdb.org/t/p/w780/731qXwHLBdeKS5dwkG39rFqRqxb.jpg","description":"Ünlü Alman yazar Max Zorn (Stellan Skarsgård), son kitabı Av ve Avcı'nın tanıtımı için New York'a gelmiştir. Yıllar önce büyük bir aşk yaşadığı, ancak ayrılmalarından sonra görüşmediği ve hiç unutamadığı Rebecca (Nina Hoss) burada avukatlık yapmaktadır. Rebecca yaşadıklarından ötürü Max'a kızgındır, yine de kendileri için büyük önemi olan Montauk'a giderler. Bu kısa haftasonu tatili ikisi için de farklı anlamlar ifade etse de aradan geçen yılların ikisini de çok değiştirip bambaşka hayatlara sürüklediğine şüphe yoktur.","genres":[],"releaseInfo":"2017","imdbRating":"5.6"}]}
+{
+  "metas": [
+    {
+      "id": "tt5247776",
+      "type": "movie",
+      "name": "Unutulmayan Aşk",
+      "poster": "https://image.tmdb.org/t/p/w500/grA6kan9DAfJsTwhh1tXK135Xid.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/731qXwHLBdeKS5dwkG39rFqRqxb.jpg",
+      "description": "Ünlü Alman yazar Max Zorn (Stellan Skarsgård), son kitabı Av ve Avcı'nın tanıtımı için New York'a gelmiştir. Yıllar önce büyük bir aşk yaşadığı, ancak ayrılmalarından sonra görüşmediği ve hiç unutamadığı Rebecca (Nina Hoss) burada avukatlık yapmaktadır. Rebecca yaşadıklarından ötürü Max'a kızgındır, yine de kendileri için büyük önemi olan Montauk'a giderler. Bu kısa haftasonu tatili ikisi için de farklı anlamlar ifade etse de aradan geçen yılların ikisini de çok değiştirip bambaşka hayatlara sürüklediğine şüphe yoktur.",
+      "genres": [],
+      "releaseInfo": "2017",
+      "imdbRating": "5.6"
+    }
+  ]
+}
