@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Raptor",
+      "title": "TRT Haber · Resmi Yayın",
+      "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
+    }
+  ]
+}

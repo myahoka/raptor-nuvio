@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "raptor-platformlar",
+    "title": "Platformlar",
+    "folders": [
+      {
+        "id": "folder-p0",
+        "title": "Netflix",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "Netflix",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "Netflix",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-p1",
+        "title": "Disney+",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "Disney+",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "Disney+",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-p2",
+        "title": "Prime",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "Prime",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "Prime",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-p3",
+        "title": "Max",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "Max",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "Max",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-p4",
+        "title": "Apple TV+",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "Apple TV+",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "Apple TV+",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-e99ym9",
+        "title": "MUBI",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "platformlar",
+            "genre": "MUBI",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "platformlar",
+            "genre": "MUBI",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-turler",
+    "title": "Türler",
+    "folders": [
+      {
+        "id": "folder-g0",
+        "title": "Aksiyon",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Aksiyon",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Aksiyon",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "💥",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g3",
+        "title": "Komedi",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Komedi",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Komedi",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "😂",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g6",
+        "title": "Dram",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Dram",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Dram",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎭",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g15",
+        "title": "Gerilim",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Gerilim",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Gerilim",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "😰",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g10",
+        "title": "Korku",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Korku",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Korku",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "👻",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g14",
+        "title": "Bilim Kurgu",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Bilim Kurgu",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Bilim Kurgu",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🚀",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g1",
+        "title": "Macera",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Macera",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Macera",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🧭",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g4",
+        "title": "Suç",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Suç",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Suç",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🕵️",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g12",
+        "title": "Gizem",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Gizem",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Gizem",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔎",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g8",
+        "title": "Fantastik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Fantastik",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Fantastik",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🧙",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g2",
+        "title": "Animasyon",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Animasyon",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Animasyon",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎨",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g7",
+        "title": "Aile",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Aile",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Aile",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "👨‍👩‍👧",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g13",
+        "title": "Romantik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Romantik",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Romantik",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "💕",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g9",
+        "title": "Tarih",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Tarih",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Tarih",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🏛️",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g16",
+        "title": "Savaş",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Savaş",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Savaş",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⚔️",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g5",
+        "title": "Belgesel",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Belgesel",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Belgesel",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎥",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g11",
+        "title": "Müzik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Müzik",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Müzik",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎵",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-muzik.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-g17",
+        "title": "Western",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "turler",
+            "genre": "Western",
+            "title": "Popüler Filmler"
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "turler",
+            "genre": "Western",
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🤠",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-0",
+    "title": "Popüler Filmler",
+    "folders": [
+      {
+        "id": "folder-np-pop",
+        "title": "Popüler Filmler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "populer",
+            "genre": null,
+            "title": "Popüler Filmler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔥",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-su-an-populer.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-1",
+    "title": "Popüler Diziler",
+    "folders": [
+      {
+        "id": "folder-np-pop",
+        "title": "Popüler Diziler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "populer",
+            "genre": null,
+            "title": "Popüler Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔥",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-su-an-populer.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-2",
+    "title": "Son Eklenen Filmler",
+    "folders": [
+      {
+        "id": "folder-np-new",
+        "title": "Son Eklenen Filmler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "son-eklenen",
+            "genre": null,
+            "title": "Son Eklenen Filmler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🆕",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-yeniler.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-3",
+    "title": "Son Eklenen Diziler",
+    "folders": [
+      {
+        "id": "folder-np-new",
+        "title": "Son Eklenen Diziler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "son-eklenen",
+            "genre": null,
+            "title": "Son Eklenen Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🆕",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-yeniler.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-4",
+    "title": "IMDb Yüksek Puanlı Filmler",
+    "folders": [
+      {
+        "id": "folder-np-top",
+        "title": "IMDb Yüksek Puanlı Filmler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "imdb",
+            "genre": null,
+            "title": "Yüksek Puanlı Filmler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⭐",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-imdb-puani-yuksek.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-sira-5",
+    "title": "IMDb Yüksek Puanlı Diziler",
+    "folders": [
+      {
+        "id": "folder-np-top",
+        "title": "IMDb Yüksek Puanlı Diziler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "imdb",
+            "genre": null,
+            "title": "Yüksek Puanlı Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⭐",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yeni-ve-populer-imdb-puani-yuksek.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-yerli",
+    "title": "Yerli",
+    "folders": [
+      {
+        "id": "folder-tr-film",
+        "title": "Yerli Filmler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "yerli",
+            "genre": null,
+            "title": "Yerli Filmler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🇹🇷",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yerli-yerli-filmler.jpg",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-tr-dizi",
+        "title": "Yerli Diziler",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "series",
+            "catalogId": "yerli",
+            "genre": null,
+            "title": "Yerli Diziler"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/yerli-yerli-diziler.jpg",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-canli",
+    "title": "Canlı TV",
+    "folders": [
+      {
+        "id": "raptor-live-0",
+        "title": "Ulusal",
+        "coverEmoji": "📺",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Ulusal",
+            "title": "Ulusal"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-1",
+        "title": "Haber",
+        "coverEmoji": "📰",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Haber",
+            "title": "Haber"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-2",
+        "title": "Spor",
+        "coverEmoji": "⚽",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Spor",
+            "title": "Spor"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-3",
+        "title": "Belgesel & Yaşam",
+        "coverEmoji": "🦁",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Belgesel & Yaşam",
+            "title": "Belgesel & Yaşam"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-4",
+        "title": "Çocuk",
+        "coverEmoji": "🧸",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Çocuk",
+            "title": "Çocuk"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-5",
+        "title": "Müzik",
+        "coverEmoji": "🎵",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Müzik",
+            "title": "Müzik"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "raptor-live-6",
+        "title": "Tüm Kanallar",
+        "coverEmoji": "📡",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverImageUrl": null,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Tüm Kanallar",
+            "title": "Tüm Kanallar"
+          }
+        ],
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  }
+]

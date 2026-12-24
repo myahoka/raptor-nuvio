@@ -1,0 +1,85 @@
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt1",
+      "type": "tv",
+      "name": "TRT 1",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 1 resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt2",
+      "type": "tv",
+      "name": "TRT 2",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 2 resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-haber",
+      "type": "tv",
+      "name": "TRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT Haber resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-spor",
+      "type": "tv",
+      "name": "TRT Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "TRT Spor resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-belgesel",
+      "type": "tv",
+      "name": "TRT Belgesel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TRT Belgesel resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-muzik",
+      "type": "tv",
+      "name": "TRT Müzik",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "TRT Müzik resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-turk",
+      "type": "tv",
+      "name": "TRT Türk",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT Türk resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-avaz",
+      "type": "tv",
+      "name": "TRT Avaz",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT Avaz resmi ücretsiz canlı yayın"
+    },
+    {
+      "id": "raptor-tv-trt-world",
+      "type": "tv",
+      "name": "TRT World",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT World resmi ücretsiz canlı yayın"
+    }
+  ]
+}

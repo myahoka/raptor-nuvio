@@ -1,0 +1,254 @@
+{
+  "id": "io.github.myahoka.raptor",
+  "version": "1.0.0",
+  "name": "Raptor",
+  "description": "Türkçe film ve dizi katalogları: platformlar, türler, popüler, son eklenen, IMDb yüksek puanlı ve yerli listeler. Sadece katalogdur, izleme kaynağı vermez. Veriler TMDB kaynaklıdır.",
+  "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+  "resources": [
+    "catalog",
+    {
+      "name": "stream",
+      "types": [
+        "tv"
+      ],
+      "idPrefixes": [
+        "raptor-tv-"
+      ]
+    }
+  ],
+  "types": [
+    "movie",
+    "series",
+    "tv"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "platformlar",
+      "name": "Platformlar · Filmler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Netflix",
+            "Disney+",
+            "Prime",
+            "Max",
+            "Apple TV+",
+            "MUBI"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "turler",
+      "name": "Türler · Filmler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Aksiyon",
+            "Komedi",
+            "Dram",
+            "Gerilim",
+            "Korku",
+            "Bilim Kurgu",
+            "Macera",
+            "Suç",
+            "Gizem",
+            "Fantastik",
+            "Animasyon",
+            "Aile",
+            "Romantik",
+            "Tarih",
+            "Savaş",
+            "Belgesel",
+            "Müzik",
+            "Western"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "populer",
+      "name": "Popüler Filmler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "son-eklenen",
+      "name": "Son Eklenen Filmler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "imdb",
+      "name": "IMDb Yüksek Puanlı Filmler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "yerli",
+      "name": "Yerli Filmler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "platformlar",
+      "name": "Platformlar · Diziler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Netflix",
+            "Disney+",
+            "Prime",
+            "Max",
+            "Apple TV+",
+            "MUBI"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "turler",
+      "name": "Türler · Diziler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Aksiyon",
+            "Komedi",
+            "Dram",
+            "Gerilim",
+            "Korku",
+            "Bilim Kurgu",
+            "Macera",
+            "Suç",
+            "Gizem",
+            "Fantastik",
+            "Animasyon",
+            "Aile",
+            "Romantik",
+            "Tarih",
+            "Savaş",
+            "Belgesel",
+            "Müzik",
+            "Western"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "populer",
+      "name": "Popüler Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "son-eklenen",
+      "name": "Son Eklenen Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "imdb",
+      "name": "IMDb Yüksek Puanlı Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "yerli",
+      "name": "Yerli Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli",
+      "name": "Canlı TV",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Ulusal",
+            "Haber",
+            "Spor",
+            "Belgesel & Yaşam",
+            "Çocuk",
+            "Müzik",
+            "Tüm Kanallar"
+          ],
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "adult": false
+  }
+}
