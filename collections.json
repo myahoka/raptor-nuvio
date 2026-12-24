@@ -375,62 +375,6 @@
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2"
-      },
-      {
-        "id": "folder-tp4",
-        "title": "Tivibu",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "movie",
-            "catalogId": "turk-platformlar-tivibu",
-            "title": ""
-          },
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "series",
-            "catalogId": "turk-platformlar-tivibu",
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg?v=2",
-        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg?v=2",
-        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg?v=2",
-        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg?v=2"
-      },
-      {
-        "id": "folder-tp5",
-        "title": "D-Smart Go",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "movie",
-            "catalogId": "turk-platformlar-d-smart-go",
-            "title": ""
-          },
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "series",
-            "catalogId": "turk-platformlar-d-smart-go",
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg?v=2",
-        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg?v=2",
-        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg?v=2",
-        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg?v=2"
       }
     ],
     "pinToTop": true,
