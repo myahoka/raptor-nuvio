@@ -382,6 +382,515 @@
     "showAllTab": true
   },
   {
+    "id": "raptor-turler",
+    "title": "Türler",
+    "folders": [
+      {
+        "id": "folder-t0",
+        "title": "Aksiyon",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-aksiyon",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-aksiyon",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg"
+      },
+      {
+        "id": "folder-t1",
+        "title": "Komedi",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-komedi",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-komedi",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg"
+      },
+      {
+        "id": "folder-t2",
+        "title": "Dram",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-dram",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-dram",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg"
+      },
+      {
+        "id": "folder-t3",
+        "title": "Gerilim",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-gerilim",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-gerilim",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg"
+      },
+      {
+        "id": "folder-t4",
+        "title": "Korku",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-korku",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-korku",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg"
+      },
+      {
+        "id": "folder-t5",
+        "title": "Bilim Kurgu",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-bilim-kurgu",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-bilim-kurgu",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg"
+      },
+      {
+        "id": "folder-t6",
+        "title": "Macera",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-macera",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-macera",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg"
+      },
+      {
+        "id": "folder-t7",
+        "title": "Suç",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-suc",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-suc",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg"
+      },
+      {
+        "id": "folder-t8",
+        "title": "Gizem",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-gizem",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-gizem",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg"
+      },
+      {
+        "id": "folder-t9",
+        "title": "Fantastik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-fantastik",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-fantastik",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg"
+      },
+      {
+        "id": "folder-t10",
+        "title": "Animasyon",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-animasyon",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-animasyon",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg"
+      },
+      {
+        "id": "folder-t11",
+        "title": "Aile",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-aile",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-aile",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg"
+      },
+      {
+        "id": "folder-t12",
+        "title": "Romantik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-romantik",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-romantik",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg"
+      },
+      {
+        "id": "folder-t13",
+        "title": "Tarih",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-tarih",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-tarih",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg"
+      },
+      {
+        "id": "folder-t14",
+        "title": "Savaş",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-savas",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-savas",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg"
+      },
+      {
+        "id": "folder-t15",
+        "title": "Belgesel",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-belgesel",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-belgesel",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg"
+      },
+      {
+        "id": "folder-t16",
+        "title": "Müzik",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-muzik",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-muzik",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-t17",
+        "title": "Western",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turler-western",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turler-western",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
     "id": "raptor-canli-tv",
     "title": "Canlı TV",
     "folders": [
