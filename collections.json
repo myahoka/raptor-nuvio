@@ -194,7 +194,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-hulu.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-hulu.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-hulu.gif"
@@ -222,7 +222,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-paramount.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-paramount.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-paramount.gif"
@@ -250,7 +250,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-peacock.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-peacock.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-peacock.gif"
@@ -287,7 +287,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-exxen.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-exxen.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-exxen.gif"
@@ -315,7 +315,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-puhutv.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-puhutv.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-puhutv.gif"
@@ -343,7 +343,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tabii.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tabii.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tabii.gif"
@@ -371,7 +371,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tod-tv.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tod-tv.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tod-tv.gif"
@@ -399,7 +399,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tivibu.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tivibu.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tivibu.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tivibu.gif"
@@ -427,7 +427,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-d-smart-go.jpg?v=2",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-d-smart-go.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-d-smart-go.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-d-smart-go.gif"
