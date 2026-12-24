@@ -1,0 +1,114 @@
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-muzik",
+      "type": "tv",
+      "name": "TRT Müzik",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-muzik.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-pop",
+      "type": "tv",
+      "name": "Kral Pop",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-pop.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-powerturk",
+      "type": "tv",
+      "name": "PowerTürk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-powerturk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-number-one",
+      "type": "tv",
+      "name": "Number One",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-number-one.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-dream-turk",
+      "type": "tv",
+      "name": "Dream Türk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dream-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-tv",
+      "type": "tv",
+      "name": "Kral TV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-mtv",
+      "type": "tv",
+      "name": "MTV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mtv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-vh1",
+      "type": "tv",
+      "name": "VH1",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-vh1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-mezzo",
+      "type": "tv",
+      "name": "Mezzo",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mezzo.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-world",
+      "type": "tv",
+      "name": "Kral World",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-world.gif",
+      "posterShape": "landscape"
+    }
+  ]
+}

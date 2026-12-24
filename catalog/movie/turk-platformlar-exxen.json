@@ -1,0 +1,92 @@
+{
+  "metas": [
+    {
+      "id": "tt11464118",
+      "type": "movie",
+      "name": "Kovala",
+      "poster": "https://image.tmdb.org/t/p/w500/vY46M4ZFjX1ggwtGnmG3egXd76g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uv48XVQajuVWUwKxu5i4xkPB1xv.jpg",
+      "description": "Film, hayatı rap ile kovalayanların hikayesini konu ediyor. Filmin başrolünü rapçi Stabil üstleniyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tmdb:921580",
+      "type": "movie",
+      "name": "Hayaller / Gerçekler",
+      "poster": "https://image.tmdb.org/t/p/w500/dknjowjUVxzwaTbwcA8vtusGzVJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3XpqJvvj2dpZyTP375AVag1TUyc.jpg",
+      "description": "Kazara meşhur olan Instagram fenomeni Zeynep ve konfeksiyon işçiliğinden kalan zamanda dizilerde figüranlık kovalayan eski apaçi Ergün, hayallerinden uzakta bambaşka iki Türkiye gerçekliği yaşıyor. ONTGO",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tmdb:843194",
+      "type": "movie",
+      "name": "Bir Başka Şehir",
+      "poster": "https://image.tmdb.org/t/p/w500/aJ6QIEvphIV0pKMiCSRYGVLuPRV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vxc5DgS0wvaMvop45Kah7ZdLXW2.jpg",
+      "description": "Milyonlarca kişinin yaşadığı İstanbul'da herkesin başka bir hikayesi bulunuyor. \"Bir Başka Şehir\" meslekleri, yaşam tarzları ve bakış açılarıyla diğerlerinden çok daha farklı bir hikayeye sahip olan kişilerin yaşamlarına odaklanıyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:845370",
+      "type": "movie",
+      "name": "Son Süngerci",
+      "poster": "https://image.tmdb.org/t/p/w500/rrdrO29u3JO9Yeqmgf5rpbxNHWt.jpg",
+      "background": null,
+      "description": "Suya giren her dalgıç ekmek parasının peşindeydi. Yolculuk hep daha derine hep daha büyük, daha çok süngere oldu. Aynı tekneyi paylaşan denizciler kader arkadaşlığı yaşarken efsane kaptanlar sünger tarlalarını diğer denizcilerden saklamak için türlü numaralar çevirdi.",
+      "genres": [],
+      "releaseInfo": "2012",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:955257",
+      "type": "movie",
+      "name": "Müslüm Baba Belgeseli",
+      "poster": "https://image.tmdb.org/t/p/w500/twyWDEUE6mtf4GnMPEl05ireT7s.jpg",
+      "background": null,
+      "description": "Kayıplar ve acılarla geçen bir hayat… Tüm zamanların en çok izlenen filmlerinden Müslüm’den yola çıkılarak yapılan bu belgeselde sanatçının yakın dostları ve hayat arkadaşı Muhterem Nur’un anıları yer alıyor.",
+      "genres": [],
+      "releaseInfo": "2017",
+      "imdbRating": null
+    },
+    {
+      "id": "tt13926778",
+      "type": "movie",
+      "name": "Nusaybin Cinleri",
+      "poster": "https://image.tmdb.org/t/p/w500/b6a3HjO3jG3n09wu4Gy1ZMj2Aqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bzH0oMHvN3xov8BYTkv3WLpjT6b.jpg",
+      "description": "“Nusaybin Cinleri” din, batıl ve tarihin aynı anda yaşandığı Nusaybin Gırnavaz’da, gürül gürül çağlayan derenin ardındaki rüzgârlı tepede; imamlar, papazlar ve köylülerin anlattığı ortak bir masal.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:843189",
+      "type": "movie",
+      "name": "Son Savaşçı: Midilli",
+      "poster": "https://image.tmdb.org/t/p/w500/zrjPizhReA7yHOm0V2miNSczgD2.jpg",
+      "background": null,
+      "description": "Osmanlı İmparatorluğu’nun satın aldığını açıkladığı Yavuz ve Midilli gemileri fes giyen Alman mürettabatlarıyla Rus limanlarını bombalamış ve Osmanlı İmparatorluğu kendini Dünya Savaşı’nın içerisinde bulmuştu. Peki bu emirleri veren kimdi?",
+      "genres": [],
+      "releaseInfo": "2018",
+      "imdbRating": null
+    },
+    {
+      "id": "tt13772698",
+      "type": "movie",
+      "name": "OHASH",
+      "poster": "https://image.tmdb.org/t/p/w500/b5Mfq7FLigWbHpJgYwPTYIXpn7G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yXg3dAAGLsBTQqMbvFsYK16WVT7.jpg",
+      "description": "Henüz 17 yaşında olmasına rağmen rap müzik dünyasında adını duyuran \"OHASH\" bugünlere nasıl geldi? Babasıyla İran'dan Türkiye'ye uzanan yolculuğu ve burada kurdukları hayat onu nasıl etkiledi? Bu bölümde bu soruların ve daha fazlasının cevaplarını bulacaksınız.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    }
+  ]
+}

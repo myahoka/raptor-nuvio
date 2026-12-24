@@ -1,0 +1,48 @@
+{
+  "metas": [
+    {
+      "id": "tt35082593",
+      "type": "series",
+      "name": "Gassal",
+      "poster": "https://image.tmdb.org/t/p/w500/dvTFLhkIlCJaaDi32MxG7ke4vv1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6YMuWmlXKQkhQ0FiwDo9zmIsnEb.jpg",
+      "description": "Otuzlu yaşlarında bir gassal olan Baki, toplumdan kendini soyutlamaktan memnun ve içine kapanık bir adamdır. Ancak ölümle yüz yüze gelmesiyle aklına rahatsız edici bir soru takılır: Öldükten sonra naaşını kim yıkayacaktır? Bu farkındalık bir dizi mizahi serüvenin kapısını aralar.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt14533598",
+      "type": "series",
+      "name": "Mevlânâ Celâleddîn-i Rûmî",
+      "poster": "https://image.tmdb.org/t/p/w500/lcWpRGUOL0d79Lk6WRW1zqOfKCG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yawM5fgK4Fm2C0dfHiG6d2VEOpT.jpg",
+      "description": "Doğduğu toprakları Moğol işgali nedeniyle terk ederek Batı'ya doğru yola çıkan Sufi şair Rumi'nin asıl yolculuğu, yaratıcısıyla daha derin bir bağlantı kurarak hayattaki gerçek amacını öğrenme isteği ve kendini anlama felsefesi olacaktır.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt5262862",
+      "type": "series",
+      "name": "İbi",
+      "poster": "https://image.tmdb.org/t/p/w500/m4jTYJuZvSxt7i4ltUqKiNpbWtT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qTsbpCtNGD7S6eufA1LDRsfZEHe.jpg",
+      "description": "Her Baldiyarlı kendi serüvenini yaşamak için hayatı boyunca en az bir kere Baldiyar topraklarını adım adım dolaşıp onu keşfeder. İbi de on yaşına bastıktan sonra en yakın dostu Tosi ile Baldiyar'ı keşif yolculuğuna çıkar.",
+      "genres": [],
+      "releaseInfo": "2015",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt38786070",
+      "type": "series",
+      "name": "Asylum",
+      "poster": "https://image.tmdb.org/t/p/w500/b1vOavreFfqGOEs3HUAMBsphXq0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bPwDjqk4fKHPxAKWxKaJnSGFIqn.jpg",
+      "description": "Savaşın yıkıcı etkileri yüzünden ülkelerini terk etmek zorunda kalan bir aile, Avrupa'ya gidebilmek için anlaştıkları aracı ile yola çıkar ancak kendilerini bir adada tutsak hâlde bulur. Farklı ülkelerden aynı umutla yola çıkan insanların getirildiği bu adada mülteciler ölümcül yarışlara tabi tutulmakta ve adanın her tarafına yerleştirilmiş kameralarla deep web üzerinden yayın yapılarak uluslararası bir bahis organizasyonu düzenlenmektedir. Bu acımasız organizasyonda kural son derece basittir: Oyunlar sonunda hayatta kalanlar istedikleri ülkeye yerleştirilecek, başaramayanlar ise ölecektir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
+    }
+  ]
+}

@@ -11,16 +11,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Netflix",
+            "catalogId": "platformlar-netflix",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Netflix",
+            "catalogId": "platformlar-netflix",
             "title": "Diziler"
           }
         ],
@@ -41,16 +39,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Disney+",
+            "catalogId": "platformlar-disney",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Disney+",
+            "catalogId": "platformlar-disney",
             "title": "Diziler"
           }
         ],
@@ -71,16 +67,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Prime",
+            "catalogId": "platformlar-prime",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Prime",
+            "catalogId": "platformlar-prime",
             "title": "Diziler"
           }
         ],
@@ -101,16 +95,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Max",
+            "catalogId": "platformlar-max",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Max",
+            "catalogId": "platformlar-max",
             "title": "Diziler"
           }
         ],
@@ -131,16 +123,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Apple TV+",
+            "catalogId": "platformlar-apple-tv",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Apple TV+",
+            "catalogId": "platformlar-apple-tv",
             "title": "Diziler"
           }
         ],
@@ -161,16 +151,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "MUBI",
+            "catalogId": "platformlar-mubi",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "MUBI",
+            "catalogId": "platformlar-mubi",
             "title": "Diziler"
           }
         ],
@@ -191,16 +179,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Hulu",
+            "catalogId": "platformlar-hulu",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Hulu",
+            "catalogId": "platformlar-hulu",
             "title": "Diziler"
           }
         ],
@@ -221,16 +207,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Paramount+",
+            "catalogId": "platformlar-paramount",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Paramount+",
+            "catalogId": "platformlar-paramount",
             "title": "Diziler"
           }
         ],
@@ -251,16 +235,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "platformlar",
-            "genre": "Peacock",
+            "catalogId": "platformlar-peacock",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "platformlar",
-            "genre": "Peacock",
+            "catalogId": "platformlar-peacock",
             "title": "Diziler"
           }
         ],
@@ -290,16 +272,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "Exxen",
+            "catalogId": "turk-platformlar-exxen",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "Exxen",
+            "catalogId": "turk-platformlar-exxen",
             "title": "Diziler"
           }
         ],
@@ -320,16 +300,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "puhutv",
+            "catalogId": "turk-platformlar-puhutv",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "puhutv",
+            "catalogId": "turk-platformlar-puhutv",
             "title": "Diziler"
           }
         ],
@@ -350,16 +328,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "Tabii",
+            "catalogId": "turk-platformlar-tabii",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "Tabii",
+            "catalogId": "turk-platformlar-tabii",
             "title": "Diziler"
           }
         ],
@@ -380,16 +356,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "TOD TV",
+            "catalogId": "turk-platformlar-tod-tv",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "TOD TV",
+            "catalogId": "turk-platformlar-tod-tv",
             "title": "Diziler"
           }
         ],
@@ -410,16 +384,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "Tivibu",
+            "catalogId": "turk-platformlar-tivibu",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "Tivibu",
+            "catalogId": "turk-platformlar-tivibu",
             "title": "Diziler"
           }
         ],
@@ -440,16 +412,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turk-platformlar",
-            "genre": "D-Smart Go",
+            "catalogId": "turk-platformlar-d-smart-go",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turk-platformlar",
-            "genre": "D-Smart Go",
+            "catalogId": "turk-platformlar-d-smart-go",
             "title": "Diziler"
           }
         ],
@@ -479,16 +449,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Aksiyon",
+            "catalogId": "turler-aksiyon",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Aksiyon",
+            "catalogId": "turler-aksiyon",
             "title": "Diziler"
           }
         ],
@@ -509,16 +477,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Komedi",
+            "catalogId": "turler-komedi",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Komedi",
+            "catalogId": "turler-komedi",
             "title": "Diziler"
           }
         ],
@@ -539,16 +505,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Dram",
+            "catalogId": "turler-dram",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Dram",
+            "catalogId": "turler-dram",
             "title": "Diziler"
           }
         ],
@@ -569,16 +533,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Gerilim",
+            "catalogId": "turler-gerilim",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Gerilim",
+            "catalogId": "turler-gerilim",
             "title": "Diziler"
           }
         ],
@@ -599,16 +561,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Korku",
+            "catalogId": "turler-korku",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Korku",
+            "catalogId": "turler-korku",
             "title": "Diziler"
           }
         ],
@@ -629,16 +589,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Bilim Kurgu",
+            "catalogId": "turler-bilim-kurgu",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Bilim Kurgu",
+            "catalogId": "turler-bilim-kurgu",
             "title": "Diziler"
           }
         ],
@@ -659,16 +617,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Macera",
+            "catalogId": "turler-macera",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Macera",
+            "catalogId": "turler-macera",
             "title": "Diziler"
           }
         ],
@@ -689,16 +645,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Suç",
+            "catalogId": "turler-suc",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Suç",
+            "catalogId": "turler-suc",
             "title": "Diziler"
           }
         ],
@@ -719,16 +673,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Gizem",
+            "catalogId": "turler-gizem",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Gizem",
+            "catalogId": "turler-gizem",
             "title": "Diziler"
           }
         ],
@@ -749,16 +701,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Fantastik",
+            "catalogId": "turler-fantastik",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Fantastik",
+            "catalogId": "turler-fantastik",
             "title": "Diziler"
           }
         ],
@@ -779,16 +729,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Animasyon",
+            "catalogId": "turler-animasyon",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Animasyon",
+            "catalogId": "turler-animasyon",
             "title": "Diziler"
           }
         ],
@@ -809,16 +757,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Aile",
+            "catalogId": "turler-aile",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Aile",
+            "catalogId": "turler-aile",
             "title": "Diziler"
           }
         ],
@@ -839,16 +785,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Romantik",
+            "catalogId": "turler-romantik",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Romantik",
+            "catalogId": "turler-romantik",
             "title": "Diziler"
           }
         ],
@@ -869,16 +813,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Tarih",
+            "catalogId": "turler-tarih",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Tarih",
+            "catalogId": "turler-tarih",
             "title": "Diziler"
           }
         ],
@@ -899,16 +841,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Savaş",
+            "catalogId": "turler-savas",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Savaş",
+            "catalogId": "turler-savas",
             "title": "Diziler"
           }
         ],
@@ -929,16 +869,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Belgesel",
+            "catalogId": "turler-belgesel",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Belgesel",
+            "catalogId": "turler-belgesel",
             "title": "Diziler"
           }
         ],
@@ -959,16 +897,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Müzik",
+            "catalogId": "turler-muzik",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Müzik",
+            "catalogId": "turler-muzik",
             "title": "Diziler"
           }
         ],
@@ -985,16 +921,14 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "movie",
-            "catalogId": "turler",
-            "genre": "Western",
+            "catalogId": "turler-western",
             "title": "Filmler"
           },
           {
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "series",
-            "catalogId": "turler",
-            "genre": "Western",
+            "catalogId": "turler-western",
             "title": "Diziler"
           }
         ],
@@ -1177,8 +1111,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Ulusal",
+            "catalogId": "canli-ulusal",
             "title": "Ulusal"
           }
         ],
@@ -1195,8 +1128,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Haber",
+            "catalogId": "canli-haber",
             "title": "Haber"
           }
         ],
@@ -1213,8 +1145,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Spor",
+            "catalogId": "canli-spor",
             "title": "Spor"
           }
         ],
@@ -1231,8 +1162,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Belgesel & Yaşam",
+            "catalogId": "canli-belgesel-yasam",
             "title": "Belgesel & Yaşam"
           }
         ],
@@ -1249,8 +1179,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Çocuk",
+            "catalogId": "canli-cocuk",
             "title": "Çocuk"
           }
         ],
@@ -1267,8 +1196,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Müzik",
+            "catalogId": "canli-muzik",
             "title": "Müzik"
           }
         ],
@@ -1285,8 +1213,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Film",
+            "catalogId": "canli-film",
             "title": "Film"
           }
         ],
@@ -1303,8 +1230,7 @@
             "provider": "addon",
             "addonId": "io.github.myahoka.raptor",
             "type": "tv",
-            "catalogId": "canli",
-            "genre": "Tüm Kanallar",
+            "catalogId": "canli-tum-kanallar",
             "title": "Tüm Kanallar"
           }
         ],

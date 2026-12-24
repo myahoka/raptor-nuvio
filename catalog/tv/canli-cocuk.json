@@ -1,0 +1,147 @@
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-cocuk",
+      "type": "tv",
+      "name": "TRT Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-cocuk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cartoon-network",
+      "type": "tv",
+      "name": "Cartoon Network",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cartoon-network.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-minika-cocuk",
+      "type": "tv",
+      "name": "Minika Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-minika-cocuk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-minika-go",
+      "type": "tv",
+      "name": "Minika Go",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-minika-go.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-disney-channel",
+      "type": "tv",
+      "name": "Disney Channel",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-disney-channel.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-nickelodeon",
+      "type": "tv",
+      "name": "Nickelodeon",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-nickelodeon.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cartoonito",
+      "type": "tv",
+      "name": "Cartoonito",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cartoonito.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-boomerang",
+      "type": "tv",
+      "name": "Boomerang",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-boomerang.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-disney-junior",
+      "type": "tv",
+      "name": "Disney Junior",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-disney-junior.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-nick-jr",
+      "type": "tv",
+      "name": "Nick Jr",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-nick-jr.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-babytv",
+      "type": "tv",
+      "name": "BabyTV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-babytv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-duck-tv",
+      "type": "tv",
+      "name": "Duck TV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-duck-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-jimjam",
+      "type": "tv",
+      "name": "JimJam",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-jimjam.gif",
+      "posterShape": "landscape"
+    }
+  ]
+}

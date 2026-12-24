@@ -1,0 +1,1236 @@
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-1",
+      "type": "tv",
+      "name": "TRT 1",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-2",
+      "type": "tv",
+      "name": "TRT 2",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-atv",
+      "type": "tv",
+      "name": "ATV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-atv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-show-tv",
+      "type": "tv",
+      "name": "Show TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-show-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kanal-d",
+      "type": "tv",
+      "name": "Kanal D",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-d.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-star-tv",
+      "type": "tv",
+      "name": "Star TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-star-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-now",
+      "type": "tv",
+      "name": "NOW",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-now.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tv8",
+      "type": "tv",
+      "name": "TV8",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv8.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kanal-7",
+      "type": "tv",
+      "name": "Kanal 7",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-7.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-beyaz-tv",
+      "type": "tv",
+      "name": "Beyaz TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-beyaz-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-turk",
+      "type": "tv",
+      "name": "TRT Türk",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-avaz",
+      "type": "tv",
+      "name": "TRT Avaz",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-avaz.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-haber",
+      "type": "tv",
+      "name": "TRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-haber.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-a-haber",
+      "type": "tv",
+      "name": "A Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-haber.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-haberturk",
+      "type": "tv",
+      "name": "Habertürk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haberturk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-ntv",
+      "type": "tv",
+      "name": "NTV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cnn-turk",
+      "type": "tv",
+      "name": "CNN Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnn-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-haber-global",
+      "type": "tv",
+      "name": "Haber Global",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haber-global.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tv100",
+      "type": "tv",
+      "name": "TV100",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv100.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-halk-tv",
+      "type": "tv",
+      "name": "Halk TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-halk-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-sozcu-tv",
+      "type": "tv",
+      "name": "Sözcü TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-sozcu-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tele1",
+      "type": "tv",
+      "name": "Tele1",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tele1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tgrt-haber",
+      "type": "tv",
+      "name": "TGRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tgrt-haber.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bengu-turk",
+      "type": "tv",
+      "name": "Bengü Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bengu-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-krt",
+      "type": "tv",
+      "name": "KRT",
+      "genres": [
+        "Haber"
+      ],
+      "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-krt.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-ulusal-kanal",
+      "type": "tv",
+      "name": "Ulusal Kanal",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ulusal-kanal.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-world",
+      "type": "tv",
+      "name": "TRT World",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-world.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-spor",
+      "type": "tv",
+      "name": "TRT Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-spor.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-a-spor",
+      "type": "tv",
+      "name": "A Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-spor.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-s-sports",
+      "type": "tv",
+      "name": "S Sports",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-s-sports.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-eurosport-1",
+      "type": "tv",
+      "name": "Eurosport 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-eurosport-1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-eurosport-2",
+      "type": "tv",
+      "name": "Eurosport 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-eurosport-2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-belgesel",
+      "type": "tv",
+      "name": "TRT Belgesel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-belgesel.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-dmax",
+      "type": "tv",
+      "name": "DMAX",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dmax.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tlc",
+      "type": "tv",
+      "name": "TLC",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tlc.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-national-geographic",
+      "type": "tv",
+      "name": "National Geographic",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-national-geographic.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-discovery-channel",
+      "type": "tv",
+      "name": "Discovery Channel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-discovery-channel.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-animal-planet",
+      "type": "tv",
+      "name": "Animal Planet",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-animal-planet.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-cocuk",
+      "type": "tv",
+      "name": "TRT Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-cocuk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cartoon-network",
+      "type": "tv",
+      "name": "Cartoon Network",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cartoon-network.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-minika-cocuk",
+      "type": "tv",
+      "name": "Minika Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-minika-cocuk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-minika-go",
+      "type": "tv",
+      "name": "Minika Go",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-minika-go.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-disney-channel",
+      "type": "tv",
+      "name": "Disney Channel",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-disney-channel.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-nickelodeon",
+      "type": "tv",
+      "name": "Nickelodeon",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-nickelodeon.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-muzik",
+      "type": "tv",
+      "name": "TRT Müzik",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-muzik.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-pop",
+      "type": "tv",
+      "name": "Kral Pop",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-pop.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-powerturk",
+      "type": "tv",
+      "name": "PowerTürk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-powerturk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-number-one",
+      "type": "tv",
+      "name": "Number One",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-number-one.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-dream-turk",
+      "type": "tv",
+      "name": "Dream Türk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dream-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-tv",
+      "type": "tv",
+      "name": "Kral TV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-1",
+      "type": "tv",
+      "name": "beIN Sports 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-2",
+      "type": "tv",
+      "name": "beIN Sports 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-3",
+      "type": "tv",
+      "name": "beIN Sports 3",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-3.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-4",
+      "type": "tv",
+      "name": "beIN Sports 4",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-4.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-1",
+      "type": "tv",
+      "name": "Tivibu Spor 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tivibu-spor-1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-2",
+      "type": "tv",
+      "name": "Tivibu Spor 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tivibu-spor-2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-s-sport-plus",
+      "type": "tv",
+      "name": "S Sport Plus",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-s-sport-plus.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-movies-premiere",
+      "type": "tv",
+      "name": "beIN Movies Premiere",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-premiere.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-movies-action",
+      "type": "tv",
+      "name": "beIN Movies Action",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-action.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-movies-family",
+      "type": "tv",
+      "name": "beIN Movies Family",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-family.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-moviesmart",
+      "type": "tv",
+      "name": "MovieSmart",
+      "genres": [
+        "Film"
+      ],
+      "description": "MovieSmart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-moviesmart.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-sinema-tv",
+      "type": "tv",
+      "name": "Sinema TV",
+      "genres": [
+        "Film"
+      ],
+      "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-sinema-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-fx",
+      "type": "tv",
+      "name": "FX",
+      "genres": [
+        "Film"
+      ],
+      "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fx.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-fox-life",
+      "type": "tv",
+      "name": "FOX Life",
+      "genres": [
+        "Film"
+      ],
+      "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fox-life.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-5",
+      "type": "tv",
+      "name": "beIN Sports 5",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 5 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-5.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-max-1",
+      "type": "tv",
+      "name": "beIN Max 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Max 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-max-1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-max-2",
+      "type": "tv",
+      "name": "beIN Max 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Max 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-max-2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-3",
+      "type": "tv",
+      "name": "Tivibu Spor 3",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tivibu-spor-3.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-4",
+      "type": "tv",
+      "name": "Tivibu Spor 4",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tivibu-spor-4.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-spor-smart",
+      "type": "tv",
+      "name": "Spor Smart",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Spor Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-spor-smart.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-smart-spor",
+      "type": "tv",
+      "name": "Smart Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Smart Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-smart-spor.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-nba-tv",
+      "type": "tv",
+      "name": "NBA TV",
+      "genres": [
+        "Spor"
+      ],
+      "description": "NBA TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-nba-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-fight-network",
+      "type": "tv",
+      "name": "Fight Network",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Fight Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fight-network.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-sports-haber",
+      "type": "tv",
+      "name": "beIN Sports Haber",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-sports-haber.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-movies-stars",
+      "type": "tv",
+      "name": "beIN Movies Stars",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-stars.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bein-movies-turk",
+      "type": "tv",
+      "name": "beIN Movies Turk",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-dizi-smart",
+      "type": "tv",
+      "name": "Dizi Smart",
+      "genres": [
+        "Film"
+      ],
+      "description": "Dizi Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dizi-smart.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-movie-smart-turk",
+      "type": "tv",
+      "name": "Movie Smart Türk",
+      "genres": [
+        "Film"
+      ],
+      "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-movie-smart-turk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-filmbox",
+      "type": "tv",
+      "name": "FilmBox",
+      "genres": [
+        "Film"
+      ],
+      "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-filmbox.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-epic-drama",
+      "type": "tv",
+      "name": "Epic Drama",
+      "genres": [
+        "Film"
+      ],
+      "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-epic-drama.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-fox-crime",
+      "type": "tv",
+      "name": "FOX Crime",
+      "genres": [
+        "Film"
+      ],
+      "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fox-crime.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-13th-street",
+      "type": "tv",
+      "name": "13th Street",
+      "genres": [
+        "Film"
+      ],
+      "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-13th-street.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-syfy",
+      "type": "tv",
+      "name": "Syfy",
+      "genres": [
+        "Film"
+      ],
+      "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-syfy.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-comedy-central",
+      "type": "tv",
+      "name": "Comedy Central",
+      "genres": [
+        "Film"
+      ],
+      "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-comedy-central.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-da-vinci",
+      "type": "tv",
+      "name": "Da Vinci",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-da-vinci.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-viasat-nature",
+      "type": "tv",
+      "name": "Viasat Nature",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-viasat-nature.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-viasat-history",
+      "type": "tv",
+      "name": "Viasat History",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-viasat-history.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-love-nature",
+      "type": "tv",
+      "name": "Love Nature",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-love-nature.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-docubox",
+      "type": "tv",
+      "name": "DocuBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-docubox.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-fashionbox",
+      "type": "tv",
+      "name": "FashionBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fashionbox.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-360-tunebox",
+      "type": "tv",
+      "name": "360 TuneBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-360-tunebox.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cartoonito",
+      "type": "tv",
+      "name": "Cartoonito",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cartoonito.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-boomerang",
+      "type": "tv",
+      "name": "Boomerang",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-boomerang.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-disney-junior",
+      "type": "tv",
+      "name": "Disney Junior",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-disney-junior.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-nick-jr",
+      "type": "tv",
+      "name": "Nick Jr",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-nick-jr.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-babytv",
+      "type": "tv",
+      "name": "BabyTV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-babytv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-duck-tv",
+      "type": "tv",
+      "name": "Duck TV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-duck-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-jimjam",
+      "type": "tv",
+      "name": "JimJam",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-jimjam.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-mtv",
+      "type": "tv",
+      "name": "MTV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mtv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-vh1",
+      "type": "tv",
+      "name": "VH1",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-vh1.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-mezzo",
+      "type": "tv",
+      "name": "Mezzo",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mezzo.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kral-world",
+      "type": "tv",
+      "name": "Kral World",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-world.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-trt-4k",
+      "type": "tv",
+      "name": "TRT 4K",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-4k.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-tv-360",
+      "type": "tv",
+      "name": "TV 360",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TV 360 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv-360.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-kanal-24",
+      "type": "tv",
+      "name": "Kanal 24",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Kanal 24 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-24.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-a2",
+      "type": "tv",
+      "name": "A2",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a2.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-360-tv",
+      "type": "tv",
+      "name": "360 TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-360-tv.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-bloomberg-ht",
+      "type": "tv",
+      "name": "Bloomberg HT",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bloomberg-ht.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-cnbc-e",
+      "type": "tv",
+      "name": "CNBC-e",
+      "genres": [
+        "Haber"
+      ],
+      "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnbc-e.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-ekoturk",
+      "type": "tv",
+      "name": "Ekotürk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ekoturk.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-a-para",
+      "type": "tv",
+      "name": "A Para",
+      "genres": [
+        "Haber"
+      ],
+      "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-para.gif",
+      "posterShape": "landscape"
+    },
+    {
+      "id": "raptor-tv-ntv-spor",
+      "type": "tv",
+      "name": "NTV Spor",
+      "genres": [
+        "Haber"
+      ],
+      "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv-spor.gif",
+      "posterShape": "landscape"
+    }
+  ]
+}
