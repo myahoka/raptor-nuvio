@@ -892,11 +892,11 @@
   },
   {
     "id": "raptor-son-eklenen-populer",
-    "title": "Son Eklenen Popüler Filmler",
+    "title": "Son Çıkan Popüler Filmler",
     "folders": [
       {
         "id": "folder-sep",
-        "title": "Son Eklenen Popüler Filmler",
+        "title": "Son Çıkan Popüler Filmler",
         "sources": [
           {
             "provider": "addon",
