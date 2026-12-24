@@ -53,6 +53,69 @@
         "Çocuk"
       ],
       "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cartoonito",
+      "type": "tv",
+      "name": "Cartoonito",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoonito canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-boomerang",
+      "type": "tv",
+      "name": "Boomerang",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Boomerang canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-disney-junior",
+      "type": "tv",
+      "name": "Disney Junior",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Junior canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-nick-jr",
+      "type": "tv",
+      "name": "Nick Jr",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nick Jr canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-babytv",
+      "type": "tv",
+      "name": "BabyTV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "BabyTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-duck-tv",
+      "type": "tv",
+      "name": "Duck TV",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Duck TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-jimjam",
+      "type": "tv",
+      "name": "JimJam",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "JimJam canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

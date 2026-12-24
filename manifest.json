@@ -1,6 +1,6 @@
 {
   "id": "io.github.myahoka.raptor",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "name": "Raptor",
   "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
@@ -16,7 +16,7 @@
     {
       "type": "movie",
       "id": "platformlar",
-      "name": "Platformlar · Filmler",
+      "name": "Yabancı Platformlar · Filmler",
       "extra": [
         {
           "name": "genre",
@@ -26,7 +26,82 @@
             "Prime",
             "Max",
             "Apple TV+",
-            "MUBI"
+            "MUBI",
+            "Hulu",
+            "Paramount+",
+            "Peacock"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "platformlar",
+      "name": "Yabancı Platformlar · Diziler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Netflix",
+            "Disney+",
+            "Prime",
+            "Max",
+            "Apple TV+",
+            "MUBI",
+            "Hulu",
+            "Paramount+",
+            "Peacock"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "turk-platformlar",
+      "name": "Türk Platformlar · Filmler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Exxen",
+            "puhutv",
+            "Tabii",
+            "TOD TV",
+            "Tivibu",
+            "D-Smart Go"
+          ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "turk-platformlar",
+      "name": "Türk Platformlar · Diziler",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Exxen",
+            "puhutv",
+            "Tabii",
+            "TOD TV",
+            "Tivibu",
+            "D-Smart Go"
           ],
           "isRequired": false
         },
@@ -72,84 +147,6 @@
       ]
     },
     {
-      "type": "movie",
-      "id": "sinemada",
-      "name": "Şu An Sinemada",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "populer",
-      "name": "Popüler Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "son-eklenen",
-      "name": "Son Eklenen Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "imdb",
-      "name": "IMDb Yüksek Puanlı Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "yerli",
-      "name": "Yerli Filmler",
-      "extra": [
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "platformlar",
-      "name": "Platformlar · Diziler",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Netflix",
-            "Disney+",
-            "Prime",
-            "Max",
-            "Apple TV+",
-            "MUBI"
-          ],
-          "isRequired": false
-        },
-        {
-          "name": "skip",
-          "isRequired": false
-        }
-      ]
-    },
-    {
       "type": "series",
       "id": "turler",
       "name": "Türler · Diziler",
@@ -185,9 +182,9 @@
       ]
     },
     {
-      "type": "series",
-      "id": "populer",
-      "name": "Popüler Diziler",
+      "type": "movie",
+      "id": "son-eklenen-populer",
+      "name": "Son Eklenen Popüler Filmler",
       "extra": [
         {
           "name": "skip",
@@ -197,8 +194,19 @@
     },
     {
       "type": "series",
-      "id": "son-eklenen",
-      "name": "Son Eklenen Diziler",
+      "id": "diziler",
+      "name": "Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "imdb",
+      "name": "IMDb Yüksek Puanlı Filmler",
       "extra": [
         {
           "name": "skip",
@@ -210,6 +218,17 @@
       "type": "series",
       "id": "imdb",
       "name": "IMDb Yüksek Puanlı Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "yerli",
+      "name": "Yerli Filmler",
       "extra": [
         {
           "name": "skip",
@@ -245,6 +264,10 @@
             "Film",
             "Tüm Kanallar"
           ],
+          "isRequired": false
+        },
+        {
+          "name": "skip",
           "isRequired": false
         }
       ]

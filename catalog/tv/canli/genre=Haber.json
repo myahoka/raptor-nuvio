@@ -134,6 +134,51 @@
         "Haber"
       ],
       "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bloomberg-ht",
+      "type": "tv",
+      "name": "Bloomberg HT",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cnbc-e",
+      "type": "tv",
+      "name": "CNBC-e",
+      "genres": [
+        "Haber"
+      ],
+      "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ekoturk",
+      "type": "tv",
+      "name": "Ekotürk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a-para",
+      "type": "tv",
+      "name": "A Para",
+      "genres": [
+        "Haber"
+      ],
+      "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ntv-spor",
+      "type": "tv",
+      "name": "NTV Spor",
+      "genres": [
+        "Haber"
+      ],
+      "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

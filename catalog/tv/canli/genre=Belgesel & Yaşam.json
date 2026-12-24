@@ -53,6 +53,69 @@
         "Belgesel & Yaşam"
       ],
       "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-da-vinci",
+      "type": "tv",
+      "name": "Da Vinci",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Da Vinci canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-viasat-nature",
+      "type": "tv",
+      "name": "Viasat Nature",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Viasat Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-viasat-history",
+      "type": "tv",
+      "name": "Viasat History",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Viasat History canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-love-nature",
+      "type": "tv",
+      "name": "Love Nature",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Love Nature canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-docubox",
+      "type": "tv",
+      "name": "DocuBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "DocuBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-fashionbox",
+      "type": "tv",
+      "name": "FashionBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "FashionBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-360-tunebox",
+      "type": "tv",
+      "name": "360 TuneBox",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "360 TuneBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

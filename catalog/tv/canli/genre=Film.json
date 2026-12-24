@@ -62,6 +62,96 @@
         "Film"
       ],
       "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-movies-stars",
+      "type": "tv",
+      "name": "beIN Movies Stars",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-movies-turk",
+      "type": "tv",
+      "name": "beIN Movies Turk",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-dizi-smart",
+      "type": "tv",
+      "name": "Dizi Smart",
+      "genres": [
+        "Film"
+      ],
+      "description": "Dizi Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-movie-smart-turk",
+      "type": "tv",
+      "name": "Movie Smart Türk",
+      "genres": [
+        "Film"
+      ],
+      "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-filmbox",
+      "type": "tv",
+      "name": "FilmBox",
+      "genres": [
+        "Film"
+      ],
+      "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-epic-drama",
+      "type": "tv",
+      "name": "Epic Drama",
+      "genres": [
+        "Film"
+      ],
+      "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-fox-crime",
+      "type": "tv",
+      "name": "FOX Crime",
+      "genres": [
+        "Film"
+      ],
+      "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-13th-street",
+      "type": "tv",
+      "name": "13th Street",
+      "genres": [
+        "Film"
+      ],
+      "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-syfy",
+      "type": "tv",
+      "name": "Syfy",
+      "genres": [
+        "Film"
+      ],
+      "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-comedy-central",
+      "type": "tv",
+      "name": "Comedy Central",
+      "genres": [
+        "Film"
+      ],
+      "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

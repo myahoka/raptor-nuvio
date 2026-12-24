@@ -53,6 +53,42 @@
         "Müzik"
       ],
       "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-mtv",
+      "type": "tv",
+      "name": "MTV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-vh1",
+      "type": "tv",
+      "name": "VH1",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-mezzo",
+      "type": "tv",
+      "name": "Mezzo",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kral-world",
+      "type": "tv",
+      "name": "Kral World",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

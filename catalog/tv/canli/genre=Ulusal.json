@@ -107,6 +107,51 @@
         "Ulusal"
       ],
       "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-4k",
+      "type": "tv",
+      "name": "TRT 4K",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tv-360",
+      "type": "tv",
+      "name": "TV 360",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TV 360 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kanal-24",
+      "type": "tv",
+      "name": "Kanal 24",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Kanal 24 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a2",
+      "type": "tv",
+      "name": "A2",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-360-tv",
+      "type": "tv",
+      "name": "360 TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }
