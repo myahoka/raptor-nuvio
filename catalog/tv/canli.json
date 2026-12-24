@@ -1,58 +1,94 @@
 {
   "metas": [
     {
-      "id": "raptor-tv-trt1",
+      "id": "raptor-tv-trt-1",
       "type": "tv",
       "name": "TRT 1",
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT 1 resmi ücretsiz canlı yayın"
+      "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
-      "id": "raptor-tv-trt2",
+      "id": "raptor-tv-trt-2",
       "type": "tv",
       "name": "TRT 2",
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT 2 resmi ücretsiz canlı yayın"
+      "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
-      "id": "raptor-tv-trt-haber",
+      "id": "raptor-tv-atv",
       "type": "tv",
-      "name": "TRT Haber",
+      "name": "ATV",
       "genres": [
-        "Haber"
+        "Ulusal"
       ],
-      "description": "TRT Haber resmi ücretsiz canlı yayın"
+      "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
-      "id": "raptor-tv-trt-spor",
+      "id": "raptor-tv-show-tv",
       "type": "tv",
-      "name": "TRT Spor",
+      "name": "Show TV",
       "genres": [
-        "Spor"
+        "Ulusal"
       ],
-      "description": "TRT Spor resmi ücretsiz canlı yayın"
+      "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
-      "id": "raptor-tv-trt-belgesel",
+      "id": "raptor-tv-kanal-d",
       "type": "tv",
-      "name": "TRT Belgesel",
+      "name": "Kanal D",
       "genres": [
-        "Belgesel & Yaşam"
+        "Ulusal"
       ],
-      "description": "TRT Belgesel resmi ücretsiz canlı yayın"
+      "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
-      "id": "raptor-tv-trt-muzik",
+      "id": "raptor-tv-star-tv",
       "type": "tv",
-      "name": "TRT Müzik",
+      "name": "Star TV",
       "genres": [
-        "Müzik"
+        "Ulusal"
       ],
-      "description": "TRT Müzik resmi ücretsiz canlı yayın"
+      "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-now",
+      "type": "tv",
+      "name": "NOW",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tv8",
+      "type": "tv",
+      "name": "TV8",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kanal-7",
+      "type": "tv",
+      "name": "Kanal 7",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-beyaz-tv",
+      "type": "tv",
+      "name": "Beyaz TV",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
       "id": "raptor-tv-trt-turk",
@@ -61,7 +97,7 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT Türk resmi ücretsiz canlı yayın"
+      "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
       "id": "raptor-tv-trt-avaz",
@@ -70,7 +106,133 @@
       "genres": [
         "Ulusal"
       ],
-      "description": "TRT Avaz resmi ücretsiz canlı yayın"
+      "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-haber",
+      "type": "tv",
+      "name": "TRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a-haber",
+      "type": "tv",
+      "name": "A Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-haberturk",
+      "type": "tv",
+      "name": "Habertürk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ntv",
+      "type": "tv",
+      "name": "NTV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cnn-turk",
+      "type": "tv",
+      "name": "CNN Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-haber-global",
+      "type": "tv",
+      "name": "Haber Global",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tv100",
+      "type": "tv",
+      "name": "TV100",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-halk-tv",
+      "type": "tv",
+      "name": "Halk TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-sozcu-tv",
+      "type": "tv",
+      "name": "Sözcü TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tele1",
+      "type": "tv",
+      "name": "Tele1",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tgrt-haber",
+      "type": "tv",
+      "name": "TGRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bengu-turk",
+      "type": "tv",
+      "name": "Bengü Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-krt",
+      "type": "tv",
+      "name": "KRT",
+      "genres": [
+        "Haber"
+      ],
+      "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ulusal-kanal",
+      "type": "tv",
+      "name": "Ulusal Kanal",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     },
     {
       "id": "raptor-tv-trt-world",
@@ -79,7 +241,340 @@
       "genres": [
         "Haber"
       ],
-      "description": "TRT World resmi ücretsiz canlı yayın"
+      "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-spor",
+      "type": "tv",
+      "name": "TRT Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a-spor",
+      "type": "tv",
+      "name": "A Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-s-sports",
+      "type": "tv",
+      "name": "S Sports",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-eurosport-1",
+      "type": "tv",
+      "name": "Eurosport 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-eurosport-2",
+      "type": "tv",
+      "name": "Eurosport 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-belgesel",
+      "type": "tv",
+      "name": "TRT Belgesel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-dmax",
+      "type": "tv",
+      "name": "DMAX",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tlc",
+      "type": "tv",
+      "name": "TLC",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-national-geographic",
+      "type": "tv",
+      "name": "National Geographic",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-discovery-channel",
+      "type": "tv",
+      "name": "Discovery Channel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-animal-planet",
+      "type": "tv",
+      "name": "Animal Planet",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-cocuk",
+      "type": "tv",
+      "name": "TRT Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cartoon-network",
+      "type": "tv",
+      "name": "Cartoon Network",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-minika-cocuk",
+      "type": "tv",
+      "name": "Minika Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-minika-go",
+      "type": "tv",
+      "name": "Minika Go",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-disney-channel",
+      "type": "tv",
+      "name": "Disney Channel",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-nickelodeon",
+      "type": "tv",
+      "name": "Nickelodeon",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-muzik",
+      "type": "tv",
+      "name": "TRT Müzik",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kral-pop",
+      "type": "tv",
+      "name": "Kral Pop",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-powerturk",
+      "type": "tv",
+      "name": "PowerTürk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-number-one",
+      "type": "tv",
+      "name": "Number One",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-dream-turk",
+      "type": "tv",
+      "name": "Dream Türk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kral-tv",
+      "type": "tv",
+      "name": "Kral TV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-1",
+      "type": "tv",
+      "name": "beIN Sports 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-2",
+      "type": "tv",
+      "name": "beIN Sports 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-3",
+      "type": "tv",
+      "name": "beIN Sports 3",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-4",
+      "type": "tv",
+      "name": "beIN Sports 4",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-1",
+      "type": "tv",
+      "name": "Tivibu Spor 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-2",
+      "type": "tv",
+      "name": "Tivibu Spor 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-s-sport-plus",
+      "type": "tv",
+      "name": "S Sport Plus",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-movies-premiere",
+      "type": "tv",
+      "name": "beIN Movies Premiere",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-movies-action",
+      "type": "tv",
+      "name": "beIN Movies Action",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-movies-family",
+      "type": "tv",
+      "name": "beIN Movies Family",
+      "genres": [
+        "Film"
+      ],
+      "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-moviesmart",
+      "type": "tv",
+      "name": "MovieSmart",
+      "genres": [
+        "Film"
+      ],
+      "description": "MovieSmart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-sinema-tv",
+      "type": "tv",
+      "name": "Sinema TV",
+      "genres": [
+        "Film"
+      ],
+      "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-fx",
+      "type": "tv",
+      "name": "FX",
+      "genres": [
+        "Film"
+      ],
+      "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-fox-life",
+      "type": "tv",
+      "name": "FOX Life",
+      "genres": [
+        "Film"
+      ],
+      "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
     }
   ]
 }

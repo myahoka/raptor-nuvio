@@ -1,1 +1,58 @@
-{"metas": [{"id": "raptor-tv-trt-muzik", "type": "tv", "name": "TRT Müzik", "genres": ["Müzik"], "description": "TRT Müzik resmi ücretsiz canlı yayın"}]}
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-muzik",
+      "type": "tv",
+      "name": "TRT Müzik",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kral-pop",
+      "type": "tv",
+      "name": "Kral Pop",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-powerturk",
+      "type": "tv",
+      "name": "PowerTürk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-number-one",
+      "type": "tv",
+      "name": "Number One",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-dream-turk",
+      "type": "tv",
+      "name": "Dream Türk",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-kral-tv",
+      "type": "tv",
+      "name": "Kral TV",
+      "genres": [
+        "Müzik"
+      ],
+      "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    }
+  ]
+}

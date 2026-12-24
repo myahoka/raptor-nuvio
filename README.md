@@ -1,7 +1,8 @@
 # Raptor
 
 Türkçe film ve dizi **katalog** eklentisi (Nuvio / Stremio uyumlu).
-Sadece katalog verir: platformlar, türler, popüler, son eklenen,
+Sadece katalog verir: platformlar, türler, şu an sinemada olanlar (her gün yenilenir),
+popüler, son eklenen,
 IMDb yüksek puanlı ve yerli listeler. İzleme kaynağı vermez, içerik barındırmaz.
 Canlı TV kataloğu kanal listesini verir; izleme kaynağı herkesin kendi eklentisinden gelir.
 

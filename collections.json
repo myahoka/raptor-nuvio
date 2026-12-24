@@ -666,6 +666,33 @@
     "showAllTab": true
   },
   {
+    "id": "raptor-sinemada",
+    "title": "Şu An Sinemada",
+    "folders": [
+      {
+        "id": "folder-sinemada",
+        "title": "Şu An Sinemada",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "movie",
+            "catalogId": "sinemada",
+            "genre": null,
+            "title": "Şu An Sinemada"
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎟️",
+        "catalogSources": []
+      }
+    ],
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
     "id": "raptor-sira-0",
     "title": "Popüler Filmler",
     "folders": [
@@ -881,16 +908,12 @@
     "showAllTab": true
   },
   {
-    "id": "raptor-canli",
+    "id": "raptor-canli-tv",
     "title": "Canlı TV",
     "folders": [
       {
-        "id": "raptor-live-0",
+        "id": "folder-tv0",
         "title": "Ulusal",
-        "coverEmoji": "📺",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -901,15 +924,14 @@
             "title": "Ulusal"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-1",
+        "id": "folder-tv1",
         "title": "Haber",
-        "coverEmoji": "📰",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -920,15 +942,14 @@
             "title": "Haber"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-2",
+        "id": "folder-tv2",
         "title": "Spor",
-        "coverEmoji": "⚽",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -939,15 +960,14 @@
             "title": "Spor"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-3",
+        "id": "folder-tv3",
         "title": "Belgesel & Yaşam",
-        "coverEmoji": "🦁",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -958,15 +978,14 @@
             "title": "Belgesel & Yaşam"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-4",
+        "id": "folder-tv4",
         "title": "Çocuk",
-        "coverEmoji": "🧸",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -977,15 +996,14 @@
             "title": "Çocuk"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-5",
+        "id": "folder-tv5",
         "title": "Müzik",
-        "coverEmoji": "🎵",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": false,
-        "coverImageUrl": null,
         "sources": [
           {
             "provider": "addon",
@@ -996,15 +1014,32 @@
             "title": "Müzik"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       },
       {
-        "id": "raptor-live-6",
-        "title": "Tüm Kanallar",
-        "coverEmoji": "📡",
-        "tileShape": "LANDSCAPE",
+        "id": "folder-tv-film",
+        "title": "Film",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor",
+            "type": "tv",
+            "catalogId": "canli",
+            "genre": "Film",
+            "title": "Film"
+          }
+        ],
         "hideTitle": false,
-        "coverImageUrl": null,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-tv6",
+        "title": "Tüm Kanallar",
         "sources": [
           {
             "provider": "addon",
@@ -1015,6 +1050,9 @@
             "title": "Tüm Kanallar"
           }
         ],
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📺",
         "catalogSources": []
       }
     ],

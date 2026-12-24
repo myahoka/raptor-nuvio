@@ -1,1 +1,58 @@
-{"metas": [{"id": "raptor-tv-trt-belgesel", "type": "tv", "name": "TRT Belgesel", "genres": ["Belgesel & Yaşam"], "description": "TRT Belgesel resmi ücretsiz canlı yayın"}]}
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-belgesel",
+      "type": "tv",
+      "name": "TRT Belgesel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TRT Belgesel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-dmax",
+      "type": "tv",
+      "name": "DMAX",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "DMAX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tlc",
+      "type": "tv",
+      "name": "TLC",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "TLC canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-national-geographic",
+      "type": "tv",
+      "name": "National Geographic",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "National Geographic canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-discovery-channel",
+      "type": "tv",
+      "name": "Discovery Channel",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Discovery Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-animal-planet",
+      "type": "tv",
+      "name": "Animal Planet",
+      "genres": [
+        "Belgesel & Yaşam"
+      ],
+      "description": "Animal Planet canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    }
+  ]
+}

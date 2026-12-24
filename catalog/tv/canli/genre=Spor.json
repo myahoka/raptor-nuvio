@@ -1,1 +1,112 @@
-{"metas": [{"id": "raptor-tv-trt-spor", "type": "tv", "name": "TRT Spor", "genres": ["Spor"], "description": "TRT Spor resmi ücretsiz canlı yayın"}]}
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-spor",
+      "type": "tv",
+      "name": "TRT Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "TRT Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a-spor",
+      "type": "tv",
+      "name": "A Spor",
+      "genres": [
+        "Spor"
+      ],
+      "description": "A Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-s-sports",
+      "type": "tv",
+      "name": "S Sports",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sports canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-eurosport-1",
+      "type": "tv",
+      "name": "Eurosport 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-eurosport-2",
+      "type": "tv",
+      "name": "Eurosport 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Eurosport 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-1",
+      "type": "tv",
+      "name": "beIN Sports 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-2",
+      "type": "tv",
+      "name": "beIN Sports 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-3",
+      "type": "tv",
+      "name": "beIN Sports 3",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 3 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bein-sports-4",
+      "type": "tv",
+      "name": "beIN Sports 4",
+      "genres": [
+        "Spor"
+      ],
+      "description": "beIN Sports 4 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-1",
+      "type": "tv",
+      "name": "Tivibu Spor 1",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tivibu-spor-2",
+      "type": "tv",
+      "name": "Tivibu Spor 2",
+      "genres": [
+        "Spor"
+      ],
+      "description": "Tivibu Spor 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-s-sport-plus",
+      "type": "tv",
+      "name": "S Sport Plus",
+      "genres": [
+        "Spor"
+      ],
+      "description": "S Sport Plus canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    }
+  ]
+}

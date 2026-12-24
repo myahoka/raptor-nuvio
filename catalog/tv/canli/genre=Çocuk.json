@@ -1,1 +1,58 @@
-{"metas": []}
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-cocuk",
+      "type": "tv",
+      "name": "TRT Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "TRT Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cartoon-network",
+      "type": "tv",
+      "name": "Cartoon Network",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Cartoon Network canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-minika-cocuk",
+      "type": "tv",
+      "name": "Minika Çocuk",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Çocuk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-minika-go",
+      "type": "tv",
+      "name": "Minika Go",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Minika Go canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-disney-channel",
+      "type": "tv",
+      "name": "Disney Channel",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Disney Channel canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-nickelodeon",
+      "type": "tv",
+      "name": "Nickelodeon",
+      "genres": [
+        "Çocuk"
+      ],
+      "description": "Nickelodeon canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    }
+  ]
+}

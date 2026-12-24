@@ -1,20 +1,11 @@
 {
   "id": "io.github.myahoka.raptor",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "name": "Raptor",
-  "description": "Türkçe film ve dizi katalogları: platformlar, türler, popüler, son eklenen, IMDb yüksek puanlı ve yerli listeler. Sadece katalogdur, izleme kaynağı vermez. Veriler TMDB kaynaklıdır.",
+  "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
   "resources": [
-    "catalog",
-    {
-      "name": "stream",
-      "types": [
-        "tv"
-      ],
-      "idPrefixes": [
-        "raptor-tv-"
-      ]
-    }
+    "catalog"
   ],
   "types": [
     "movie",
@@ -74,6 +65,17 @@
           ],
           "isRequired": false
         },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "sinemada",
+      "name": "Şu An Sinemada",
+      "extra": [
         {
           "name": "skip",
           "isRequired": false
@@ -240,6 +242,7 @@
             "Belgesel & Yaşam",
             "Çocuk",
             "Müzik",
+            "Film",
             "Tüm Kanallar"
           ],
           "isRequired": false

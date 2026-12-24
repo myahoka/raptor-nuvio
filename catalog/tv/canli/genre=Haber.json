@@ -1,1 +1,139 @@
-{"metas": [{"id": "raptor-tv-trt-haber", "type": "tv", "name": "TRT Haber", "genres": ["Haber"], "description": "TRT Haber resmi ücretsiz canlı yayın"}, {"id": "raptor-tv-trt-world", "type": "tv", "name": "TRT World", "genres": ["Haber"], "description": "TRT World resmi ücretsiz canlı yayın"}]}
+{
+  "metas": [
+    {
+      "id": "raptor-tv-trt-haber",
+      "type": "tv",
+      "name": "TRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-a-haber",
+      "type": "tv",
+      "name": "A Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-haberturk",
+      "type": "tv",
+      "name": "Habertürk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ntv",
+      "type": "tv",
+      "name": "NTV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-cnn-turk",
+      "type": "tv",
+      "name": "CNN Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-haber-global",
+      "type": "tv",
+      "name": "Haber Global",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tv100",
+      "type": "tv",
+      "name": "TV100",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-halk-tv",
+      "type": "tv",
+      "name": "Halk TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-sozcu-tv",
+      "type": "tv",
+      "name": "Sözcü TV",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tele1",
+      "type": "tv",
+      "name": "Tele1",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-tgrt-haber",
+      "type": "tv",
+      "name": "TGRT Haber",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-bengu-turk",
+      "type": "tv",
+      "name": "Bengü Türk",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-krt",
+      "type": "tv",
+      "name": "KRT",
+      "genres": [
+        "Haber"
+      ],
+      "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-ulusal-kanal",
+      "type": "tv",
+      "name": "Ulusal Kanal",
+      "genres": [
+        "Haber"
+      ],
+      "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    },
+    {
+      "id": "raptor-tv-trt-world",
+      "type": "tv",
+      "name": "TRT World",
+      "genres": [
+        "Haber"
+      ],
+      "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir."
+    }
+  ]
+}
