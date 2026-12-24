@@ -26,7 +26,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-netflix.gif",
         "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-netflix.gif",
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-netflix.gif",
         "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-netflix.gif"
