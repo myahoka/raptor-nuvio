@@ -1,5 +1,387 @@
 [
   {
+    "id": "raptor-yabanci-platformlar",
+    "title": "Yabancı Platformlar",
+    "folders": [
+      {
+        "id": "folder-yp0",
+        "title": "Netflix",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-netflix",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-netflix",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg"
+      },
+      {
+        "id": "folder-yp1",
+        "title": "Disney+",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-disney",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-disney",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg"
+      },
+      {
+        "id": "folder-yp2",
+        "title": "Prime",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-prime",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-prime",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg"
+      },
+      {
+        "id": "folder-yp3",
+        "title": "Max",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-max",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-max",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg"
+      },
+      {
+        "id": "folder-yp4",
+        "title": "Apple TV+",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-apple-tv",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-apple-tv",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg"
+      },
+      {
+        "id": "folder-yp5",
+        "title": "MUBI",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-mubi",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-mubi",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+        "hoverGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+        "focusCoverUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg"
+      },
+      {
+        "id": "folder-yp6",
+        "title": "Hulu",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-hulu",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-hulu",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-hulu.jpg?v=2"
+      },
+      {
+        "id": "folder-yp7",
+        "title": "Paramount+",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-paramount",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-paramount",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-paramount.jpg?v=2"
+      },
+      {
+        "id": "folder-yp8",
+        "title": "Peacock",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "platformlar-peacock",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "platformlar-peacock",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/platformlar-peacock.jpg?v=2"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
+    "id": "raptor-turk-platformlar",
+    "title": "Türk Platformlar",
+    "folders": [
+      {
+        "id": "folder-tp0",
+        "title": "Exxen",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turk-platformlar-exxen",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turk-platformlar-exxen",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-exxen.jpg?v=2"
+      },
+      {
+        "id": "folder-tp1",
+        "title": "puhutv",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turk-platformlar-puhutv",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turk-platformlar-puhutv",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv.jpg?v=2"
+      },
+      {
+        "id": "folder-tp2",
+        "title": "Tabii",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turk-platformlar-tabii",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turk-platformlar-tabii",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tabii.jpg?v=2"
+      },
+      {
+        "id": "folder-tp3",
+        "title": "TOD TV",
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "movie",
+            "catalogId": "turk-platformlar-tod-tv",
+            "title": ""
+          },
+          {
+            "provider": "addon",
+            "addonId": "io.github.myahoka.raptor2",
+            "type": "series",
+            "catalogId": "turk-platformlar-tod-tv",
+            "title": ""
+          }
+        ],
+        "hideTitle": true,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv.jpg?v=2"
+      }
+    ],
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true
+  },
+  {
     "id": "raptor-canli-tv",
     "title": "Canlı TV",
     "folders": [
