@@ -189,7 +189,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
       },
       {
         "id": "folder-yp7",
@@ -215,7 +216,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
       },
       {
         "id": "folder-yp8",
@@ -241,10 +243,11 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -276,7 +279,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/4CzzpXkWljs4o3IugWKtS9fWeu.png"
       },
       {
         "id": "folder-tp1",
@@ -302,7 +306,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/x6YrA73boPbd9XugZFRSzr0ZZ9o.png"
       },
       {
         "id": "folder-tp2",
@@ -328,7 +333,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/8OIs6ZVYbS3auTiW6cWsXE5LTX.png"
       },
       {
         "id": "folder-tp3",
@@ -354,7 +360,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/d67wyFHwK84A0vC7PslzaMqYGif.png"
       },
       {
         "id": "folder-tp4",
@@ -380,7 +387,8 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/2mFR27VIMSTc1fxNk7vH8nPhoo1.png"
       },
       {
         "id": "folder-tp5",
@@ -406,10 +414,11 @@
         "hideTitle": true,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/A2e4yBkxZc4HsgwL5YvVkGZ8UbU.png"
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -903,7 +912,7 @@
         "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg"
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -930,7 +939,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -957,7 +966,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -984,7 +993,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -1011,7 +1020,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -1056,7 +1065,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   },
@@ -1209,7 +1218,7 @@
         "catalogSources": []
       }
     ],
-    "pinToTop": false,
+    "pinToTop": true,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   }
