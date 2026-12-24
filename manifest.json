@@ -1,6 +1,6 @@
 {
   "id": "io.github.myahoka.raptor2",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "name": "Raptor",
   "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
@@ -16,7 +16,7 @@
     {
       "type": "movie",
       "id": "platformlar-netflix",
-      "name": "Netflix",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -27,7 +27,7 @@
     {
       "type": "movie",
       "id": "platformlar-disney",
-      "name": "Disney+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -38,7 +38,7 @@
     {
       "type": "movie",
       "id": "platformlar-prime",
-      "name": "Prime",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -49,7 +49,7 @@
     {
       "type": "movie",
       "id": "platformlar-max",
-      "name": "Max",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -60,7 +60,7 @@
     {
       "type": "movie",
       "id": "platformlar-apple-tv",
-      "name": "Apple TV+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -71,7 +71,7 @@
     {
       "type": "movie",
       "id": "platformlar-mubi",
-      "name": "MUBI",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -82,7 +82,7 @@
     {
       "type": "movie",
       "id": "platformlar-hulu",
-      "name": "Hulu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -93,7 +93,7 @@
     {
       "type": "movie",
       "id": "platformlar-paramount",
-      "name": "Paramount+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -104,7 +104,7 @@
     {
       "type": "movie",
       "id": "platformlar-peacock",
-      "name": "Peacock",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -115,7 +115,7 @@
     {
       "type": "series",
       "id": "platformlar-netflix",
-      "name": "Netflix",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -126,7 +126,7 @@
     {
       "type": "series",
       "id": "platformlar-disney",
-      "name": "Disney+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -137,7 +137,7 @@
     {
       "type": "series",
       "id": "platformlar-prime",
-      "name": "Prime",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -148,7 +148,7 @@
     {
       "type": "series",
       "id": "platformlar-max",
-      "name": "Max",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -159,7 +159,7 @@
     {
       "type": "series",
       "id": "platformlar-apple-tv",
-      "name": "Apple TV+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -170,7 +170,7 @@
     {
       "type": "series",
       "id": "platformlar-mubi",
-      "name": "MUBI",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -181,7 +181,7 @@
     {
       "type": "series",
       "id": "platformlar-hulu",
-      "name": "Hulu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -192,7 +192,7 @@
     {
       "type": "series",
       "id": "platformlar-paramount",
-      "name": "Paramount+",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -203,7 +203,7 @@
     {
       "type": "series",
       "id": "platformlar-peacock",
-      "name": "Peacock",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -214,7 +214,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-exxen",
-      "name": "Exxen",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -225,7 +225,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-puhutv",
-      "name": "puhutv",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -236,7 +236,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-tabii",
-      "name": "Tabii",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -247,7 +247,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-tod-tv",
-      "name": "TOD TV",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -258,7 +258,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-tivibu",
-      "name": "Tivibu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -269,7 +269,7 @@
     {
       "type": "movie",
       "id": "turk-platformlar-d-smart-go",
-      "name": "D-Smart Go",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -280,7 +280,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-exxen",
-      "name": "Exxen",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -291,7 +291,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-puhutv",
-      "name": "puhutv",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -302,7 +302,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-tabii",
-      "name": "Tabii",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -313,7 +313,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-tod-tv",
-      "name": "TOD TV",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -324,7 +324,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-tivibu",
-      "name": "Tivibu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -335,7 +335,7 @@
     {
       "type": "series",
       "id": "turk-platformlar-d-smart-go",
-      "name": "D-Smart Go",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -346,7 +346,7 @@
     {
       "type": "movie",
       "id": "turler-aksiyon",
-      "name": "Aksiyon",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -357,7 +357,7 @@
     {
       "type": "movie",
       "id": "turler-komedi",
-      "name": "Komedi",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -368,7 +368,7 @@
     {
       "type": "movie",
       "id": "turler-dram",
-      "name": "Dram",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -379,7 +379,7 @@
     {
       "type": "movie",
       "id": "turler-gerilim",
-      "name": "Gerilim",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -390,7 +390,7 @@
     {
       "type": "movie",
       "id": "turler-korku",
-      "name": "Korku",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -401,7 +401,7 @@
     {
       "type": "movie",
       "id": "turler-bilim-kurgu",
-      "name": "Bilim Kurgu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -412,7 +412,7 @@
     {
       "type": "movie",
       "id": "turler-macera",
-      "name": "Macera",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -423,7 +423,7 @@
     {
       "type": "movie",
       "id": "turler-suc",
-      "name": "Suç",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -434,7 +434,7 @@
     {
       "type": "movie",
       "id": "turler-gizem",
-      "name": "Gizem",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -445,7 +445,7 @@
     {
       "type": "movie",
       "id": "turler-fantastik",
-      "name": "Fantastik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -456,7 +456,7 @@
     {
       "type": "movie",
       "id": "turler-animasyon",
-      "name": "Animasyon",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -467,7 +467,7 @@
     {
       "type": "movie",
       "id": "turler-aile",
-      "name": "Aile",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -478,7 +478,7 @@
     {
       "type": "movie",
       "id": "turler-romantik",
-      "name": "Romantik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -489,7 +489,7 @@
     {
       "type": "movie",
       "id": "turler-tarih",
-      "name": "Tarih",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -500,7 +500,7 @@
     {
       "type": "movie",
       "id": "turler-savas",
-      "name": "Savaş",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -511,7 +511,7 @@
     {
       "type": "movie",
       "id": "turler-belgesel",
-      "name": "Belgesel",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -522,7 +522,7 @@
     {
       "type": "movie",
       "id": "turler-muzik",
-      "name": "Müzik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -533,7 +533,7 @@
     {
       "type": "movie",
       "id": "turler-western",
-      "name": "Western",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -544,7 +544,7 @@
     {
       "type": "series",
       "id": "turler-aksiyon",
-      "name": "Aksiyon",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -555,7 +555,7 @@
     {
       "type": "series",
       "id": "turler-komedi",
-      "name": "Komedi",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -566,7 +566,7 @@
     {
       "type": "series",
       "id": "turler-dram",
-      "name": "Dram",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -577,7 +577,7 @@
     {
       "type": "series",
       "id": "turler-gerilim",
-      "name": "Gerilim",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -588,7 +588,7 @@
     {
       "type": "series",
       "id": "turler-korku",
-      "name": "Korku",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -599,7 +599,7 @@
     {
       "type": "series",
       "id": "turler-bilim-kurgu",
-      "name": "Bilim Kurgu",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -610,7 +610,7 @@
     {
       "type": "series",
       "id": "turler-macera",
-      "name": "Macera",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -621,7 +621,7 @@
     {
       "type": "series",
       "id": "turler-suc",
-      "name": "Suç",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -632,7 +632,7 @@
     {
       "type": "series",
       "id": "turler-gizem",
-      "name": "Gizem",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -643,7 +643,7 @@
     {
       "type": "series",
       "id": "turler-fantastik",
-      "name": "Fantastik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -654,7 +654,7 @@
     {
       "type": "series",
       "id": "turler-animasyon",
-      "name": "Animasyon",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -665,7 +665,7 @@
     {
       "type": "series",
       "id": "turler-aile",
-      "name": "Aile",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -676,7 +676,7 @@
     {
       "type": "series",
       "id": "turler-romantik",
-      "name": "Romantik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -687,7 +687,7 @@
     {
       "type": "series",
       "id": "turler-tarih",
-      "name": "Tarih",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -698,7 +698,7 @@
     {
       "type": "series",
       "id": "turler-savas",
-      "name": "Savaş",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -709,7 +709,7 @@
     {
       "type": "series",
       "id": "turler-belgesel",
-      "name": "Belgesel",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -720,7 +720,7 @@
     {
       "type": "series",
       "id": "turler-muzik",
-      "name": "Müzik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -731,7 +731,7 @@
     {
       "type": "series",
       "id": "turler-western",
-      "name": "Western",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -742,7 +742,7 @@
     {
       "type": "movie",
       "id": "son-eklenen-populer",
-      "name": "Son Eklenen",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -753,7 +753,7 @@
     {
       "type": "series",
       "id": "diziler",
-      "name": "Popüler",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -764,7 +764,7 @@
     {
       "type": "movie",
       "id": "imdb",
-      "name": "IMDb",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -775,7 +775,7 @@
     {
       "type": "series",
       "id": "imdb",
-      "name": "IMDb",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -786,7 +786,7 @@
     {
       "type": "movie",
       "id": "yerli",
-      "name": "Yerli",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -797,7 +797,7 @@
     {
       "type": "series",
       "id": "yerli",
-      "name": "Yerli",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -808,7 +808,7 @@
     {
       "type": "tv",
       "id": "canli-ulusal",
-      "name": "Ulusal",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -819,7 +819,7 @@
     {
       "type": "tv",
       "id": "canli-haber",
-      "name": "Haber",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -830,7 +830,7 @@
     {
       "type": "tv",
       "id": "canli-spor",
-      "name": "Spor",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -841,7 +841,7 @@
     {
       "type": "tv",
       "id": "canli-belgesel-yasam",
-      "name": "Belgesel & Yaşam",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -852,7 +852,7 @@
     {
       "type": "tv",
       "id": "canli-cocuk",
-      "name": "Çocuk",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -863,7 +863,7 @@
     {
       "type": "tv",
       "id": "canli-muzik",
-      "name": "Müzik",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -874,7 +874,7 @@
     {
       "type": "tv",
       "id": "canli-film",
-      "name": "Film",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
@@ -885,7 +885,7 @@
     {
       "type": "tv",
       "id": "canli-tum-kanallar",
-      "name": "Tüm Kanallar",
+      "name": "•",
       "extra": [
         {
           "name": "skip",
