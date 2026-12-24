@@ -28,7 +28,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-netflix.gif"
       },
       {
         "id": "folder-yp1",
@@ -55,7 +55,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-disney.gif"
       },
       {
         "id": "folder-yp2",
@@ -82,7 +82,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-prime.gif"
       },
       {
         "id": "folder-yp3",
@@ -109,7 +109,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-max.gif"
       },
       {
         "id": "folder-yp4",
@@ -136,7 +136,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-apple-tv.gif"
       },
       {
         "id": "folder-yp5",
@@ -163,7 +163,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-mubi.gif"
       },
       {
         "id": "folder-yp6",
@@ -190,7 +190,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-hulu.gif"
       },
       {
         "id": "folder-yp7",
@@ -217,7 +217,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-paramount.gif"
       },
       {
         "id": "folder-yp8",
@@ -244,7 +244,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/yabanci-platformlar-peacock.gif"
       }
     ],
     "pinToTop": true,
@@ -280,7 +280,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/4CzzpXkWljs4o3IugWKtS9fWeu.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-exxen.gif"
       },
       {
         "id": "folder-tp1",
@@ -307,7 +307,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/x6YrA73boPbd9XugZFRSzr0ZZ9o.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-puhutv.gif"
       },
       {
         "id": "folder-tp2",
@@ -334,7 +334,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/8OIs6ZVYbS3auTiW6cWsXE5LTX.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tabii.gif"
       },
       {
         "id": "folder-tp3",
@@ -361,7 +361,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/d67wyFHwK84A0vC7PslzaMqYGif.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tod-tv.gif"
       },
       {
         "id": "folder-tp4",
@@ -388,7 +388,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/2mFR27VIMSTc1fxNk7vH8nPhoo1.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-tivibu.gif"
       },
       {
         "id": "folder-tp5",
@@ -415,7 +415,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/A2e4yBkxZc4HsgwL5YvVkGZ8UbU.png"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turk-platformlar-d-smart-go.gif"
       }
     ],
     "pinToTop": true,
@@ -451,7 +451,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-aksiyon.gif"
       },
       {
         "id": "folder-t1",
@@ -478,7 +478,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-komedi.gif"
       },
       {
         "id": "folder-t2",
@@ -505,7 +505,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-dram.gif"
       },
       {
         "id": "folder-t3",
@@ -532,7 +532,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-gerilim.gif"
       },
       {
         "id": "folder-t4",
@@ -559,7 +559,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-korku.gif"
       },
       {
         "id": "folder-t5",
@@ -586,7 +586,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-bilim-kurgu.gif"
       },
       {
         "id": "folder-t6",
@@ -613,7 +613,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-macera.gif"
       },
       {
         "id": "folder-t7",
@@ -640,7 +640,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-suc.gif"
       },
       {
         "id": "folder-t8",
@@ -667,7 +667,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-gizem.gif"
       },
       {
         "id": "folder-t9",
@@ -694,7 +694,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-fantastik.gif"
       },
       {
         "id": "folder-t10",
@@ -721,7 +721,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-animasyon.gif"
       },
       {
         "id": "folder-t11",
@@ -748,7 +748,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-aile.gif"
       },
       {
         "id": "folder-t12",
@@ -775,7 +775,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-romantik.gif"
       },
       {
         "id": "folder-t13",
@@ -802,7 +802,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-tarih.gif"
       },
       {
         "id": "folder-t14",
@@ -829,7 +829,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-savas.gif"
       },
       {
         "id": "folder-t15",
@@ -856,7 +856,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-belgesel.gif"
       },
       {
         "id": "folder-t16",
@@ -909,7 +909,7 @@
         "tileShape": "LANDSCAPE",
         "coverEmoji": "🎬",
         "catalogSources": [],
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg"
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/turler-western.gif"
       }
     ],
     "pinToTop": true,
