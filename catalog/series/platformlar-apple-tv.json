@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Pis Maymun",
-      "poster": "https://image.tmdb.org/t/p/w500/AbW1OTlKYD2Mlzxt0YlY0eGrdfp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-      "description": "Güney Florida'da eskiden dedektif olan bir restoran denetmeni, bir turistin balığa çıkıp kopmuş bir kol bulmasından sonra açgözlülük ve yolsuzluk dolu bir dünyaya çekilir. Ve evet, olayın içinde bir maymun da var.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt26598805",
       "type": "series",
       "name": "Nocturne",
@@ -23,59 +12,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt5875444",
+      "id": "tt32375763",
       "type": "series",
-      "name": "Slow Horses",
-      "poster": "https://image.tmdb.org/t/p/w500/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-      "description": "Bu zekice yazılmış casus hikâyesinde, İngiltere'yi uğursuz güçlerden korumak için casusluk dünyasının kandırmacaları arasında gezinen işlevsiz bir MI5 ajanları ekibini ve iğrenç patronları, kötü şöhretli Jackson Lamb'ı izliyoruz.",
+      "name": "12 12 12",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "description": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
       "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silo",
-      "poster": "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
-      "description": "Mahvolmuş ve zehirli bir gelecekte, binlerce kişi yeraltının derinliklerindeki dev bir siloda yaşamaktadır. Silo'nun şerifi temel bir kuralı çiğnedikten ve sakinler gizemli bir şekilde ölmeye başladıktan sonra mühendis Juliette, Silo hakkındaki şok edici sırları ve gerçeği ortaya çıkarmaya başlar.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt10986410",
-      "type": "series",
-      "name": "Ted Lasso",
-      "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-      "description": "Ted Lasso, futbol takımını yönetmek için işe alınan bir amerikan futbolu koçunun hikayesini konu ediyor. Ted Lasso, futbol takımına teknik direktörlük yapmak için işe alınır; ancak Lasso’nun teknik direktörlük deneyimi yoktur. Ted Lasso, teknik direktörlük deneyimi olmamasına rağmen takımın başarılı olması için elinden geleni yapar.",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt11280740",
-      "type": "series",
-      "name": "Severance",
-      "poster": "https://image.tmdb.org/t/p/w500/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
-      "description": "Mark, anıları cerrahi müdahaleyle iş ve özel hayat olarak ayrılmış bir ofis çalışanı ekibinin başındadır. Gizemli bir iş arkadaşı ona iş yeri dışında göründüğünde, yaptıkları iş hakkındaki gerçeği keşfetmek için bir yolculuk başlar.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt7772588",
-      "type": "series",
-      "name": "For All Mankind",
-      "poster": "https://image.tmdb.org/t/p/w500/JP3DItWMbrrLiKR5AYUfpsNf2b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9OQ5BIITkJwRJo9JA6AlCfJIGBQ.jpg",
-      "description": "Dizi, Birleşik Devletler ve Sovyetler Birliği arasında yaşanan uzay yolculuğu rekabetini konu ediniyor. Rekabetin hala devam ettiği alternatif bir evrenin resmedildiği dizide, uzay yarışının merkezinde yer alan astronotlar ve mühendislerin bu süreçte yaşadıklarına, onların ve ailelerinin hayatlarına odaklanılıyor.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.7"
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
     },
     {
       "id": "tt31710249",
@@ -100,72 +45,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0804484",
-      "type": "series",
-      "name": "Vakıf",
-      "poster": "https://image.tmdb.org/t/p/w500/kQZNzw4fvpSuIMz0FOqQ96Qur63.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7NNNXo0qG2SqH4JoG7GPvJ2hzes.jpg",
-      "description": "Isaac Asimov’un ödüllü romanlarına dayanan Vakıf, Galaksi İmparatorluğu’nun çökmesiyle insanlığı kurtarmak ve medeniyeti yeniden inşa etmek için zorlu bir serüvene atılan bir grup sürgünü anlatıyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "description": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt7203552",
-      "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://image.tmdb.org/t/p/w500/y9x2R87yt2U616736NJrP0d56dt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uMsTtNaUEWOE2q64m8zthBIMgen.jpg",
-      "description": "Amerika’nın uyanmasına yardım eden insanların bakış açısından modern çalışma ortamını mercek altına alıyor. Televizyondaki sabah programlarının perdesini aralayın.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "İçini Dök",
-      "poster": "https://image.tmdb.org/t/p/w500/tgmdV191bMTgJbo0sVdn2UUraRl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8lWcmMKvIbilcIMaTNTk5nEcYYS.jpg",
-      "description": "Jimmy bir yandan baba, arkadaş ve terapist olurken bir yandan da karısını kaybetmenin yasını tutmaya çalışmaktadır. Hayatındaki herkese karşı yeni bir yaklaşım denemeye karar verir: Filtresiz, acımasız dürüstlük. Bu, her şeyi daha iyi hâle mi getirecek yoksa şamatalı bir kargaşaya mı yol açacak?",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt7949218",
-      "type": "series",
-      "name": "Karanlığın Ötesinde",
-      "poster": "https://image.tmdb.org/t/p/w500/klQx4eVUGLhGRFvwJLlK1Ib7SSi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u5N8tXgGDY6jS7R8Xn42LDeL0Dk.jpg",
-      "description": "Uzak gelecekte insanlık görme duyusunu kaybetmiştir. Jason Momoa, tehdit altındaki bir kraliçeden kabilesini korumak zorunda olan ve efsanevi görme duyusuyla doğan ikizlerin babasını canlandırıyor.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt17220216",
-      "type": "series",
-      "name": "Monarch: Canavarların Mirası",
-      "poster": "https://image.tmdb.org/t/p/w500/6gjO5Q0J6VxSqzJwgmr2wZsGvcR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
-      "description": "Godzilla'nın San Francisco saldırısından sağ kurtulan Cate, şoke edici bir sırla bir kez daha sarsılır. Korkunç tehlikelerin ortasında, ailesi ve Monarch olarak bilinen gizemli örgüt hakkındaki gerçeği öğrenmek için dünyayı dolaşan bir maceraya atılır.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt34675596",
       "type": "series",
       "name": "Korku Burnu",
@@ -175,28 +54,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt9737326",
-      "type": "series",
-      "name": "İstila",
-      "poster": "https://image.tmdb.org/t/p/w500/xWgbGxYFRyrDlnQg3vbyU7ypM3J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i9IEOD1Li1y89xRHKH9kiE8dt9z.jpg",
-      "description": "Dünya, insanlığın varlığını tehdit eden bir uzaylı türü tarafından ziyaret edilmiştir. Olaylar, etraflarında meydana gelen kaosu anlamaya çalışan beş sıradan insanın gözünden gerçek zamanlı olarak aktarılıyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt19231492",
-      "type": "series",
-      "name": "Karanlık Madde",
-      "poster": "https://image.tmdb.org/t/p/w500/lUXX0AeneW2v0FK9YuXlrTwkI3H.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
-      "description": "Jason Dessen hayatının alternatif bir versiyonuna kaçırılır. Gerçek ailesine geri dönmek için onları akla gelebilecek en korkunç düşmandan, kendisinden kurtarmak için yürek parçalayıcı bir yolculuğa çıkar.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt30459041",
@@ -210,28 +67,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt17677860",
-      "type": "series",
-      "name": "Şüphe Altında",
-      "poster": "https://image.tmdb.org/t/p/w500/5V18gMIjBQNd8IGK9EomEFGObvw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
-      "description": "Korkunç bir cinayet, kendi aralarından biri şüpheli hâline gelmesi ile Şikago Savcılığı’nı altüst eder. Sanığın ise ailesini bir arada tutmak için mücadele etmesi gerekir.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt8879940",
-      "type": "series",
-      "name": "Mythic Quest",
-      "poster": "https://image.tmdb.org/t/p/w500/7QxQlpqEjx3vRpEtuh6Y0R6eY9O.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cP82Jtvn7DwVt0mWaDFm7QhWHez.jpg",
-      "description": "Tüm zamanların en büyük çok oyunculu video oyununun arkasındaki ekiple tanışın. Dünyalar inşa etmeye, kahramanlar tasarlamaya ve efsaneler yaratmaya odaklanmış bir iş yerinde en büyük savaşlar oyunda değil ofiste yaşanır.",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt22202452",
       "type": "series",
       "name": "Pluribus",
@@ -243,92 +78,15 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt10577736",
+      "id": "tt52101992",
       "type": "series",
-      "name": "Tehran",
-      "poster": "https://image.tmdb.org/t/p/w500/nocK5MvUn8gYk3nULn7XFuhgBDp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2hpvEPS5ckA00g0H55gsxLWynNt.jpg",
-      "description": "Tamar, İran’ın nükleer reaktörünün yok edilmesine yardım etmek için sahte bir kimlikle Tahran’a sızan bir bilgisayar korsanı ve Mossad ajanıdır ama görev başarısız olunca Tamar, sevdiği herkesi tehlikeye atan bir operasyon planlamak zorunda kalır.",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "description": "Otuz yıl boyunca benzersiz bir başarı elde ettikten ve gözlerin amansızca üstünde olmasından sonra Justin Timberlake bugünkü hayatına bakıp tartışmalar, manşetler ve asla yavaşlamamanın bedeli ile yüzleşiyor.",
       "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0085017",
-      "type": "series",
-      "name": "Fraggle Rock",
-      "poster": "https://image.tmdb.org/t/p/w500/nyvNej9aHC2wydFflPMrASS6MF7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mJOBGeYAmb7gVfhtc4guOhhzrjq.jpg",
-      "description": "Fraggles, oyun oynamayı, şarkı söylemeyi ve dans etmeyi sevdikleri, dünyalarını minik Doozer'lar ve dev Gorgs ile paylaştıkları bir yeraltı fantezi ülkesinde yaşayan, eğlenceyi seven bir yaratıklar topluluğudur. Empati ve hoşgörüyü öğreten dizi, çocukları kendilerinden farklı insanları anlamaya teşvik ediyor.",
-      "genres": [],
-      "releaseInfo": "1983",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt16418808",
-      "type": "series",
-      "name": "Sugar",
-      "poster": "https://image.tmdb.org/t/p/w500/tLmwLYiI7EpPbhgmdeivNGY0xw7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hL8GNwTjFlvB3nyMuIYldLWWYb5.jpg",
-      "description": "Colin Farrell, Los Angeles’ın karanlık köşelerinde dolaşan yakışıklı dedektif John Sugar rolünde. İnsanların sadece iyi yanını görse de açığa vurulamayacak kadar tehlikeli bir sırla boğuşmaktadır.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt6396082",
-      "type": "series",
-      "name": "Carpool Karaoke: The Series",
-      "poster": "https://image.tmdb.org/t/p/w500/bA6tpDMoyQO8fRmXC8sHh7LQoqW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lJSojr9b2KaddW1QI8q2bY6OXy.jpg",
-      "description": "Emmy® ödüllü bu dizide yıldızlar ve şarkılarla dolu bir yolculuğa çıkın. Her bölümde bir aracı paylaşan, kendi çalma listelerindeki şarkılara eşlik eden ve maceralara atılan şöhretler var.",
-      "genres": [],
-      "releaseInfo": "2017",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt8518136",
-      "type": "series",
-      "name": "Dickinson",
-      "poster": "https://image.tmdb.org/t/p/w500/dDdcAfHBZ6Aalv53iR6o35CSLWA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jrFL1KBSDO5vTM7AB6sXnx6Flc0.jpg",
-      "description": "Hailee Steinfeld, bu büyüme hikayesinde Emily Dickinson’ı canlandırıyor. Şair. Kız evlat. Tam bir asi. Emily, dünyanın en iyi şairi olmaya kararlı.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt8068860",
-      "type": "series",
-      "name": "Servant",
-      "poster": "https://image.tmdb.org/t/p/w500/plsSSobmPSSz4hm8vYMXeIVkJJP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7nsRpSCYcDGLcDmFAISHC8zMQ0D.jpg",
-      "description": "Servant evliliklerinde çatlağa neden olan ve gizemli bir gücün evlerine girmesinin yolunu açan tarifsiz bir trajedinin ardından yas tutan bir çifti konu alıyor.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt7821582",
-      "type": "series",
-      "name": "Truth Be Told",
-      "poster": "https://image.tmdb.org/t/p/w500/3T2TJ61ems7ArVGwb6kiVuKcdUk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cXjRGoYFAFkwPzhOZXFARPuYQ00.jpg",
-      "description": "Gerçek suç podcast’leri dünyasının derinliklerine dalın. Bu NAACP Image Ödülü sahibi dizide Octavia Spencer, gerçeğin ve adaletin peşinde hayatı dâhil her şeyi riske atan podcast sunucusu olarak başrolde.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt19854762",
-      "type": "series",
-      "name": "Hijack",
-      "poster": "https://image.tmdb.org/t/p/w500/2C51clnxQdiqPDeqQlXcUx70hse.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aRZ7k1M3AdjVv8n3Fi6cAkEdpYY.jpg",
-      "description": "Bir grup korsan uçağın kontrolünü eline geçirince uzman ara bulucu Sam Nelson uçaktaki herkesle diğer beraber hayatının yolculuğuna çıkar. Tehlike her saniye arttıkça Sam, onları yenmek için bildiği her taktiği deneyecektir.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.4"
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt23649128",
@@ -342,61 +100,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt4301160",
-      "type": "series",
-      "name": "Kara Kuş",
-      "poster": "https://image.tmdb.org/t/p/w500/txfcbPd2D2Zka4mpf1baW1ludQV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
-      "description": "Jimmy Keene on yıl hapis cezasını çekmeye başladığında inanılmaz bir teklif alır. Cinayet zanlısı Larry Hall'un suçlarını itiraf etmesini sağlarsa Jimmy özgürlüğüne kavuşacaktır. Bu görevi tamamlamak, hayatındaki en büyük mücadele hâline gelir.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt14271498",
-      "type": "series",
-      "name": "Worth",
-      "poster": "https://image.tmdb.org/t/p/w500/tShx25e5oeZFwmijobm4ZmhO4fa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wk1ylquzPsZFRSuGXyAfZ0gyHmV.jpg",
-      "description": "Molly Novak 20 yıllık kocasından boşandıktan sonra eline geçen 87 milyar dolarlık tazminatla ne yapacağını çözmek zorundadır. Hayırsever vakfıyla tekrar kaynaşıp gerçek dünyayla yeniden bağlantı kurmaya karar verir ve bu sırada da kendini bulur.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt8888540",
-      "type": "series",
-      "name": "Palm Royale",
-      "poster": "https://image.tmdb.org/t/p/w500/7WcJLCS31BiVYgvnh19lOjZoiiZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4dUTs2xkExkG3yKPNzxgGwRX6NF.jpg",
-      "description": "1969’da tutkulu bir kadın, zenginler ve yoksullar arasındaki çizgiyi aşmaya ve Amerika’nın en seçkin, modaya uygun ve entrikalarla dolu masası olan Palm Beach sosyetesinde kendi yerini garantilemeye heveslenir.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt10982034",
-      "type": "series",
-      "name": "Trying",
-      "poster": "https://image.tmdb.org/t/p/w500/3zsnWBpxBWpcvmFP7ueHM5sGC80.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jeGWGcS2OrCvwFh3NBb3KxX7OZY.jpg",
-      "description": "Nikki ve Jason'ın isteyip de sahip olamadıkları tek şey bir bebektir. Onlar da evlat edinmeye karar verirler. Çiftimiz tuhaf arkadaşlarının ve sıra dışı ailelerinin de desteğiyle karmakarışık hayatlarına rağmen bunu başarabilecek mi?",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt10324164",
-      "type": "series",
-      "name": "Prehistoric Planet",
-      "poster": "https://image.tmdb.org/t/p/w500/9yjWMmYWQSDY2eelHECQcwSL816.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
-      "description": "Jon Favreau ve Planet Earth’ün yapımcılarının hazırladığı bu efsanevi belgesel dizisinde dünyamızın harikalarını daha önce hiç etmediğiniz şekilde tecrübe edin. Heybetli dinozorların ve olağan dışı yaratıkların karalar, denizler ve göklerde gezindiği 66 milyon yıl öncesine yolculuk edin.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt34866681",
       "type": "series",
       "name": "Lucky",
@@ -405,94 +108,6 @@
       "description": "Milyonlarca dolarlık bir soygun ters gidince dolandırıcı Lucky kaçmak zorunda kalır. Hem FBI hem de azılı bir mafya babası peşine düşünce Lucky’nin hayatta kalmak ve bir çıkış yolu bulmak için mücadele etmesi gerekir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt8888462",
-      "type": "series",
-      "name": "Pachinko",
-      "poster": "https://image.tmdb.org/t/p/w500/wUTXdmL6oNjhiStGveOaPeuFOYQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vVKlL4HyrQYAcJuaaUW49FrRqY5.jpg",
-      "description": "Bir edebiyat eserinden uyarlanan dizi Pachinko‘da, başka ülkelerde yaşayan Kore kökenli bir ailenin destansı hayalleri ve umutları konu ediliyor.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt5165368",
-      "type": "series",
-      "name": "Amazing Stories",
-      "poster": "https://image.tmdb.org/t/p/w500/3R5V6R3t1ZVtU2ZpTQT21GNgceb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oG3Lsjw6a4mvqhsqA1KtWiaxdH3.jpg",
-      "description": "Steven Spielberg, Edward Kitsis ve Adam Horowitz gibi vizyon sahibi yapımcıların imzasını taşıyan bu klasik antoloji dizisi, gündelik hayatta karşılaştığımız sıradan karakterleri mucizeler, olasılıklar ve hayal gücüyle dolu dünyalara taşıyor.",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0877512",
-      "type": "series",
-      "name": "Yo Gabba Gabba!",
-      "poster": "https://image.tmdb.org/t/p/w500/h8UHNBBnJwdXVtMIA5OAxJoXWid.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5heUHCpib5gGY8WvWatJvQ1Ba0t.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2007",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt2640044",
-      "type": "series",
-      "name": "Gökyüzüne Hükmedenler",
-      "poster": "https://image.tmdb.org/t/p/w500/iwN7bXwBHarDv0XpTE1IV0NNbSJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6snBXmgkscLEJQmxx46qEIlqYlB.jpg",
-      "description": "2. Dünya Savaşı sırasında havacılar, cesaret, kayıp ve zaferle yoğrulmuş bir kardeşlik olan 100'üncü Bombardıman Filosu'yla hayatlarını riske atar.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt13366604",
-      "type": "series",
-      "name": "Platonik",
-      "poster": "https://image.tmdb.org/t/p/w500/lD7GS1ci4dneH0hm3Zy30SlgyRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aZerXLRyZMuGjQXI61f2CmSig7o.jpg",
-      "description": "Seth Rogen ve Rose Byrne, uzun bir aradan sonra yeniden bağ kuran, orta yaşa yaklaşan platonik eski dostlar olarak başrolleri paylaşıyor. Dostlukları ikiliyi daha çok tüketmeye başladıkça hayatlarının dengesi çok komik bir şekilde bozuluyor.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt11828492",
-      "type": "series",
-      "name": "Physical",
-      "poster": "https://image.tmdb.org/t/p/w500/rViN9CbQcR1QB04c2D34m1O6KvX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g7dUj2TTXht4bQ4yxc9r5o0Yntq.jpg",
-      "description": "Sheila Rubin, 80'lerin Kaliforniya'sında sessizce eziyet çeken bir ev kadınıdır. Kapalı kapılar ardında, aşırı kişisel sorunlarla ve acımasız bir iç sesle savaşmaktadır. Ancak aerobiği keşfetmesi her şeyi değiştirerek güçlenme ve başarıya doğru giden bir yolculuğun fitilini ateşler.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt19395018",
-      "type": "series",
-      "name": "Constellation",
-      "poster": "https://image.tmdb.org/t/p/w500/21ICs3fxlxGslbzS4moCHk9HNo6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vyuYVtlB38DzXdF11XwyX7xPp0t.jpg",
-      "description": "Uluslararası Uzay İstasyonu'nda ölümcül bir kaza meydana geldiğinde yalnız bir astronot Dünya'ya kahramanca bir dönüş yolculuğu yapar, ancak küçük kızı da dâhil olmak üzere hayatının önemli parçalarının değiştiğini fark eder.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt13567344",
-      "type": "series",
-      "name": "Acapulco",
-      "poster": "https://image.tmdb.org/t/p/w500/gzBkO4zFr75A13GKnjvTeg25pze.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1zWgb5owPiYWmoJ5SEpv6XJb8CQ.jpg",
-      "description": "1984'te Maximo Gallardo, Acapulco'nun en gözde oteli Las Colinas'ta hayatının işini bulunca hayalleri gerçek olur ama kısa zamanda burada çalışmanın hayal ettiğinden bile karmaşık olacağını anlar.",
-      "genres": [],
-      "releaseInfo": "2021",
       "imdbRating": "7.3"
     },
     {
@@ -518,17 +133,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt13911628",
-      "type": "series",
-      "name": "Lessons in Chemistry",
-      "poster": "https://image.tmdb.org/t/p/w500/tCPIf5f6jUIr8KDMWsfaXwXW0kl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sPE6RlcIdK7i5Z991cQQkoO2R6t.jpg",
-      "description": "1950’lerde Elizabeth Zott’un bilim insanı olma hayali, toplumun kadınların yerinin ev olduğunu söylemesiyle suya düşer. Televizyonda bir yemek programında işe girer ve ülkenin göz ardı edilmiş ev kadınlarına yemek tariflerinden çok daha fazlasını öğretmeyi hedefler.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt30444310",
       "type": "series",
       "name": "Murderbot",
@@ -540,15 +144,411 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt12005128",
+      "id": "tt26862142",
       "type": "series",
-      "name": "WeCrashed",
-      "poster": "https://image.tmdb.org/t/p/w500/rFlYeo84b5YtzNkN0IonN6ZCPic.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aQfJ1v9M8mvSSIFydpPd1qeDOV0.jpg",
-      "description": "Gerçek olaylardan ve hepsinin merkezindeki aşk hikâyesinden ilham almıştır. WeWork, on yıldan kısa sürede tek bir ortak çalışma alanından 47 milyar dolar değerinde küresel bir markaya dönüştü. Sonra da bir yıldan az sürede 40 milyar dolar kaybetti. Ne oldu?",
+      "name": "The Last Frontier",
+      "poster": "https://image.tmdb.org/t/p/w500/4S2gS1mECZ5wDRBVAZE6KWmJHI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pzxIAuKHqQqCFOxh2ALmHUgXkOD.jpg",
+      "description": "Bir mahkûm nakil uçağı Alaska’nın ücra bir yerinde düşer ve onlarca gaddar mahkûm serbest kalır. Bölgedeki tek polis şefinin korumaya yemin ettiği kasabayı savunması gerekmektedir.",
       "genres": [],
-      "releaseInfo": "2022",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt32140872",
+      "type": "series",
+      "name": "Star City",
+      "poster": "https://image.tmdb.org/t/p/w500/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg",
+      "description": "For All Mankind'dan esinlenen heyecan verici bir bölüme adım atın. Aynı alternatif tarih evreni ama bu kez Sovyetler'in bakış açısıyla. Ay yarışında her şeyi riske atan kozmonotların, mühendislerin ve istihbarat görevlilerinin yanında Demir Perde'nin ardına geçin.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt19381692",
+      "type": "series",
+      "name": "Chief of War",
+      "poster": "https://image.tmdb.org/t/p/w500/8Mckh3qJRTzXTQNZtpb133RHmO4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2c3PCbxVgWen5HrYsaukUmfu4J9.jpg",
+      "description": "Hawaii’nin dört krallığı savaşla bölünmüştür. Varoluşsal bir tehlike, kıyılarına yaklaşırken güçlü savaşçı Kaʻiana halkını birleştirmek amacıyla devasa bir göreve girişir.",
+      "genres": [],
+      "releaseInfo": "2025",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt38504111",
+      "type": "series",
+      "name": "Küçük Mucizeler",
+      "poster": "https://image.tmdb.org/t/p/w500/4yyPa5GiwpPaCinrYRJex6vvjxb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x5OnfR9mcpHvtsrXg1ZxB1Vk6lW.jpg",
+      "description": "Kız arkadaşı yedi yıl önce kaybolduğundan beri Michael'ın hayatı durmuştur. Ancak eski bir günlükteki mistik bir tarif, hasretini çektiği cevapları vermeyi vaat etmektedir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt6773088",
+      "type": "series",
+      "name": "Kardeşten Öte",
+      "poster": "https://image.tmdb.org/t/p/w500/bajp3VjJVSb33Yfz52yyHCBUeQa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aLE7R8QZPpTiWZS48PS22i2OWbl.jpg",
+      "description": "Hollywood oyuncuları Matthew McConaughey ve Woody Harrelson yıllardır en yakın arkadaştır ama şoke edici bir aile sırrı, bağlarının daha da yakın olabileceğini düşündürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt35946742",
+      "type": "series",
+      "name": "Maximum Pleasure Guaranteed",
+      "poster": "https://image.tmdb.org/t/p/w500/oeD9rnfk7AohNiJTRoCx4SOKhXj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9mZlvYlGA4jblCvAvOpinrgn6hr.jpg",
+      "description": "Yeni boşanmış bir anne kendini şantaj, cinayet ve çocuk futbolu dolu, tehlikeli bir çıkmazın içinde bulur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt31186958",
+      "type": "series",
+      "name": "Prime Target",
+      "poster": "https://image.tmdb.org/t/p/w500/bGYCimDXRL7cE3uETLZzMCFOdJo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4LBPDopxQXtK3t6mea7CV5AWNk6.jpg",
+      "description": "Dâhi matematik öğrencisi büyük bir buluş yapmak üzereyken şüpheli bir düşman onu durdurmaya çalışır. Cevap bulmak ve hayatta kalmak için savaşırken çok riskli bir komployu çözmek için bir hükûmet ajanıyla iş birliği yapar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt21638826",
+      "type": "series",
+      "name": "Dope Thief",
+      "poster": "https://image.tmdb.org/t/p/w500/sIed5PCiMNHd7G55DR9ObSRV9v2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qbUeqIQAn1cy01OuSctGmatVJCC.jpg",
+      "description": "Philadelphia'da yaşayan iki eski arkadaş, ufak çaplı uyuşturucu satıcılarını soymak için DEA ajanı rolü yapar. Bu mükemmel plandır. Ta ki yanlış hedefi seçip büyük bir uyuşturucu örgütünün hedefi olana kadar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt24163532",
+      "type": "series",
+      "name": "Smoke",
+      "poster": "https://image.tmdb.org/t/p/w500/c6xRvQCL07MVNamjfVU2an600q9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4F7IE2OEcHsWZwIu1OvXDyiRD84.jpg",
+      "description": "Bir kundaklama soruşturmacısı, bir dedektif polisle gönülsüzce iş birliği yapınca iki kundakçıyı durdurma yarışları, sır ve şüphe dolu sapkın bir oyunu ateşler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt6037988",
+      "type": "series",
+      "name": "Last Seen",
+      "poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kgaQnDdDaPqvGN7i8LLz1aWJdjP.jpg",
+      "description": "Acil durum operatörü Ian Ridley, panik hâlindeki bir gencin çağrısını yanıtlar. Bu gencin, uzun süredir kayıp olan kızı olduğuna inanır ve onu bulmak için her şeyi göze alır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt31937954",
+      "type": "series",
+      "name": "Imperfect Women",
+      "poster": "https://image.tmdb.org/t/p/w500/pIR9b3gFNyhhV9QRHexJyZcEhut.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1RejXo8s6ot7ZbrgR8J16DVaaTi.jpg",
+      "description": "Bir cinayet üç arkadaşın hayatını altüst ettikten sonra yapılan soruşturma şaşırtıcı gerçekleri ortaya çıkarır ve arkadaşların aralarında yıllardır süren bağ sınanır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt32132630",
+      "type": "series",
+      "name": "Down Cemetery Road",
+      "poster": "https://image.tmdb.org/t/p/w500/pjmQbrJ3FesJobbqCnUwBCtfcvH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6ZrfmfAtOy19UzXorO0t7RdRSJw.jpg",
+      "description": "Bir evde yaşanan patlamadan sonra bir çocuk ortadan kaybolur ve endişeli bir komşu, onları bulmak için özel bir dedektifle iş birliği yapar. Sırlar ortaya çıktıkça ve askerî bir komplo olduğu anlaşılınca South Oxford'ın sakin banliyölerinde ortalık cehenneme döner.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt35668813",
+      "type": "series",
+      "name": "Unconditional",
+      "poster": "https://image.tmdb.org/t/p/w500/l8fk8AvFzOT47LO13BcaKglqNZQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aVvPFnpv0djtEG6KtS3dMdSCwee.jpg",
+      "description": "Yurt dışına yapılan bir anne kız seyahati, Gali’nin uyuşturucu bulundurmaktan tutuklanmasıyla yıkıcı bir hâl alır. Suçlamaları kabul etmeyi reddeden annesi Orna, özgürlük arayışı için her şeyi riske atar, ancak bu sırada Gali’nin sırlarının ağına takılır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt40822983",
+      "type": "series",
+      "name": "My Brother the Minotaur",
+      "poster": "https://image.tmdb.org/t/p/w500/iKvNRK9ThYLgxkmalt2CrQyvEpQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iWFrb4RtT7EknjtoRarAFi7ysUt.jpg",
+      "description": "Bir insan tarafından büyütülen minotor, mitolojik geçmişini rüyalarında görmeye başlayınca kim olduğunu anlamak için kardeşi ve arkadaşlarının yardımıyla vahşi bir maceraya atılır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt28445343",
+      "type": "series",
+      "name": "The Wild Ones",
+      "poster": "https://image.tmdb.org/t/p/w500/ieU298y9GWvkETiLpcdPnlocuYu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/glvt1nsJey4UKg76vRWshdNAMtw.jpg",
+      "description": "Nesli tükenmekte olan hayvanlara nasıl yardım edebiliriz? Son teknoloji ekipmanlarla gezegenin en bulunmaz türlerinin çığır açıcı görüntülerini yakalamak için dünyanın en ücra köşelerine yolculuk yapan vahşi doğa yapımcılarından oluşan bu ekibi takip edin.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt38992068",
+      "type": "series",
+      "name": "Awkwafina: Beklenmedik Şef",
+      "poster": "https://image.tmdb.org/t/p/w500/bRGP11pxI9wQJYs0ui4p9E6frgT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
+      "description": "Hollywood’da oyuncu ve komedyen olan Nora Lum (namıdiğer Awkwafina), bir restoran hanedanı soyundan gelse de yemek yapmayı bilmiyor. Yemek yapmayı öğrenirken ve ailesinin kıymetli Çin restoranını yeniden canlandırmak için çabalarken siz de ilham verici mutfak yolculuğunda bu yıldıza eşlik edin.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.8"
+    },
+    {
+      "id": "tt28529513",
+      "type": "series",
+      "name": "Berlin ER",
+      "poster": "https://image.tmdb.org/t/p/w500/pNKkxCtuwBYYx3JtzO9Nq41izuD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5VpmjgqKpyZxtSY8PdTWFtrOYBm.jpg",
+      "description": "Genç bir doktor, özel hayatı altüst olduktan sonra sıfırdan başlamak için Berlin'in en zorlu, en kaotik hastanesinde acil bölümünün başına geçer. Zorluk çıkaran çalışanlar ve çökmüş bir sistemle boğuşurken insanların hayatlarını kurtarmak için başıboş ekibini bir araya getirmek zorundadır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt28074401",
+      "type": "series",
+      "name": "Love You to Death",
+      "poster": "https://image.tmdb.org/t/p/w500/1LtIltJvYBAAOFcopI726ZMKuJ1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jkHmUGAIr0NfHk1jIzYnmhpiGsm.jpg",
+      "description": "Raúl'un dünyası dağılmaktadır. Marta beklenmedik bir şekilde hamile kalır. Bir cenaze töreninde romantik tanışmalarından sonra, hayat ve aşk kaosunda zar zor ilerlerler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt30428883",
+      "type": "series",
+      "name": "Government Cheese",
+      "poster": "https://image.tmdb.org/t/p/w500/7K1HAVNCPig4zY7uuZ71OAMsSJT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j3DVAa1jTL5l0ANA8faP8rbuqc9.jpg",
+      "description": "Hampton hapishaneden salındığında uzun zamandır beklediği aile buluşması planladığı gibi gitmez. Hampton'ın eşi ve oğulları onun yokluğunda alışılmadık bir aile düzeni kurmuşlardır ve geri dönüşü dünyalarını kaosa sürükler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt14348758",
+      "type": "series",
+      "name": "The Sisters Grimm",
+      "poster": "https://image.tmdb.org/t/p/w500/1W4l1TtOSQ7vFRzeouh9ur14OX9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mTb7picysLAZ15uv9H5iRD5llCg.jpg",
+      "description": "Sabrina ve Daphne kardeşlerin ebeveynleri, gizemli şekilde kaybolur. Bir yıl sonra peri masallarının gerçek olduğu, her yerden sırların çıktığı büyülü bir kasabaya taşınırlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt6418084",
+      "type": "series",
+      "name": "Carême",
+      "poster": "https://image.tmdb.org/t/p/w500/8tQixGBd6qCPu8of0jtLPqAViYb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7vUmiPhYSgduTvGfRMZ4SdyTWKl.jpg",
+      "description": "Manipülasyonun kral olduğu Napolyon Fransasında dünyanın ilk ünlü şefi Antonin Carême'in yükselişine ve casusluk hayatına düşüşüne tanıklık edin. Gastronomi ve baştan çıkarma yetenekleriyle güç savaşındaki mükemmel silah hâline gelir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt36005664",
+      "type": "series",
+      "name": "Number One on the Call Sheet",
+      "poster": "https://image.tmdb.org/t/p/w500/AtsvZq4sJ0pRSCiZFcBmWR3mVQq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a6aOiUBrOTnLnQ7zYNjEhLlpRqx.jpg",
+      "description": "Hollywood yıldızlarından bazıları yenilikçi yolculuklarını anlatıyor. Sanatın iniş çıkışlarına, atılım anlarına, başarı haritalarına ve yeni neslin potansiyeline ışık tutuyorlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "4.1"
+    },
+    {
+      "id": "tt33086602",
+      "type": "series",
+      "name": "The Hunt",
+      "poster": "https://image.tmdb.org/t/p/w500/ipf1giXcXX50ylcmDBtDcXHMTaa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oitb5QFxxhjYzb0KK4zoooO0LSX.jpg",
+      "description": "Bir av gezisinde diğer avcılarla ölümcül bir çatışmaya giren arkadaşlar, bunu gizli tutmaya yemin ederler. Ancak paranoyaklaşmaya başladıkça ve acımasız bir çete intikam peşine düştükçe hepsi ahlak anlayışlarıyla, aileleriyle ve vahşi içgüdüleriyle yüzleşmek zorunda kalırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt35511175",
+      "type": "series",
+      "name": "Goldie",
+      "poster": "https://image.tmdb.org/t/p/w500/2DYdDBgUxJe0JEhjRCI9Je9wCnu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nk9hdDHnlu16qkgFxy90tKdQN1M.jpg",
+      "description": "Goldie'nin, en iyi arkadaşlarıyla birlikte, çok sevdiği Boysenberg kasabasını altüst ettiği dev maceralara katılın. Birlikte, farklı olmanın kutlanacak, çok eğlenceli bir şey olduğunu öğreniyorlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt35670584",
+      "type": "series",
+      "name": "KPOPPED",
+      "poster": "https://image.tmdb.org/t/p/w500/gIOJfyABw8QWjvRT1BfkPyoBISe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h2sZ6klVi4wj695IPhvJyo4Rhhv.jpg",
+      "description": "Küresel müzik ikonları, muhteşem şarkı savaşları için dünyaca tanınan K-pop idolleriyle takım oluyor. En büyük hitlerini K-pop havasında sahneleyen bu sanatçılar, en büyük hava atma hakkını kazanmak için dostane bir yarışmaya geliyor, kendilerini gösteriyor ve konuyu kapatıyorlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "3.2"
+    },
+    {
+      "id": "tt37442772",
+      "type": "series",
+      "name": "Hanedan: UConn Huskies",
+      "poster": "https://image.tmdb.org/t/p/w500/cZ4E0H82IhDwqd7rWHYf0hkBfm5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6dBzbLqznXgpe5z9ZIqqD0mxwac.jpg",
+      "description": "Üniversite basketbolu tarihinin en güçlü takımının içine girin. Geno Auriemma oyuncularını 12 şampiyonluk kazanmak için sınırlarına kadar zorluyor. Rebecca Lobo, Diana Taurasi, Paige Bueckers ve diğerleri, UConn’da hayatta kalmak ve bir hanedanlık kurmak için neler gerektiğini ortaya koyuyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt35636811",
+      "type": "series",
+      "name": "Fight for Glory: 2024 World Series",
+      "poster": "https://image.tmdb.org/t/p/w500/5coCluJbX8MCb8PKMuPoDY7OErg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nGVtqTJ2EIIOowC9PpUzoudCz2U.jpg",
+      "description": "Yankees ve Dodgers, MLB'nin en simgesel playoff rekabetini yeniden canlandırırken devlerin bu muazzam mücadelesini daha önce hiç olmadığı şekilde deneyimleyin. Süperstar oyunculara, menajerlere ve ailelerine yakın erişimle, beyzbol tahtını ele geçirmek için yapılan fedakârlıklara tanık olun.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt33096033",
+      "type": "series",
+      "name": "Long Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/1RwUnfSIChKVfsrS69ZMN51RhRA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4h1hvQ5ejTBtsceNP4KfZ4sBmoC.jpg",
+      "description": "İyi dostlar Ewan McGregor ve Charley Boorman dördüncü Long Way dizisi için hazırlanıyor. Bu sefer, huysuz, eski motorlarla Ewan’ın İskoçya’daki evinden Charley’nin İngiltere’deki evine doğru. Elbette 17 Avrupa ülkesinden geçen manzarası güzel bir rota seçecekler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt24512588",
+      "type": "series",
+      "name": "Side Quest",
+      "poster": "https://image.tmdb.org/t/p/w500/1DGS6UQ063QLAjLlBAvKY5GcsM4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jJGs55psP46D5rT5kFtGRsBQRz4.jpg",
+      "description": "Bu dört bağımsız hikâyeyle Mythic Quest evrenini daha derinlemesine keşfedin. Bir çevre, başarı ve aşk arayan oyuncuların, çizgi roman dükkânı sahiplerinin, tura çıkan orkestra müzisyenlerinin ve sanat departmanı üyelerinin hayatlarını takip edin.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt27607776",
+      "type": "series",
+      "name": "BE@RBRICK",
+      "poster": "https://image.tmdb.org/t/p/w500/8QNmKKMhmjmSlQRtXQ0g1gIu7cM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uTvJ6aErrsVEm7kkirKE9inCu53.jpg",
+      "description": "Herkesin rollerinin önceden belirlendiği bir şehirde, gelecek vaat eden bir şarkıcı-şarkı yazarı ve grup arkadaşları, hayallerinin peşine düşer ve başkalarına da aynı şeyi yapma ilhamı verir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt36935784",
+      "type": "series",
+      "name": "Knife Edge: Chasing Michelin Stars",
+      "poster": "https://image.tmdb.org/t/p/w500/uy86enXqGHNQArqgYC3Rbb3zNUZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pY5HhYqt71HCpEkuP7ucgvPjJNQ.jpg",
+      "description": "Dünyanın en iyi şefleri en büyük onura, Michelin Yıldızı'na ulaşmak için çabalıyor. Anonim müfettişler gizemli yöntemlerini ilk kez paylaşıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt35407689",
+      "type": "series",
+      "name": "Vietnam: The War That Changed America",
+      "poster": "https://image.tmdb.org/t/p/w500/lJiG3rmP8smQ415jJ0J0SG0sDtU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tpxyzbYvSFTYsYWzLr4Yfr5FDEK.jpg",
+      "description": "İlk elden tanıklıkları ve sürükleyici görüntüleri birleştiren bu belgesel dizi, savaşı yaşayanların sıra dışı, kişisel ve son derece insani hikâyelerini anlatıyor ve yaşananlar sonrasında Amerika'nın bir ulus olarak nasıl değiştiğini inceliyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt39842139",
+      "type": "series",
+      "name": "Twisted Yoga",
+      "poster": "https://image.tmdb.org/t/p/w500/ka3A5KXE5V372POop6yVeCVzJzl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7z2cmuREaHOFaDtzTgDNy1wbkc2.jpg",
+      "description": "Bir Tantra yoga okulunun eski üyeleri, zihinsel sağlık ve aidiyet arayışıyla başladıkları sürecin nasıl zamanla bir tarikata katılmış olabilecekleri korkusuna dönüştüğünü ve kendini yoga ustası ilan eden bir kişi hakkında iddia edilen istismar ve manipülasyonlara karşı adalet arayışlarını anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt35517757",
+      "type": "series",
+      "name": "Onside: Major League Soccer",
+      "poster": "https://image.tmdb.org/t/p/w500/zjIquJT2IY1QN9vRf41250kKp1e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q3xnos3EajMKnMEojjBz6VMWMll.jpg",
+      "description": "Sahanın ötesine geçip MLS'i gücüyle besleyen oyunculara ve kişiliklere eşi benzeri görülmemiş erişim sağlayın. Heyecan verici anlar ve büyüleyici hikâyeler, 2024'ü unutulmaz bir sezon hâline getirdi ve bize geleceğe dair bir fikir verdi.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt37024432",
+      "type": "series",
+      "name": "Not a Box",
+      "poster": "https://image.tmdb.org/t/p/w500/AlY9yaupUXgkqzFkw11foUfjcn6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hpzoQQbl4AVmsaUCzaszjjRmPPs.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt28445317",
+      "type": "series",
+      "name": "Born to Be Wild",
+      "poster": "https://image.tmdb.org/t/p/w500/m1Ih0GIUIWez6H4vNOdiKSow4w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/89WJ9Nih8F3cuS9gY7TtPns9AUG.jpg",
+      "description": "İlk adımlarından ilk avlarına dek soyu tehlikede olan altı hayvan yavrusunun hayatta kalma becerilerini öğrenirken türlerinin vahşi doğadaki geleceğine umut getirişini izleyin.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Pis Maymun",
+      "poster": "https://image.tmdb.org/t/p/w500/AbW1OTlKYD2Mlzxt0YlY0eGrdfp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "description": "Güney Florida'da eskiden dedektif olan bir restoran denetmeni, bir turistin balığa çıkıp kopmuş bir kol bulmasından sonra açgözlülük ve yolsuzluk dolu bir dünyaya çekilir. Ve evet, olayın içinde bir maymun da var.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "7.2"
     }
   ]
 }

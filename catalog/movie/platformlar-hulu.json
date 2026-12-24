@@ -12,50 +12,6 @@
       "imdbRating": "5.2"
     },
     {
-      "id": "tt0104431",
-      "type": "movie",
-      "name": "Evde Tek Başına 2: New York'ta Kayıp",
-      "poster": "https://image.tmdb.org/t/p/w500/7YY9olih5CJEqNoTxLF3Fsjjbu4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "description": "Kevin McCallister tekrardan karşımızda! Bu sefer New York şehrinde. Yeterli miktarda nakit para ve New York'u kendi oyun alanına çevirmesine sağlayacak kredi kartlarıyla birlikte. Fakat Kevin bu şekilde uzun süre tek başına kalamayacaktır. Kötü ruhlu haydutlar Harry ve Marv hala Kevin'in peşindedirler.",
-      "genres": [],
-      "releaseInfo": "1992",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0095016",
-      "type": "movie",
-      "name": "Zor Ölüm",
-      "poster": "https://image.tmdb.org/t/p/w500/sORxMyv9odFNY97T9XMsS465293.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-      "description": "Bruce Willis, Los Angeles'a Noel tatilini ayrı olduğu karısıyla geçirmeye gelen New York şehri polisi dedektif John McClane'i oynuyor. Fakat McClane, karısının düzenlediği ofisteki partinin başlamasını beklerken teröristler, binanın kontrolünü ele geçirir. Teröristlerin lideri Hans Gruber ve onun zalim yardakçısı, rehineleri bir araya toplarken McClane kimseye görünmeden kaçar. Yanında yanlızca bir silahı ve cesareti olan McClane, tek kişilik savaşını başlatır.",
-      "genres": [],
-      "releaseInfo": "1988",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0457939",
-      "type": "movie",
-      "name": "Tatil",
-      "poster": "https://image.tmdb.org/t/p/w500/nE0DeVPiTyehQBmINpZQqXbxwpU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "description": "Aşk hayatlarını bir türlü yola koyamamış ve erkeklerle başları dertte olan iki kadın, Amanda ve Iris... Biri Los Angelas'ta, diğeri de İngiltere'de yaşayan bu iki genç kadın, hayatlarının gidişatından çok sıkılmışlardır. Kendileri için bir değişiklik yapmanın planlarını kurarken internette ev değişimi üzerine bir site vasıtasıyla belli bir süre için evlerini takas etmeye karar verirler. Tüm istedikleri, hayatlarında biraz farklılık yaratmak ve belki de yeni insanlarla tanışabilme imkanı sağlamaktır.Kadınlar Ne İster? ve Aşkta Herşey Mümkün gibi romantik komedi türündeki filmlerin başarılı yönetmeni Nancy Meyers, yine kadınları merkezine aldığı, eğlenceli bir film ile beyazperdede!",
-      "genres": [],
-      "releaseInfo": "2006",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0338348",
-      "type": "movie",
-      "name": "Kutup Ekspresi",
-      "poster": "https://image.tmdb.org/t/p/w500/zc5P0TqXdkBnrUFoLcNt2ZG0ane.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "description": "Robert Zemeckis imzalı Kutup Ekspresi, bir çocuğun yüreğini tamamen kapatmak ile inancın yaş, kural ve sınır tanımadığını öğrenmek arasında seçim yaptığı, masumiyet ile olgunluk arasındaki o kritik noktayı işliyor. Şüpheci bir çocuk, Noel Baba'nın var olup olmadığını merak eder ve arkadaşlarıyla birlikte Kuzey Kutbu'na doğru heyecanlı bir tren yolculuğuna çıkar. Çocuklar kendilerini büyük bir maceranın içinde bulur.",
-      "genres": [],
-      "releaseInfo": "2004",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Sınırsız",
@@ -65,39 +21,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0097958",
-      "type": "movie",
-      "name": "Çılgın Aile Yılbaşı Tatilinde",
-      "poster": "https://image.tmdb.org/t/p/w500/7VrdLVo9fQWnCdEjTOl052TcWD8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-      "description": "Clark Griswold (Chevy Chase), ailesi için mükemmel, eski moda, aile bağlarıyla dolu bir Noel tatili yapmak için kararlıdır. Evini binlerce ışıkla süsler, ailesiyle birlikte dev bir Noel ağacı almaya gider ve her şeyin kusursuz olması için elinden geleni yapar.Ancak planları, beklenmedik misafirler ve bir dizi felaketle birlikte hızla çığırından çıkar.",
-      "genres": [],
-      "releaseInfo": "1989",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestij",
-      "poster": "https://image.tmdb.org/t/p/w500/wiSuje8hdVuwM0pvhtSFirCHmJF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
-      "description": "19. yüzyılın sonlarında Londra'da yaşayan Robert Angier ve Alfred Borden, trajik bir kazanın ardından birbirine düşman kesilen iki yetenekli sihirbazdır. Zamanla rakibinin üstün yeteneğini ve imza hilesini çözmeyi takıntı haline getiren ikili, sahnede birbirini alt etmek için sınır tanımayan amansız bir savaşa girişir. İhtiras, kıskançlık ve aldatmacayla örülü bu rekabet, her ikisi için de geri dönülemez ve ölümcül bir saplantıya dönüşür.",
-      "genres": [],
-      "releaseInfo": "2006",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt2278388",
-      "type": "movie",
-      "name": "Büyük Budapeşte Oteli",
-      "poster": "https://image.tmdb.org/t/p/w500/hYdclrAOjWtxTgE7PZy102hTYAf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "description": "20. yüzyılın başlarında Gustave H., Büyük Budapeşte Oteli'nin işleyişini büyük bir profesyonellikle idare eden, müşterilerini en ince ayrıntılarına kadar tanıyan bir konsiyerj görevlisidir. Bir gün otele bellboy ve komi görevlisi olarak Zero Mustafa adında genç bir adam gelir ve kısa zamanda aralarında yakın bir arkadaşlık başlar. İkili birbirlerinin sırdaşı olurken yaşadıkları şehir de büyük bir savaşa doğru sürüklenmektedir. Bu esnada Gustave'ın yaşlı sevgilisi Madame D. esrarengiz bir şekilde hayata veda eder, ikili Madame D. adlı kadına veda etmek için yola çıkar. Bir asilzade olan Madame D. adlı kadının şatosuna vardıklarında miras paylaşırken denk gelirler. Madame D., Gustave'a miras olarak paha biçilmez bir rönesans tablosu bırakmıştır ve bunun açıklanmasıyla aile içerisinde büyük bir karmaşa çıkar. Bu andan itibaren belalarla dolu bir maceraya atılan Gustave ve Zero, gerçeklerin peşinde koşarken dışarıda da bir çağ değişmektedir.",
-      "genres": [],
-      "releaseInfo": "2014",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt21285562",
@@ -122,125 +45,17 @@
       "imdbRating": "8.8"
     },
     {
-      "id": "tt3659388",
+      "id": "tt39219651",
       "type": "movie",
-      "name": "Marslı",
-      "poster": "https://image.tmdb.org/t/p/w500/dET1KGozUz3FW7ZO60ybCV8MsTh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
-      "description": "Mars'a gönderilen astronotlardan Mark Watney, şiddetli bir fırtına sonrası öldü sanılarak ekibi tarafından terk edilir. Ancak Watney hayattadır ve kendisini Mars'ta yapayalnız bulur. Elindeki sınırlı olanaklarla zekasını ve dayanıklılığını kullanarak dünyaya yaşadığına dair bir sinyal gönderir. Bilim adamları \"Marslı\"nın eve dönmesi için uğraşırken ekip arkadaşları da kurtarma operasyonunda yer alırlar.",
-      "genres": [],
-      "releaseInfo": "2015",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt28607951",
-      "type": "movie",
-      "name": "Anora",
-      "poster": "https://image.tmdb.org/t/p/w500/zdJP1EvyL6G58NIQJj0n5T2l7u7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
-      "description": "Brooklyn'li genç bir seks işçisi olan Anora, oligarkın oğluyla tanışıp aniden evlendiğinde bir külkedisi hikayesini yaşama şansını yakalar. Haber Rusya'ya ulaştığında oligarkın ailesi evliliği iptal ettirmek için New York'a doğru yola çıkınca Anora'nın masalı tehlikeye girer.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0458352",
-      "type": "movie",
-      "name": "Şeytan Marka Giyer",
-      "poster": "https://image.tmdb.org/t/p/w500/3hOdkmU8Y2C1vO1cyBcBVUmrj04.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
-      "description": "New York moda dünyasının göz alıcı karmaşasında, sıfır bedenli muhteşem kadınlar içindeyken saçınızın kötü olduğu bir gün iş hayatınızın sonu olabilir. İşte Runway Dergisi bu inanılmaz cehennemin tam ortasıdır. Miranda Priestly ise moda dünyasının en güçlü kadını Runway'in korku salan kraliçesi kendisine bir asistan alacaktır. Milyonlarca kızın hayatını verebileceği bir iş ise sıradan bir New York'ta yaşayan Andy Sachs için göz kırpmaktadır. Yapacağı iş kesinlikle kendisine saygısı olmayan insanların yapabileceği türden, yaşamı bırakıp çalışmaya dayalı bir tür Miranda köleliğidir.",
-      "genres": [],
-      "releaseInfo": "2006",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt17526714",
-      "type": "movie",
-      "name": "Cevher",
-      "poster": "https://image.tmdb.org/t/p/w500/rNrBHeqnDA8aHIz9eYkBskcKhq7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
-      "description": "Bir aerobik programının yıldızı olan Elisabeth Sparkle, ilerleyen yaşı yüzünden 50. doğum gününde kovulunca yıkılır. Gizemli bir laboratuvar ona, damarlarına zerk edildiğinde \"kendisinin daha iyi bir versiyonunu\" ortaya çıkaracak mucizevi bir maddeyi kullanması önerisiyle yaklaşır.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt2283362",
-      "type": "movie",
-      "name": "Jumanji: Vahşi Orman",
-      "poster": "https://image.tmdb.org/t/p/w500/hDmrv2Ac65QNHxFu8ZcePwlDgc0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cpz070zEKbPGXzCWuQsNt42PqXY.jpg",
-      "description": "Zıt karaktere sahip dört lise öğrencisi daha önce adını kimsenin duymadığı Jumanji isimli bir video konsol oyunu bulurlar. Oyunu oynamaya koyulan dört kafadar bir anda kendilerini oyunun içerisinde avatar karakterlerinin bedenlerinde bulurlar. Gerçek dünyaya dönmek için hayatlarının en tehlikeli macerasına atılarak oyunu bitirmekten başka şansları yoktur.",
-      "genres": [],
-      "releaseInfo": "2017",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0120363",
-      "type": "movie",
-      "name": "Oyuncak Hikayesi 2",
-      "poster": "https://image.tmdb.org/t/p/w500/df437IDV5xku4mYmvOCBMIqLXzj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
-      "description": "Andy'nin tatil için bir kovboy kampına gitmesi sonucu oyuncakları kendi başına kalırlar. Bu sırada paradan başka bir şey düşünmeyen Al McWhiggin adlı kolleksiyoncu, Woody'yi kaçırır. Kaçırılan Woody geçmişine ilişkin bazı gerçeklerle yüzyüze gelerek eski ve yeni arkadaşları arasında bir seçim yapmak zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "1999",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0209144",
-      "type": "movie",
-      "name": "Akıl Defteri",
-      "poster": "https://image.tmdb.org/t/p/w500/31yNVJl968krAHy3f5nFB6kLl7i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
-      "description": "Karısını tecavüz edip öldüren adamın peşine düşen Leonard Shelby'nin tek amacı intikam almaktır. Ancak bu adalet arayışındaki en büyük engeli, geçirdiği kaza sonrası yakalandığı tedavi edilemez bir kısa süreli hafıza kaybıdır. Kazadan önceki hayatını hatırlamasına rağmen birkaç dakika öncesini bile unutan Leonard, katili bulmak için zamanla ve kendi hafızasıyla amansız bir mücadeleye girer.",
-      "genres": [],
-      "releaseInfo": "2000",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0119303",
-      "type": "movie",
-      "name": "Evde Tek Başına 3",
-      "poster": "https://image.tmdb.org/t/p/w500/gL34FKe3ii7g9cNkNtWQVOT67vb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oHsiqHajO9v8YTuonvcMCkxtpSq.jpg",
-      "description": "Dört ileri teknoloji casusu Beaupre, Alice, Jernigan ve Unger, çok gizli bir mikro çipi çalar ve gümrükten geçirebilmek için bir oyuncak arabanın içine yerleştirirler. Havaalanında yaşanan bir karışıklıktan sonra Bayan Hess oyuncağı 8 yaşındaki kuzeni Alex Spies'a hediye eder. Casuslar müşterileri sinirlenmeden çipi geri almalıdır ve Alex'in sokağındaki her evi soymaya karar verirler. Ama Alex onların ziyaretine hazırlanmıştır.",
-      "genres": [],
-      "releaseInfo": "1997",
-      "imdbRating": "5.3"
-    },
-    {
-      "id": "tt3281548",
-      "type": "movie",
-      "name": "Küçük Kadınlar",
-      "poster": "https://image.tmdb.org/t/p/w500/wsbWKfQKUOAzFNpsQTE9BOQJTUl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A8EzeMnCrQfnNZVpULItCbYlK7C.jpg",
-      "description": "Louisa May Alcott’ın aynı adlı klasik romanından beyazperdeye uyarlanan film, İç Savaş sonrası Amerika'da yaşamlarını sürdürmeye çalışan dört kız kardeşin hikayesini anlatıyor. Meg (Emma Watson), Jo (Saoirse Ronan), Beth (Eliza Scanlen) ve Amy March (Florence Pugh) birbirinden tamamen farklı karaktere sahip dört kız kardeştir. Çocukluk dönemlerini geride bırakıp kadınlığa geçiş süreçlerinde kardeşler türlü dertlerle boğuşur. Babaları Amerikan İç Savaşı'na katılan dört genç kız, anneleri ile birlikte yaşam mücadelesi vermeye başlar. Bu zorlu süreçte en büyük kazançları birbirlerinin yanında olmalarıdır.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0477347",
-      "type": "movie",
-      "name": "Müzede Bir Gece",
-      "poster": "https://image.tmdb.org/t/p/w500/tbA3OJWaIL8PKp1IX9ETcZo5trv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
-      "description": "Ulusal Tarih Müzesinin karanlık koridorları belki de en inanılmaz günlerini yaşıyordu. Tarih öncesi yaratıklar, korkunç eski çağ savaşçıları, kayıp Efrica kabileleri, tarihin gördüğü en büyük kahramanlar ve daha neler neler tarihin koridorlarından çıkıp bu müzdede yerlerini almışlardı. Hepsi dondurulmuş gibi ya da dondurulmadılar mı acaba?",
-      "genres": [],
-      "releaseInfo": "2006",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt8772262",
-      "type": "movie",
-      "name": "Ritüel",
-      "poster": "https://image.tmdb.org/t/p/w500/4hUSc9oKcudbYOyt8EVP65LnaQV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pYgj8e2Y6RufnSyOA6OnzmxFXxZ.jpg",
-      "description": "Genç bir Amerikalı çift Dani ve Christian, üniversite arkadaşlarıyla birlikte, geleneksel Midsommar festivaline katılmak üzere İsveç’in bir köyüne tatile giderler. Ayrılmak üzere olan çift, bu çılgın tatili ilişkileri için son bir şans olarak görür. Zamanla, huzurlu ve yemyeşil bir cennete benzeyen bu yerde, yerel kutlamaların ve pagan ritüellerin göründüğü kadar masum olmadığını anlarlar. 90 yılda bir gerçekleşen gizli bir ayin, onları kaçışı olmayan bir korku labirentinin içine çekecektir.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.1"
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "description": "🎬 Yakında sinemalarda · Çıkış: 2026-12-31\n",
+      "genres": [
+        "Yakında Sinemalarda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "2.0"
     },
     {
       "id": "tt5040012",
@@ -252,105 +67,6 @@
       "genres": [],
       "releaseInfo": "2024",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt7975244",
-      "type": "movie",
-      "name": "Jumanji: Yeni Seviye",
-      "poster": "https://image.tmdb.org/t/p/w500/uslyV3FkKdQHMxpdnvq1bL4YfYV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oLma4sWjqlXVr0E3jpaXQCytuG9.jpg",
-      "description": "Ekip geri dönüyor ama bu sefer oyun değişiyor. Jumanji’ye içlerinden birini kurtarmak için döndüklerinde hiçbir şeyin bekledikleri gibi olmadığını keşfederler. Ekip, dünyanın en tehlikeli oyunundan kaçabilmek için bilinmeyen ve keşfedilmemiş parçaları bulmak ve kurak çöllerden karlı dağlara uzanan yollardan geçmek zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt1262426",
-      "type": "movie",
-      "name": "Wicked",
-      "poster": "https://image.tmdb.org/t/p/w500/qaqQqYRjK3djrOZAeKQBdVFtQqh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w22GVYotTIVC1dUd58mRhwPqiS.jpg",
-      "description": "Elphaba ile Glinda, öğrenciyken tanışırlar. Muhteşem Oz Büyücüsü ile karşılaşmalarının ardından dostlukları ve hayatları çok farklı yollara sapar. Glinda’nın popülerliğe olan arzusu onu kışkırtır ve baştan çıkarırken, Elphaba’nın kendine sadık kalma kararlılığı, geleceği üzerinde şoke edici sonuçlar doğuracaktır. Oz’da yaşadıkları  olağanüstü maceraları, sonunda “İyi Glinda” ve “Batı’nın Kötü Cadısı” olarak yazgılarını tamamlamalarını sağlar.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0090605",
-      "type": "movie",
-      "name": "Yaratığın Dönüşü",
-      "poster": "https://image.tmdb.org/t/p/w500/vhtEL7itK7BErXTWtcKSspUuIdE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
-      "description": "Nostromo'dan kurtulan tek kişi olan Teğmen Ellen Ripley, yarım yüzyıllık derin uykusundan uyandırılarak dünyaya getirilir. Bu sırada yaratıkları buldukları gezegenin sonradan kolonileştirildiği ve insanların yaşadığını öğrenir. Söz konusu koloniden bir süredir haber alınamamaktadır ve Ripley, uzman bir komando ekibi ile yaratıkları yok etmeye ve sağ kalanları kurtarmaya gider.",
-      "genres": [],
-      "releaseInfo": "1986",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0085334",
-      "type": "movie",
-      "name": "Yılbaşı Hikayesi",
-      "poster": "https://image.tmdb.org/t/p/w500/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
-      "description": "Dokuz yaşındaki Ralphie, yılbaşı hediyesi olarak Daisy Brand Red Ryder 200 atış kapasiteli havalı tüfeğin hayalini kurmaktadır. Ne yazık ki annesi gözüne zarar vereceğini söylerek bu hediyeye karşı çıkmakta, Ralphie de bu tüfeği elde etmenin yollarını aramaktadır. Küçük kardeş Randy ise ayrı bir eğlence kaynağıdır. Aile babası yaşlı adam Mr.Parker ise radyo yarışmasından kazandığı enterasan ödülle gurur duymakta, herkesin bunu görebileceği şekilde sergilemek istemektedir.",
-      "genres": [],
-      "releaseInfo": "1983",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "34. Caddedeki Mucize",
-      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
-      "description": "Susan Walker (Natalie Wood) bir mağazada çalışan Kris Kringle'ın (Edmund Gwenn) gerçek Santa Claus (Noel Baba) olduğunu iddia ediyor ve hatta bunu kanıtlamaya da çalışıyor. Oscar ödüllü bu komedi fantazisi 1973'de televizyon için 1994'de sinema için yeniden çekildi.",
-      "genres": [],
-      "releaseInfo": "1947",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Zavallılar",
-      "poster": "https://image.tmdb.org/t/p/w500/jzgOjZ71TcHqWHzUsWdTvvnisob.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
-      "description": "Genç bir kadın olan Bella trajik bir şekilde ölür. Ancak sıra dışı bir bilim insanı olan Dr. Godwin Baxter beynini, bir bebeğin beyni ile değiştirerek onu hayata döndürür. Bexter’ın koruması altında olan Bella, etrafındaki dünyayı keşfetmek için kendini keşfetme yolculuğuna çıkar. Bu sırada onun yolu, becerikli ve ahlaksız bir avukat olan Duncan Wedderburn ile kesişir ve ikisi kıtalar arası çılgın bir maceraya atılır.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0116705",
-      "type": "movie",
-      "name": "Babam Söz Verdi",
-      "poster": "https://image.tmdb.org/t/p/w500/ivPCaeL5uijHFuNlxyQVZmqLh3c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "description": "Howard Langston işi başından aşkın bir ticaret adamı. Hatta kendisini o kadar işlerine kaptırmış ki oğlu Jamie'nin karate sınıfındaki kuşak takma törenini kaçırıyor. Bunun üzerine kendisini Jamie'ye affettirebilmesi için Jamie'ye bunu telafi edebilecek bir hediye sözü veriyor. 'Turbo Man' bütün çocuklar tarafından ilgiyle takip edilen bir süper kahramandır. İşte Jamie de bu kahramanın bir oyuncağını istiyor. Bu istek Howard için çok kolay bir istek gibi görünse de 'Turbo Man'in ne kadar popüler bir oyuncak olduğunu farketmemiş olan Howard sonunda kendisini aynı amacı taşıyan başka bir geç kalmış baba Myron Larabee ile oyuncak peşinde bir mücadele içinde buluyor...",
-      "genres": [],
-      "releaseInfo": "1996",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt0099487",
-      "type": "movie",
-      "name": "Makas Eller",
-      "poster": "https://image.tmdb.org/t/p/w500/kW3oZGqWJlcnvKRgqCa5eQVAhME.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
-      "description": "Bir zamanlar yüksek bir tepedeki kalede, en büyük icadının adı Edward olan bir mucit yaşıyordu. Edward, dayanılmaz bir çekiciliği olmasına rağmen mükemmel değildi. Mucidin ani ölümü onun yarıda kalmasına yol açtı: Elleri yerine uzun, keskin metal parçaları vardı. Edward, merhametli bir Avon hanımefendisinin, onu ailesiyle beraber yaşamak üzere evine götürene kadar karanlıkta yalnız yaşadı. Böylece Edward'ın Suburbia adlı pastek cennetteki fantastik maceraları başladı.",
-      "genres": [],
-      "releaseInfo": "1990",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt12593682",
-      "type": "movie",
-      "name": "Suikast Treni",
-      "poster": "https://image.tmdb.org/t/p/w500/aNk1X15NaqY6Mcw15kkgxD1C53V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
-      "description": "Suikast Treni'nde Brad Pitt, birçok işte raydan çıktıktan sonra işini barışçıl bir şekilde yapmaya kararlı şanssız bir suikastçı olan Uğur Böceği'ni canlandırıyor. Ancak kaderin başka planları olabilir, çünkü Uğur Böceği'nin son görevi onu dünyanın en hızlı treninde dünyanın dört bir yanından gelen ölümcül düşmanlarla - hepsi birbiriyle bağlantılı ama çelişkili hedeflere sahip - bir çarpışma rotasına sokar...",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt31227572",
@@ -375,39 +91,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt15791034",
-      "type": "movie",
-      "name": "Barbarian",
-      "poster": "https://image.tmdb.org/t/p/w500/idT5mnqPcJgSkvpDX7pJffBzdVH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
-      "description": "Bir iş görüşmesi için Detroit'e gelen genç bir kadın kiralık bir ev tutar. Ama gece geç saatte geldiğinde eve çifte rezervasyon yapıldığını, yabancı bir adamın zaten evde kaldığını görür. Doğru olmadığını bilse de geceyi orada geçirmeye karar verir ama korkacağı şeyin beklenmedik bir misafirden çok daha fazlası olduğunu kısa sürede anlar.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt2802144",
-      "type": "movie",
-      "name": "Kingsman: Gizli Servis",
-      "poster": "https://image.tmdb.org/t/p/w500/rpLm9lHd96ygcqxR6DicmnI5AvF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qzUIOTk0E3F1zjvYjcBRTKUTgf9.jpg",
-      "description": "Gary \"Eggsy\" Price, çok küçük yaşta babasını bir askeri görevde yitirir. Bu gizli görev neticesinde ailesine bir madalya takdim edilir ve aileye bir kereye mahsus olmak üzere yardım istemeleri için bir telefon numarası verilir. Aradan 17 yıl geçer, işsiz Eggsy annesinin evinde yaşamaktadır. Bir gün trafikte kargaşaya neden olur ve tutuklanınca karakoldan kurtulmak için madalyayı kullanır. Onu bu olaydan kurtaran ajan Harry Hart ise hayatını Eggsy'nin babasına borçludur. Şimdi Harry, bu sıradan gibi görünen gence, gizli bir bağımsız istihbarat servisi ajanı olmanın yollarını öğretecektir. Eggsy'yi bu yeni hayatında ciddi bir sınav beklemektedir.",
-      "genres": [],
-      "releaseInfo": "2015",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt7784604",
-      "type": "movie",
-      "name": "Ayin",
-      "poster": "https://image.tmdb.org/t/p/w500/tMIKsS1nbaJSVRfVqt4JN9A3eEI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pS9Aub8MPyQbENblGD8mHeaqMuv.jpg",
-      "description": "Graham ailesinin en yaşlı üyesi esrarengiz anneanne Ellen’ın ölümü sonrası kızı Annie, soyağaçlarının uğursuz ve korkunç detaylarını keşfetmeye başlar. Aile üyeleri ardı ardına uğursuz olaylar yaşamaktadır ve kendilerine miras kalmış bu lanetten kurtulmaya çalıştıkça, kaçınılmaz sona biraz daha yaklaştıklarını fark ederler.",
-      "genres": [],
-      "releaseInfo": "2018",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt12299608",
       "type": "movie",
       "name": "Mickey 17",
@@ -430,83 +113,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt1080016",
-      "type": "movie",
-      "name": "Buz Devri 3: Dinozorların Şafağı",
-      "poster": "https://image.tmdb.org/t/p/w500/4yuACTdTILadeZloQJMAAO1O29s.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o0zPARvs47f0UhAJuUqdQsyQaji.jpg",
-      "description": "Scrat yine asla ele geçiremediği meşe palamudunun, (ve bu sefer belki aşkın da) peşindedir. Manny ve Ellie yavruları minik mamutun doğmasını beklemektedirler. Miskin Sid, bulduğu dinozor yumurtalarından çıkan yavrularla kendine geçici bir aile kurar fakat bu, Sid için pek de iyi olmayacaktır. Kılıç dişli kaplan Diego da arkadaşlarıyla ilişkisinde çok yumuşak bir tavır sergileyip sergilemediğini sorgulamaktadır. Sid’i başına aldığı belalardan kurtarmak için çıktıkları yolculukta kendilerini birden gizemli bir yeraltı dünyasında bulan ekip, karşılaştıkları dinozorlar, aklını kaçırmış gibi duran değişik hayvan türleri, yeni bir bitki örtüsü ve tek gözlü, acımasız dinozor avcısı gelincik Buck ile heyecan dolu ve bir o kadar da eğlenceli bir maceranın ortasında kalırlar.",
-      "genres": [],
-      "releaseInfo": "2009",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0099423",
-      "type": "movie",
-      "name": "Zor Ölüm 2",
-      "poster": "https://image.tmdb.org/t/p/w500/avMKy9MPtGAMo3NU6vLyj4HriD6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
-      "description": "Karlı bir Noel akşamında ülkenin başkentindeki en önemli havaalanı bir grup terörist tarafından gasp edilmiş ve birçok yolcu esir alınmıştır. Militan komandolar tarafından oluşan teröristler, tehlikeli ve düzenbaz bir polis memuru tarafından yönetilmektedir. Uyuşturucu şebekesinin başındaki birini adaletten kurtarmak için gelirler. Bütün olasılıklara karşı hazırdırlar; yalnızca bir tanesi hariç; John McClaine, ölümcül bir deja vu hissine sahip, görevde olmayan bir polis memuru. Havaalanındaki pistler, ölüm ve yıkım ile doludur ve McClane zamanla yarış halindedir. Karısı ise havada dönüp dolaşan ve çok az benzini kalmış bir uçağın içinde kalmıştır.",
-      "genres": [],
-      "releaseInfo": "1990",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt26047818",
-      "type": "movie",
-      "name": "Senden Başka",
-      "poster": "https://image.tmdb.org/t/p/w500/5qpzXjfU1WUBi773tU4lunCdCSz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j9eOeLlTGoHoM8BNUJVNyWmIvCi.jpg",
-      "description": "Harika bir ilk randevunun ardından Bea ve Ben'in ateşli çekiciliği buz gibi bir hal alır; ta ki kendilerini Avustralya'daki bir düğünde beklenmedik bir şekilde yeniden bir araya gelene kadar. Böylece her iki olgun yetişkinin yapacağı şeyi yaparlar: bir çiftmiş gibi davranmak.  Peki birbirlerinden nefret etmelerine rağmen bu oyunu sürdürebilecekler midir?",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0087332",
-      "type": "movie",
-      "name": "Hayalet Avcıları",
-      "poster": "https://image.tmdb.org/t/p/w500/fTiiq21WmX9LDZFNzDSJZ6hWUYs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c6yfABGVKuB5cjoOwdX4AJMlzUz.jpg",
-      "description": "Paranormal konulara düşkün Dr. Peter Venkman ve 3 kafadar akademisyen arkadaşı bir işe yaramadıkları gerekçesiyle Columbia Üniversitesi'nden atıldıklarında kendi işlerini kurmaya karar verirler ve hayalet avcılığı şirketi Ghostbusters doğar.TV reklamları sayesinde isimlerini duyurup, New Yorkluları şehrin orasına burasına musallat olmuş hayaletlerden kurtarmaya başlarlar. Bir gün güzel viyolonselist Dana Barrett tarafında kiralandıklarında, genç kadına ait evin, New York'u istila etmeye başlayan kötü ruhlar tarafından dünyaya giriş kapısı olarak kullanıldığını anlarlar. İşler kontrolden çıkar.1984'te, o zamana dek yapılmış en pahalı komedi filmi olarak vizyona girdiğinde çılgınlık derecesinde sevilmiş olan Hayalet Avcıları; Dan Aykroyd ve Harold Ramis'in birlikte yazdıkları dahice senaryo kadar, Bill Murray ve Rick Moranis gibi komedyenlerin usta oyunuyla da unutulmazlar arasına girmiş bir yapım.",
-      "genres": [],
-      "releaseInfo": "1984",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0112864",
-      "type": "movie",
-      "name": "Zor Ölüm 3",
-      "poster": "https://image.tmdb.org/t/p/w500/74uUII45VCjrar1v0DCcwJ4EFBi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fBvSfLetWlAMevQVHa0nBDV1Fon.jpg",
-      "description": "Dedektif John McClane, her şeyi görüp geçirdiğini sanmaktadır. Artık New York'tadır ve kendini güvende hissetmektedir. Hayatında karşılaştığı en olağanüstü düşmanıyla karşı karşıya gelmeyi beklediği en son yer New York'tur. Ancak Simon adındaki bir dahi, McClane ve New York şehrini çok tehlikeli bir oyunun içine itmek üzeredir. McClane yeterince kötü günler geçirmiştir ama Simon'a göre geçireceği kötü bir gün daha vardır.",
-      "genres": [],
-      "releaseInfo": "1995",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0110527",
-      "type": "movie",
-      "name": "34. Cadde'de Mucize",
-      "poster": "https://image.tmdb.org/t/p/w500/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
-      "description": "Noel sırasında bir mağazada Noel Baba olarak çalışmaya başlayan Kriss Kringle adlı ak saçlı, ak sakallı, tonton bir dede, gerçek Noel Baba’nın ta kendisi olduğunu iddia etmektedir. Genç bir avukat bu iyi niyetli ihtiyarı mahkemede savunmaya ve onun gerçek Noel Baba olduğunu ispatlamaya karar verir. İnsanların inançlarında özgür olmaları gerektiğini vurgulayan filmin finalinde, Amerikan doları üzerinde yazılı olan “In God We Trust” cümlesi mahkemeye delil olarak sunulur.",
-      "genres": [],
-      "releaseInfo": "1994",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt8623904",
-      "type": "movie",
-      "name": "Bir Şans Daha",
-      "poster": "https://image.tmdb.org/t/p/w500/9x4Qxzt1KTmChAdp1JV6M5R04s5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qIjyBgsMDbpeEO3CJx7vxVn4KO8.jpg",
-      "description": "Kate, Londra'da yaşayan genç bir kadındır. Hayatında birçok yanlış karar alan genç kadın, elf rolünü üstlendiği bir Noel dükkanında çalışmaktadır. Tom adında bir adamın hiç beklenmedik bir zamanda Kate’in hayatına dahil olması, genç kadının dünyasının bambaşka bir hal almasına neden olur.",
-      "genres": [],
-      "releaseInfo": "2019",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt27813235",
       "type": "movie",
       "name": "Sörfçü",
@@ -518,28 +124,6 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt0359950",
-      "type": "movie",
-      "name": "Walter Mitty'nin Gizli Yaşamı",
-      "poster": "https://image.tmdb.org/t/p/w500/5UQEe4wQvvQwGQ8hIQW2JWlHztK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8hSjOHRY4OUEpqxszYbMdem8z9C.jpg",
-      "description": "Aşırı koruyucu bir anneye sahip, gün içinde hayaller kuran Walter Mitty kendisini büyük maceralar yaşayan bir kahraman olarak hayal etmeyi çok sever. Gizemli bir kadının kendisine küçük siyah bir kitap vermesiyle bu hayali gerçek olur. Kadına göre, kitapta 2. Dünya Savaşı’ndan beri saklanan Alman kraliyet mücevherlerinin yerleri yazmaktadır. Mitty kısa bir süre sonra kendisini karmaşık bir komplonun içinde bulur ve gerçek hayatta bir kahraman olmanın o kadar da kolay olmadığını fark eder.",
-      "genres": [],
-      "releaseInfo": "2013",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt10640346",
-      "type": "movie",
-      "name": "Babil",
-      "poster": "https://image.tmdb.org/t/p/w500/aVuMUqlDn8dV404OSNQkoXKbiTe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5fxTB08O7CW1hAcN2MWOKodp1h1.jpg",
-      "description": "Brad Pitt ve Margot Robbie'li Babil, 1920'li yılların Los Angeles'ında, sinemanın sessiz dönemden çıkış sürecinde adından söz ettiren bir aktör ile gözünü yıldız statüsüne dikmiş hırslı bir aktris adayının gözünden o dönemki Hollywood'un her manadaki aşırılığını epik bir dille ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt33978029",
       "type": "movie",
       "name": "Saklambaç 2",
@@ -549,6 +133,424 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt26584495",
+      "type": "movie",
+      "name": "Kusursuz Arkadaş",
+      "poster": "https://image.tmdb.org/t/p/w500/6guIbrI70MtDVVI2sMjanwHtXds.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sc1abgWNXc29wSBaerrjGBih06l.jpg",
+      "description": "Josh, sevgilisi gibi görünen ama aslında bir yapay zekâ robot olan Iris'i uzak bir göl evine götürür. Ancak işler karışır; Iris birini öldürünce olaylar kontrolden çıkar. Josh’un karanlık planları ortaya çıkar: Iris’i bir silah gibi kullanmak. Ancak Iris, kendi bilincini geliştirir ve sisteme başkaldırır. Film, yapay zekânın özgür iradesi ve insan yozlaşması üzerine karanlık bir bilim kurgu gerilimi sunuyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt36948232",
+      "type": "movie",
+      "name": "Just Play Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Bol Şans, İyi Eğlenceler, Ölme!",
+      "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "description": "Gizemli bir \"gelecekten gelen adam\", Los Angeles'ta sıradan bir restorana girer ve orada bulunan bir grup renkli konukla tanışır. Ancak bu görünüşte sıradan karşılaşma, kısa sürede rastgele olmaktan çok uzak bir şeye dönüşür. Gelecekten gelen adam, yapay zekanın oluşturduğu bir tehdit karşısında dünyayı kurtarmak zorunda kalacakları bir maceraya atılmaları için müşterileri ikna etmeye çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt35672862",
+      "type": "movie",
+      "name": "Hokum",
+      "poster": "https://image.tmdb.org/t/p/w500/4bR3qWlf4PhSSmiXmYEuI40j9vd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
+      "description": "Roman yazarı Ohm Bauman, anne ve babasının küllerini savurmak için ücra bir otele çekildiğinde, balayı süitine dadanan bir cadı hakkındaki hikayelerin etkisine girer. Rahatsız edici görüntüler ve şok edici bir kayboluş, onu geçmişinin karanlık köşeleriyle yüzleşmeye zorlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1527793",
+      "type": "movie",
+      "name": "Başka Yolu Yok",
+      "poster": "https://image.tmdb.org/t/p/w500/5iQ9umAVeNTQHxhJyHdVmxBQefX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
+      "description": "Deneyimli bir kağıt fabrikası yöneticisi, acımasız iş piyasası tarafından işten çıkarılıp aşağılandıktan sonra çaresiz kalır ve onurunu geri kazanmak adına şiddete başvurur.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt27714581",
+      "type": "movie",
+      "name": "Manevi Değer",
+      "poster": "https://image.tmdb.org/t/p/w500/2l3FkvKhu5BhA3kqdJQMOhEV61E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o6c4TQsnZilCFuQExQuRkF2letr.jpg",
+      "description": "Kız kardeşler Nora ve Agnes, bir zamanlar ünlü bir yönetmen olan karizmatik babaları Gustav ile yeniden bir araya gelir. Gustav, sahne oyuncusu olan Nora'ya geri dönüş filmi olmasını umduğu bir rolde oynamayı teklif eder. Nora teklifi reddettiğinde, kısa süre sonra babasının rolünü hevesli genç bir Hollywood yıldızına verdiğini öğrenir. Aniden iki kız kardeş, babalarıyla olan karmaşık ilişkilerini yönetmek ve karmaşık aile dinamiklerinin ortasına düşen bir Amerikan yıldızıyla başa çıkmak zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt37209937",
+      "type": "movie",
+      "name": "Pizza Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
+      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt32654916",
+      "type": "movie",
+      "name": "Soulm8te",
+      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+      "description": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve bir kaos dalgasını serbest bırakır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt21267296",
+      "type": "movie",
+      "name": "Cehennem Gibi Bir Yaz",
+      "poster": "https://image.tmdb.org/t/p/w500/grLLGVpzNEa6G4AcXYdPvk72zd5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/517uHmTS9Z9nUWBe0gcFaoehNk6.jpg",
+      "description": "24 yaşındaki kamp danışmanı Jason Hochberg (Fred Hechinger) Pineway Kampı’na geldiğinde en büyük sorununun ergen iş arkadaşlarıyla bağ kuramayışı olduğunu düşünmektedir. Ancak kamp bölgesinde maskeli bir katilin gizlice dolaşıp danışmanları birer birer vahşice avladığından haberi yoktur. CEHENNEM GİBİ BİR YAZ filmi, oyuncular Billy Byrk ve Finn Wolfhard’ın ilk yazarlık ve yönetmenlik denemesi.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "Bob Dylan: Tam Bir Bilinmez",
+      "poster": "https://image.tmdb.org/t/p/w500/rAQQn7tu55cCAsfmVvWyRDyb5o1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
+      "description": "New York, 1960'ların başları. Canlı müzik sahnesinin ve çalkantılı kültürel değişimin ortasında, Minnesota'dan 19 yaşındaki gizemli bir genç, gitarı ve devrimci yeteneğiyle West Village'a gelir. Amerikan müziğinin akışını sonsuza dek değiştirecektir.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt39143902",
+      "type": "movie",
+      "name": "Leviticus",
+      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+      "description": "İki ergen, en çok arzuladıkları kişi olan birbirlerinin şeklini alan şiddet dolu bir varlıktan kaçmak zorundadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt9362736",
+      "type": "movie",
+      "name": "Geber Aşkım",
+      "poster": "https://image.tmdb.org/t/p/w500/ocpo8v35IwOZ0ag87hK3Zq3vSnC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg",
+      "description": "Grace ve sevgilisi Jackson, eski bir köy evine taşınır. Grace yazarlık hayalinin peşinden gider ve çift kısa süre sonra bir bebek sahibi olur. Ancak Jackson'ın sık sık evde olmaması ve ev hayatının baskıları altında ezilen Grace, ardında bir yıkım yolu bırakarak yavaş yavaş kontrolünü kaybetmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt36629665",
+      "type": "movie",
+      "name": "Onun Şahsi Cehennemi",
+      "poster": "https://image.tmdb.org/t/p/w500/oeLmD4vozVEPo0zKqa9RiPKYEHs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
+      "description": "Gizemli bir sis fütüristik bir metropolü esir alarak ölümcül ve izi sürülemeyen bir varlığı serbest bırakır. Babasını arayan genç bir kadının yolu, kendi kızını adeta bir cehennemden kurtarmak için dehşet dolu bir mücadeleye girişen Amerikalı bir askerle kesişir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt22868010",
+      "type": "movie",
+      "name": "Sessiz Tepe: Dönüş",
+      "poster": "https://image.tmdb.org/t/p/w500/1oWms9YonVlnpNXnoo96TlSBkgf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
+      "description": "Hayatının aşkı Mary'yi kaybetmesinin ardından ondan gizemli bir mesaj alan James, Sessiz Tepe'ye geri döner. Ancak Sessiz Tepe tamamen terk edilmiş ve hayalet şehre dönüşmüştür. Karanlığın ele geçirdiği bu yerde, hayatta kalmayı başarıp çok geç olmadan Mary'i kurtarabilecek midir?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.3"
+    },
+    {
+      "id": "tt39131708",
+      "type": "movie",
+      "name": "ఇట్లు అర్జున",
+      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt30057084",
+      "type": "movie",
+      "name": "Babygirl",
+      "poster": "https://image.tmdb.org/t/p/w500/ilwO6elz3mLV9CToT7C8pjVeKX0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/s7vWRjcfRVMW8tBIxhC3UhKxRoo.jpg",
+      "description": "Güçlü bir CEO, kendisinden çok daha genç stajyeri ile ateşli bir ilişki yaşamaya başlayınca kariyerini ve ailesini tehlikeye atar.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt27847051",
+      "type": "movie",
+      "name": "Gizli Ajan",
+      "poster": "https://image.tmdb.org/t/p/w500/xwjMIjVhA4Hw7q5Tii5kZRUUIL2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
+      "description": "Brezilya, 1977. 40'lı yaşlarının başındaki teknoloji uzmanı Marcelo, bir kaçaktır. Oğluyla yeniden bir araya gelme umuduyla karnaval haftasında Recife şehrine varır, ancak çok geçmeden şehrin aradığı şiddetten uzak sığınak olmadığını anlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt8820258",
+      "type": "movie",
+      "name": "Süper Polisler 3",
+      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt30988739",
+      "type": "movie",
+      "name": "Kara Torba Operasyonu",
+      "poster": "https://image.tmdb.org/t/p/w500/zRPjDaRf7gslJ4f9SI2v9QMoR3B.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gxO51FVgADhYGGnnRPIlutVqb30.jpg",
+      "description": "Efsanevi gizli ajanlar George Woodhouse ve eşi Kathryn, Kathryn'in aniden vatana ihanetle suçlanmasıyla kendilerini siyasi bir fırtınanın ortasında bulurlar. Hem eşine hem de ülkesine koşulsuz sadık olan George için bir iç çatışma başlar. İddiaların ardındaki gerçeği ortaya çıkarmaya çalışırken sadakatinin gerçekte kime olduğuna, sevdiği kadına mı yoksa hizmet etmeye yemin ettiği ülkeye mi karar vermesi gerekir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Görünmez Kaza",
+      "poster": "https://image.tmdb.org/t/p/w500/eNYGj2DG3n8OrVPTfYunpPW9uas.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Azerbaycanlı araba tamircisi Vahid, bir zamanlar İran'da hapsedilmiş ve gözleri bağlı halde sorgulanmıştır. Bir gün, atölyesine İkbal adında bir adam gelir. Adamın protez bacağından çıkan gıcırtı sesi, Vahid'in ona işkence edenlerden birini tanıdığını düşünmesine neden olur.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
+      "description": "Bir grup hırsız, acımasız bir moda tutkununun mağazalarından ürün çalıp daha düşük fiyata yeniden satarak bunu \"moda öncüsü hayırseverlik\" olarak adlandırıyorlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "പ്രഥമ ദൃഷ്ട്യാ കുറ്റക്കാർ",
+      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt27714946",
+      "type": "movie",
+      "name": "Maymun",
+      "poster": "https://image.tmdb.org/t/p/w500/aGDekyIb0yfmnuLZciCozRPk2TE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cjZ7No0DX2L3ielLSoUOMYPw7C.jpg",
+      "description": "İkiz kardeşler Hal ve Bill, çocukluklarında karşılaştıkları lanetli bir oyuncak maymunun peşlerini bırakmadığını keşfederler. Oyuncak maymun, onu eline geçiren her kişiye dehşet ve ölüm getirirken, kardeşler hem geçmişlerinin karanlık sırlarıyla hem de bu uğursuz mirasla yüzleşmek zorundadır. Yıllar sonra tekrar bir araya geldiklerinde, masum bir çocuğun hayatını kurtarmak için bu laneti durdurmaya çalışırlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt19035928",
+      "type": "movie",
+      "name": "Lucky Strike",
+      "poster": "https://image.tmdb.org/t/p/w500/kzRAd7mj39ZY3FGNrDdZjqx56tn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uujYvxE9s6KY4SbBZ0ZFN3oBJhW.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt29344903",
+      "type": "movie",
+      "name": "Çirkin Üvey Kardeş",
+      "poster": "https://image.tmdb.org/t/p/w500/cXrVJUBydyGXv1M0teu3KFBS9Yh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kG8bBajeSTUxJGmS47WujcraZUk.jpg",
+      "description": "Güzelliğin acımasız bir iş olduğu bir peri masalı krallığında, Elvira inanılmaz güzel üvey kız kardeşiyle rekabet etmek için mücadele eder ve prensin dikkatini çekmek için her yolu deneyecektir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt32909364",
+      "type": "movie",
+      "name": "மூக்குத்தி அம்மன் 2",
+      "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt31184028",
+      "type": "movie",
+      "name": "Birlikte",
+      "poster": "https://image.tmdb.org/t/p/w500/vEIrctCS6ESyJzgnxHSgSsREMyn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
+      "description": "Romantik dramayı kara komedi ve body horror öğeleriyle harmanlayan Birlikte (Together), 10 yıla yaklaşan yakın ilişkilerinde yeni bir sayfa açmak amacıyla kırsal bir bölgeye taşınmaya karar veren Tim ve Millie’nin başlarına gelen gizemli bir olayın onları alışılagelmedik ve korkutucu bir süreçle karşı karşıya getirmesini konu alıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt36415524",
+      "type": "movie",
+      "name": "The Gentleman Thief",
+      "poster": "https://image.tmdb.org/t/p/w500/oMutDMODnbCZf46w0dK4wncQmDB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt27829510",
+      "type": "movie",
+      "name": "High Rollers",
+      "poster": "https://image.tmdb.org/t/p/w500/hHowAaChDjwueySmwVbsjHmpWa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tsRtpoXBKWVe8B3qh3nqEjdq2Zj.jpg",
+      "description": "Usta hırsız Mason suçlunun hayalini yaşıyor; çalıntı para denizinde yüzerken mürettebatı ve hayatının aşkı Decker ile adadan adaya seyahat ediyor. Ancak düşmanı acımasız Salazar, Decker'ı kaçırıp Mason ve mürettebatını, Decker'ın geri dönmesi karşılığında neredeyse imkansız bir kumarhane soygunu yapmaya zorladığında hayali paramparça oluyor. Salazar'ın aynı derecede acımasız rakipleri tarafından kuşatılmış ve FBI peşindeyken Mason, hem büyük kazancı hem de nihai ikramiyeyi, Decker'ın hayatını elde etmek için her şeyi riske atıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt36463894",
+      "type": "movie",
+      "name": "Predator: Killer of Killers",
+      "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
+      "description": "Bu orijinal animasyon antolojisi, insanlık tarihinin en dişli üç savaşçısının izinden gidiyor: Genç oğlunu kanlı bir intikam yolculuğuna gönderen bir Viking akıncısı, feodal Japonya’da Samuray kardeşine karşı acımasız bir taht mücadelesine girişen bir ninja ve dünya dışı bir tehlikeyi araştırmak üzere gökyüzünü mesken tutan bir II. Dünya Savaşı pilotu",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt35522483",
+      "type": "movie",
+      "name": "Nirvanna the Band the Show the Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg",
+      "description": "Grup arkadaşı ve ayrılmaz dostlar olan Matt ve Jay, 17 yıldır hayalini kurdukları The Rivoli’de sahne alabilmek için son bir çılgın plana girişirler. Planın kontrolden çıkmasıyla kendilerini absürt bir zaman yolculuğunun ortasında ve 2008 yılında bulan ikili, geçmişte mahsur kalmadan bugüne dönmenin bir yolunu bulmak zorundadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt35224721",
+      "type": "movie",
+      "name": "Neglected",
+      "poster": "https://image.tmdb.org/t/p/w500/A0gqKFmJ7OArcFob49PErNvzN66.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5nilYwx9jH6P27pnORwlrRdtCwZ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt29550683",
+      "type": "movie",
+      "name": "Ölümün Sesi",
+      "poster": "https://image.tmdb.org/t/p/w500/3LImXqQxj43xmztC2cBySOsiE1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/finq0JnC6tIMkKczzyxLJjgWFfT.jpg",
+      "description": "Bir grup lise öğrencisi, lanetli, eski bir Aztek Ölüm Düdüğü'ne rastlar. Düdüğü üflediklerinde çıkardığı korkunç sesin, gelecekteki ölümlerinin onları avlamasına neden olacağını keşfederler. Ölü sayısı arttıkça başlattıkları korkunç olaylar zincirini durdurmak için umutsuzca bu lanetli eserin kökenini araştırmaya başlarlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt32298285",
+      "type": "movie",
+      "name": "Sırat",
+      "poster": "https://image.tmdb.org/t/p/w500/wYtiyMqWdM2NmDuj7cuLbg3KcSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+      "description": "Sırat, bir babanın oğluyla beraber Fas’ın güneyindeki dağların derinliklerinde sırra kadem basan kızı Mar’ın izini sürmesini anlatıyor.  Süper 16mm filmin grenli dokusuyla göz alan, izleyicisini adının çağrıştırdığı gibi soluksuz bir gerginlikle sınayan Sırat, Laxe'ın 2020'de gösterilen Fire Will Come / Yangın Yeri filminden bu yana yönettiği ilk film.  Yönetmen Oliver Laxe, filmini şöyle tanımlıyor: “Sırat, sizi ölmeden ölüme sürükleyen bir içsel yol. Tıpkı ana karakterin deneyimlediği gibi. Aynı zamanda cehennemle cennet arasındaki köprünün adı. Umarım Sırat, içimizde saklı bir kıvılcımı tutuşturur ve ruhumuza dönüp bakmamıza vesile olur.”  Sırat İspanya'nın Oscar adayı oldu.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt13964560",
+      "type": "movie",
+      "name": "Astronot",
+      "poster": "https://image.tmdb.org/t/p/w500/gC2aq87EyY56mC77dYf1XaRcUXb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3C01kAcKGR6FwsUUSOvJ8N82pqr.jpg",
+      "description": "Uzayın derinliklerinden dönen astronot Sam Walker, NASA’nın gözetiminde yüksek güvenlikli bir tesise yerleştirilir. Ancak geceleri yankılanan garip sesler, görünmeyen gölgeler ve açıklanamayan olaylar, onunla birlikte geri dönenin sadece kendisi olmadığını düşündürmeye başlar. Dünya’ya gerçekten yalnız mı döndü, yoksa bilinmeyen bir varlık da peşine mi takıldı?",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt4216984",
+      "type": "movie",
+      "name": "Kurt Adam",
+      "poster": "https://image.tmdb.org/t/p/w500/fVZfAfqj7zvjw6KJ7n8HZfSyENt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wwARk7hRIfHfh2n2ubN6N7lvTne.jpg",
+      "description": "Evliliği yıpranmakta olan Blake, eşi Charlotte’u şehirden uzaklaşıp Oregon kırsalındaki çocukluk evine gitmeye ikna eder. Gece yarısı çiftlik evine vardıklarında, görünmeyen bir hayvanın saldırısına uğrarlar ve yaratık evin çevresinde dolaşırken kendilerini evin içine barikat kurarak korumaya çalışırlar. Ancak gece uzadıkça Blake tuhaf bir şekilde davranmaya başlar ve tanınmayacak bir şeye dönüşür.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt34966562",
+      "type": "movie",
+      "name": "Christopherlar",
+      "poster": "https://image.tmdb.org/t/p/w500/sNJnuDvfD3wngHHSf2az4LClDUR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+      "description": "Uzun süredir ayrı yaşayan Christophers ailesi, önemli bir gelişme nedeniyle yeniden bir araya gelir. Bu buluşma, geçmişte saklanan sırların ortaya çıkmasına ve aile içindeki gerilimin hızla tırmanmasına yol açar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
     }
   ]
 }

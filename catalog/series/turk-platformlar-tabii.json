@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "tt38786070",
+      "type": "series",
+      "name": "Asylum",
+      "poster": "https://image.tmdb.org/t/p/w500/b1vOavreFfqGOEs3HUAMBsphXq0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bPwDjqk4fKHPxAKWxKaJnSGFIqn.jpg",
+      "description": "Savaşın yıkıcı etkileri yüzünden ülkelerini terk etmek zorunda kalan bir aile, Avrupa'ya gidebilmek için anlaştıkları aracı ile yola çıkar ancak kendilerini bir adada tutsak hâlde bulur. Farklı ülkelerden aynı umutla yola çıkan insanların getirildiği bu adada mülteciler ölümcül yarışlara tabi tutulmakta ve adanın her tarafına yerleştirilmiş kameralarla deep web üzerinden yayın yapılarak uluslararası bir bahis organizasyonu düzenlenmektedir. Bu acımasız organizasyonda kural son derece basittir: Oyunlar sonunda hayatta kalanlar istedikleri ülkeye yerleştirilecek, başaramayanlar ise ölecektir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt35082593",
       "type": "series",
       "name": "Gassal",
@@ -32,17 +43,6 @@
       "genres": [],
       "releaseInfo": "2015",
       "imdbRating": "5.0"
-    },
-    {
-      "id": "tt38786070",
-      "type": "series",
-      "name": "Asylum",
-      "poster": "https://image.tmdb.org/t/p/w500/b1vOavreFfqGOEs3HUAMBsphXq0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bPwDjqk4fKHPxAKWxKaJnSGFIqn.jpg",
-      "description": "Savaşın yıkıcı etkileri yüzünden ülkelerini terk etmek zorunda kalan bir aile, Avrupa'ya gidebilmek için anlaştıkları aracı ile yola çıkar ancak kendilerini bir adada tutsak hâlde bulur. Farklı ülkelerden aynı umutla yola çıkan insanların getirildiği bu adada mülteciler ölümcül yarışlara tabi tutulmakta ve adanın her tarafına yerleştirilmiş kameralarla deep web üzerinden yayın yapılarak uluslararası bir bahis organizasyonu düzenlenmektedir. Bu acımasız organizasyonda kural son derece basittir: Oyunlar sonunda hayatta kalanlar istedikleri ülkeye yerleştirilecek, başaramayanlar ise ölecektir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.0"
     }
   ]
 }

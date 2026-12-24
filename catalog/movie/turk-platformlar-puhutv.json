@@ -12,17 +12,6 @@
       "imdbRating": "5.4"
     },
     {
-      "id": "tt3142872",
-      "type": "movie",
-      "name": "Bi Küçük Eylül Meselesi",
-      "poster": "https://image.tmdb.org/t/p/w500/pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iLVOwwgsO4vfqH7olBfGR23jf9n.jpg",
-      "description": "Eylül hayatta istediği her şeye sahip olan güzel ve neşeli bir kadındır. Ancak bir gün başına bir gelen şanssız bir olay sonucu son bir ayını unutur. Ailesi, arkadaşları her şeyin yolunda olduğunu söyleyip dururken, Eylül bir şeylerin ters gittiğini anlamaya başlar. Ve hatırlamadığı bir ayın peşinden Bozcaada'ya gider. Orada, daha önce hiç görmediği derbeder, garip bir adam, ona seslenir:  \"Eylül. Beni hatırlamıyor musun? Sen burada, bu adada bana aşık oldun.\"",
-      "genres": [],
-      "releaseInfo": "2014",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt9124428",
       "type": "movie",
       "name": "Bizim İçin Şampiyon",
@@ -43,6 +32,17 @@
       "genres": [],
       "releaseInfo": "2019",
       "imdbRating": "1.7"
+    },
+    {
+      "id": "tt3142872",
+      "type": "movie",
+      "name": "Bi Küçük Eylül Meselesi",
+      "poster": "https://image.tmdb.org/t/p/w500/pUDlxXGJjv8FoNJRusmacfUcwEZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iLVOwwgsO4vfqH7olBfGR23jf9n.jpg",
+      "description": "Eylül hayatta istediği her şeye sahip olan güzel ve neşeli bir kadındır. Ancak bir gün başına bir gelen şanssız bir olay sonucu son bir ayını unutur. Ailesi, arkadaşları her şeyin yolunda olduğunu söyleyip dururken, Eylül bir şeylerin ters gittiğini anlamaya başlar. Ve hatırlamadığı bir ayın peşinden Bozcaada'ya gider. Orada, daha önce hiç görmediği derbeder, garip bir adam, ona seslenir:  \"Eylül. Beni hatırlamıyor musun? Sen burada, bu adada bana aşık oldun.\"",
+      "genres": [],
+      "releaseInfo": "2014",
+      "imdbRating": "7.0"
     }
   ]
 }

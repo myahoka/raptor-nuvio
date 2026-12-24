@@ -1,26 +1,15 @@
 {
   "metas": [
     {
-      "id": "tt0118694",
+      "id": "tt20258974",
       "type": "movie",
-      "name": "Aşk Zamanı",
-      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
-      "description": "1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve Bayan Chan,  eşlerinin kendilerini aldattığını öğrendikten sonra birbirlerine yakınlaşmaya başlarlar.",
+      "name": "Hayat",
+      "poster": "https://image.tmdb.org/t/p/w500/shpHqAeSuuBmMsYuKgrTtWfzIMh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/to0MAYz8Y27B4gq8X4EzzsFjG2N.jpg",
+      "description": "Babasının zoruyla nişanlanmak zorunda kalan Hicran evden kaçar. Hicran’ın zaten onu istemediğini düşünen Rıza, bu durumu önceleri pek umursamasa da durum giderek zoruna gitmeye başlar ve Hicran ile yüzleşmeye karar verir. Sadece bir kere gördüğü nişanlısının peşinden İstanbul’a gidip uzun sürecek büyük bir arayışa başlar.",
       "genres": [],
-      "releaseInfo": "2000",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt1504320",
-      "type": "movie",
-      "name": "Zoraki Kral",
-      "poster": "https://image.tmdb.org/t/p/w500/h8JVlHCM2C4WvqM5vxvzU5YTx9I.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m4MGxxEgAMqIX9x8MCg5pYeyYjU.jpg",
-      "description": "Babası 5.George'un ölümü ardından ve ağabeyi Edward'ın Amerikalı Wallis Simpson'a olan skandal aşkı yüzünden tahttan feragat etmesi üzerine, Bertie istemeye istemeye Krallık görevini devralmak zorunda kalır...  Aile içinde \"Bertie\" adıyla bilinen Albert, çocukluğundan beri büyük zorluklar yaşadığı, alay konusu olduğu kekemeliği yüzünden Krallık görevinden, yapmak zorunda kalacağı konuşmalardan dehşete düşmektedir.  Savaşın eşiğinde olan ve acilen bir lidere ihtiyaçları olduğunu bilen eşi Elizabeth Kraliyet düzeninin zorunlu kurallarına aldırış bile etmeyen Avustralyalı çılgın konuşma terapisti Lionel Logue'u takdim eder. Başta hiç uyuşamayan ikili daha sonra büyük bir aşama kaydedecektir.",
-      "genres": [],
-      "releaseInfo": "2010",
-      "imdbRating": "7.7"
+      "releaseInfo": "2023",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt6820256",
@@ -45,15 +34,26 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt20258974",
+      "id": "tt0118694",
       "type": "movie",
-      "name": "Hayat",
-      "poster": "https://image.tmdb.org/t/p/w500/shpHqAeSuuBmMsYuKgrTtWfzIMh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/to0MAYz8Y27B4gq8X4EzzsFjG2N.jpg",
-      "description": "Babasının zoruyla nişanlanmak zorunda kalan Hicran evden kaçar. Hicran’ın zaten onu istemediğini düşünen Rıza, bu durumu önceleri pek umursamasa da durum giderek zoruna gitmeye başlar ve Hicran ile yüzleşmeye karar verir. Sadece bir kere gördüğü nişanlısının peşinden İstanbul’a gidip uzun sürecek büyük bir arayışa başlar.",
+      "name": "Aşk Zamanı",
+      "poster": "https://image.tmdb.org/t/p/w500/8BgGbbWiLNhPtkMkN0gGTnbtvBv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "description": "1960’ların başlarında Hong Kong’da, bitişik dairelerde yaşayan iki komşu, Bay Chow ve Bayan Chan,  eşlerinin kendilerini aldattığını öğrendikten sonra birbirlerine yakınlaşmaya başlarlar.",
       "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.9"
+      "releaseInfo": "2000",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt1504320",
+      "type": "movie",
+      "name": "Zoraki Kral",
+      "poster": "https://image.tmdb.org/t/p/w500/h8JVlHCM2C4WvqM5vxvzU5YTx9I.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m4MGxxEgAMqIX9x8MCg5pYeyYjU.jpg",
+      "description": "Babası 5.George'un ölümü ardından ve ağabeyi Edward'ın Amerikalı Wallis Simpson'a olan skandal aşkı yüzünden tahttan feragat etmesi üzerine, Bertie istemeye istemeye Krallık görevini devralmak zorunda kalır...  Aile içinde \"Bertie\" adıyla bilinen Albert, çocukluğundan beri büyük zorluklar yaşadığı, alay konusu olduğu kekemeliği yüzünden Krallık görevinden, yapmak zorunda kalacağı konuşmalardan dehşete düşmektedir.  Savaşın eşiğinde olan ve acilen bir lidere ihtiyaçları olduğunu bilen eşi Elizabeth Kraliyet düzeninin zorunlu kurallarına aldırış bile etmeyen Avustralyalı çılgın konuşma terapisti Lionel Logue'u takdim eder. Başta hiç uyuşamayan ikili daha sonra büyük bir aşama kaydedecektir.",
+      "genres": [],
+      "releaseInfo": "2010",
+      "imdbRating": "7.7"
     }
   ]
 }

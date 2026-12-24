@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt11464118",
-      "type": "movie",
-      "name": "Kovala",
-      "poster": "https://image.tmdb.org/t/p/w500/vY46M4ZFjX1ggwtGnmG3egXd76g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uv48XVQajuVWUwKxu5i4xkPB1xv.jpg",
-      "description": "Film, hayatı rap ile kovalayanların hikayesini konu ediyor. Filmin başrolünü rapçi Stabil üstleniyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "5.0"
-    },
-    {
       "id": "tmdb:921580",
       "type": "movie",
       "name": "Hayaller / Gerçekler",
@@ -23,6 +12,17 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt11464118",
+      "type": "movie",
+      "name": "Kovala",
+      "poster": "https://image.tmdb.org/t/p/w500/vY46M4ZFjX1ggwtGnmG3egXd76g.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uv48XVQajuVWUwKxu5i4xkPB1xv.jpg",
+      "description": "Film, hayatı rap ile kovalayanların hikayesini konu ediyor. Filmin başrolünü rapçi Stabil üstleniyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tmdb:843194",
       "type": "movie",
       "name": "Bir Başka Şehir",
@@ -31,17 +31,6 @@
       "description": "Milyonlarca kişinin yaşadığı İstanbul'da herkesin başka bir hikayesi bulunuyor. \"Bir Başka Şehir\" meslekleri, yaşam tarzları ve bakış açılarıyla diğerlerinden çok daha farklı bir hikayeye sahip olan kişilerin yaşamlarına odaklanıyor.",
       "genres": [],
       "releaseInfo": "2021",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:845370",
-      "type": "movie",
-      "name": "Son Süngerci",
-      "poster": "https://image.tmdb.org/t/p/w500/rrdrO29u3JO9Yeqmgf5rpbxNHWt.jpg",
-      "background": null,
-      "description": "Suya giren her dalgıç ekmek parasının peşindeydi. Yolculuk hep daha derine hep daha büyük, daha çok süngere oldu. Aynı tekneyi paylaşan denizciler kader arkadaşlığı yaşarken efsane kaptanlar sünger tarlalarını diğer denizcilerden saklamak için türlü numaralar çevirdi.",
-      "genres": [],
-      "releaseInfo": "2012",
       "imdbRating": null
     },
     {
@@ -86,6 +75,17 @@
       "description": "Henüz 17 yaşında olmasına rağmen rap müzik dünyasında adını duyuran \"OHASH\" bugünlere nasıl geldi? Babasıyla İran'dan Türkiye'ye uzanan yolculuğu ve burada kurdukları hayat onu nasıl etkiledi? Bu bölümde bu soruların ve daha fazlasının cevaplarını bulacaksınız.",
       "genres": [],
       "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:845370",
+      "type": "movie",
+      "name": "Son Süngerci",
+      "poster": "https://image.tmdb.org/t/p/w500/rrdrO29u3JO9Yeqmgf5rpbxNHWt.jpg",
+      "background": null,
+      "description": "Suya giren her dalgıç ekmek parasının peşindeydi. Yolculuk hep daha derine hep daha büyük, daha çok süngere oldu. Aynı tekneyi paylaşan denizciler kader arkadaşlığı yaşarken efsane kaptanlar sünger tarlalarını diğer denizcilerden saklamak için türlü numaralar çevirdi.",
+      "genres": [],
+      "releaseInfo": "2012",
       "imdbRating": null
     }
   ]

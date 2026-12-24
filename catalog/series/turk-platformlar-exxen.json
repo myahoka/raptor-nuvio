@@ -1,15 +1,158 @@
 {
   "metas": [
     {
-      "id": "tt1831164",
+      "id": "tt38896081",
       "type": "series",
-      "name": "Leyla ile Mecnun",
-      "poster": "https://image.tmdb.org/t/p/w500/3jPLJJXbFabb29mOxZOK0xctcy6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aEQEIXDmjd9otezUu64VFmpO51K.jpg",
-      "description": "Aynı gün, aynı hastanede dünyaya gelen iki bebek, yatak sayısının azlığından dolayı yan yana yatırılırlar. Ailelerinin \"doğar doğmaz birbirlerini buldular\" sözü üzerine beşik kertmesi yapılan bebekler, isimlerini de efsane aşıklar Leylâ ile Mecnun'dan alırlar.\n\nAradan 25 yıl geçer. Bir sabah ailesi Mecnun'a durumu anlatır ve Leyla'yı istemeye giderler. Mecnun başta bu durumdan rahatsızlık duysa da Leyla'yı görür görmez aşık olur. Onu etkilemek için ne yapacağını bilemeyen Mecnun, bir gece rüyasında ak sakallı dedeyi görür. Ak sakallı dedenin rüyalarından çıkıp Mecnun ile beraber yaşamaya başlamasıyla da işler karışır.",
+      "name": "Karma",
+      "poster": "https://image.tmdb.org/t/p/w500/hhsoEvFlf8R4ivCWEsusaovmkMG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6kLHb8RIxJrKaawzp4Sm0cy4jaY.jpg",
+      "description": "30’lu yaşların sonunda olan ve aynı evi paylaşan iki yakın arkadaş Erman ve Ozan’ın hayatları, dışarıdan bakıldığında düzenli ve sıradan görünür. Fakat yaşadıkları apartman ve çevresindeki insanlar yüzünden her günleri hiç ummadıkları bir kaosa dönüşür. “Karma”, sakin tavırları ve çözüm odaklı bakışlarıyla bu kaosun üstesinden gelen iki arkadaşın hikayesini anlatıyor.",
       "genres": [],
-      "releaseInfo": "2011",
-      "imdbRating": "8.1"
+      "releaseInfo": "2025",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt36163026",
+      "type": "series",
+      "name": "Kara Kenan",
+      "poster": "https://image.tmdb.org/t/p/w500/txlswG8QBHeHXJ5LYbgmYCyMzPu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/85KLLVx3I0mwgJdAqUaTTGxbVym.jpg",
+      "description": "Saygınlığını Don Vito Corleone’den, öfkesini Tony Soprano’dan, efkarını Thomas Shelby’den, cesaretini ise atalarından alan Kara Kenan; İstanbul alemine giriş yapıyor. Onun tarzı, bildiğiniz mafyalardan çok ama çok farklı.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt35113031",
+      "type": "series",
+      "name": "Tertemiz",
+      "poster": "https://image.tmdb.org/t/p/w500/vUEoccgTd3WKze09RpuDgpdutKj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/40Tew95WMa1ZXll6kK03QrL4xeT.jpg",
+      "description": "Faysal ve Gülbahar, kanlı cinayet ve trajik intiharlar gibi karanlık olayların ardından temizlik yapan özel bir şirketin personelidir ve temizlik yaptıkları mekânlarda absürt, komik ve bazen de yürek burkan durumlarla karşılaşırlar.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tmdb:280866",
+      "type": "series",
+      "name": "Gibi - Yılbaşı Özel",
+      "poster": "https://image.tmdb.org/t/p/w500/cntzW5WgkBpF8K8fA2VA0OOZvH3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uwDDGkoTNJWa88DyQ7cTTp3Ny40.jpg",
+      "description": "Yılmaz, İlkkan ve Ersoy'un sönük yılbaşı gecesi, yeni yılın size yüklediği gereğinden fazla taşkın ve coşkulu duyguları dengeliyor ve herkese daha doğru bir eğlence vaat ediyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tmdb:230723",
+      "type": "series",
+      "name": "Nemlizade",
+      "poster": "https://image.tmdb.org/t/p/w500/jBYvly9QlXQvwtTAGG18a5jh7Dc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
+      "description": "Mahalleye gelen kamera sahibi Kamil'in mahallede Onur'la karşılaşması ile Onur'un hayatında olanları çekmeye başlar ve olaylar birbirini izler",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tmdb:273415",
+      "type": "series",
+      "name": "Karşılaşmalar",
+      "poster": "https://image.tmdb.org/t/p/w500/pN9MvNB69jiy9Q54LU7CexGW8pI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ascg3JHKijCTqHraSkWEdGF1ixR.jpg",
+      "description": "İnsan doğası gereği sosyal bir varlıktır. Bu sosyallik bazen hayatı kolaylaştırırken bazen de işleri içinden çıkılmaz bir hale sokar. \"Karşılaşmalar\", tam da buradan yola çıkarak günlük hayatta “bu kadar da olmaz” denilen karşılaşmaları her bölümde farklı oyuncular ve konularla ele alıyor.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt21766660",
+      "type": "series",
+      "name": "Yazgı",
+      "poster": "https://image.tmdb.org/t/p/w500/o2ODg0l88IRV4mJrPeKmIeOc6dm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/An9sENWQyexQRmlafT4GkyXJlWI.jpg",
+      "description": "Yazgı, yolları kesişen iki gencin hayatına odaklanıyor. Birbirlerini tanımadan büyüyen iki gencin yolu, beklenmedik bir zamanda kesişir. İkisi birlikte zaman geçirdikçe aralarında farklı bir bağ gelişir ve aşık olurlar.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": null
+    },
+    {
+      "id": "tt20319260",
+      "type": "series",
+      "name": "Sadece Arkadaşız",
+      "poster": "https://image.tmdb.org/t/p/w500/mqOD3FhBNNwxWBNVE4mjvtsQfSj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r3GE1HOfl4kptmNDdbf29GOmgTt.jpg",
+      "description": "Aynı evi paylaşmaya karar veren Ece ve Umut'un hayatı; Umut’un halasından gelen sürpriz bir kararla altüst olur. Tüm mal varlığını elinden çıkarmaya karar veren hala, elinde kalan tek evi ilk önce kim evlenirse ona bırakacaktır. Umut ve Ece, evliliğe sıcak bakmasalar da evin sahibi olabilmek için her gün farklı biriyle randevuya çıkarak doğru eşi aramaya başlarlar.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt26505945",
+      "type": "series",
+      "name": "Katarsis",
+      "poster": "https://image.tmdb.org/t/p/w500/xNGJdrB05DxSHpeyFuNdilGeS8O.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5zsCL3rOnGLtIX55zY25JMX4XQW.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt32857277",
+      "type": "series",
+      "name": "Tolgshow Çılgın Sezon",
+      "poster": "https://image.tmdb.org/t/p/w500/y3tfIQqUNJLSxQGQURbN34icVrM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wTY1HsZGB0WZFB4grcIcA7bm1bw.jpg",
+      "description": "“Arkadaşım” uzun bir aradan sonra sahnelere dönüyor! Hem de eskisinden bile neşeli, enerjik ve hazırcevap bir şekilde… Bu sezonda da “Yönetmen”in istekleriyle kılıktan kılığa, şekilden şekile girecek “Arkadaşım”ı zor ama eğlenceli anlar bekliyor.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt34819808",
+      "type": "series",
+      "name": "Anonim",
+      "poster": "https://image.tmdb.org/t/p/w500/mBLVA7fPGBs7bDKgprY5aMmBwYf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/twmnu92dqu6IDtQqhwZK3r32RZT.jpg",
+      "description": "Dünya tarihindeki garip olaylar günümüzde yaşansaydı ne olurdu? Ölmüş yakınlarıyla fotoğraf çektirenler, erkeklerin kadınların doğum acısını duymasını sağlayan yöntemler, ilk olimpiyatlardaki enteresan kurallar… \"Anonim\" bu sorunun cevabını farklı örnekler üzerinden arıyor.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt16711824",
+      "type": "series",
+      "name": "Aşk Kumardır",
+      "poster": "https://image.tmdb.org/t/p/w500/inSWnomV5mHjXSiWpVepqcSJdw1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lz0YGhvo7TJ9KVmgVZgSrrqMdtX.jpg",
+      "description": "Genellikle kentli ve orta sınıf bireylerin merkezde olduğu; zeki, sıradan, maço, nevrotik, kafası karışık, dominant, çapkın, duygusal, öngörülemez ve eğlenceli karakterlerin ilişkilerine, iletişimsizliklerine ve çatışmalarına tanık olun.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt23738874",
+      "type": "series",
+      "name": "Esnaf",
+      "poster": "https://image.tmdb.org/t/p/w500/l1XzfBxaCABfvL17qWvWOkM1IIt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sN45NZ71ejE2NF2OvbwTZfdtuvJ.jpg",
+      "description": "Mehmet Yalçınkaya, ülkenin dört bir yanındaki esnaf lokantalarının saklı kalmış hikayelerini gün yüzüne çıkartıyor. Esnaf lokantalarından yola çıkarak, geçmişten geleceğe taşınması gereken ahilik kültürü mirasları ilk kez kayıt altına alınıyor.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt16457404",
+      "type": "series",
+      "name": "Arabeskin Aşık Kadınları",
+      "poster": "https://image.tmdb.org/t/p/w500/sm0gDEvgceVHhAb9V2YpV6fGcDS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/a6U3HMdeoveUXDjvDBT5zcqti4S.jpg",
+      "description": "Milyonları etkileyen arabesk müziğin erkek starları baba, imparator ve kral olurken; kadın yıldızları kaybetti, kaybettirildi. Kimi aldatıldı, kiminin her şeyi elinden alındı, yüzüne kezzap atıldı, kimi şaibeli bir trafik kazasında can verdi. Arabeskin kadınları, neden söyledikleri şarkılarda anlattıkları hikayelerin kahramanı oldu? Bu belgesel, erkek iktidarının gölgesindeki bu melankolik dünyada kaybolan kadınların izini sürüyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt13675832",
@@ -34,39 +177,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt0426790",
-      "type": "series",
-      "name": "Sihirli Annem",
-      "poster": "https://image.tmdb.org/t/p/w500/kSoW7WVBuFokt38rqngOPOvFnRa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5JNGrkhkTj9Q9x3e98BB6WrcdoC.jpg",
-      "description": "İlk karısı ölünce çocukları Cem ve Ceren ile yaşayan Sadık, periliğinden habersiz olduğu Betüş ile evlenir ve sonra da Betüş gibi peri olan kimsesiz Çilek'i de evlatlık olarak alırlar. Kızlarının bir fani ile evlenmesini bir türlü kabullenmeyen Dudu, bu sevimli aileye karşı sürekli yeni sihirler yapar. Üstelik Dudu'nun kocası Taci de bir fanidir, ama Dudu kıskançlığından dolayı onu bir köpeğe dönüştürmüştür...",
-      "genres": [],
-      "releaseInfo": "2003",
-      "imdbRating": "5.1"
-    },
-    {
-      "id": "tmdb:230723",
-      "type": "series",
-      "name": "Nemlizade",
-      "poster": "https://image.tmdb.org/t/p/w500/jBYvly9QlXQvwtTAGG18a5jh7Dc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
-      "description": "Mahalleye gelen kamera sahibi Kamil'in mahallede Onur'la karşılaşması ile Onur'un hayatında olanları çekmeye başlar ve olaylar birbirini izler",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "4.0"
-    },
-    {
-      "id": "tt3038248",
-      "type": "series",
-      "name": "MasterChef Junior",
-      "poster": "https://image.tmdb.org/t/p/w500/eF6jXEiUcUtwrg3k4aI7qSTVJpR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ac0B0qGk8exaojvfWFkk3SWuom9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2013",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt13856804",
       "type": "series",
       "name": "Ölüm Zamanı",
@@ -76,17 +186,6 @@
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tmdb:273415",
-      "type": "series",
-      "name": "Karşılaşmalar",
-      "poster": "https://image.tmdb.org/t/p/w500/pN9MvNB69jiy9Q54LU7CexGW8pI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/Ascg3JHKijCTqHraSkWEdGF1ixR.jpg",
-      "description": "İnsan doğası gereği sosyal bir varlıktır. Bu sosyallik bazen hayatı kolaylaştırırken bazen de işleri içinden çıkılmaz bir hale sokar. \"Karşılaşmalar\", tam da buradan yola çıkarak günlük hayatta “bu kadar da olmaz” denilen karşılaşmaları her bölümde farklı oyuncular ve konularla ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt13364024",
@@ -100,15 +199,15 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt2493230",
+      "id": "tmdb:126537",
       "type": "series",
-      "name": "No Limit",
-      "poster": "https://image.tmdb.org/t/p/w500/6PURJiQk1ZJ7EoS342CMvIS2uWp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ta1LRHhhfimrNYTsh7MGOfpDYv7.jpg",
-      "description": "",
+      "name": "Tolgshow Filtresiz",
+      "poster": "https://image.tmdb.org/t/p/w500/gshO6NS7TlZaRl4KZcKCzJxSaQn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kJ8uHMRok9NnwGsogMQxjkwvLpp.jpg",
+      "description": "Arkadaşım yepyeni bir sezona, yepyeni bir enerjiyle başlıyor. Yönetmenle bitmek tükenmek bilmeyen atışmaları her zamankinden daha eğlenceli. Hem de filtresiz!",
       "genres": [],
-      "releaseInfo": "2012",
-      "imdbRating": "6.9"
+      "releaseInfo": "2021",
+      "imdbRating": "7.3"
     },
     {
       "id": "tt13717946",
@@ -122,17 +221,6 @@
       "imdbRating": "1.0"
     },
     {
-      "id": "tmdb:126537",
-      "type": "series",
-      "name": "Tolgshow Filtresiz",
-      "poster": "https://image.tmdb.org/t/p/w500/gshO6NS7TlZaRl4KZcKCzJxSaQn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kJ8uHMRok9NnwGsogMQxjkwvLpp.jpg",
-      "description": "Arkadaşım yepyeni bir sezona, yepyeni bir enerjiyle başlıyor. Yönetmenle bitmek tükenmek bilmeyen atışmaları her zamankinden daha eğlenceli. Hem de filtresiz!",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt13691420",
       "type": "series",
       "name": "Yetiş Zeynep",
@@ -142,28 +230,6 @@
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": "4.5"
-    },
-    {
-      "id": "tt21766660",
-      "type": "series",
-      "name": "Yazgı",
-      "poster": "https://image.tmdb.org/t/p/w500/o2ODg0l88IRV4mJrPeKmIeOc6dm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/An9sENWQyexQRmlafT4GkyXJlWI.jpg",
-      "description": "Yazgı, yolları kesişen iki gencin hayatına odaklanıyor. Birbirlerini tanımadan büyüyen iki gencin yolu, beklenmedik bir zamanda kesişir. İkisi birlikte zaman geçirdikçe aralarında farklı bir bağ gelişir ve aşık olurlar.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": null
-    },
-    {
-      "id": "tt38896081",
-      "type": "series",
-      "name": "Karma",
-      "poster": "https://image.tmdb.org/t/p/w500/hhsoEvFlf8R4ivCWEsusaovmkMG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6kLHb8RIxJrKaawzp4Sm0cy4jaY.jpg",
-      "description": "30’lu yaşların sonunda olan ve aynı evi paylaşan iki yakın arkadaş Erman ve Ozan’ın hayatları, dışarıdan bakıldığında düzenli ve sıradan görünür. Fakat yaşadıkları apartman ve çevresindeki insanlar yüzünden her günleri hiç ummadıkları bir kaosa dönüşür. “Karma”, sakin tavırları ve çözüm odaklı bakışlarıyla bu kaosun üstesinden gelen iki arkadaşın hikayesini anlatıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.0"
     },
     {
       "id": "tt13528822",
@@ -177,17 +243,6 @@
       "imdbRating": "4.0"
     },
     {
-      "id": "tt20319260",
-      "type": "series",
-      "name": "Sadece Arkadaşız",
-      "poster": "https://image.tmdb.org/t/p/w500/mqOD3FhBNNwxWBNVE4mjvtsQfSj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r3GE1HOfl4kptmNDdbf29GOmgTt.jpg",
-      "description": "Aynı evi paylaşmaya karar veren Ece ve Umut'un hayatı; Umut’un halasından gelen sürpriz bir kararla altüst olur. Tüm mal varlığını elinden çıkarmaya karar veren hala, elinde kalan tek evi ilk önce kim evlenirse ona bırakacaktır. Umut ve Ece, evliliğe sıcak bakmasalar da evin sahibi olabilmek için her gün farklı biriyle randevuya çıkarak doğru eşi aramaya başlarlar.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt13247296",
       "type": "series",
       "name": "Şeref Bey",
@@ -197,28 +252,6 @@
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": "5.2"
-    },
-    {
-      "id": "tt13437388",
-      "type": "series",
-      "name": "Hükümsüz",
-      "poster": "https://image.tmdb.org/t/p/w500/i6t3GScKxSuF5A65qjQymEpo9au.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fknQJBBVT5d4yVxOJM4cfWK5sqM.jpg",
-      "description": "“Katledilen hayallerin gerçek hayat hikayeleri” başlığıyla paylaşılan posterde gazete kupürleri yer alıyor ve gerçek olayların manşetleri göze çarpıyor. Bu manşetlerde kadın cinayetleri vurgusu çoğunlukla yer alıyor ve dizinin temelinde bu olayların anlatılması bekleniyor. Dizinin diğer yapımlar gibi bir mini dizi formatında olması ve şimdilik tek sezon yayınlanması planlar arasında.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt13748376",
-      "type": "series",
-      "name": "İlginç Bazı Olaylar",
-      "poster": "https://image.tmdb.org/t/p/w500/flVCSLaAGjCCm8Cp7yBwNtWh7je.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hdv51YXV5A1jTcq95Ectcxvg4PS.jpg",
-      "description": "İbo, hayallerinin peşinden koşmayıp Bursa'da ailesinin yanında kalmaya devam etseydi nasıl bir hayatı olurdu? Nişanlısı tarafından terk edilen ve ailesiyle beraber yaşayan 37 yaşındaki İbo acaba ailesinin çizdiği yoldan mı gidecek, yoksa kendi yolunu mu çizecek?",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "6.2"
     },
     {
       "id": "tt13712772",
@@ -232,15 +265,37 @@
       "imdbRating": "4.0"
     },
     {
-      "id": "tt26505945",
+      "id": "tt13712168",
       "type": "series",
-      "name": "Katarsis",
-      "poster": "https://image.tmdb.org/t/p/w500/xNGJdrB05DxSHpeyFuNdilGeS8O.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5zsCL3rOnGLtIX55zY25JMX4XQW.jpg",
-      "description": "",
+      "name": "Süprizimiz Var",
+      "poster": "https://image.tmdb.org/t/p/w500/ii66wvtEhxgkLnWnoEoRDZswZ7F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2DSMdxtVDE1x4TnaPnB8uwvOGRp.jpg",
+      "description": "Bir hayalin gerçek olduğu anlara tanık olmak ister misiniz? Peki, bugün en sevdiklerinizin hayallerini gerçekleştirmeye ne dersiniz? Bu program hem sürpriz yapanı, hem de sürpriz yapılanı mutlu ediyor. Acun Ilıcalı'nın sürprizlerine hazır olun!",
       "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.5"
+      "releaseInfo": "2021",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt13748376",
+      "type": "series",
+      "name": "İlginç Bazı Olaylar",
+      "poster": "https://image.tmdb.org/t/p/w500/flVCSLaAGjCCm8Cp7yBwNtWh7je.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hdv51YXV5A1jTcq95Ectcxvg4PS.jpg",
+      "description": "İbo, hayallerinin peşinden koşmayıp Bursa'da ailesinin yanında kalmaya devam etseydi nasıl bir hayatı olurdu? Nişanlısı tarafından terk edilen ve ailesiyle beraber yaşayan 37 yaşındaki İbo acaba ailesinin çizdiği yoldan mı gidecek, yoksa kendi yolunu mu çizecek?",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt13437388",
+      "type": "series",
+      "name": "Hükümsüz",
+      "poster": "https://image.tmdb.org/t/p/w500/i6t3GScKxSuF5A65qjQymEpo9au.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fknQJBBVT5d4yVxOJM4cfWK5sqM.jpg",
+      "description": "“Katledilen hayallerin gerçek hayat hikayeleri” başlığıyla paylaşılan posterde gazete kupürleri yer alıyor ve gerçek olayların manşetleri göze çarpıyor. Bu manşetlerde kadın cinayetleri vurgusu çoğunlukla yer alıyor ve dizinin temelinde bu olayların anlatılması bekleniyor. Dizinin diğer yapımlar gibi bir mini dizi formatında olması ve şimdilik tek sezon yayınlanması planlar arasında.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt13707550",
@@ -254,17 +309,6 @@
       "imdbRating": null
     },
     {
-      "id": "tt13712168",
-      "type": "series",
-      "name": "Süprizimiz Var",
-      "poster": "https://image.tmdb.org/t/p/w500/ii66wvtEhxgkLnWnoEoRDZswZ7F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2DSMdxtVDE1x4TnaPnB8uwvOGRp.jpg",
-      "description": "Bir hayalin gerçek olduğu anlara tanık olmak ister misiniz? Peki, bugün en sevdiklerinizin hayallerini gerçekleştirmeye ne dersiniz? Bu program hem sürpriz yapanı, hem de sürpriz yapılanı mutlu ediyor. Acun Ilıcalı'nın sürprizlerine hazır olun!",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "4.0"
-    },
-    {
       "id": "tt13736352",
       "type": "series",
       "name": "Kesin Yaşanmıştır",
@@ -274,17 +318,6 @@
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36163026",
-      "type": "series",
-      "name": "Kara Kenan",
-      "poster": "https://image.tmdb.org/t/p/w500/txlswG8QBHeHXJ5LYbgmYCyMzPu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/85KLLVx3I0mwgJdAqUaTTGxbVym.jpg",
-      "description": "Saygınlığını Don Vito Corleone’den, öfkesini Tony Soprano’dan, efkarını Thomas Shelby’den, cesaretini ise atalarından alan Kara Kenan; İstanbul alemine giriş yapıyor. Onun tarzı, bildiğiniz mafyalardan çok ama çok farklı.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
     },
     {
       "id": "tmdb:196146",
@@ -320,28 +353,6 @@
       "imdbRating": null
     },
     {
-      "id": "tt32857277",
-      "type": "series",
-      "name": "Tolgshow Çılgın Sezon",
-      "poster": "https://image.tmdb.org/t/p/w500/y3tfIQqUNJLSxQGQURbN34icVrM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wTY1HsZGB0WZFB4grcIcA7bm1bw.jpg",
-      "description": "“Arkadaşım” uzun bir aradan sonra sahnelere dönüyor! Hem de eskisinden bile neşeli, enerjik ve hazırcevap bir şekilde… Bu sezonda da “Yönetmen”in istekleriyle kılıktan kılığa, şekilden şekile girecek “Arkadaşım”ı zor ama eğlenceli anlar bekliyor.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt35113031",
-      "type": "series",
-      "name": "Tertemiz",
-      "poster": "https://image.tmdb.org/t/p/w500/vUEoccgTd3WKze09RpuDgpdutKj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/40Tew95WMa1ZXll6kK03QrL4xeT.jpg",
-      "description": "Faysal ve Gülbahar, kanlı cinayet ve trajik intiharlar gibi karanlık olayların ardından temizlik yapan özel bir şirketin personelidir ve temizlik yaptıkları mekânlarda absürt, komik ve bazen de yürek burkan durumlarla karşılaşırlar.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt13745588",
       "type": "series",
       "name": "Özcan Show",
@@ -364,15 +375,15 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt16711824",
+      "id": "tt13731764",
       "type": "series",
-      "name": "Aşk Kumardır",
-      "poster": "https://image.tmdb.org/t/p/w500/inSWnomV5mHjXSiWpVepqcSJdw1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lz0YGhvo7TJ9KVmgVZgSrrqMdtX.jpg",
-      "description": "Genellikle kentli ve orta sınıf bireylerin merkezde olduğu; zeki, sıradan, maço, nevrotik, kafası karışık, dominant, çapkın, duygusal, öngörülemez ve eğlenceli karakterlerin ilişkilerine, iletişimsizliklerine ve çatışmalarına tanık olun.",
+      "name": "Süper 1 Takım",
+      "poster": "https://image.tmdb.org/t/p/w500/jYwcCKkL7iOJ1xX0wRTDZ5N4AsR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yXnx174fAhkBOn3K7CGBToeiVTt.jpg",
+      "description": "Bir kasabada doğup büyüyen Birce ile şehirde büyüyen teknoloji bağımlısı Birol'un hayatları bir çiftlikte kesişir. Bu ikisi, İkiyüzlü ordusunu durdurmak için süper güçlü bir ekip oluşturur. Ekibin üyeleri arasında bir ayı, bir robot ve bir tavuk var.",
       "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "4.0"
+      "releaseInfo": "2021",
+      "imdbRating": "10.0"
     },
     {
       "id": "tt13583468",
@@ -386,78 +397,12 @@
       "imdbRating": "1.0"
     },
     {
-      "id": "tt13731764",
-      "type": "series",
-      "name": "Süper 1 Takım",
-      "poster": "https://image.tmdb.org/t/p/w500/jYwcCKkL7iOJ1xX0wRTDZ5N4AsR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yXnx174fAhkBOn3K7CGBToeiVTt.jpg",
-      "description": "Bir kasabada doğup büyüyen Birce ile şehirde büyüyen teknoloji bağımlısı Birol'un hayatları bir çiftlikte kesişir. Bu ikisi, İkiyüzlü ordusunu durdurmak için süper güçlü bir ekip oluşturur. Ekibin üyeleri arasında bir ayı, bir robot ve bir tavuk var.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "10.0"
-    },
-    {
-      "id": "tt13685530",
-      "type": "series",
-      "name": "Kirli Çamaşırlar",
-      "poster": "https://image.tmdb.org/t/p/w500/lPkg7jqbTzNOrb2VMngdN2IovBD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7APYVk28EHzYcjENk4DSWVXpC6h.jpg",
-      "description": "Youtube'un fenomen ismi Orkun Işıtmak'tan sıra dışı bir şov! Burada sözler önemini kaybediyor, mimikler ve vücut dili ünlüleri eleveriyor... Orkun Işıtmak, ünlü konukları hakkındaki gerçekleri bir bir ortaya çıkarıyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt13748482",
-      "type": "series",
-      "name": "Stiller Konuşsun",
-      "poster": "https://image.tmdb.org/t/p/w500/nl90E7VS2pBa7bhpQmmQydhHxt2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9f8bGwT88x66ivlrzzjSGtPYaY9.jpg",
-      "description": "Burcu Esmersoy ve Raşit Bağzıbağlı'nın birlikte sundukları programda Türkiye'den ve dünyadan ünlü isimlerin her hali tepeden tırnağa mercek altına alınıyor. Modaya dair her şey Stiller Konuşsun'da konuşuluyor. En son trendler ve akımlar ilk kez seyirciyle buluşuyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": null
-    },
-    {
       "id": "tt13748440",
       "type": "series",
       "name": "Tasarım Evler",
       "poster": "https://image.tmdb.org/t/p/w500/H8XWkrxEdjT5X6n5FPhRvJ1oBA.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6ZC6SAKdzVCd99t0VhJCkJWXThQ.jpg",
       "description": "\"Ağır Mimar\" adlı Youtube kanalıyla tanınan Ömer Şanlı ile birbirinden farklı özellikleri bulunan, sıradışı, tasarım evleri gezmeye ve mimarları ile tanışmaya ne dersiniz?",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:280866",
-      "type": "series",
-      "name": "Gibi - Yılbaşı Özel",
-      "poster": "https://image.tmdb.org/t/p/w500/cntzW5WgkBpF8K8fA2VA0OOZvH3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uwDDGkoTNJWa88DyQ7cTTp3Ny40.jpg",
-      "description": "Yılmaz, İlkkan ve Ersoy'un sönük yılbaşı gecesi, yeni yılın size yüklediği gereğinden fazla taşkın ve coşkulu duyguları dengeliyor ve herkese daha doğru bir eğlence vaat ediyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.0"
-    },
-    {
-      "id": "tt34819808",
-      "type": "series",
-      "name": "Anonim",
-      "poster": "https://image.tmdb.org/t/p/w500/mBLVA7fPGBs7bDKgprY5aMmBwYf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/twmnu92dqu6IDtQqhwZK3r32RZT.jpg",
-      "description": "Dünya tarihindeki garip olaylar günümüzde yaşansaydı ne olurdu? Ölmüş yakınlarıyla fotoğraf çektirenler, erkeklerin kadınların doğum acısını duymasını sağlayan yöntemler, ilk olimpiyatlardaki enteresan kurallar… \"Anonim\" bu sorunun cevabını farklı örnekler üzerinden arıyor.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt13745576",
-      "type": "series",
-      "name": "Stalk Show",
-      "poster": "https://image.tmdb.org/t/p/w500/sENHvRQVhw8Aap0egyXRPb5naLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ka3IgJlp1LfMTlL45j5YTeRZJLV.jpg",
-      "description": "İyi bir \"stalker\" olduğunuzu sanıyorsanız bir de bu ekibi izledikten sonra düşünün. \"Stalk\"lanan kişi en detaylı şekilde inceleniyor, günün sonunda \"stalker\"larıyla yüzleşiyor. Bu yarışmada kazanmak öyle kolay değil.",
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": null
@@ -485,6 +430,39 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt13685530",
+      "type": "series",
+      "name": "Kirli Çamaşırlar",
+      "poster": "https://image.tmdb.org/t/p/w500/lPkg7jqbTzNOrb2VMngdN2IovBD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7APYVk28EHzYcjENk4DSWVXpC6h.jpg",
+      "description": "Youtube'un fenomen ismi Orkun Işıtmak'tan sıra dışı bir şov! Burada sözler önemini kaybediyor, mimikler ve vücut dili ünlüleri eleveriyor... Orkun Işıtmak, ünlü konukları hakkındaki gerçekleri bir bir ortaya çıkarıyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt13745576",
+      "type": "series",
+      "name": "Stalk Show",
+      "poster": "https://image.tmdb.org/t/p/w500/sENHvRQVhw8Aap0egyXRPb5naLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ka3IgJlp1LfMTlL45j5YTeRZJLV.jpg",
+      "description": "İyi bir \"stalker\" olduğunuzu sanıyorsanız bir de bu ekibi izledikten sonra düşünün. \"Stalk\"lanan kişi en detaylı şekilde inceleniyor, günün sonunda \"stalker\"larıyla yüzleşiyor. Bu yarışmada kazanmak öyle kolay değil.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tt13748482",
+      "type": "series",
+      "name": "Stiller Konuşsun",
+      "poster": "https://image.tmdb.org/t/p/w500/nl90E7VS2pBa7bhpQmmQydhHxt2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9f8bGwT88x66ivlrzzjSGtPYaY9.jpg",
+      "description": "Burcu Esmersoy ve Raşit Bağzıbağlı'nın birlikte sundukları programda Türkiye'den ve dünyadan ünlü isimlerin her hali tepeden tırnağa mercek altına alınıyor. Modaya dair her şey Stiller Konuşsun'da konuşuluyor. En son trendler ve akımlar ilk kez seyirciyle buluşuyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
       "id": "tt13776918",
       "type": "series",
       "name": "Sağlıklı Kaçamak",
@@ -505,17 +483,6 @@
       "genres": [],
       "releaseInfo": "2021",
       "imdbRating": "1.0"
-    },
-    {
-      "id": "tt13680536",
-      "type": "series",
-      "name": "Zeynep Bastık ve Konukları",
-      "poster": "https://image.tmdb.org/t/p/w500/6o8YVZOwfgwmykk4rMK0LPEtCEK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3UWO1Dd6YlJdqnO5UUaiHEGtHo1.jpg",
-      "description": "Zeynep Bastik, misafirlerine özel sürprizlerle hem onları hem de seyirciyi evinde bir müzik şölenine davet ediyor.",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "5.0"
     },
     {
       "id": "tmdb:131136",
@@ -540,15 +507,48 @@
       "imdbRating": "10.0"
     },
     {
-      "id": "tt23738874",
+      "id": "tt13680536",
       "type": "series",
-      "name": "Esnaf",
-      "poster": "https://image.tmdb.org/t/p/w500/l1XzfBxaCABfvL17qWvWOkM1IIt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sN45NZ71ejE2NF2OvbwTZfdtuvJ.jpg",
-      "description": "Mehmet Yalçınkaya, ülkenin dört bir yanındaki esnaf lokantalarının saklı kalmış hikayelerini gün yüzüne çıkartıyor. Esnaf lokantalarından yola çıkarak, geçmişten geleceğe taşınması gereken ahilik kültürü mirasları ilk kez kayıt altına alınıyor.",
+      "name": "Zeynep Bastık ve Konukları",
+      "poster": "https://image.tmdb.org/t/p/w500/6o8YVZOwfgwmykk4rMK0LPEtCEK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3UWO1Dd6YlJdqnO5UUaiHEGtHo1.jpg",
+      "description": "Zeynep Bastik, misafirlerine özel sürprizlerle hem onları hem de seyirciyi evinde bir müzik şölenine davet ediyor.",
       "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.0"
+      "releaseInfo": "2020",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt13685426",
+      "type": "series",
+      "name": "Garaj",
+      "poster": "https://image.tmdb.org/t/p/w500/m3ndJdH1RoeObzXmIjpPwDiE4r4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ktQrRRapHKdn97JZaRZHFnOkRHX.jpg",
+      "description": "Rüya arabalar, detaylı incelemeler, nefes kesen challengelar ve keyifli sohbetler. \"Garaj Exxen\" araba tutkunları için her detayın düşünüldüğü, özenle hazırlanmış bir program.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tmdb:133229",
+      "type": "series",
+      "name": "103 Gol",
+      "poster": "https://image.tmdb.org/t/p/w500/wIkOvL2bvfhvf0GXImH1LfkCcpL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3deP1IuGdDy3XgJLapXR57f7gXJ.jpg",
+      "description": "Süper Lig tarihinin galibiyet, puan ve gol rekorunu hala elinde bulunduran efsane bir takım. Fenerbahçe’nin unutulmaz 1988-89 sezonunun hikayesi… 4 bölümden oluşan bu belgeselde, başarının kahramanları o günleri kendileri anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "10.0"
+    },
+    {
+      "id": "tt13813630",
+      "type": "series",
+      "name": "Hayalimdeki Düğün",
+      "poster": "https://image.tmdb.org/t/p/w500/mk4D0jzskMnO0szdZisH1RqOKxO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w99mpGDvlk4G8KwerqnvvrqbCDK.jpg",
+      "description": "Rüya gibi diye tabir edilebilecek düğünlerin hazırlık aşamalarını, yaşanan stresi, heyecanı, güzel ve duygusal anları; düğün sahipleri, davetliler ve organizatörlerden dinleyin.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": "10.0"
     }
   ]
 }
