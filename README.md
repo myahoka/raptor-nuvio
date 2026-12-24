@@ -3,7 +3,7 @@
 Türkçe film ve dizi **katalog** eklentisi (Nuvio / Stremio uyumlu).
 Sadece katalog verir: platformlar, türler, popüler, son eklenen,
 IMDb yüksek puanlı ve yerli listeler. İzleme kaynağı vermez, içerik barındırmaz.
-Canlı TV bölümünde yalnızca resmi ücretsiz yayınlar (TRT) bulunur.
+Canlı TV kataloğu kanal listesini verir; izleme kaynağı herkesin kendi eklentisinden gelir.
 
 Veriler TMDB kaynaklıdır. Bu ürün TMDB API'sini kullanır ancak TMDB tarafından
 onaylanmamış veya sertifikalandırılmamıştır.
