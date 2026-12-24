@@ -1,6 +1,6 @@
 {
   "id": "io.github.myahoka.raptor2",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "name": "Raptor",
   "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
@@ -72,6 +72,94 @@
       "type": "series",
       "id": "yerli",
       "name": "Yerli Diziler",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-ulusal",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-haber",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-spor",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-belgesel-yasam",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-cocuk",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-muzik",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-film",
+      "name": "Kanallar",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "canli-tum-kanallar",
+      "name": "Kanallar",
       "extra": [
         {
           "name": "skip",
