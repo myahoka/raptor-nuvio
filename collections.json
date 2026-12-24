@@ -1063,7 +1063,7 @@
         "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg"
       }
     ],
-    "pinToTop": true,
+    "pinToTop": false,
     "viewMode": "TABBED_GRID",
     "showAllTab": true
   }
