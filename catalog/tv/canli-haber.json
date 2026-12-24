@@ -8,7 +8,7 @@
         "Haber"
       ],
       "description": "TRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-haber.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-haber.jpg",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Haber"
       ],
       "description": "A Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-haber.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a-haber.jpg",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Haber"
       ],
       "description": "Habertürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haberturk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-haberturk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Haber"
       ],
       "description": "NTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ntv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Haber"
       ],
       "description": "CNN Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnn-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cnn-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Haber"
       ],
       "description": "Haber Global canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-haber-global.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-haber-global.jpg",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Haber"
       ],
       "description": "TV100 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv100.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv100.jpg",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Haber"
       ],
       "description": "Halk TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-halk-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-halk-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Haber"
       ],
       "description": "Sözcü TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-sozcu-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-sozcu-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Haber"
       ],
       "description": "Tele1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tele1.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tele1.jpg",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +118,7 @@
         "Haber"
       ],
       "description": "TGRT Haber canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tgrt-haber.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tgrt-haber.jpg",
       "posterShape": "landscape"
     },
     {
@@ -129,7 +129,7 @@
         "Haber"
       ],
       "description": "Bengü Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bengu-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bengu-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +140,7 @@
         "Haber"
       ],
       "description": "KRT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-krt.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-krt.jpg",
       "posterShape": "landscape"
     },
     {
@@ -151,7 +151,7 @@
         "Haber"
       ],
       "description": "Ulusal Kanal canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ulusal-kanal.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ulusal-kanal.jpg",
       "posterShape": "landscape"
     },
     {
@@ -162,7 +162,7 @@
         "Haber"
       ],
       "description": "TRT World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-world.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-world.jpg",
       "posterShape": "landscape"
     },
     {
@@ -173,7 +173,7 @@
         "Haber"
       ],
       "description": "Bloomberg HT canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bloomberg-ht.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bloomberg-ht.jpg",
       "posterShape": "landscape"
     },
     {
@@ -184,7 +184,7 @@
         "Haber"
       ],
       "description": "CNBC-e canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-cnbc-e.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-cnbc-e.jpg",
       "posterShape": "landscape"
     },
     {
@@ -195,7 +195,7 @@
         "Haber"
       ],
       "description": "Ekotürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ekoturk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ekoturk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -206,7 +206,7 @@
         "Haber"
       ],
       "description": "A Para canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a-para.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a-para.jpg",
       "posterShape": "landscape"
     },
     {
@@ -217,7 +217,7 @@
         "Haber"
       ],
       "description": "NTV Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-ntv-spor.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-ntv-spor.jpg",
       "posterShape": "landscape"
     }
   ]

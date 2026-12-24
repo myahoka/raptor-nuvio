@@ -8,7 +8,7 @@
         "Film"
       ],
       "description": "beIN Movies Premiere canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-premiere.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-premiere.jpg",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Film"
       ],
       "description": "beIN Movies Action canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-action.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-action.jpg",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Film"
       ],
       "description": "beIN Movies Family canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-family.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-family.jpg",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Film"
       ],
       "description": "MovieSmart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-moviesmart.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-moviesmart.jpg",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Film"
       ],
       "description": "Sinema TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-sinema-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-sinema-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Film"
       ],
       "description": "FX canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fx.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fx.jpg",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Film"
       ],
       "description": "FOX Life canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fox-life.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fox-life.jpg",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Film"
       ],
       "description": "beIN Movies Stars canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-stars.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-stars.jpg",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Film"
       ],
       "description": "beIN Movies Turk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-bein-movies-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-bein-movies-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Film"
       ],
       "description": "Dizi Smart canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dizi-smart.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-dizi-smart.jpg",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +118,7 @@
         "Film"
       ],
       "description": "Movie Smart Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-movie-smart-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-movie-smart-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -129,7 +129,7 @@
         "Film"
       ],
       "description": "FilmBox canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-filmbox.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-filmbox.jpg",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +140,7 @@
         "Film"
       ],
       "description": "Epic Drama canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-epic-drama.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-epic-drama.jpg",
       "posterShape": "landscape"
     },
     {
@@ -151,7 +151,7 @@
         "Film"
       ],
       "description": "FOX Crime canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-fox-crime.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-fox-crime.jpg",
       "posterShape": "landscape"
     },
     {
@@ -162,7 +162,7 @@
         "Film"
       ],
       "description": "13th Street canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-13th-street.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-13th-street.jpg",
       "posterShape": "landscape"
     },
     {
@@ -173,7 +173,7 @@
         "Film"
       ],
       "description": "Syfy canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-syfy.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-syfy.jpg",
       "posterShape": "landscape"
     },
     {
@@ -184,7 +184,7 @@
         "Film"
       ],
       "description": "Comedy Central canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-comedy-central.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-comedy-central.jpg",
       "posterShape": "landscape"
     }
   ]

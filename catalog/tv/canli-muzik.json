@@ -8,7 +8,7 @@
         "Müzik"
       ],
       "description": "TRT Müzik canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-muzik.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-muzik.jpg",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Müzik"
       ],
       "description": "Kral Pop canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-pop.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kral-pop.jpg",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Müzik"
       ],
       "description": "PowerTürk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-powerturk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-powerturk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Müzik"
       ],
       "description": "Number One canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-number-one.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-number-one.jpg",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Müzik"
       ],
       "description": "Dream Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-dream-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-dream-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Müzik"
       ],
       "description": "Kral TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kral-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Müzik"
       ],
       "description": "MTV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mtv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-mtv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Müzik"
       ],
       "description": "VH1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-vh1.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-vh1.jpg",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Müzik"
       ],
       "description": "Mezzo canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-mezzo.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-mezzo.jpg",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Müzik"
       ],
       "description": "Kral World canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kral-world.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kral-world.jpg",
       "posterShape": "landscape"
     }
   ]

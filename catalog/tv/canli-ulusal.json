@@ -8,7 +8,7 @@
         "Ulusal"
       ],
       "description": "TRT 1 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-1.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-1.jpg",
       "posterShape": "landscape"
     },
     {
@@ -19,7 +19,7 @@
         "Ulusal"
       ],
       "description": "TRT 2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-2.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-2.jpg",
       "posterShape": "landscape"
     },
     {
@@ -30,7 +30,7 @@
         "Ulusal"
       ],
       "description": "ATV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-atv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-atv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -41,7 +41,7 @@
         "Ulusal"
       ],
       "description": "Show TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-show-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-show-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -52,7 +52,7 @@
         "Ulusal"
       ],
       "description": "Kanal D canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-d.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kanal-d.jpg",
       "posterShape": "landscape"
     },
     {
@@ -63,7 +63,7 @@
         "Ulusal"
       ],
       "description": "Star TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-star-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-star-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -74,7 +74,7 @@
         "Ulusal"
       ],
       "description": "NOW canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-now.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-now.jpg",
       "posterShape": "landscape"
     },
     {
@@ -85,7 +85,7 @@
         "Ulusal"
       ],
       "description": "TV8 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv8.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
       "posterShape": "landscape"
     },
     {
@@ -96,7 +96,7 @@
         "Ulusal"
       ],
       "description": "Kanal 7 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-7.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kanal-7.jpg",
       "posterShape": "landscape"
     },
     {
@@ -107,7 +107,7 @@
         "Ulusal"
       ],
       "description": "Beyaz TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-beyaz-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-beyaz-tv.jpg",
       "posterShape": "landscape"
     },
     {
@@ -118,7 +118,7 @@
         "Ulusal"
       ],
       "description": "TRT Türk canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-turk.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-turk.jpg",
       "posterShape": "landscape"
     },
     {
@@ -129,7 +129,7 @@
         "Ulusal"
       ],
       "description": "TRT Avaz canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-avaz.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-avaz.jpg",
       "posterShape": "landscape"
     },
     {
@@ -140,7 +140,7 @@
         "Ulusal"
       ],
       "description": "TRT 4K canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-trt-4k.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-trt-4k.jpg",
       "posterShape": "landscape"
     },
     {
@@ -151,7 +151,7 @@
         "Ulusal"
       ],
       "description": "TV 360 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-tv-360.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv-360.jpg",
       "posterShape": "landscape"
     },
     {
@@ -162,7 +162,7 @@
         "Ulusal"
       ],
       "description": "Kanal 24 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-kanal-24.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-kanal-24.jpg",
       "posterShape": "landscape"
     },
     {
@@ -173,7 +173,7 @@
         "Ulusal"
       ],
       "description": "A2 canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-a2.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-a2.jpg",
       "posterShape": "landscape"
     },
     {
@@ -184,8 +184,19 @@
         "Ulusal"
       ],
       "description": "360 TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/animated/kanal-360-tv.gif",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-360-tv.jpg",
       "posterShape": "landscape"
+    },
+    {
+      "id": "tv:tv8",
+      "type": "tv",
+      "name": "TV8.5",
+      "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/kanal-tv8.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Ulusal"
+      ],
+      "description": "TV8.5 canlı TV kanalı"
     }
   ]
 }

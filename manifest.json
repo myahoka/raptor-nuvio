@@ -1,6 +1,6 @@
 {
   "id": "io.github.myahoka.raptor2",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "name": "Raptor",
   "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
@@ -742,7 +742,7 @@
     {
       "type": "movie",
       "id": "son-eklenen-populer",
-      "name": "Filmler",
+      "name": "Son Çıkan Popüler Filmler",
       "extra": [
         {
           "name": "skip",
@@ -753,7 +753,7 @@
     {
       "type": "series",
       "id": "diziler",
-      "name": "Diziler",
+      "name": "Popüler Diziler",
       "extra": [
         {
           "name": "skip",
@@ -764,7 +764,7 @@
     {
       "type": "movie",
       "id": "imdb",
-      "name": "Filmler",
+      "name": "IMDb Yüksek Puanlı Filmler",
       "extra": [
         {
           "name": "skip",
@@ -775,7 +775,7 @@
     {
       "type": "series",
       "id": "imdb",
-      "name": "Diziler",
+      "name": "IMDb Yüksek Puanlı Diziler",
       "extra": [
         {
           "name": "skip",
@@ -786,7 +786,7 @@
     {
       "type": "movie",
       "id": "yerli",
-      "name": "Filmler",
+      "name": "Yerli Filmler",
       "extra": [
         {
           "name": "skip",
@@ -797,7 +797,7 @@
     {
       "type": "series",
       "id": "yerli",
-      "name": "Diziler",
+      "name": "Yerli Diziler",
       "extra": [
         {
           "name": "skip",

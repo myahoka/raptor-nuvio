@@ -891,159 +891,6 @@
     "showAllTab": true
   },
   {
-    "id": "raptor-son-eklenen-populer",
-    "title": "Son Çıkan Popüler Filmler",
-    "folders": [
-      {
-        "id": "folder-sep",
-        "title": "Son Çıkan Popüler Filmler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "movie",
-            "catalogId": "son-eklenen-populer",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🔥",
-        "catalogSources": []
-      }
-    ],
-    "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true
-  },
-  {
-    "id": "raptor-diziler",
-    "title": "Diziler",
-    "folders": [
-      {
-        "id": "folder-diziler",
-        "title": "Diziler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "series",
-            "catalogId": "diziler",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "📺",
-        "catalogSources": []
-      }
-    ],
-    "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true
-  },
-  {
-    "id": "raptor-imdb-film",
-    "title": "IMDb Yüksek Puanlı Filmler",
-    "folders": [
-      {
-        "id": "folder-imdb-f",
-        "title": "IMDb Yüksek Puanlı Filmler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "movie",
-            "catalogId": "imdb",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "⭐",
-        "catalogSources": []
-      }
-    ],
-    "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true
-  },
-  {
-    "id": "raptor-imdb-dizi",
-    "title": "IMDb Yüksek Puanlı Diziler",
-    "folders": [
-      {
-        "id": "folder-imdb-d",
-        "title": "IMDb Yüksek Puanlı Diziler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "series",
-            "catalogId": "imdb",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "⭐",
-        "catalogSources": []
-      }
-    ],
-    "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true
-  },
-  {
-    "id": "raptor-yerli",
-    "title": "Yerli",
-    "folders": [
-      {
-        "id": "folder-yerli-f",
-        "title": "Yerli Filmler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "movie",
-            "catalogId": "yerli",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": false,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🇹🇷",
-        "catalogSources": []
-      },
-      {
-        "id": "folder-yerli-d",
-        "title": "Yerli Diziler",
-        "sources": [
-          {
-            "provider": "addon",
-            "addonId": "io.github.myahoka.raptor2",
-            "type": "series",
-            "catalogId": "yerli",
-            "genre": null,
-            "title": ""
-          }
-        ],
-        "hideTitle": false,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🇹🇷",
-        "catalogSources": []
-      }
-    ],
-    "pinToTop": true,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true
-  },
-  {
     "id": "raptor-canli-tv",
     "title": "Canlı TV",
     "folders": [
@@ -1062,7 +909,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-ulusal.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-ulusal.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-ulusal.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-ulusal.jpg"
       },
       {
         "id": "folder-tv1",
@@ -1079,7 +930,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-haber.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-haber.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-haber.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-haber.jpg"
       },
       {
         "id": "folder-tv2",
@@ -1096,7 +951,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-spor.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-spor.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-spor.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-spor.jpg"
       },
       {
         "id": "folder-tv3",
@@ -1113,7 +972,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg"
       },
       {
         "id": "folder-tv4",
@@ -1130,7 +993,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-cocuk.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-cocuk.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-cocuk.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-cocuk.jpg"
       },
       {
         "id": "folder-tv5",
@@ -1147,7 +1014,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-muzik.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-muzik.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-muzik.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-muzik.jpg"
       },
       {
         "id": "folder-tv6",
@@ -1164,7 +1035,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-film.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-film.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-film.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-film.jpg"
       },
       {
         "id": "folder-tv7",
@@ -1181,7 +1056,11 @@
         "hideTitle": false,
         "tileShape": "LANDSCAPE",
         "coverEmoji": "📺",
-        "catalogSources": []
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg",
+        "focusCoverUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg",
+        "focusGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg",
+        "hoverGifUrl": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg"
       }
     ],
     "pinToTop": true,
