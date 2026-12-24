@@ -1,6 +1,6 @@
 {
   "id": "io.github.myahoka.raptor2",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "name": "Raptor",
   "description": "Raptor: Türkçe film ve dizi katalogları. Sadece katalogdur; izleme kaynağı vermez, kaynaklar kendi eklentilerinizden gelir. Veriler TMDB kaynaklıdır.",
   "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
