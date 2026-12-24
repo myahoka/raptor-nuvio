@@ -9,14 +9,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-netflix",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-netflix",
             "title": ""
@@ -37,14 +37,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-disney",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-disney",
             "title": ""
@@ -65,14 +65,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-prime",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-prime",
             "title": ""
@@ -93,14 +93,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-max",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-max",
             "title": ""
@@ -121,14 +121,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-apple-tv",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-apple-tv",
             "title": ""
@@ -149,14 +149,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-mubi",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-mubi",
             "title": ""
@@ -177,14 +177,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-hulu",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-hulu",
             "title": ""
@@ -205,14 +205,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-paramount",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-paramount",
             "title": ""
@@ -233,14 +233,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "platformlar-peacock",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "platformlar-peacock",
             "title": ""
@@ -270,14 +270,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-exxen",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-exxen",
             "title": ""
@@ -298,14 +298,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-puhutv",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-puhutv",
             "title": ""
@@ -326,14 +326,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-tabii",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-tabii",
             "title": ""
@@ -354,14 +354,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-tod-tv",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-tod-tv",
             "title": ""
@@ -382,14 +382,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-tivibu",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-tivibu",
             "title": ""
@@ -410,14 +410,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turk-platformlar-d-smart-go",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turk-platformlar-d-smart-go",
             "title": ""
@@ -447,14 +447,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-aksiyon",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-aksiyon",
             "title": ""
@@ -475,14 +475,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-komedi",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-komedi",
             "title": ""
@@ -503,14 +503,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-dram",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-dram",
             "title": ""
@@ -531,14 +531,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-gerilim",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-gerilim",
             "title": ""
@@ -559,14 +559,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-korku",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-korku",
             "title": ""
@@ -587,14 +587,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-bilim-kurgu",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-bilim-kurgu",
             "title": ""
@@ -615,14 +615,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-macera",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-macera",
             "title": ""
@@ -643,14 +643,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-suc",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-suc",
             "title": ""
@@ -671,14 +671,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-gizem",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-gizem",
             "title": ""
@@ -699,14 +699,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-fantastik",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-fantastik",
             "title": ""
@@ -727,14 +727,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-animasyon",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-animasyon",
             "title": ""
@@ -755,14 +755,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-aile",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-aile",
             "title": ""
@@ -783,14 +783,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-romantik",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-romantik",
             "title": ""
@@ -811,14 +811,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-tarih",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-tarih",
             "title": ""
@@ -839,14 +839,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-savas",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-savas",
             "title": ""
@@ -867,14 +867,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-belgesel",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-belgesel",
             "title": ""
@@ -895,14 +895,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-muzik",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-muzik",
             "title": ""
@@ -919,14 +919,14 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "turler-western",
             "title": ""
           },
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "turler-western",
             "title": ""
@@ -956,7 +956,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "son-eklenen-populer",
             "genre": null,
@@ -983,7 +983,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "diziler",
             "genre": null,
@@ -1010,7 +1010,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "imdb",
             "genre": null,
@@ -1037,7 +1037,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "imdb",
             "genre": null,
@@ -1064,7 +1064,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "movie",
             "catalogId": "yerli",
             "genre": null,
@@ -1082,7 +1082,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "series",
             "catalogId": "yerli",
             "genre": null,
@@ -1109,7 +1109,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-ulusal",
             "title": ""
@@ -1126,7 +1126,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-haber",
             "title": ""
@@ -1143,7 +1143,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-spor",
             "title": ""
@@ -1160,7 +1160,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-belgesel-yasam",
             "title": ""
@@ -1177,7 +1177,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-cocuk",
             "title": ""
@@ -1194,7 +1194,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-muzik",
             "title": ""
@@ -1211,7 +1211,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-film",
             "title": ""
@@ -1228,7 +1228,7 @@
         "sources": [
           {
             "provider": "addon",
-            "addonId": "io.github.myahoka.raptor",
+            "addonId": "io.github.myahoka.raptor2",
             "type": "tv",
             "catalogId": "canli-tum-kanallar",
             "title": ""
