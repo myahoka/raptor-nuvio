@@ -1495,6 +1495,28 @@
    "description": "tabii TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
    "poster": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/logos-uniform/tabii-tv.jpg",
    "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-exxen",
+   "type": "tv",
+   "name": "Exxen",
+   "genres": [
+    "Ulusal"
+   ],
+   "description": "Exxen canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/logos-uniform/exxen.jpg",
+   "posterShape": "landscape"
+  },
+  {
+   "id": "raptor-tv-tod-tv",
+   "type": "tv",
+   "name": "TOD TV",
+   "genres": [
+    "Ulusal"
+   ],
+   "description": "TOD TV canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
+   "poster": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/logos-uniform/tod-tv.jpg",
+   "posterShape": "landscape"
   }
  ]
 }
