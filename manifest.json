@@ -1,25 +1,124 @@
 {
-  "id": "io.github.myahoka.raptor2",
-  "version": "1.7.0",
-  "name": "Raptor",
-  "description": "Raptor: Türkçe koleksiyon ve rozet düzeni. İçerikler canlı TMDB kataloglarından gelir; sadece katalogdur, izleme kaynağı vermez.",
-  "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
-  "resources": [
-    {
-      "name": "catalog",
-      "types": [
-        "movie",
-        "series"
-      ]
-    }
-  ],
-  "types": [
-    "movie",
-    "series"
-  ],
-  "catalogs": [],
-  "behaviorHints": {
-    "configurable": false,
-    "adult": false
+ "id": "io.github.myahoka.raptor2",
+ "version": "1.8.0",
+ "name": "Raptor",
+ "description": "Raptor: Türkçe koleksiyon ve rozet düzeni. İçerikler canlı TMDB kataloglarından gelir; sadece katalogdur, izleme kaynağı vermez.",
+ "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+ "resources": [
+  {
+   "name": "catalog",
+   "types": [
+    "tv"
+   ],
+   "idPrefixes": [
+    "raptor-tv-"
+   ]
+  },
+  {
+   "name": "meta",
+   "types": [
+    "tv"
+   ],
+   "idPrefixes": [
+    "raptor-tv-"
+   ]
   }
+ ],
+ "types": [
+  "tv"
+ ],
+ "catalogs": [
+  {
+   "type": "tv",
+   "id": "canli-ulusal",
+   "name": "Ulusal",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-haber",
+   "name": "Haber",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-spor",
+   "name": "Spor",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-film",
+   "name": "Film",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-cocuk",
+   "name": "Çocuk",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-belgesel-yasam",
+   "name": "Belgesel & Yaşam",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-muzik",
+   "name": "Müzik",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  },
+  {
+   "type": "tv",
+   "id": "canli-tum-kanallar",
+   "name": "Tüm Kanallar",
+   "extra": [
+    {
+     "name": "skip",
+     "isRequired": false
+    }
+   ]
+  }
+ ],
+ "behaviorHints": {
+  "configurable": false,
+  "adult": false
+ }
 }

@@ -1,2711 +1,2970 @@
 [
-  {
-    "id": "raptor-yabanci-platformlar",
-    "title": "Platformlar",
-    "folders": [
-      {
-        "id": "folder-yp0",
-        "title": "Netflix",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.netflix_filmler.my2ka9ds"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.netflix_diziler.canli01"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.netflix_filmler.my2ka9ds"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.netflix_diziler.canli01"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg"
-      },
-      {
-        "id": "folder-yp1",
-        "title": "Disney+",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.disneyplus_filmler.canli10"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.disneyplus_diziler.canli11"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.disneyplus_filmler.canli10"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.disneyplus_diziler.canli11"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg"
-      },
-      {
-        "id": "folder-yp2",
-        "title": "Prime",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.prime_video_filmler.canli12"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.prime_video_diziler.canli13"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.prime_video_filmler.canli12"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.prime_video_diziler.canli13"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg"
-      },
-      {
-        "id": "folder-7eea7d73",
-        "title": "Exxen",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.exxen_filmler.my2k8wg8"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.exxen_diziler.my2k7t66"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.exxen_filmler.my2k8wg8"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.exxen_diziler.my2k7t66"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg"
-      },
-      {
-        "id": "folder-73a80fad",
-        "title": "puhutv",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.puhutv_filmler.canli26"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.puhutv_diziler.canli27"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.puhutv_filmler.canli26"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.puhutv_diziler.canli27"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg"
-      },
-      {
-        "id": "folder-6b75c2fe",
-        "title": "Max",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.max_filmler.canli14"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.max_diziler.canli15"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.max_filmler.canli14"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.max_diziler.canli15"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg"
-      },
-      {
-        "id": "folder-b2740973",
-        "title": "Tabii",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.tabii_filmler.canli28"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.tabii_diziler.canli29"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.tabii_filmler.canli28"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.tabii_diziler.canli29"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg"
-      },
-      {
-        "id": "folder-55f01906",
-        "title": "TOD TV",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.tod_tv_filmler.canli30"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.tod_tv_diziler.canli31"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.tod_tv_filmler.canli30"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.tod_tv_diziler.canli31"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg"
-      },
-      {
-        "id": "folder-baaaa67c",
-        "title": "Apple TV+",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.apple_tvplus_filmler.canli18"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.apple_tvplus_diziler.canli19"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.apple_tvplus_filmler.canli18"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.apple_tvplus_diziler.canli19"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg"
-      },
-      {
-        "id": "folder-23759ec1",
-        "title": "Hulu",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.hulu_filmler.canli20"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.hulu_diziler.canli21"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.hulu_filmler.canli20"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.hulu_diziler.canli21"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg"
-      },
-      {
-        "id": "folder-a490cf51",
-        "title": "Paramount+",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.paramountplus_filmler.canli22"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.paramountplus_diziler.canli23"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.paramountplus_filmler.canli22"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.paramountplus_diziler.canli23"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg"
-      },
-      {
-        "id": "folder-e6d24300",
-        "title": "Peacock",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.peacock_filmler.canli24"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.peacock_diziler.canli25"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.peacock_filmler.canli24"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.peacock_diziler.canli25"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg"
-      },
-      {
-        "id": "folder-a035698e",
-        "title": "MUBI",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.mubi_filmler.canli16"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.mubi_diziler.canli17"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.mubi_filmler.canli16"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.mubi_diziler.canli17"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg"
-      }
+ {
+  "id": "raptor-yabanci-platformlar",
+  "title": "Platformlar",
+  "folders": [
+   {
+    "id": "folder-yp0",
+    "title": "Netflix",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.netflix_filmler.my2ka9ds"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.netflix_diziler.canli01"
+     }
     ],
-    "pinToTop": false,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
-    "backdropImageUrl": "",
-    "focusGlowEnabled": false
-  },
-  {
-    "id": "raptor-turler",
-    "title": "Türler",
-    "folders": [
-      {
-        "id": "folder-t0",
-        "title": "Aksiyon",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.aksiyon_filmler.my2k8g57"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.aksiyon_diziler.canli32"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.aksiyon_filmler.my2k8g57"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.aksiyon_diziler.canli32"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t1",
-        "title": "Komedi",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.komedi_filmler.canli33"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.komedi_diziler.canli34"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.komedi_filmler.canli33"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.komedi_diziler.canli34"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t2",
-        "title": "Dram",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.dram_filmler.canli35"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.dram_diziler.canli36"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.dram_filmler.canli35"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.dram_diziler.canli36"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t3",
-        "title": "Gerilim",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.gerilim_filmler.canli37"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.gerilim_diziler.canli38"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.gerilim_filmler.canli37"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.gerilim_diziler.canli38"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t4",
-        "title": "Korku",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.korku_filmler.canli39"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.korku_diziler.canli40"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.korku_filmler.canli39"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.korku_diziler.canli40"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t5",
-        "title": "Bilim Kurgu",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.bilim_kurgu_filmler.canli41"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.bilim_kurgu_diziler.canli42"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.bilim_kurgu_filmler.canli41"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.bilim_kurgu_diziler.canli42"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t6",
-        "title": "Macera",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.macera_filmler.canli43"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.macera_diziler.canli44"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.macera_filmler.canli43"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.macera_diziler.canli44"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t7",
-        "title": "Suç",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.suc_filmler.canli45"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.suc_diziler.canli46"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.suc_filmler.canli45"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.suc_diziler.canli46"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t8",
-        "title": "Gizem",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.gizem_filmler.canli47"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.gizem_diziler.canli48"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.gizem_filmler.canli47"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.gizem_diziler.canli48"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t9",
-        "title": "Fantastik",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.fantastik_filmler.canli49"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.fantastik_diziler.canli50"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.fantastik_filmler.canli49"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.fantastik_diziler.canli50"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t10",
-        "title": "Animasyon",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.animasyon_filmler.canli51"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.animasyon_diziler.canli52"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.animasyon_filmler.canli51"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.animasyon_diziler.canli52"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t11",
-        "title": "Aile",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.aile_filmler.canli53"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.aile_diziler.canli54"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.aile_filmler.canli53"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.aile_diziler.canli54"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t12",
-        "title": "Romantik",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.romantik_filmler.canli55"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.romantik_diziler.canli56"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.romantik_filmler.canli55"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.romantik_diziler.canli56"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t13",
-        "title": "Tarih",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.tarih_filmler.canli57"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.tarih_diziler.canli58"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.tarih_filmler.canli57"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.tarih_diziler.canli58"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t14",
-        "title": "Savaş",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.savas_filmler.canli59"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.savas_diziler.canli60"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.savas_filmler.canli59"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.savas_diziler.canli60"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t15",
-        "title": "Belgesel",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.belgesel_filmler.canli61"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.belgesel_diziler.canli62"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.belgesel_filmler.canli61"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.belgesel_diziler.canli62"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t16",
-        "title": "Müzik",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.muzik_filmler.canli63"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.muzik_diziler.canli64"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.muzik_filmler.canli63"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.muzik_diziler.canli64"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      },
-      {
-        "id": "folder-t17",
-        "title": "Western",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.western_filmler.canli65"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "title": "",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.western_diziler.canli66"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.western_filmler.canli65"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.western_diziler.canli66"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": ""
-      }
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.netflix_filmler.my2ka9ds"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.netflix_diziler.canli01"
+     }
     ],
-    "pinToTop": false,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
-    "backdropImageUrl": "",
-    "focusGlowEnabled": false
-  },
-  {
-    "id": "canli-studyolar",
-    "title": "Stüdyolar",
-    "folders": [
-      {
-        "id": "studyolar-20th-century-studios",
-        "title": "Marvel Studios",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.marvel_studios_filmler.canli138"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.marvel_studios_diziler.canli139"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.marvel_studios_filmler.canli138"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.marvel_studios_diziler.canli139"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg"
-      },
-      {
-        "id": "studyolar-a24",
-        "title": "DC",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.dc_filmler.canli126"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.dc_diziler.canli127"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.dc_filmler.canli126"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.dc_diziler.canli127"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg"
-      },
-      {
-        "id": "studyolar-blumhouse-productions",
-        "title": "Warner Bros. Entertainment",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.warner_bros_entertainment_filmler.canli158"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.warner_bros_entertainment_diziler.canli159"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.warner_bros_entertainment_filmler.canli158"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.warner_bros_entertainment_diziler.canli159"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg"
-      },
-      {
-        "id": "studyolar-dc",
-        "title": "Pixar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.pixar_filmler.canli146"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.pixar_diziler.canli147"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.pixar_filmler.canli146"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.pixar_diziler.canli147"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg"
-      },
-      {
-        "id": "studyolar-dreamworks-pictures",
-        "title": "Walt Disney Studio",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.walt_disney_studio_filmler.canli156"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.walt_disney_studio_diziler.canli157"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.walt_disney_studio_filmler.canli156"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.walt_disney_studio_diziler.canli157"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg"
-      },
-      {
-        "id": "studyolar-focus-features",
-        "title": "Universal Pictures",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.universal_pictures_filmler.canli154"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.universal_pictures_diziler.canli155"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.universal_pictures_filmler.canli154"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.universal_pictures_diziler.canli155"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg"
-      },
-      {
-        "id": "studyolar-illumination",
-        "title": "Paramount Pictures",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.paramount_pictures_filmler.canli144"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.paramount_pictures_diziler.canli145"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.paramount_pictures_filmler.canli144"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.paramount_pictures_diziler.canli145"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg"
-      },
-      {
-        "id": "studyolar-lionsgate",
-        "title": "Sony Pictures",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.sony_pictures_filmler.canli150"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.sony_pictures_diziler.canli151"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.sony_pictures_filmler.canli150"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.sony_pictures_diziler.canli151"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg"
-      },
-      {
-        "id": "studyolar-lucasfilm-ltd",
-        "title": "Lucasfilm Ltd.",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.lucasfilm_ltd_filmler.canli136"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.lucasfilm_ltd_diziler.canli137"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lucasfilm_ltd_filmler.canli136"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lucasfilm_ltd_diziler.canli137"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg"
-      },
-      {
-        "id": "studyolar-marvel-studios",
-        "title": "DreamWorks Pictures",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.dreamworks_pictures_filmler.canli128"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.dreamworks_pictures_diziler.canli129"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.dreamworks_pictures_filmler.canli128"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.dreamworks_pictures_diziler.canli129"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg"
-      },
-      {
-        "id": "studyolar-mgm",
-        "title": "Illumination",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.illumination_filmler.canli132"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.illumination_diziler.canli133"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.illumination_filmler.canli132"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.illumination_diziler.canli133"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg"
-      },
-      {
-        "id": "studyolar-new-line-cinema",
-        "title": "Lionsgate",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.lionsgate_filmler.canli134"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.lionsgate_diziler.canli135"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.lionsgate_filmler.canli134"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.lionsgate_diziler.canli135"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg"
-      },
-      {
-        "id": "studyolar-paramount-pictures",
-        "title": "20th Century Studios",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.20th_century_studios_filmler.canli120"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.20th_century_studios_diziler.canli121"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.20th_century_studios_filmler.canli120"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.20th_century_studios_diziler.canli121"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg"
-      },
-      {
-        "id": "studyolar-pixar",
-        "title": "MGM",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.mgm_filmler.canli140"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.mgm_diziler.canli141"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.mgm_filmler.canli140"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.mgm_diziler.canli141"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg"
-      },
-      {
-        "id": "studyolar-searchlight-pictures",
-        "title": "New Line Cinema",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.new_line_cinema_filmler.canli142"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.new_line_cinema_diziler.canli143"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.new_line_cinema_filmler.canli142"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.new_line_cinema_diziler.canli143"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg"
-      },
-      {
-        "id": "studyolar-sony-pictures",
-        "title": "Blumhouse Productions",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.blumhouse_productions_filmler.canli124"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.blumhouse_productions_diziler.canli125"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.blumhouse_productions_filmler.canli124"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.blumhouse_productions_diziler.canli125"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg"
-      },
-      {
-        "id": "studyolar-studio-ghibli",
-        "title": "A24",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.a24_filmler.canli122"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.a24_diziler.canli123"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.a24_filmler.canli122"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.a24_diziler.canli123"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg"
-      },
-      {
-        "id": "studyolar-universal-pictures",
-        "title": "Focus Features",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.focus_features_filmler.canli130"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.focus_features_diziler.canli131"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.focus_features_filmler.canli130"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.focus_features_diziler.canli131"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg"
-      },
-      {
-        "id": "studyolar-walt-disney-studio",
-        "title": "Searchlight Pictures",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.searchlight_pictures_filmler.canli148"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.searchlight_pictures_diziler.canli149"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.searchlight_pictures_filmler.canli148"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.searchlight_pictures_diziler.canli149"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg"
-      },
-      {
-        "id": "studyolar-warner-bros-entertainment",
-        "title": "Studio Ghibli",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.studio_ghibli_filmler.canli152"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.studio_ghibli_diziler.canli153"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎬",
-        "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.studio_ghibli_filmler.canli152"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.studio_ghibli_diziler.canli153"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg"
-      }
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg"
+   },
+   {
+    "id": "folder-yp1",
+    "title": "Disney+",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.disneyplus_filmler.canli10"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.disneyplus_diziler.canli11"
+     }
     ],
-    "pinToTop": false,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
-    "backdropImageUrl": "",
-    "focusGlowEnabled": true
-  },
-  {
-    "id": "canli-yillar",
-    "title": "Yıllar",
-    "folders": [
-      {
-        "id": "yillar-1930lar",
-        "title": "1930'lar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1930lar_filmler.canli100"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1930lar_diziler.canli101"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1930-lar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1930lar_filmler.canli100"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1930lar_diziler.canli101"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1930-lar.jpg"
-      },
-      {
-        "id": "yillar-1940lar",
-        "title": "1940'lar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1940lar_filmler.canli102"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1940lar_diziler.canli103"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1940-lar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1940lar_filmler.canli102"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1940lar_diziler.canli103"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1940-lar.jpg"
-      },
-      {
-        "id": "yillar-1950lar",
-        "title": "1950'ler",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1950lar_filmler.canli104"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1950lar_diziler.canli105"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1950-ler.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1950lar_filmler.canli104"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1950lar_diziler.canli105"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1950-ler.jpg"
-      },
-      {
-        "id": "yillar-1960lar",
-        "title": "1960'lar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1960lar_filmler.canli106"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1960lar_diziler.canli107"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1960-lar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1960lar_filmler.canli106"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1960lar_diziler.canli107"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1960-lar.jpg"
-      },
-      {
-        "id": "yillar-1970lar",
-        "title": "1970'ler",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1970lar_filmler.canli108"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1970lar_diziler.canli109"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1970-ler.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1970lar_filmler.canli108"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1970lar_diziler.canli109"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1970-ler.jpg"
-      },
-      {
-        "id": "yillar-1980lar",
-        "title": "1980'ler",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1980lar_filmler.canli110"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1980lar_diziler.canli111"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1980-ler.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1980lar_filmler.canli110"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1980lar_diziler.canli111"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1980-ler.jpg"
-      },
-      {
-        "id": "yillar-1990lar",
-        "title": "1990'lar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.1990lar_filmler.canli112"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.1990lar_diziler.canli113"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1990-lar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.1990lar_filmler.canli112"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.1990lar_diziler.canli113"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1990-lar.jpg"
-      },
-      {
-        "id": "yillar-2000ler",
-        "title": "2000'ler",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.2000lar_filmler.canli114"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.2000lar_diziler.canli115"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2000-ler.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.2000lar_filmler.canli114"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.2000lar_diziler.canli115"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2000-ler.jpg"
-      },
-      {
-        "id": "yillar-2010lar",
-        "title": "2010'lar",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.2010lar_filmler.canli116"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.2010lar_diziler.canli117"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2010-lar.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.2010lar_filmler.canli116"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.2010lar_diziler.canli117"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2010-lar.jpg"
-      },
-      {
-        "id": "yillar-2020ler",
-        "title": "2020'ler",
-        "sources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.movie.2020lar_filmler.canli118"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "provider": "addon",
-            "catalogId": "tmdb.discover.series.2020lar_diziler.canli119"
-          }
-        ],
-        "hideTitle": true,
-        "tileShape": "LANDSCAPE",
-        "coverEmoji": "🎞️",
-        "focusGifUrl": "",
-        "heroVideoUrl": "",
-        "titleLogoUrl": "",
-        "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2020-ler.jpg",
-        "catalogSources": [
-          {
-            "type": "movie",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.movie.2020lar_filmler.canli118"
-          },
-          {
-            "type": "series",
-            "genre": "None",
-            "addonId": "aio-metadata",
-            "catalogId": "tmdb.discover.series.2020lar_diziler.canli119"
-          }
-        ],
-        "focusGifEnabled": false,
-        "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2020-ler.jpg"
-      }
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.disneyplus_filmler.canli10"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.disneyplus_diziler.canli11"
+     }
     ],
-    "pinToTop": false,
-    "viewMode": "TABBED_GRID",
-    "showAllTab": true,
-    "backdropImageUrl": "",
-    "focusGlowEnabled": true
-  }
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-disney.jpg"
+   },
+   {
+    "id": "folder-yp2",
+    "title": "Prime",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.prime_video_filmler.canli12"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.prime_video_diziler.canli13"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.prime_video_filmler.canli12"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.prime_video_diziler.canli13"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-prime-video.jpg"
+   },
+   {
+    "id": "folder-7eea7d73",
+    "title": "Exxen",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.exxen_filmler.my2k8wg8"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.exxen_diziler.my2k7t66"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.exxen_filmler.my2k8wg8"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.exxen_diziler.my2k7t66"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-exxen-v3.jpg"
+   },
+   {
+    "id": "folder-73a80fad",
+    "title": "puhutv",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.puhutv_filmler.canli26"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.puhutv_diziler.canli27"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.puhutv_filmler.canli26"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.puhutv_diziler.canli27"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-puhutv-v3.jpg"
+   },
+   {
+    "id": "folder-6b75c2fe",
+    "title": "Max",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.max_filmler.canli14"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.max_diziler.canli15"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.max_filmler.canli14"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.max_diziler.canli15"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-hbo-max.jpg"
+   },
+   {
+    "id": "folder-b2740973",
+    "title": "Tabii",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.tabii_filmler.canli28"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.tabii_diziler.canli29"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.tabii_filmler.canli28"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.tabii_diziler.canli29"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tabii-v3.jpg"
+   },
+   {
+    "id": "folder-55f01906",
+    "title": "TOD TV",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.tod_tv_filmler.canli30"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.tod_tv_diziler.canli31"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.tod_tv_filmler.canli30"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.tod_tv_diziler.canli31"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/turk-platformlar-tod-tv-v3.jpg"
+   },
+   {
+    "id": "folder-baaaa67c",
+    "title": "Apple TV+",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.apple_tvplus_filmler.canli18"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.apple_tvplus_diziler.canli19"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.apple_tvplus_filmler.canli18"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.apple_tvplus_diziler.canli19"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-apple-tv.jpg"
+   },
+   {
+    "id": "folder-23759ec1",
+    "title": "Hulu",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.hulu_filmler.canli20"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.hulu_diziler.canli21"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.hulu_filmler.canli20"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.hulu_diziler.canli21"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-hulu-v3.jpg"
+   },
+   {
+    "id": "folder-a490cf51",
+    "title": "Paramount+",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.paramountplus_filmler.canli22"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.paramountplus_diziler.canli23"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.paramountplus_filmler.canli22"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.paramountplus_diziler.canli23"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-paramount-v3.jpg"
+   },
+   {
+    "id": "folder-e6d24300",
+    "title": "Peacock",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.peacock_filmler.canli24"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.peacock_diziler.canli25"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.peacock_filmler.canli24"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.peacock_diziler.canli25"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/platformlar-peacock-v3.jpg"
+   },
+   {
+    "id": "folder-a035698e",
+    "title": "MUBI",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.mubi_filmler.canli16"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.mubi_diziler.canli17"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.mubi_filmler.canli16"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.mubi_diziler.canli17"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-mubi.jpg"
+   }
+  ],
+  "pinToTop": false,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": true,
+  "backdropImageUrl": "",
+  "focusGlowEnabled": false
+ },
+ {
+  "id": "raptor-turler",
+  "title": "Türler",
+  "folders": [
+   {
+    "id": "folder-t0",
+    "title": "Aksiyon",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.aksiyon_filmler.my2k8g57"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.aksiyon_diziler.canli32"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aksiyon.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.aksiyon_filmler.my2k8g57"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.aksiyon_diziler.canli32"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t1",
+    "title": "Komedi",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.komedi_filmler.canli33"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.komedi_diziler.canli34"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-komedi.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.komedi_filmler.canli33"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.komedi_diziler.canli34"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t2",
+    "title": "Dram",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.dram_filmler.canli35"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.dram_diziler.canli36"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-dram.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.dram_filmler.canli35"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.dram_diziler.canli36"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t3",
+    "title": "Gerilim",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.gerilim_filmler.canli37"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.gerilim_diziler.canli38"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gerilim.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.gerilim_filmler.canli37"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.gerilim_diziler.canli38"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t4",
+    "title": "Korku",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.korku_filmler.canli39"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.korku_diziler.canli40"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-korku.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.korku_filmler.canli39"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.korku_diziler.canli40"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t5",
+    "title": "Bilim Kurgu",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.bilim_kurgu_filmler.canli41"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.bilim_kurgu_diziler.canli42"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-bilim-kurgu.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.bilim_kurgu_filmler.canli41"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.bilim_kurgu_diziler.canli42"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t6",
+    "title": "Macera",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.macera_filmler.canli43"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.macera_diziler.canli44"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-macera.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.macera_filmler.canli43"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.macera_diziler.canli44"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t7",
+    "title": "Suç",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.suc_filmler.canli45"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.suc_diziler.canli46"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-suc.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.suc_filmler.canli45"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.suc_diziler.canli46"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t8",
+    "title": "Gizem",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.gizem_filmler.canli47"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.gizem_diziler.canli48"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-gizem.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.gizem_filmler.canli47"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.gizem_diziler.canli48"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t9",
+    "title": "Fantastik",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.fantastik_filmler.canli49"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.fantastik_diziler.canli50"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-fantastik.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.fantastik_filmler.canli49"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.fantastik_diziler.canli50"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t10",
+    "title": "Animasyon",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.animasyon_filmler.canli51"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.animasyon_diziler.canli52"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-animasyon.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.animasyon_filmler.canli51"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.animasyon_diziler.canli52"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t11",
+    "title": "Aile",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.aile_filmler.canli53"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.aile_diziler.canli54"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-aile.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.aile_filmler.canli53"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.aile_diziler.canli54"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t12",
+    "title": "Romantik",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.romantik_filmler.canli55"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.romantik_diziler.canli56"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-romantik.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.romantik_filmler.canli55"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.romantik_diziler.canli56"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t13",
+    "title": "Tarih",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.tarih_filmler.canli57"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.tarih_diziler.canli58"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-tarih.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.tarih_filmler.canli57"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.tarih_diziler.canli58"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t14",
+    "title": "Savaş",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.savas_filmler.canli59"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.savas_diziler.canli60"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-savas.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.savas_filmler.canli59"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.savas_diziler.canli60"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t15",
+    "title": "Belgesel",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.belgesel_filmler.canli61"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.belgesel_diziler.canli62"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-belgesel.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.belgesel_filmler.canli61"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.belgesel_diziler.canli62"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t16",
+    "title": "Müzik",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.muzik_filmler.canli63"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.muzik_diziler.canli64"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.muzik_filmler.canli63"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.muzik_diziler.canli64"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   },
+   {
+    "id": "folder-t17",
+    "title": "Western",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.western_filmler.canli65"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "title": "",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.western_diziler.canli66"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/turler-western.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.western_filmler.canli65"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.western_diziler.canli66"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": ""
+   }
+  ],
+  "pinToTop": false,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": true,
+  "backdropImageUrl": "",
+  "focusGlowEnabled": false
+ },
+ {
+  "id": "canli-studyolar",
+  "title": "Stüdyolar",
+  "folders": [
+   {
+    "id": "studyolar-20th-century-studios",
+    "title": "Marvel Studios",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.marvel_studios_filmler.canli138"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.marvel_studios_diziler.canli139"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.marvel_studios_filmler.canli138"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.marvel_studios_diziler.canli139"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-marvel-studios.jpg"
+   },
+   {
+    "id": "studyolar-a24",
+    "title": "DC",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.dc_filmler.canli126"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.dc_diziler.canli127"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.dc_filmler.canli126"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.dc_diziler.canli127"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dc.jpg"
+   },
+   {
+    "id": "studyolar-blumhouse-productions",
+    "title": "Warner Bros. Entertainment",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.warner_bros_entertainment_filmler.canli158"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.warner_bros_entertainment_diziler.canli159"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.warner_bros_entertainment_filmler.canli158"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.warner_bros_entertainment_diziler.canli159"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-warner-bros-entertainment.jpg"
+   },
+   {
+    "id": "studyolar-dc",
+    "title": "Pixar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.pixar_filmler.canli146"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.pixar_diziler.canli147"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.pixar_filmler.canli146"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.pixar_diziler.canli147"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-pixar.jpg"
+   },
+   {
+    "id": "studyolar-dreamworks-pictures",
+    "title": "Walt Disney Studio",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.walt_disney_studio_filmler.canli156"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.walt_disney_studio_diziler.canli157"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.walt_disney_studio_filmler.canli156"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.walt_disney_studio_diziler.canli157"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-walt-disney-studio.jpg"
+   },
+   {
+    "id": "studyolar-focus-features",
+    "title": "Universal Pictures",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.universal_pictures_filmler.canli154"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.universal_pictures_diziler.canli155"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.universal_pictures_filmler.canli154"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.universal_pictures_diziler.canli155"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-universal-pictures.jpg"
+   },
+   {
+    "id": "studyolar-illumination",
+    "title": "Paramount Pictures",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.paramount_pictures_filmler.canli144"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.paramount_pictures_diziler.canli145"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.paramount_pictures_filmler.canli144"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.paramount_pictures_diziler.canli145"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-paramount-pictures.jpg"
+   },
+   {
+    "id": "studyolar-lionsgate",
+    "title": "Sony Pictures",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.sony_pictures_filmler.canli150"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.sony_pictures_diziler.canli151"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.sony_pictures_filmler.canli150"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.sony_pictures_diziler.canli151"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-sony-pictures.jpg"
+   },
+   {
+    "id": "studyolar-lucasfilm-ltd",
+    "title": "Lucasfilm Ltd.",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.lucasfilm_ltd_filmler.canli136"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.lucasfilm_ltd_diziler.canli137"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.lucasfilm_ltd_filmler.canli136"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.lucasfilm_ltd_diziler.canli137"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lucasfilm-ltd.jpg"
+   },
+   {
+    "id": "studyolar-marvel-studios",
+    "title": "DreamWorks Pictures",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.dreamworks_pictures_filmler.canli128"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.dreamworks_pictures_diziler.canli129"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.dreamworks_pictures_filmler.canli128"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.dreamworks_pictures_diziler.canli129"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-dreamworks-pictures.jpg"
+   },
+   {
+    "id": "studyolar-mgm",
+    "title": "Illumination",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.illumination_filmler.canli132"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.illumination_diziler.canli133"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.illumination_filmler.canli132"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.illumination_diziler.canli133"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-illumination.jpg"
+   },
+   {
+    "id": "studyolar-new-line-cinema",
+    "title": "Lionsgate",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.lionsgate_filmler.canli134"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.lionsgate_diziler.canli135"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.lionsgate_filmler.canli134"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.lionsgate_diziler.canli135"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-lionsgate.jpg"
+   },
+   {
+    "id": "studyolar-paramount-pictures",
+    "title": "20th Century Studios",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.20th_century_studios_filmler.canli120"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.20th_century_studios_diziler.canli121"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.20th_century_studios_filmler.canli120"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.20th_century_studios_diziler.canli121"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-20th-century-studios.jpg"
+   },
+   {
+    "id": "studyolar-pixar",
+    "title": "MGM",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.mgm_filmler.canli140"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.mgm_diziler.canli141"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.mgm_filmler.canli140"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.mgm_diziler.canli141"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-mgm.jpg"
+   },
+   {
+    "id": "studyolar-searchlight-pictures",
+    "title": "New Line Cinema",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.new_line_cinema_filmler.canli142"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.new_line_cinema_diziler.canli143"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.new_line_cinema_filmler.canli142"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.new_line_cinema_diziler.canli143"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-new-line-cinema.jpg"
+   },
+   {
+    "id": "studyolar-sony-pictures",
+    "title": "Blumhouse Productions",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.blumhouse_productions_filmler.canli124"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.blumhouse_productions_diziler.canli125"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.blumhouse_productions_filmler.canli124"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.blumhouse_productions_diziler.canli125"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-blumhouse-productions.jpg"
+   },
+   {
+    "id": "studyolar-studio-ghibli",
+    "title": "A24",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.a24_filmler.canli122"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.a24_diziler.canli123"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.a24_filmler.canli122"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.a24_diziler.canli123"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-a24.jpg"
+   },
+   {
+    "id": "studyolar-universal-pictures",
+    "title": "Focus Features",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.focus_features_filmler.canli130"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.focus_features_diziler.canli131"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.focus_features_filmler.canli130"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.focus_features_diziler.canli131"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-focus-features.jpg"
+   },
+   {
+    "id": "studyolar-walt-disney-studio",
+    "title": "Searchlight Pictures",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.searchlight_pictures_filmler.canli148"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.searchlight_pictures_diziler.canli149"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.searchlight_pictures_filmler.canli148"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.searchlight_pictures_diziler.canli149"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-searchlight-pictures.jpg"
+   },
+   {
+    "id": "studyolar-warner-bros-entertainment",
+    "title": "Studio Ghibli",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.studio_ghibli_filmler.canli152"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.studio_ghibli_diziler.canli153"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎬",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.studio_ghibli_filmler.canli152"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.studio_ghibli_diziler.canli153"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/studyolar-studio-ghibli.jpg"
+   }
+  ],
+  "pinToTop": false,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": true,
+  "backdropImageUrl": "",
+  "focusGlowEnabled": true
+ },
+ {
+  "id": "canli-yillar",
+  "title": "Yıllar",
+  "folders": [
+   {
+    "id": "yillar-1930lar",
+    "title": "1930'lar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1930lar_filmler.canli100"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1930lar_diziler.canli101"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1930-lar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1930lar_filmler.canli100"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1930lar_diziler.canli101"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1930-lar.jpg"
+   },
+   {
+    "id": "yillar-1940lar",
+    "title": "1940'lar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1940lar_filmler.canli102"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1940lar_diziler.canli103"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1940-lar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1940lar_filmler.canli102"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1940lar_diziler.canli103"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1940-lar.jpg"
+   },
+   {
+    "id": "yillar-1950lar",
+    "title": "1950'ler",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1950lar_filmler.canli104"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1950lar_diziler.canli105"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1950-ler.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1950lar_filmler.canli104"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1950lar_diziler.canli105"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1950-ler.jpg"
+   },
+   {
+    "id": "yillar-1960lar",
+    "title": "1960'lar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1960lar_filmler.canli106"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1960lar_diziler.canli107"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1960-lar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1960lar_filmler.canli106"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1960lar_diziler.canli107"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1960-lar.jpg"
+   },
+   {
+    "id": "yillar-1970lar",
+    "title": "1970'ler",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1970lar_filmler.canli108"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1970lar_diziler.canli109"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1970-ler.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1970lar_filmler.canli108"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1970lar_diziler.canli109"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1970-ler.jpg"
+   },
+   {
+    "id": "yillar-1980lar",
+    "title": "1980'ler",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1980lar_filmler.canli110"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1980lar_diziler.canli111"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1980-ler.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1980lar_filmler.canli110"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1980lar_diziler.canli111"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1980-ler.jpg"
+   },
+   {
+    "id": "yillar-1990lar",
+    "title": "1990'lar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.1990lar_filmler.canli112"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.1990lar_diziler.canli113"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1990-lar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.1990lar_filmler.canli112"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.1990lar_diziler.canli113"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-1990-lar.jpg"
+   },
+   {
+    "id": "yillar-2000ler",
+    "title": "2000'ler",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.2000lar_filmler.canli114"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.2000lar_diziler.canli115"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2000-ler.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.2000lar_filmler.canli114"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.2000lar_diziler.canli115"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2000-ler.jpg"
+   },
+   {
+    "id": "yillar-2010lar",
+    "title": "2010'lar",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.2010lar_filmler.canli116"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.2010lar_diziler.canli117"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2010-lar.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.2010lar_filmler.canli116"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.2010lar_diziler.canli117"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2010-lar.jpg"
+   },
+   {
+    "id": "yillar-2020ler",
+    "title": "2020'ler",
+    "sources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.movie.2020lar_filmler.canli118"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "provider": "addon",
+      "catalogId": "tmdb.discover.series.2020lar_diziler.canli119"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "🎞️",
+    "focusGifUrl": "",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2020-ler.jpg",
+    "catalogSources": [
+     {
+      "type": "movie",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.movie.2020lar_filmler.canli118"
+     },
+     {
+      "type": "series",
+      "genre": "None",
+      "addonId": "aio-metadata",
+      "catalogId": "tmdb.discover.series.2020lar_diziler.canli119"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections/x/10-lar-2020-ler.jpg"
+   }
+  ],
+  "pinToTop": false,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": true,
+  "backdropImageUrl": "",
+  "focusGlowEnabled": true
+ },
+ {
+  "id": "raptor-canli-tv",
+  "title": "Canlı TV",
+  "folders": [
+   {
+    "id": "folder-canli-ulusal",
+    "title": "Ulusal",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-ulusal"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-ulusal.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-ulusal.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-ulusal"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-ulusal.jpg"
+   },
+   {
+    "id": "folder-canli-haber",
+    "title": "Haber",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-haber"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-haber.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-haber.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-haber"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-haber.jpg"
+   },
+   {
+    "id": "folder-canli-spor",
+    "title": "Spor",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-spor"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-spor.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-spor.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-spor"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-spor.jpg"
+   },
+   {
+    "id": "folder-canli-film",
+    "title": "Film",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-film"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-film.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-film.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-film"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-film.jpg"
+   },
+   {
+    "id": "folder-canli-cocuk",
+    "title": "Çocuk",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-cocuk"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-cocuk.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-cocuk.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-cocuk"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-cocuk.jpg"
+   },
+   {
+    "id": "folder-canli-belgesel-yasam",
+    "title": "Belgesel & Yaşam",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-belgesel-yasam"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-belgesel-yasam"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-belgesel-yasam.jpg"
+   },
+   {
+    "id": "folder-canli-muzik",
+    "title": "Müzik",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-muzik"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-muzik.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-muzik.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-muzik"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-muzik.jpg"
+   },
+   {
+    "id": "folder-canli-tum-kanallar",
+    "title": "Tüm Kanallar",
+    "sources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "title": "Kanallar",
+      "addonId": "io.github.myahoka.raptor2",
+      "provider": "addon",
+      "catalogId": "canli-tum-kanallar"
+     }
+    ],
+    "hideTitle": true,
+    "tileShape": "LANDSCAPE",
+    "coverEmoji": "📺",
+    "focusGifUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg",
+    "heroVideoUrl": "",
+    "titleLogoUrl": "",
+    "coverImageUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg",
+    "catalogSources": [
+     {
+      "type": "tv",
+      "genre": "None",
+      "addonId": "io.github.myahoka.raptor2",
+      "catalogId": "canli-tum-kanallar"
+     }
+    ],
+    "focusGifEnabled": false,
+    "heroBackdropUrl": "https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/assets/covers/canli-tum-kanallar.jpg"
+   }
+  ],
+  "pinToTop": false,
+  "viewMode": "TABBED_GRID",
+  "showAllTab": true,
+  "backdropImageUrl": "",
+  "focusGlowEnabled": true
+ }
 ]
