@@ -13,9 +13,9 @@ onaylanmamış veya sertifikalandırılmamıştır.
 
 ## Kurulum
 
-- Eklenti: `https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/manifest.json`
-- Rozetler: `https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/badges.json`
-- Koleksiyon: `https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/collections.json`
+- Eklenti: `https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/manifest.json`
+- Rozetler: `https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/badges.json`
+- Koleksiyon: `https://raw.githubusercontent.com/raptor-tr/raptor-nuvio/main/collections.json`
 
 Kataloglar her gün GitHub Actions ile yenilenir. Bunun için depo
 ayarlarında `TMDB_API_KEY` adlı gizli anahtar (secret) tanımlı olmalıdır.
