@@ -672,17 +672,6 @@
    "description": "tabii Spor 1 canlı TV kanalı"
   },
   {
-   "id": "raptor-tv-tabii-spor",
-   "type": "tv",
-   "name": "tabii Spor",
-   "genres": [
-    "Spor"
-   ],
-   "description": "tabii Spor canlı TV kataloğu. İzleme kaynağı kendi eklentilerinizden gelir.",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor.jpg",
-   "posterShape": "landscape"
-  },
-  {
    "id": "raptor-tv-trt-spor-yildiz",
    "type": "tv",
    "name": "TRT Spor Yıldız",
@@ -1376,61 +1365,6 @@
    "description": "Exxen Sports 3 canlı TV kanalı"
   },
   {
-   "id": "raptor-tv-exxen-sports-4",
-   "type": "tv",
-   "name": "Exxen Sports 4",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-4.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "Exxen Sports 4 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-exxen-sports-5",
-   "type": "tv",
-   "name": "Exxen Sports 5",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-5.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "Exxen Sports 5 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-exxen-sports-6",
-   "type": "tv",
-   "name": "Exxen Sports 6",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-6.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "Exxen Sports 6 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-exxen-sports-7",
-   "type": "tv",
-   "name": "Exxen Sports 7",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-7.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "Exxen Sports 7 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-exxen-sports-8",
-   "type": "tv",
-   "name": "Exxen Sports 8",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/exxen-sports-8.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "Exxen Sports 8 canlı TV kanalı"
-  },
-  {
    "id": "raptor-tv-tabii-spor-2",
    "type": "tv",
    "name": "tabii Spor 2",
@@ -1451,39 +1385,6 @@
     "Spor"
    ],
    "description": "tabii Spor 3 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-tabii-spor-4",
-   "type": "tv",
-   "name": "tabii Spor 4",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-4.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "tabii Spor 4 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-tabii-spor-5",
-   "type": "tv",
-   "name": "tabii Spor 5",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-5.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "tabii Spor 5 canlı TV kanalı"
-  },
-  {
-   "id": "raptor-tv-tabii-spor-6",
-   "type": "tv",
-   "name": "tabii Spor 6",
-   "poster": "https://raw.githubusercontent.com/myahoka/raptor-nuvio/main/assets/logos/tabii-spor-6.jpg",
-   "posterShape": "landscape",
-   "genres": [
-    "Spor"
-   ],
-   "description": "tabii Spor 6 canlı TV kanalı"
   },
   {
    "id": "raptor-tv-tabii-tv",
