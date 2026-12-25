@@ -78,23 +78,23 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt50389959",
-      "type": "movie",
-      "name": "A Story of Derry",
-      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-      "description": "Pennywise'dan yüzlerce yıl önce, üç genç kız kimseye haber vermeden Batı Ormanı'na gider ve orada korkunç bir kadim ruhla karşılaşırlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt32897959",
       "type": "movie",
       "name": "“Uğultulu Tepeler”",
       "poster": "https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg",
       "background": "https://image.tmdb.org/t/p/w780/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
       "description": "Yorkshire bozkırlarında geçen, tutkulu ve fırtınalı bir aşk hikayesi; Heathcliff ve Catherine Earnshaw arasındaki yoğun ve yıkıcı ilişkiyi konu alıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt50389959",
+      "type": "movie",
+      "name": "A Story of Derry",
+      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
+      "description": "Pennywise'dan yüzlerce yıl önce, üç genç kız kimseye haber vermeden Batı Ormanı'na gider ve orada korkunç bir kadim ruhla karşılaşırlar.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.6"
@@ -130,18 +130,7 @@
       "description": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt51325377",
-      "type": "movie",
-      "name": "Gary Gulman: Grandiloquent",
-      "poster": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt31434030",
@@ -153,17 +142,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt19704542",
-      "type": "movie",
-      "name": "Sidelined: The QB and Me",
-      "poster": "https://image.tmdb.org/t/p/w500/j5s5cNCayCqGJuRvDihgQhjgoEP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wbDkvShcrveXNFsgyujY4kdurVa.jpg",
-      "description": "Dallas, güçlü iradeli ancak yük altında bir dansçıdır ve ülkenin en iyi dans okuluna, merhum annesinin de mezun olduğu okula, girmeye kararlıdır. Ancak bu hayal, alaycı ama içten içe yas tutan futbol yıldızı Drayton’ın benzersiz hikayesiyle hayatına ani bir şekilde dahil olmasıyla beklenmedik bir şekilde rayından çıkar. İkisi birlikte hayallerine ulaşmayı başarabilecek mi, yoksa hayalleri bir kenara mı itilecek?",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt30851137",
@@ -186,6 +164,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt19704542",
+      "type": "movie",
+      "name": "Sidelined: The QB and Me",
+      "poster": "https://image.tmdb.org/t/p/w500/j5s5cNCayCqGJuRvDihgQhjgoEP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wbDkvShcrveXNFsgyujY4kdurVa.jpg",
+      "description": "Dallas, güçlü iradeli ancak yük altında bir dansçıdır ve ülkenin en iyi dans okuluna, merhum annesinin de mezun olduğu okula, girmeye kararlıdır. Ancak bu hayal, alaycı ama içten içe yas tutan futbol yıldızı Drayton’ın benzersiz hikayesiyle hayatına ani bir şekilde dahil olmasıyla beklenmedik bir şekilde rayından çıkar. İkisi birlikte hayallerine ulaşmayı başarabilecek mi, yoksa hayalleri bir kenara mı itilecek?",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt31728330",
@@ -298,17 +287,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt38633124",
-      "type": "movie",
-      "name": "Thoughts & Prayers",
-      "poster": "https://image.tmdb.org/t/p/w500/y9GzO4jCjpurBWvgGp6clqdSK1G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sjw0g6dSpKSnLMeLe2VoKG8WLpC.jpg",
-      "description": "Bu hayati belgeselde, silahlı saldırgana karşı hazır olmanın detayları oyun simülasyonlarından okul tatbikatlarına kadar anlatılıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.6"
-    },
-    {
       "id": "tt33510831",
       "type": "movie",
       "name": "Band of Brothers: Legacy",
@@ -320,17 +298,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt32299316",
-      "type": "movie",
-      "name": "Tehlikeli Hayvanlar",
-      "poster": "https://image.tmdb.org/t/p/w500/9tk3Si960hg4E49eMt81dS7Qe9Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i5kvIf73Vrxu4lYF6rby0yw4FX2.jpg",
-      "description": "Denizlerin özgür ruhlu sörfçüsü Zephyr, köpekbalıklarına takıntılı bir seri katil tarafından kaçırılır ve onun teknesinde esir tutulur. Zephyr, katilin onu alttaki köpekbalıklarına kurban etmeden önce kaçmanın yollarını bulmak zorundadır. Bu gerilim dolu mücadelede, hayatta kalma içgüdüleri ve zekası, Zephyr'i ölümcül bir oyunun içine çeker. Zaman daralırken, hem doğanın vahşi yüzüyle hem de insanlığın karanlık tarafıyla yüzleşmek zorundadır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt27775403",
       "type": "movie",
       "name": "Ayak Takımı",
@@ -339,51 +306,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt32275943",
-      "type": "movie",
-      "name": "Alpha",
-      "poster": "https://image.tmdb.org/t/p/w500/rEDJ9T86IyoKWg4f9fWyRh4h5d2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rakS8RAhKOMIplBi4RbluQg4Xqn.jpg",
-      "description": "Julia Ducournau'nun Altın Palmiye ödüllü Titane'ın (2021) ardından yönettiği Alpha dişlerinizi sıkmanıza, sarsılmanıza, rahatsız olmanıza ve muhtemelen içinizi kaldırmaya neden olacak, dehşet verici bir aile dramı. Ducournau, filme adını veren 13 yaşındaki kız çocuğu üzerinden özellikle de ergenlik döneminde meydana gelen kâbus gibi değişimleri ele almaya devam ediyor. Film, annesiyle yalnız yaşayan Alpha'nın bir gece geç saatlerde bir partiden eve kolunda yeni bir dövmeyle dönmesiyle başlıyor. Hiç durmadan kanayan dövme yüzünden hem evde hem de okulda herkes, Alpha’ya insanları taşa dönüştüren bir salgın hastalık bulaştığını düşünüyor. Paranoya, panik, ayrımcılık, utanç, keder ve umutsuzlukla örülü boğucu bir iklimi ustalıkla kuran Alpha, dünya prömiyerini Altın Palmiye için yarıştığı Cannes'da yaptı.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt43683795",
-      "type": "movie",
-      "name": "Euphoria: A Look Back",
-      "poster": "https://image.tmdb.org/t/p/w500/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt36242994",
-      "type": "movie",
-      "name": "Brett Goldstein: The Second Best Night of Your Life",
-      "poster": "https://image.tmdb.org/t/p/w500/aWVT2RDf0DNorRq0felYfsUbL3t.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45qTHpgtT37cjPLpUJ8vdDd4WoR.jpg",
-      "description": "İki kez Emmy® kazanan aktör, yazar, komedyen ve yüzücü Brett Goldstein, ilk HBO özel gösterisinde yeni büyük macerasına başlıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt35396529",
-      "type": "movie",
-      "name": "Mountainhead",
-      "poster": "https://image.tmdb.org/t/p/w500/jZKK5mFKWbquxhAGMkRJtNYwk0I.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8LjN496M9Mo0b5M6uvlVObz81bn.jpg",
-      "description": "Mountainhead, giderek büyüyen uluslararası bir krizin ortasında bir araya gelen bir grup milyarderin hikayesini konu alıyor. Dört arkadaş. 371 milyar dolarlık net servet. Sıfır suçluluk.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.3"
+      "imdbRating": "5.8"
     },
     {
       "id": "tt27721490",
@@ -397,6 +320,17 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt35396529",
+      "type": "movie",
+      "name": "Mountainhead",
+      "poster": "https://image.tmdb.org/t/p/w500/jZKK5mFKWbquxhAGMkRJtNYwk0I.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8LjN496M9Mo0b5M6uvlVObz81bn.jpg",
+      "description": "Mountainhead, giderek büyüyen uluslararası bir krizin ortasında bir araya gelen bir grup milyarderin hikayesini konu alıyor. Dört arkadaş. 371 milyar dolarlık net servet. Sıfır suçluluk.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.3"
+    },
+    {
       "id": "tt32508210",
       "type": "movie",
       "name": "Batman Ninja vs. Yakuza League",
@@ -408,26 +342,37 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt39132432",
+      "id": "tt32299316",
       "type": "movie",
-      "name": "Seized",
-      "poster": "https://image.tmdb.org/t/p/w500/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wfegr3ygaiVoajN6oazXVxpuj4F.jpg",
-      "description": "",
+      "name": "Tehlikeli Hayvanlar",
+      "poster": "https://image.tmdb.org/t/p/w500/9tk3Si960hg4E49eMt81dS7Qe9Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/i5kvIf73Vrxu4lYF6rby0yw4FX2.jpg",
+      "description": "Denizlerin özgür ruhlu sörfçüsü Zephyr, köpekbalıklarına takıntılı bir seri katil tarafından kaçırılır ve onun teknesinde esir tutulur. Zephyr, katilin onu alttaki köpekbalıklarına kurban etmeden önce kaçmanın yollarını bulmak zorundadır. Bu gerilim dolu mücadelede, hayatta kalma içgüdüleri ve zekası, Zephyr'i ölümcül bir oyunun içine çeker. Zaman daralırken, hem doğanın vahşi yüzüyle hem de insanlığın karanlık tarafıyla yüzleşmek zorundadır.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
     },
     {
-      "id": "tt39461889",
+      "id": "tt36242994",
       "type": "movie",
-      "name": "The Slightest Touch",
-      "poster": "https://image.tmdb.org/t/p/w500/2yhE5SRwVAJQcGD2xN2JLqzLrbI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h1fNLREGjyOBCUlUDrUBcp2eqDD.jpg",
-      "description": "",
+      "name": "Brett Goldstein: The Second Best Night of Your Life",
+      "poster": "https://image.tmdb.org/t/p/w500/aWVT2RDf0DNorRq0felYfsUbL3t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45qTHpgtT37cjPLpUJ8vdDd4WoR.jpg",
+      "description": "İki kez Emmy® kazanan aktör, yazar, komedyen ve yüzücü Brett Goldstein, ilk HBO özel gösterisinde yeni büyük macerasına başlıyor.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.2"
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32275943",
+      "type": "movie",
+      "name": "Alpha",
+      "poster": "https://image.tmdb.org/t/p/w500/rEDJ9T86IyoKWg4f9fWyRh4h5d2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rakS8RAhKOMIplBi4RbluQg4Xqn.jpg",
+      "description": "Julia Ducournau'nun Altın Palmiye ödüllü Titane'ın (2021) ardından yönettiği Alpha dişlerinizi sıkmanıza, sarsılmanıza, rahatsız olmanıza ve muhtemelen içinizi kaldırmaya neden olacak, dehşet verici bir aile dramı. Ducournau, filme adını veren 13 yaşındaki kız çocuğu üzerinden özellikle de ergenlik döneminde meydana gelen kâbus gibi değişimleri ele almaya devam ediyor. Film, annesiyle yalnız yaşayan Alpha'nın bir gece geç saatlerde bir partiden eve kolunda yeni bir dövmeyle dönmesiyle başlıyor. Hiç durmadan kanayan dövme yüzünden hem evde hem de okulda herkes, Alpha’ya insanları taşa dönüştüren bir salgın hastalık bulaştığını düşünüyor. Paranoya, panik, ayrımcılık, utanç, keder ve umutsuzlukla örülü boğucu bir iklimi ustalıkla kuran Alpha, dünya prömiyerini Altın Palmiye için yarıştığı Cannes'da yaptı.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt26927452",
@@ -441,6 +386,17 @@
       "imdbRating": "5.0"
     },
     {
+      "id": "tt36464353",
+      "type": "movie",
+      "name": "My Mom Jayne",
+      "poster": "https://image.tmdb.org/t/p/w500/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k4MZdogt1DZX0b2tlkr17EFUvP5.jpg",
+      "description": "Emmy ve Altın Küre sahibi aktris Mariska Hargitay, annesi Jayne Mansfield'in hikâyesine ve mirasına, ölümünden 60 yıl sonra değiniyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt21110654",
       "type": "movie",
       "name": "Batman Azteca: Choque de imperios",
@@ -452,59 +408,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt39640040",
+      "id": "tt14041896",
       "type": "movie",
-      "name": "The Hotline",
-      "poster": "https://image.tmdb.org/t/p/w500/qTgC6JjpEkaWFYR3dSMBxSITGJD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wmjxCx55dvFrk5wvo7wBvymqqx8.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt33399671",
-      "type": "movie",
-      "name": "Kaszpirowski",
-      "poster": "https://image.tmdb.org/t/p/w500/qBr9Tc4DdVJoX1i0sva4i1xDAxA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt38641367",
-      "type": "movie",
-      "name": "Color Theories by Julio Torres. A Guide to Seeing the World",
-      "poster": "https://image.tmdb.org/t/p/w500/cnJeI6TqrIzMKt9r5VXxaj1YJqR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yPdJQsvLhnHZ65LSjo3o43Z8ogi.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt39163238",
-      "type": "movie",
-      "name": "When a Witness Recants",
-      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zQO6OyZRA4cXWEU48eAKLs9rbjs.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt36464353",
-      "type": "movie",
-      "name": "My Mom Jayne",
-      "poster": "https://image.tmdb.org/t/p/w500/6KpfMouMavYr1UwTz6612YhYjbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k4MZdogt1DZX0b2tlkr17EFUvP5.jpg",
-      "description": "Emmy ve Altın Küre sahibi aktris Mariska Hargitay, annesi Jayne Mansfield'in hikâyesine ve mirasına, ölümünden 60 yıl sonra değiniyor.",
+      "name": "The Parenting",
+      "poster": "https://image.tmdb.org/t/p/w500/5lMu14IMuHo0hKYCwCIogt7IioX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h4peDpoepEmErFwBeoIE4yZ1pvJ.jpg",
+      "description": "Genç çift Rohan ve Josh, ebeveynlerini tanıştırmak için kırsalda mükemmel bir hafta sonu kaçamağı planlıyor. Daha geleneksel Sharon ve Frank ile daha rahat Liddy ve Cliff arasında gerginlik artmaya başlayınca aileler, kiraladıkları evde 400 yıllık bir poltergeist'in varlığının bulunduğunu fark ederler.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "8.0"
+      "imdbRating": "6.1"
     },
     {
       "id": "tt17492148",
@@ -518,37 +430,125 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt38953092",
+      "id": "tt35495052",
       "type": "movie",
-      "name": "Erken Kış",
-      "poster": "https://image.tmdb.org/t/p/w500/qVJ6BlqCMuA8UqWxyla3HxpGroD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hE7F2t8pGpuQgeHHBc0INqZS6O2.jpg",
-      "description": "İstanbul'da yaşayan bir çift, Gürcü ve Ukrayna kökenli genç bir sanatçı olan Lia ile taşıyıcı annelik yoluyla çocuk sahibi olmaya karar verirler. Kızları doğduktan kısa bir süre sonra Rusya ile Ukrayna arasında savaş patlak verir. Bu nedenle Lia'yı Gürcistan'a götüren Ferhat, üç günlük yolculuk boyunca suçluluk, kayıp ve vicdanıyla yüzleşir.",
+      "name": "McMullen Ailesi",
+      "poster": "https://image.tmdb.org/t/p/w500/foNIl77csO9GmsvCvTZ6ixt0fZf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ydizf7MP7vOYK7bnDcqAvhFVYxr.jpg",
+      "description": "Yeni bir nesil. Yeni bir aşk. Ve aynı McMullens ailesi.  McMullen Kardeşler'deki olaylardan 30 yıl sonra, artık ellili yaşlarında olan Barry McMullen ve yirmili yaşlarındaki çocukları, ayrıca kardeşi Patrick ve dul baldızı Molly de benzer beklenmedik engellerle karşı karşıya kalırken, romantik ilişkiler karmaşası onları da etkisi altına alır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt28088571",
+      "type": "movie",
+      "name": "Göze Göz",
+      "poster": "https://image.tmdb.org/t/p/w500/lpepbfVziHJLhVoxTEKs8ok00iu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tTDfDHqGkRgBTL4Tw8mU0iwkW8T.jpg",
+      "description": "Anna, ailesinin ölümünün yasını tutarken New York'tan Florida'ya, büyükannesiyle kalmaya taşınır. Orada bazı gençlerle takılmaya başlar, ancak korkunç bir şiddet olayına tanık olunca kendini korkunç bir tuzağın içinde bulur.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt32296243",
+      "type": "movie",
+      "name": "Hell in Paradise",
+      "poster": "https://image.tmdb.org/t/p/w500/nCL9LCKau7c0PBbkRMh7fKHjRRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rwp9tjccz9OG0b48ux6Y9DdsQ14.jpg",
+      "description": "Daha iyi bir yaşam umuduyla Nina, Maldivler'de Hint Okyanusu'nda lüks bir otelde resepsiyonist olarak çalışmak üzere Marsilya'dan ayrılır. Ancak otelde bir trajedi yaşandığında Nina kendini yalanlar ve manipülasyonlarla dolu bir kabus sarmalının içinde bulur. Haksız yere suçlanan ve ömür boyu hapis cezasıyla karşı karşıya kalan Nina, bu cehennemden kaçmak için tuzaklarla savaşmalı ve onları alt etmelidir...",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt35453969",
+      "type": "movie",
+      "name": "Leave One Day",
+      "poster": "https://image.tmdb.org/t/p/w500/txzzgq2Rviv2Ljxnbh9Fy6gfDId.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cEKnZxnCBiFWNfVl8eTi73cZFCM.jpg",
+      "description": "Paris'te kendi restoranını açmak üzere olan genç bir şef, aile acil durumu sebebiyle memleketine döner. Anıları canlanır ve inançları sarsılır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt35307139",
+      "type": "movie",
+      "name": "The Alabama Solution",
+      "poster": "https://image.tmdb.org/t/p/w500/iAWF0PjlyiCO0uvI8R8CXEING7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/s9oWvDQoVka7Zisi3rmJ3Lj9WA.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.8"
     },
     {
-      "id": "tt36461929",
+      "id": "tt26656750",
       "type": "movie",
-      "name": "The Keeper Of The Camphor Tree",
-      "poster": "https://image.tmdb.org/t/p/w500/jilqnuQuHA0VvHYmEAx450cbmh5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hyCJPi8TsipcJP6ggAjNAegjCLf.jpg",
-      "description": "Günlük işinden haksız yere kovulan genç bir adam olan Reito Naoi, umutsuzca ayağa kalkma girişiminin ardından tutuklandığında kendini dibe vurmuş halde bulur. Elinde hiçbir şey kalmadığından, geleceğe dair tüm umutlarından vazgeçerek kendini kadere teslim etmiş ve hayatta kendi seçimlerini yapma iradesini kaybetmiştir. Ancak bir gün şans eseri bir karşılaşma ona kaderini sonsuza dek değiştirebilecek bir cankurtaran halatı attı.",
+      "name": "La Chambre de Mariana",
+      "poster": "https://image.tmdb.org/t/p/w500/rvdeYHZxJZvTqYOvzYxETPuokpY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7oIyIxKxAUmwNFcKQyEH1CbVqQo.jpg",
+      "description": "",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
     },
     {
-      "id": "tt45117594",
+      "id": "tt35515733",
       "type": "movie",
-      "name": "The Buffalo Miracle",
-      "poster": "https://image.tmdb.org/t/p/w500/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
+      "name": "Armed Only with a Camera: The Life and Death of Brent Renaud",
+      "poster": "https://image.tmdb.org/t/p/w500/1vG68YrQGAEnCQooXrEvJ2eparK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qtLXVtST4EqqmDJdhIahs7tgkXe.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35816740",
+      "type": "movie",
+      "name": "Who Is Luigi Mangione?",
+      "poster": "https://image.tmdb.org/t/p/w500/lfGZ8tjK4HVTRjmD5X9JIKDepGC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8HBfkTtnZS8gEK5jSgYZHBFyhlY.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt14263818",
+      "type": "movie",
+      "name": "Surviving Ohio State",
+      "poster": "https://image.tmdb.org/t/p/w500/lIQzTlFigckFQpeqVqsKDFcc4uP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Uk5S4SeooD2F6nsAtkOrXxzfr2.jpg",
+      "description": "Ohio Eyalet Üniversitesi'nde yirmi yıl boyunca yüzlerce öğrencinin istismara maruz kaldığı atletizm doktoru Richard Strauss'un etrafındaki cinsel istismar skandalını ve hayatta kalanların adalet ve hesap verebilirlik arayışını ele alıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt51325377",
+      "type": "movie",
+      "name": "Gary Gulman: Grandiloquent",
+      "poster": "https://image.tmdb.org/t/p/w500/4TWZGrwEQJggoeIPMOpBG70TniD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/i7nb7CE5ubne1BY5h17l4UROEri.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.7"
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt43683795",
+      "type": "movie",
+      "name": "Euphoria: A Look Back",
+      "poster": "https://image.tmdb.org/t/p/w500/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.6"
     }
   ]
 }

@@ -34,22 +34,22 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt41335829",
+      "id": "tt35820654",
       "type": "series",
-      "name": "Tan cerca de ti, nace el amor",
-      "poster": "https://image.tmdb.org/t/p/w500/kEOWlaH0pf606pg14j93rYVreSP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pb8i9hmPh4riqhosqlQhV74PoxU.jpg",
+      "name": "Mírame así, el camino de Noa",
+      "poster": "https://image.tmdb.org/t/p/w500/raDCgg7Yej6sFwIYKSxOf8tO6yI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ir485FZlwSPuTIiw1KEZRlFjV3x.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "9.0"
     },
     {
-      "id": "tt35820654",
+      "id": "tt41335829",
       "type": "series",
-      "name": "Mírame así, el camino de Noa",
-      "poster": "https://image.tmdb.org/t/p/w500/raDCgg7Yej6sFwIYKSxOf8tO6yI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ir485FZlwSPuTIiw1KEZRlFjV3x.jpg",
+      "name": "Tan cerca de ti, nace el amor",
+      "poster": "https://image.tmdb.org/t/p/w500/kEOWlaH0pf606pg14j93rYVreSP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pb8i9hmPh4riqhosqlQhV74PoxU.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
@@ -100,6 +100,17 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt39375130",
+      "type": "series",
+      "name": "아기가 생겼어요",
+      "poster": "https://image.tmdb.org/t/p/w500/6lnM7PecwSEyYjrWr2nQzmmZaDU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zzLRrEtJPyqMAgCbpTiokRilGTd.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.8"
+    },
+    {
       "id": "tt42172921",
       "type": "series",
       "name": "Tierra de amor y coraje",
@@ -122,39 +133,6 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt21056976",
-      "type": "series",
-      "name": "Dragon Striker",
-      "poster": "https://image.tmdb.org/t/p/w500/5aELUnMSAIcJf4CAmcgIWcKmO8c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hoLPJjPfYdEWJXG1y7OCgOeipaF.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt39375130",
-      "type": "series",
-      "name": "아기가 생겼어요",
-      "poster": "https://image.tmdb.org/t/p/w500/6lnM7PecwSEyYjrWr2nQzmmZaDU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zzLRrEtJPyqMAgCbpTiokRilGTd.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt39699537",
-      "type": "series",
-      "name": "Corazón de oro",
-      "poster": "https://image.tmdb.org/t/p/w500/eGX69pIgpi4ONhEG9WeRm0leQgb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jrhaVt1mvMxMWGffKFEsqErSrX4.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt21057046",
       "type": "series",
       "name": "The Doomies",
@@ -164,28 +142,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt41515375",
-      "type": "series",
-      "name": "Soy Luna: Volver a rodar",
-      "poster": "https://image.tmdb.org/t/p/w500/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt39931234",
-      "type": "series",
-      "name": "Locker Diaries: ZOMBIES",
-      "poster": "https://image.tmdb.org/t/p/w500/tubzpsnkTLM8d3HVYPSz9OWnbz4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mS3l4HMv6xCY7XLnoIsJtrHk6wn.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
     },
     {
       "id": "tmdb:328337",
@@ -199,15 +155,48 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt36626289",
+      "id": "tt21056976",
       "type": "series",
-      "name": "นทีร้อยเล่ห์",
-      "poster": "https://image.tmdb.org/t/p/w500/aJNcfoQ0vKekJCIpfGIWVk9i0Uk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dwnJMaGvRZqwZi3jKVlYvTC8ww0.jpg",
+      "name": "Dragon Striker",
+      "poster": "https://image.tmdb.org/t/p/w500/5aELUnMSAIcJf4CAmcgIWcKmO8c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hoLPJjPfYdEWJXG1y7OCgOeipaF.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.8"
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt41515375",
+      "type": "series",
+      "name": "Soy Luna: Volver a rodar",
+      "poster": "https://image.tmdb.org/t/p/w500/bxVoTkGOLPYqjA4sAcxPMgspDSz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt39699537",
+      "type": "series",
+      "name": "Corazón de oro",
+      "poster": "https://image.tmdb.org/t/p/w500/eGX69pIgpi4ONhEG9WeRm0leQgb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jrhaVt1mvMxMWGffKFEsqErSrX4.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt39931234",
+      "type": "series",
+      "name": "Locker Diaries: ZOMBIES",
+      "poster": "https://image.tmdb.org/t/p/w500/tubzpsnkTLM8d3HVYPSz9OWnbz4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mS3l4HMv6xCY7XLnoIsJtrHk6wn.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt41538904",
@@ -219,6 +208,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt36626289",
+      "type": "series",
+      "name": "นทีร้อยเล่ห์",
+      "poster": "https://image.tmdb.org/t/p/w500/aJNcfoQ0vKekJCIpfGIWVk9i0Uk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dwnJMaGvRZqwZi3jKVlYvTC8ww0.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.8"
     },
     {
       "id": "tt38629193",
@@ -287,17 +287,6 @@
       "imdbRating": "5.6"
     },
     {
-      "id": "tt39373884",
-      "type": "series",
-      "name": "A Madrasta",
-      "poster": "https://image.tmdb.org/t/p/w500/sw44pwJl7K2j7ZI2kmLnVJzOM1M.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/izmjwMcNVG2V9siAO8aehFLiC82.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
       "id": "tt43745049",
       "type": "series",
       "name": "Por Você",
@@ -318,17 +307,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tmdb:329190",
-      "type": "series",
-      "name": "엄마가 미쳤어요",
-      "poster": "https://image.tmdb.org/t/p/w500/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
     },
     {
       "id": "tt40068581",
@@ -353,17 +331,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt39992549",
-      "type": "series",
-      "name": "Sangamarmar",
-      "poster": "https://image.tmdb.org/t/p/w500/tQRFVM5MJsnNBUQgRP31aWwy1Qx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yqXogz18McD8KiBv236wEogMhRR.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.0"
-    },
-    {
       "id": "tt39640519",
       "type": "series",
       "name": "चुंबक",
@@ -373,17 +340,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.0"
-    },
-    {
-      "id": "tt35288198",
-      "type": "series",
-      "name": "蜜语纪",
-      "poster": "https://image.tmdb.org/t/p/w500/gxmCLcmFoi5ZNZ5iPlT6jDcZzuW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/prYJ8pqjylUAyY8PukxPp1WoMg5.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     },
     {
       "id": "tmdb:344149",
@@ -397,6 +353,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt39992549",
+      "type": "series",
+      "name": "Sangamarmar",
+      "poster": "https://image.tmdb.org/t/p/w500/tQRFVM5MJsnNBUQgRP31aWwy1Qx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yqXogz18McD8KiBv236wEogMhRR.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.0"
+    },
+    {
       "id": "tt40529758",
       "type": "series",
       "name": "기쁜 우리 좋은 날",
@@ -406,6 +373,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tmdb:329190",
+      "type": "series",
+      "name": "엄마가 미쳤어요",
+      "poster": "https://image.tmdb.org/t/p/w500/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1zjYoBml8sDVydnwc6DInscwa4p.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tt39373884",
+      "type": "series",
+      "name": "A Madrasta",
+      "poster": "https://image.tmdb.org/t/p/w500/sw44pwJl7K2j7ZI2kmLnVJzOM1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/izmjwMcNVG2V9siAO8aehFLiC82.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
     },
     {
       "id": "tt43644041",
@@ -419,17 +408,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt47659522",
-      "type": "series",
-      "name": "Delivery Boi",
-      "poster": "https://image.tmdb.org/t/p/w500/zA3r3uJzKaIQXhfmZmpyKcCKQ7w.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jZwvPnGTvjc3KQq0Y3MKaDIdUGZ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
       "id": "tt40600661",
       "type": "series",
       "name": "Sabor a ti… Entre historias y secretos",
@@ -441,15 +419,15 @@
       "imdbRating": "9.4"
     },
     {
-      "id": "tt44073756",
+      "id": "tt35288198",
       "type": "series",
-      "name": "愛·回家之三代同糖",
-      "poster": "https://image.tmdb.org/t/p/w500/qdWZcK1cmAOPqzxfA1SR4WfYQkz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hKKLhUTEyFSgdyJ4d0BPTbI1gUk.jpg",
+      "name": "蜜语纪",
+      "poster": "https://image.tmdb.org/t/p/w500/gxmCLcmFoi5ZNZ5iPlT6jDcZzuW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/prYJ8pqjylUAyY8PukxPp1WoMg5.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.0"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt39375564",
@@ -463,15 +441,26 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt44230388",
+      "id": "tt44073756",
       "type": "series",
-      "name": "Sunshine Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg",
+      "name": "愛·回家之三代同糖",
+      "poster": "https://image.tmdb.org/t/p/w500/qdWZcK1cmAOPqzxfA1SR4WfYQkz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hKKLhUTEyFSgdyJ4d0BPTbI1gUk.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.7"
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt41962673",
+      "type": "series",
+      "name": "Brothers and Sisters",
+      "poster": "https://image.tmdb.org/t/p/w500/bH4nxE5RibzbtFwWliSL2VBMQpZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vOXCP8gDeChnUyDVro0jUaT7Acr.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
     },
     {
       "id": "tt38355100",
@@ -496,45 +485,45 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt41962673",
+      "id": "tt44230388",
       "type": "series",
-      "name": "Brothers and Sisters",
-      "poster": "https://image.tmdb.org/t/p/w500/bH4nxE5RibzbtFwWliSL2VBMQpZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vOXCP8gDeChnUyDVro0jUaT7Acr.jpg",
+      "name": "Sunshine Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9WHs8YAT8qxlyUVSvDWCOdMEe4L.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "imdbRating": "5.7"
     },
     {
-      "id": "tt37479351",
+      "id": "tt39443161",
       "type": "series",
-      "name": "多喜一家人",
-      "poster": "https://image.tmdb.org/t/p/w500/wiglT0zCNobWYj0ZSk6enGe4nKo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
+      "name": "璀璨之城",
+      "poster": "https://image.tmdb.org/t/p/w500/bKSQ558Ei8qIMdyjFFpcsS1LYgU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lKGInvWBKaQTb5xYv42sKSF8MTy.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.5"
+      "imdbRating": "4.7"
     },
     {
-      "id": "tt41543825",
+      "id": "tt43669648",
       "type": "series",
-      "name": "Амазонка Катя",
-      "poster": null,
-      "background": null,
-      "description": "",
+      "name": "Güneşin Doğduğu Yer",
+      "poster": "https://image.tmdb.org/t/p/w500/cy8WxfhZc4LUQ0OLq6Juubc5mz4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vH0UEQ6J5X8wvNqrgNJPOgWneMp.jpg",
+      "description": "Çukurova'nın köklü ailelerinden Kozanlar'ın oğlu Kenan'ın hayatının aşkıyla tanışmasının ardından değişen yaşamı etrafında şekilleniyor. Hikâye Almanya'da başlıyor ve Adana'nın güçlü aile ilişkileriyle örülü dünyasında devam ediyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": null
+      "imdbRating": "7.0"
     },
     {
-      "id": "tt52666949",
+      "id": "tt45737169",
       "type": "series",
-      "name": "Den Store Julefortælling",
-      "poster": "https://image.tmdb.org/t/p/w500/w9K6hGbFi9iZhtxhITbReQAod3f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yDTNo9wS3qFjljPmueVNgYYs9bW.jpg",
-      "description": "",
+      "name": "Susuz Yaz",
+      "poster": "https://image.tmdb.org/t/p/w500/6CVXeusEugERaytHpoV2ffgcnHO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rQ0VPkkXd1NQ2baMZUTxzgo6JEi.jpg",
+      "description": "1970’lerin Adana’sındaki Çarlak Köyü’nde Osman ve ağabeyi Hasan, geçimlerini sağlamak için topraklarını ekip biçerken Osman’ın Bahar’a duyduğu büyük aşk, iki kardeş arasındaki dengeleri değiştiriyor.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
@@ -549,6 +538,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.4"
+    },
+    {
+      "id": "tt41543825",
+      "type": "series",
+      "name": "Амазонка Катя",
+      "poster": null,
+      "background": null,
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
     }
   ]
 }

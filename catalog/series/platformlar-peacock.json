@@ -12,17 +12,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt36881756",
-      "type": "series",
-      "name": "ted: the animated series",
-      "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt36843594",
       "type": "series",
       "name": "DIG",
@@ -177,19 +166,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt27515995",
-      "type": "series",
-      "name": "Baywatch",
-      "poster": "https://image.tmdb.org/t/p/w500/91u54TacilPDdRhjyOwP2YWZGLT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
-      "description": "🎬 Yakında sinemalarda · Çıkış: 2027-01-06\n",
-      "genres": [
-        "Yakında Sinemalarda"
-      ],
-      "releaseInfo": "2027",
-      "imdbRating": null
-    },
-    {
       "id": "tt31029686",
       "type": "series",
       "name": "Lockerbie: A Search for Truth",
@@ -210,17 +186,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt39469996",
-      "type": "series",
-      "name": "Newlyweds",
-      "poster": "https://image.tmdb.org/t/p/w500/xAzpnr1QCsm7Af8Pw6AKJjBkP7I.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.2"
     },
     {
       "id": "tt31909098",
@@ -300,6 +265,52 @@
       "imdbRating": "5.3"
     },
     {
+      "id": "tt34878951",
+      "type": "series",
+      "name": "Stumble",
+      "poster": "https://image.tmdb.org/t/p/w500/yb9x05LNrgs06QjAYZE7A4UvSuj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9f2CFQumW7kz9ARzxpkCH4o2JrO.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "poster": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt27515995",
+      "type": "series",
+      "name": "Sahil Güvenlik",
+      "poster": "https://image.tmdb.org/t/p/w500/91u54TacilPDdRhjyOwP2YWZGLT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eluOJSTid4jF0euYK9AErDw8kLY.jpg",
+      "description": "🎬 Yakında sinemalarda · Çıkış: 2027-01-06\nKaptan Hobie Buchannon, Los Angeles sahillerini korumaya adanmış birbirine kenetli bir cankurtaran ekibine liderlik eder. Ayrı düştüğü tutkulu ve inatçı kızı Charlie Vale ekibe katılınca, zaten zor olan bu görev iyice çetinleşir. Ekip sulardaki tehlikeli kurtarmalarla mücadele ederken sahilde gelişen aşklar, rekabetler ve karmaşık ilişkilerle de başa çıkmak zorundadır.",
+      "genres": [
+        "Yakında Sinemalarda"
+      ],
+      "releaseInfo": "2027",
+      "imdbRating": null
+    },
+    {
+      "id": "tt39469996",
+      "type": "series",
+      "name": "Newlyweds",
+      "poster": "https://image.tmdb.org/t/p/w500/xAzpnr1QCsm7Af8Pw6AKJjBkP7I.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.2"
+    },
+    {
       "id": "tt34978735",
       "type": "series",
       "name": "SNL50: Beyond Saturday Night",
@@ -342,17 +353,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.7"
-    },
-    {
-      "id": "tt34878951",
-      "type": "series",
-      "name": "Stumble",
-      "poster": "https://image.tmdb.org/t/p/w500/yb9x05LNrgs06QjAYZE7A4UvSuj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9f2CFQumW7kz9ARzxpkCH4o2JrO.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.2"
     },
     {
       "id": "tt49909449",

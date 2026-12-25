@@ -45,17 +45,6 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt38354266",
-      "type": "movie",
-      "name": "Çal Kaç 2",
-      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "description": "Köşeye sıkışıp kaçan usta hırsız Neha, intikam peşindeki düşmanlarının şantajıyla bir yolcu gemisindeki kraliyet tacını çalması için imkânsız gibi görünen bir soyguna zorlanır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.4"
-    },
-    {
       "id": "tt38884617",
       "type": "movie",
       "name": "Tatlı Bir Şeyler",
@@ -67,37 +56,15 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt34515768",
-      "type": "movie",
-      "name": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
       "id": "tt38192494",
       "type": "movie",
       "name": "Olay",
-      "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qLlMh80phlLwb2D4LZPnA8fonDb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "description": "İstifa etmek üzere olan madalyalı bir polis, eski bir seri katil davası yeniden su yüzüne çıkınca işi bırakmaktan vazgeçer ve sıra dışı bir ekipten yardım ister.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "name": "Kardeş Kardeş",
-      "poster": "https://image.tmdb.org/t/p/w500/12DJAPsCIecxSYwcwrHQXMLVP2F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "Bu eğlenceli ve sıra dışı aksiyon komedisinde Külkedisi'nin \"kötü\" üvey kardeşi Lilith, Peri Anne'nin asasını çalar ve bildiğimiz masalı kökten değiştirir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
     },
     {
       "id": "tt6611324",
@@ -111,6 +78,17 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt14413964",
+      "type": "movie",
+      "name": "Kardeş Kardeş",
+      "poster": "https://image.tmdb.org/t/p/w500/12DJAPsCIecxSYwcwrHQXMLVP2F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "description": "Bu eğlenceli ve sıra dışı aksiyon komedisinde Külkedisi'nin \"kötü\" üvey kardeşi Lilith, Peri Anne'nin asasını çalar ve bildiğimiz masalı kökten değiştirir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
       "id": "tt39379537",
       "type": "movie",
       "name": "Berbat Bir Doğum Günü",
@@ -119,7 +97,7 @@
       "description": "Evlilik sorunları ve iptal edilen doğum günüyle boğuşan bir çift, aralarında bir medyumun da olduğu beklenmedik misafirlerin gelişiyle tüm sırların ortaya dökülmesine tanık olur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.2"
+      "imdbRating": "5.4"
     },
     {
       "id": "tt31193180",
@@ -131,17 +109,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt32080771",
-      "type": "movie",
-      "name": "功夫",
-      "poster": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
     },
     {
       "id": "tt32820897",
@@ -166,17 +133,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt14205554",
-      "type": "movie",
-      "name": "K-Pop: İblis Avcıları",
-      "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "description": "K-pop süperstarları Rumi, Mira ve Zoey, stadyumlarda kapalı gişe konserler vermedikleri zamanlarda hayranlarını doğaüstü bir tehditten korumak için gizli güçlerini kullanır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "El Chapo ile Yüz Yüze",
@@ -186,6 +142,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.7"
+    },
+    {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-Pop: İblis Avcıları",
+      "poster": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "description": "K-pop süperstarları Rumi, Mira ve Zoey, stadyumlarda kapalı gişe konserler vermedikleri zamanlarda hayranlarını doğaüstü bir tehditten korumak için gizli güçlerini kullanır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt29552248",
@@ -210,6 +177,17 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Olası Aşklar",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
+      "description": "İşsiz kalan bir adamla karısının yolları bir belgesel yönetmeni ve onun eşiyle kesişince gizli kalmış tutkularıyla yüz yüze gelirler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt3566834",
       "type": "movie",
       "name": "Bir Minecraft Filmi",
@@ -219,28 +197,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt5040012",
-      "type": "movie",
-      "name": "Nosferatu",
-      "poster": "https://image.tmdb.org/t/p/w500/oHmwlW121vqSPvD27sRTRco1Vz6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
-      "description": "Bir genç kadın ile ona aşık olan vampir arasındaki takıntının hikâyesi. Güney Romanya’da vampir olduğuna inanılan bir adam mezardan çıkarılır ve cesedi ritüel olarak parçalanır. Zor ve çok içki içen bir adamdır. Öldükten sonra ailesi onun bir strigoi olarak geri döndüğünü ve geceleri kendilerine saldırdığını söyler. Gelini bu gece saldırılarından rahatsız olur ve hastalanır. Folklorik prosedüre göre ceset ortadan kaldırıldığında, vampir ziyaretleri de durur.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt39385923",
-      "type": "movie",
-      "name": "Gerçek Şampiyonlar",
-      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
-      "description": "Yaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt34691287",
@@ -265,37 +221,26 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt37803364",
+      "id": "tt5040012",
       "type": "movie",
-      "name": "Olası Aşklar",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "description": "İşsiz kalan bir adamla karısının yolları bir belgesel yönetmeni ve onun eşiyle kesişince gizli kalmış tutkularıyla yüz yüze gelirler.",
+      "name": "Nosferatu",
+      "poster": "https://image.tmdb.org/t/p/w500/oHmwlW121vqSPvD27sRTRco1Vz6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
+      "description": "Bir genç kadın ile ona aşık olan vampir arasındaki takıntının hikâyesi. Güney Romanya’da vampir olduğuna inanılan bir adam mezardan çıkarılır ve cesedi ritüel olarak parçalanır. Zor ve çok içki içen bir adamdır. Öldükten sonra ailesi onun bir strigoi olarak geri döndüğünü ve geceleri kendilerine saldırdığını söyler. Gelini bu gece saldırılarından rahatsız olur ve hastalanır. Folklorik prosedüre göre ceset ortadan kaldırıldığında, vampir ziyaretleri de durur.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "releaseInfo": "2024",
+      "imdbRating": "6.7"
     },
     {
-      "id": "tt39396318",
+      "id": "tt27050858",
       "type": "movie",
-      "name": "Permafrost",
-      "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "description": "Ölümcül bir virüs yanlış kişilerin eline geçince iki uyumsuz polis, Stockholm'deki Nobel Ödül Töreni sırasında bir saldırıyı durdurmak için iş birliği yapmalıdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt31806773",
-      "type": "movie",
-      "name": "उड़ता तीर",
-      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+      "name": "दृश्यम: आखिरी हिस्सा",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.6"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt34382912",
@@ -309,17 +254,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt37267166",
-      "type": "movie",
-      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt12299608",
       "type": "movie",
       "name": "Mickey 17",
@@ -331,26 +265,26 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt36413910",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "Savaş Kupası",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "description": "Pearl Harbor'ın ardından ABD Deniz Piyadelerine katılan dört üniversite futbol yıldızı, kardeşliğin gücünü ve savaşın bedelini keşfeder.",
+      "name": "Gerçek Şampiyonlar",
+      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "Yaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "7.0"
     },
     {
-      "id": "tt15940132",
+      "id": "tt39396318",
       "type": "movie",
-      "name": "Katil Makine",
-      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
-      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
+      "name": "Permafrost",
+      "poster": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "description": "Ölümcül bir virüs yanlış kişilerin eline geçince iki uyumsuz polis, Stockholm'deki Nobel Ödül Töreni sırasında bir saldırıyı durdurmak için iş birliği yapmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt14364480",
@@ -364,45 +298,34 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt32642706",
+      "id": "tt36413910",
       "type": "movie",
-      "name": "The Rip",
-      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
-      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
+      "name": "Savaş Kupası",
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "description": "Pearl Harbor'ın ardından ABD Deniz Piyadelerine katılan dört üniversite futbol yıldızı, kardeşliğin gücünü ve savaşın bedelini keşfeder.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt43738410",
+      "id": "tt37267166",
       "type": "movie",
-      "name": "డీఎన్‌కే",
-      "poster": "https://image.tmdb.org/t/p/w500/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
-      "description": "",
+      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "imdbRating": "6.6"
     },
     {
-      "id": "tt26584495",
+      "id": "tt15940132",
       "type": "movie",
-      "name": "Kusursuz Arkadaş",
-      "poster": "https://image.tmdb.org/t/p/w500/6guIbrI70MtDVVI2sMjanwHtXds.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sc1abgWNXc29wSBaerrjGBih06l.jpg",
-      "description": "Josh, sevgilisi gibi görünen ama aslında bir yapay zekâ robot olan Iris'i uzak bir göl evine götürür. Ancak işler karışır; Iris birini öldürünce olaylar kontrolden çıkar. Josh’un karanlık planları ortaya çıkar: Iris’i bir silah gibi kullanmak. Ancak Iris, kendi bilincini geliştirir ve sisteme başkaldırır. Film, yapay zekânın özgür iradesi ve insan yozlaşması üzerine karanlık bir bilim kurgu gerilimi sunuyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt45862036",
-      "type": "movie",
-      "name": "Bir Başka Tatil Fiyaskosu",
-      "poster": "https://image.tmdb.org/t/p/w500/9xfecbDAsJhZ2rPE3ihGzB2NoGw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-      "description": "Joseph'in eski karısının yeni sevgilisi, çocuklarının sempatisini kazanır. Bunun üzerine talihsiz baba, bebek bekleyen çiftin tatiline dâhil olmak için kaotik bir plan yapar.",
+      "name": "Katil Makine",
+      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
@@ -419,26 +342,26 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt37501891",
+      "id": "tt26584495",
       "type": "movie",
-      "name": "ఈNఈ Repeat",
-      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
-      "description": "",
+      "name": "Kusursuz Arkadaş",
+      "poster": "https://image.tmdb.org/t/p/w500/6guIbrI70MtDVVI2sMjanwHtXds.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sc1abgWNXc29wSBaerrjGBih06l.jpg",
+      "description": "Josh, sevgilisi gibi görünen ama aslında bir yapay zekâ robot olan Iris'i uzak bir göl evine götürür. Ancak işler karışır; Iris birini öldürünce olaylar kontrolden çıkar. Josh’un karanlık planları ortaya çıkar: Iris’i bir silah gibi kullanmak. Ancak Iris, kendi bilincini geliştirir ve sisteme başkaldırır. Film, yapay zekânın özgür iradesi ve insan yozlaşması üzerine karanlık bir bilim kurgu gerilimi sunuyor.",
       "genres": [],
-      "releaseInfo": "2026",
+      "releaseInfo": "2025",
       "imdbRating": "7.0"
     },
     {
-      "id": "tt27050858",
+      "id": "tt32642706",
       "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "",
+      "name": "The Rip",
+      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt37971394",
@@ -452,26 +375,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt44632295",
+      "id": "tt41617470",
       "type": "movie",
-      "name": "คำสารภาพของหมอผี",
-      "poster": "https://image.tmdb.org/t/p/w500/nltwSFWK9B5TdcARFovnOjUG4LK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pj9hWVWT7nZATGx6vomZRJIaI5E.jpg",
-      "description": "",
+      "name": "Arzular",
+      "poster": "https://image.tmdb.org/t/p/w500/qSi09KODKYvzwsBdPFiBNzrbfeN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oBter8Y5p2ZFUwWgQ1T9pulGFTJ.jpg",
+      "description": "Evli bir avukat kızının yüzme koçu ile yasak bir ilişkiye başlayınca, kavurucu bir aşk herkesin kontrolü kaybettiği sapkın bir oyuna dönüşür.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt44878818",
-      "type": "movie",
-      "name": "ഭൗമ",
-      "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt33100314",
@@ -485,17 +397,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt16431404",
-      "type": "movie",
-      "name": "Apex",
-      "poster": "https://image.tmdb.org/t/p/w500/gRtchtSLqA7yVtNVI6gqfBlIHa6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9nzfyiYbmTUXWC4B2kwjl4NAlqO.jpg",
-      "description": "Yas tutan bir kadın, Avustralya'nın vahşi doğasında tek başına maceraya çıkarak sınırlarını zorlar. Ancak kendisini avlamaya niyetli kurnaz bir katilin oyununa sürüklenecektir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt39749979",
       "type": "movie",
       "name": "Sevgili Suikastçım",
@@ -505,28 +406,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.5"
-    },
-    {
-      "id": "tt30768979",
-      "type": "movie",
-      "name": "Aadarsha Kutumbam House No 47 - AK47",
-      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.2"
-    },
-    {
-      "id": "tt41617470",
-      "type": "movie",
-      "name": "Arzular",
-      "poster": "https://image.tmdb.org/t/p/w500/qSi09KODKYvzwsBdPFiBNzrbfeN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oBter8Y5p2ZFUwWgQ1T9pulGFTJ.jpg",
-      "description": "Evli bir avukat kızının yüzme koçu ile yasak bir ilişkiye başlayınca, kavurucu bir aşk herkesin kontrolü kaybettiği sapkın bir oyuna dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt32268156",
@@ -540,15 +419,136 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt51547873",
+      "id": "tt39139925",
       "type": "movie",
-      "name": "Ölümcül İlişki: Pamela Smart'ın Hikâyesi",
-      "poster": "https://image.tmdb.org/t/p/w500/w1Gd6hbH3FZ3IdHk0KgTQh5xsfT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
-      "description": "Bu belgeselde, eşi bir cinayete kurban giden Pamela Smart'ın genç bir öğrenciyle yaşadığı ilişki, tüm ülkeyi sarsan davanın odak noktası hâline gelir.",
+      "name": "Dava Adamı: İntikam",
+      "poster": "https://image.tmdb.org/t/p/w500/h1NvXVAUpUXIXfgIbHMrhB22vrF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
+      "description": "\"Dava Adamı\"nın devam filminin daha önce yayınlanmamış bu versiyonunda, kişisel bir trajediyle sarsılan Hamza, Pakistan'ın suç dünyasını yerle bir etme hedefine daha da yaklaşıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt39313557",
+      "type": "movie",
+      "name": "Sadece Noel İçin",
+      "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
+      "description": "Sıkı çalışıp çılgınca eğlenen bir şehir kızı, hayatında bir değişiklik yapmak için evine düşkün kız kardeşiyle Noel'de yer değiştirince bambaşka bir karmaşa yaşanır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt16431404",
+      "type": "movie",
+      "name": "Apex",
+      "poster": "https://image.tmdb.org/t/p/w500/gRtchtSLqA7yVtNVI6gqfBlIHa6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9nzfyiYbmTUXWC4B2kwjl4NAlqO.jpg",
+      "description": "Yas tutan bir kadın, Avustralya'nın vahşi doğasında tek başına maceraya çıkarak sınırlarını zorlar. Ancak kendisini avlamaya niyetli kurnaz bir katilin oyununa sürüklenecektir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt53142050",
+      "type": "movie",
+      "name": "Şarkını Söyle: Dans Yarışması",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "Çok sevilen \"Şarkını Söyle\" filmlerinin karakterlerini buluşturan bu neşeli kısa animasyonda genç Buster Moon, yeni yılı kutlamak için dans pistine çıkıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt38213251",
+      "type": "movie",
+      "name": "Heartland",
+      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "description": "Cesur bir genç kız olan Amy, büyükbabasıyla at çiftliklerini kaybetme tehlikesiyle karşılaşınca annesinin ani ölümünü geride bırakmak zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt31049299",
+      "type": "movie",
+      "name": "Animals",
+      "poster": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
+      "description": "Los Angeles belediye başkanlığı adayı ve eşi, oğulları kaçırılınca fidye parasını toplamak için mücadele ederken hayatlarını altüst edebilecek kararlar almak zorunda kalır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "விஸ்வநாத் & சன்ஸ்",
+      "poster": "https://image.tmdb.org/t/p/w500/zhDvRRkBl96ddL9BBmE3fforq3a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt15574124",
+      "type": "movie",
+      "name": "Peaky Blinders: Ölümsüz Adam",
+      "poster": "https://image.tmdb.org/t/p/w500/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1fkuBPid72KGS6WmtkEXMftZtkE.jpg",
+      "description": "Uzun zamandır görmediği oğlu, Nazilerin bir komplosuna bulaşan Tommy Shelby, kendi isteğiyle gittiği sürgünden Birmingham'a dönerek ailesini ve ülkesini kurtarmaya çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt38872297",
+      "type": "movie",
+      "name": "Cosmic Princess Kaguya!",
+      "poster": "https://image.tmdb.org/t/p/w500/9I9cM38gecZcwJ0C6r0cwfvtPJP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1jdPUUSy37Wzw3xuc8otI86X2gv.jpg",
+      "description": "Iroha'nın hayatı, Ay'dan kaçak olarak gelen kaygısız Kaguya'nın, onu sanal bir dünyada birlikte yaşamaya ikna etmesiyle yörüngesinden çıkar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt32376165",
+      "type": "movie",
+      "name": "A House of Dynamite",
+      "poster": "https://image.tmdb.org/t/p/w500/eB3Tl6xo9VNiN6YIi9XV44v6dab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5SVRVwBfHCIkffiq0MmbdvnHWSz.jpg",
+      "description": "ABD'yi hedef alan kimliği belirsiz bir füzenin fırlatılması, bundan kimin sorumlu olduğu ve nasıl bir önlem alınacağı konularında zamanla yarışılan bir sürecin fitilini ateşler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Sırlar",
+      "poster": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "description": "Seks işçiliğini bırakan Parni, kızı için huzurlu bir hayat kurar. Ancak istismarcı eski sevgilisinin yeniden ortaya çıkması, korumak için savaştığı her şeyi tehlikeye atacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "UNABOMBER",
+      "poster": "https://image.tmdb.org/t/p/w500/bZyX85SsK8RpuKeUrIb53KVhicU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fADahnU1BPuErlIcALx65eJdtQo.jpg",
+      "description": "Gerçek olaylardan ilham alan bu dramada, FBI'ı peşine takan Ted Kaczynski'nin Harvardlı bir dâhi ve denekten Unabomber'lığa uzanan serüveni gözler önüne seriliyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
     }
   ]
 }

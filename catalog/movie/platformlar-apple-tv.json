@@ -34,17 +34,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt28498219",
-      "type": "movie",
-      "name": "Matchbox the Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-      "description": "Bir grup eski çocukluk arkadaşı tekrar bir araya gelir. Ancak tesadüfen tehlikeli, uluslararası bir komployu keşfettiklerinde buluşmaları çılgın bir hâl alır ve dünyayı kurtarmaları gerekir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt6262770",
       "type": "movie",
       "name": "Tenzing",
@@ -56,15 +45,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt28014327",
+      "id": "tt28498219",
       "type": "movie",
-      "name": "Mayday",
-      "poster": "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "description": "Bir ABD Deniz Kuvvetleri pilotu, Soğuk Savaş sırasında çok gizli bir göreve çıkar ve düşman hattının ardında mahsur kalır. Kurtulmak için tek şansı eski bir KGB ajanı ile iş birliği yapmaktır.",
+      "name": "Matchbox the Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+      "description": "Bir grup eski çocukluk arkadaşı tekrar bir araya gelir. Ancak tesadüfen tehlikeli, uluslararası bir komployu keşfettiklerinde buluşmaları çılgın bir hâl alır ve dünyayı kurtarmaları gerekir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.7"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt24950660",
@@ -78,15 +67,15 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt50901529",
+      "id": "tt28014327",
       "type": "movie",
-      "name": "Fraggle Rock: A Holiday Gift",
-      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-      "description": "Fraggle Kayası’nda tatil sezonudur ve Wembley, Ruh Kaptanı olarak neşe dağıtmak için sabırsızlanıyordur ama neşeli ruh hâli azalmaya başlayınca Wembley, bu dönemi neyin gerçekten bu kadar özel kıldığını keşfetmek için harekete geçer.",
+      "name": "Mayday",
+      "poster": "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "description": "Bir ABD Deniz Kuvvetleri pilotu, Soğuk Savaş sırasında çok gizli bir göreve çıkar ve düşman hattının ardında mahsur kalır. Kurtulmak için tek şansı eski bir KGB ajanı ile iş birliği yapmaktır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "7.7"
     },
     {
       "id": "tt27075958",
@@ -100,15 +89,15 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt47791876",
+      "id": "tt34276058",
       "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
+      "name": "Aile Planı 2",
+      "poster": "https://image.tmdb.org/t/p/w500/quJQAAzDi4cWXOgTG9PGVdRtzci.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hXc9jZuIfJ3lCrKJsZVwJM4anRf.jpg",
+      "description": "Artık Dan'in suikastçı günleri geride kaldığından Noel için tek istediği çocuklarıyla kaliteli zaman geçirmektir. Ancak kızının kendi planları olduğunu öğrenince ailece Londra'ya bir gezi ayarlar ve bu da hepsini beklenmedik bir düşmanın hedefi hâline getirir.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt21103218",
@@ -122,26 +111,15 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt34276058",
+      "id": "tt47791876",
       "type": "movie",
-      "name": "Aile Planı 2",
-      "poster": "https://image.tmdb.org/t/p/w500/quJQAAzDi4cWXOgTG9PGVdRtzci.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hXc9jZuIfJ3lCrKJsZVwJM4anRf.jpg",
-      "description": "Artık Dan'in suikastçı günleri geride kaldığından Noel için tek istediği çocuklarıyla kaliteli zaman geçirmektir. Ancak kızının kendi planları olduğunu öğrenince ailece Londra'ya bir gezi ayarlar ve bu da hepsini beklenmedik bir düşmanın hedefi hâline getirir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt39150288",
-      "type": "movie",
-      "name": "Son Zirve: K2 Kışı",
-      "poster": "https://image.tmdb.org/t/p/w500/1RjwwC6MJgAFTeQk8FAGZiXZ3Px.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bZDG7ypci7shzYp7jCOW4d1UC8w.jpg",
-      "description": "Kışın K2’nin zirvesine ilk tırmanan olmayı hedefleyen tarihi yarış trajediye döner, hırs, ego ve şöhret arzusunun dağın kendisi kadar tehlikeli olabileceğini ortaya çıkarır.",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt23724682",
@@ -155,6 +133,17 @@
       "imdbRating": "5.4"
     },
     {
+      "id": "tt39150288",
+      "type": "movie",
+      "name": "Son Zirve: K2 Kışı",
+      "poster": "https://image.tmdb.org/t/p/w500/1RjwwC6MJgAFTeQk8FAGZiXZ3Px.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bZDG7ypci7shzYp7jCOW4d1UC8w.jpg",
+      "description": "Kışın K2’nin zirvesine ilk tırmanan olmayı hedefleyen tarihi yarış trajediye döner, hırs, ego ve şöhret arzusunun dağın kendisi kadar tehlikeli olabileceğini ortaya çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
       "id": "tt15095848",
       "type": "movie",
       "name": "Being Heumann",
@@ -164,17 +153,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt39089423",
-      "type": "movie",
-      "name": "The First Snow of Fraggle Rock",
-      "poster": "https://image.tmdb.org/t/p/w500/xyxAOTToALUkeFS9x5V6MOv8YWr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h5hCdU9KvcCbBihSNfn3vtML7tV.jpg",
-      "description": "Yılbaşı beklenmedik maceralar ve zorluklarla dolu olduğunda Fraggle’lar her günün tıpkı bir kar tanesi gibi eşsiz ve özel olmasının değerini bilmeyi öğrenir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt31194612",
@@ -210,17 +188,6 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt42839367",
-      "type": "movie",
-      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
-      "poster": "https://image.tmdb.org/t/p/w500/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
-      "description": "Snoopy’nin çok sevdiği köpek kulübesi kaybolunca bulmaya çalışır ve bir evi aslında neyin yuva yaptığını öğrenir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt37674658",
       "type": "movie",
       "name": "Stiller & Meara: Nothing Is Lost",
@@ -230,6 +197,17 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt42839367",
+      "type": "movie",
+      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
+      "poster": "https://image.tmdb.org/t/p/w500/YbC4SlzE030BgxWdKDdlatMh5W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kpq5o3WbnTos5fQwtyfyOHwSMdm.jpg",
+      "description": "Snoopy’nin çok sevdiği köpek kulübesi kaybolunca bulmaya çalışır ve bir evi aslında neyin yuva yaptığını öğrenir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt27052633",
@@ -265,15 +243,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt34965967",
+      "id": "tt34966013",
       "type": "movie",
-      "name": "Deaf President Now!",
-      "poster": "https://image.tmdb.org/t/p/w500/hbTq1jfuGtLo1pdAY0gcbJcCWlF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9Lu2qxOVGAoT4ptEQrBGpFxaP5O.jpg",
-      "description": "Kimsenin duymadığı en büyük insan hakları hareketinin hikâyesini keşfedin. Dört öğrenci, 1988 yılındaki sekiz çalkantılı günde dünyanın tek İşitme Engelliler Üniversitesi’nde bir devrime öncülük etmenin ve tarihin akışını değiştirmenin yolunu bulmalıdır.",
+      "name": "Come See Me in the Good Light",
+      "poster": "https://image.tmdb.org/t/p/w500/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x0FZZWBE7Sp5Vz5ncn4wb8JyG5c.jpg",
+      "description": "Ölüme meydan okuyan samimi ve eğlenceli bir aşk hikâyesinde tanınmış şairler Andrea Gibson ve Megan Falley birlikte olabilecekleri belki de son yıllarında dayanma gücü—ve beklenmedik bir neşe—buluyorlar.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.7"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt35931046",
@@ -287,26 +265,37 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt34966013",
+      "id": "tt34965967",
       "type": "movie",
-      "name": "Come See Me in the Good Light",
-      "poster": "https://image.tmdb.org/t/p/w500/5AFbcDGT78cLZTyHTSDBohczjuO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x0FZZWBE7Sp5Vz5ncn4wb8JyG5c.jpg",
-      "description": "Ölüme meydan okuyan samimi ve eğlenceli bir aşk hikâyesinde tanınmış şairler Andrea Gibson ve Megan Falley birlikte olabilecekleri belki de son yıllarında dayanma gücü—ve beklenmedik bir neşe—buluyorlar.",
+      "name": "Deaf President Now!",
+      "poster": "https://image.tmdb.org/t/p/w500/hbTq1jfuGtLo1pdAY0gcbJcCWlF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9Lu2qxOVGAoT4ptEQrBGpFxaP5O.jpg",
+      "description": "Kimsenin duymadığı en büyük insan hakları hareketinin hikâyesini keşfedin. Dört öğrenci, 1988 yılındaki sekiz çalkantılı günde dünyanın tek İşitme Engelliler Üniversitesi’nde bir devrime öncülük etmenin ve tarihin akışını değiştirmenin yolunu bulmalıdır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.9"
+      "imdbRating": "7.7"
     },
     {
-      "id": "tt36789845",
+      "id": "tt50901529",
       "type": "movie",
-      "name": "Lulu Is a Rhinoceros",
-      "poster": "https://image.tmdb.org/t/p/w500/h6cxDZb5JRzaMZP37AfGPlHfCnm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ak7IHiAEJIuiEsklXNd05cCbAr3.jpg",
-      "description": "İyilik yayma görevine çıkan neşeli Lulu, yeni arkadaşlar, cesaret ve akılda kalıcı şarkılarla hayatının macerasına atılıyor!",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "description": "Fraggle Kayası’nda tatil sezonudur ve Wembley, Ruh Kaptanı olarak neşe dağıtmak için sabırsızlanıyordur ama neşeli ruh hâli azalmaya başlayınca Wembley, bu dönemi neyin gerçekten bu kadar özel kıldığını keşfetmek için harekete geçer.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt39089423",
+      "type": "movie",
+      "name": "The First Snow of Fraggle Rock",
+      "poster": "https://image.tmdb.org/t/p/w500/xyxAOTToALUkeFS9x5V6MOv8YWr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h5hCdU9KvcCbBihSNfn3vtML7tV.jpg",
+      "description": "Yılbaşı beklenmedik maceralar ve zorluklarla dolu olduğunda Fraggle’lar her günün tıpkı bir kar tanesi gibi eşsiz ve özel olmasının değerini bilmeyi öğrenir.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.8"
+      "imdbRating": "6.6"
     },
     {
       "id": "tmdb:1423632",
@@ -320,6 +309,17 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt36789845",
+      "type": "movie",
+      "name": "Lulu Is a Rhinoceros",
+      "poster": "https://image.tmdb.org/t/p/w500/h6cxDZb5JRzaMZP37AfGPlHfCnm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ak7IHiAEJIuiEsklXNd05cCbAr3.jpg",
+      "description": "İyilik yayma görevine çıkan neşeli Lulu, yeni arkadaşlar, cesaret ve akılda kalıcı şarkılarla hayatının macerasına atılıyor!",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt5537002",
       "type": "movie",
       "name": "Dolunay Katilleri",
@@ -331,17 +331,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt13287846",
-      "type": "movie",
-      "name": "Napolyon",
-      "poster": "https://image.tmdb.org/t/p/w500/aBV6Z4yNzyiyf9FWymiHrAFQePj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/33pMXav77ICRnceEBLhL8lXTywv.jpg",
-      "description": "Fransız askerî liderinin kökenlerine ve imparatorluğa doğru hızlı ve zalimce tırmanışına yakından bir bakış. Bu hikâyeye Napolyon’un eşi ve tek aşkı Josephine ile bağımlı, sallantılı ilişkisinin açısından bakıyoruz.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt16431870",
       "type": "movie",
       "name": "Aile Planı",
@@ -351,6 +340,17 @@
       "genres": [],
       "releaseInfo": "2023",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt13287846",
+      "type": "movie",
+      "name": "Napolyon",
+      "poster": "https://image.tmdb.org/t/p/w500/aBV6Z4yNzyiyf9FWymiHrAFQePj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/33pMXav77ICRnceEBLhL8lXTywv.jpg",
+      "description": "Fransız askerî liderinin kökenlerine ve imparatorluğa doğru hızlı ve zalimce tırmanışına yakından bir bakış. Bu hikâyeye Napolyon’un eşi ve tek aşkı Josephine ile bağımlı, sallantılı ilişkisinin açısından bakıyoruz.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt10999120",
@@ -397,6 +397,17 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt15326988",
+      "type": "movie",
+      "name": "Ghosted",
+      "poster": "https://image.tmdb.org/t/p/w500/qkcTZYyxdWrDt2MCVh8vbGhvg20.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pp3QUzMXfP7q0ocmE1b15FH6PQ6.jpg",
+      "description": "Dünyalar iyisi Cole, esrarengiz Sadie'ye sırılsıklam âşık olur fakat sonra onun gizli bir ajan olduğunu şok edici bir şekilde öğrenir. Cole ve Sadie, ikinci bir randevuyu kesinleştiremeden kendilerini dünyayı kurtarmak için uluslararası bir maceranın içinde bulurlar.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt21819250",
       "type": "movie",
       "name": "Selena Gomez: My Mind & Me",
@@ -406,6 +417,17 @@
       "genres": [],
       "releaseInfo": "2022",
       "imdbRating": "8.4"
+    },
+    {
+      "id": "tt12758060",
+      "type": "movie",
+      "name": "Tetris",
+      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4avmIRBBOs9b4DKoenf8SWWJJP7.jpg",
+      "description": "1988'de Amerikalı video oyunu satıcısı Henk Rogers, video oyunu Tetris'i keşfeder.  Oyunu dünyaya duyurmak için yola çıktığında, Demir Perde'nin ardındaki tehlikeli yalanlarla karşılaşır ve bir yolsuzluk ağına düşer.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt22667880",
@@ -419,17 +441,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt15326988",
-      "type": "movie",
-      "name": "Ghosted",
-      "poster": "https://image.tmdb.org/t/p/w500/qkcTZYyxdWrDt2MCVh8vbGhvg20.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pp3QUzMXfP7q0ocmE1b15FH6PQ6.jpg",
-      "description": "Dünyalar iyisi Cole, esrarengiz Sadie'ye sırılsıklam âşık olur fakat sonra onun gizli bir ajan olduğunu şok edici bir şekilde öğrenir. Cole ve Sadie, ikinci bir randevuyu kesinleştiremeden kendilerini dünyayı kurtarmak için uluslararası bir maceranın içinde bulurlar.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt1896747",
       "type": "movie",
       "name": "Beni Ay'a Uçur",
@@ -439,17 +450,6 @@
       "genres": [],
       "releaseInfo": "2024",
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt12758060",
-      "type": "movie",
-      "name": "Tetris",
-      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4avmIRBBOs9b4DKoenf8SWWJJP7.jpg",
-      "description": "1988'de Amerikalı video oyunu satıcısı Henk Rogers, video oyunu Tetris'i keşfeder.  Oyunu dünyaya duyurmak için yola çıktığında, Demir Perde'nin ardındaki tehlikeli yalanlarla karşılaşır ve bir yolsuzluk ağına düşer.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.7"
     },
     {
       "id": "tt12530246",
@@ -474,17 +474,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt19853258",
-      "type": "movie",
-      "name": "STILL: A Michael J. Fox Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/fDO4gYZxvdsIrHKzsSAbc3N7Wfg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
-      "description": "Bir Kanada ordu üssünden gelen kısa bir çocuk 1980’lerin uluslararası popüler kültürünün gözdesi hâline gelir. Ancak hayret verici bir teşhisle hayatının gidişatı değişir. Uslanmaz bir iyimser amansız bir hastalıkla yüzleştiğinde ne olur?",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt12573454",
       "type": "movie",
       "name": "Sharper",
@@ -494,6 +483,17 @@
       "genres": [],
       "releaseInfo": "2023",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt19853258",
+      "type": "movie",
+      "name": "STILL: A Michael J. Fox Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/fDO4gYZxvdsIrHKzsSAbc3N7Wfg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
+      "description": "Bir Kanada ordu üssünden gelen kısa bir çocuk 1980’lerin uluslararası popüler kültürünün gözdesi hâline gelir. Ancak hayret verici bir teşhisle hayatının gidişatı değişir. Uslanmaz bir iyimser amansız bir hastalıkla yüzleştiğinde ne olur?",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt10268488",
@@ -529,6 +529,17 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt27865284",
+      "type": "movie",
+      "name": "Snoopy Presents: One-of-a-Kind Marcie",
+      "poster": "https://image.tmdb.org/t/p/w500/lFDPyo6mdooNcHvgy17gz1GEjg4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xx3eOT6NNbQy1a7SdihBCVLxrpy.jpg",
+      "description": "Sessiz, iyi kalpli ve içine kapanık Marcie'nin, arkadaşlarını hedeflerine ulaştırıp sorunlarını çözmek için bir sürü parlak fikri vardır. Ama herkes bunu fark edip de odağını Marcie'ye doğrulttuğunda bu fikirleri paylaşmak zorlaşır.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt13968674",
       "type": "movie",
       "name": "Aşkın Kanıtı",
@@ -538,17 +549,6 @@
       "genres": [],
       "releaseInfo": "2023",
       "imdbRating": "5.9"
-    },
-    {
-      "id": "tt15210256",
-      "type": "movie",
-      "name": "Stephen Curry: Underrated",
-      "poster": "https://image.tmdb.org/t/p/w500/mFpnGiDrY9Brz4FQLKBKX1uCbl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kffxjVKaxjFM6utstRUFKbB8DZk.jpg",
-      "description": "Basketbol tarihinin en etkileyici, dinamik ve beklenmedik oyuncularından biri olan Stephen Curry’nin yetişkinliğe geçişinin ve cılız bir üniversite oyuncusundan dört NBA şampiyonluğuna yükselişinin dikkat çekici hikayesi.",
-      "genres": [],
-      "releaseInfo": "2023",
-      "imdbRating": "7.5"
     }
   ]
 }

@@ -20,18 +20,7 @@
       "description": "Eski bir asker olan Hank, hasta bir çocuğun hayatını kurtarabilecek kritik bir organı zamanında hastaneye ulaştırmak için görevlendirilir. Ancak taşıdığı organı ele geçirmek isteyen acımasız bir suç örgütünün hedefi haline gelince görev basit bir teslimattan ölümcül bir kovalamacaya dönüşür. Hank, karşısına çıkan tehlikeleri aşarak hem hayatta kalmaya hem de küçük çocuğun hayatını kurtaracak teslimatı zamanında tamamlamaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Köpek ve Yıldızlar",
-      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "8.0"
     },
     {
       "id": "tt32820897",
@@ -45,17 +34,15 @@
       "imdbRating": "8.8"
     },
     {
-      "id": "tt39219651",
+      "id": "tt21285562",
       "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-      "description": "🎬 Yakında sinemalarda · Çıkış: 2026-12-31\n",
-      "genres": [
-        "Yakında Sinemalarda"
-      ],
+      "name": "Köpek ve Yıldızlar",
+      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
+      "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "2.0"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt5040012",
@@ -67,17 +54,6 @@
       "genres": [],
       "releaseInfo": "2024",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt31227572",
-      "type": "movie",
-      "name": "Predator: Vahşi Topraklar",
-      "poster": "https://image.tmdb.org/t/p/w500/fBmLlHKvDuvO4316qzqaDxEuKsg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
-      "description": "Klanından kovulan bir uzaylı avcı ve beklenmedik bir müttefik, nihai düşmanı aramak için tehlikeli bir yolculuğa çıkar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt33612209",
@@ -102,6 +78,17 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt31227572",
+      "type": "movie",
+      "name": "Predator: Vahşi Topraklar",
+      "poster": "https://image.tmdb.org/t/p/w500/fBmLlHKvDuvO4316qzqaDxEuKsg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
+      "description": "Klanından kovulan bir uzaylı avcı ve beklenmedik bir müttefik, nihai düşmanı aramak için tehlikeli bir yolculuğa çıkar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.8"
+    },
+    {
       "id": "tt8036976",
       "type": "movie",
       "name": "Yardım Çağrısı",
@@ -111,17 +98,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt27813235",
-      "type": "movie",
-      "name": "Sörfçü",
-      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
-      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
     },
     {
       "id": "tt33978029",
@@ -146,17 +122,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt36948232",
-      "type": "movie",
-      "name": "Just Play Dead",
-      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
       "id": "tt1341338",
       "type": "movie",
       "name": "Bol Şans, İyi Eğlenceler, Ölme!",
@@ -168,6 +133,17 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt36948232",
+      "type": "movie",
+      "name": "Just Play Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
       "id": "tt35672862",
       "type": "movie",
       "name": "Hokum",
@@ -177,6 +153,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt21267296",
+      "type": "movie",
+      "name": "Cehennem Gibi Bir Yaz",
+      "poster": "https://image.tmdb.org/t/p/w500/grLLGVpzNEa6G4AcXYdPvk72zd5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/517uHmTS9Z9nUWBe0gcFaoehNk6.jpg",
+      "description": "24 yaşındaki kamp danışmanı Jason Hochberg (Fred Hechinger) Pineway Kampı’na geldiğinde en büyük sorununun ergen iş arkadaşlarıyla bağ kuramayışı olduğunu düşünmektedir. Ancak kamp bölgesinde maskeli bir katilin gizlice dolaşıp danışmanları birer birer vahşice avladığından haberi yoktur. CEHENNEM GİBİ BİR YAZ filmi, oyuncular Billy Byrk ve Finn Wolfhard’ın ilk yazarlık ve yönetmenlik denemesi.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt1527793",
@@ -201,50 +188,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt37209937",
-      "type": "movie",
-      "name": "Pizza Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
-      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt32654916",
-      "type": "movie",
-      "name": "Soulm8te",
-      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
-      "description": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve bir kaos dalgasını serbest bırakır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt21267296",
-      "type": "movie",
-      "name": "Cehennem Gibi Bir Yaz",
-      "poster": "https://image.tmdb.org/t/p/w500/grLLGVpzNEa6G4AcXYdPvk72zd5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/517uHmTS9Z9nUWBe0gcFaoehNk6.jpg",
-      "description": "24 yaşındaki kamp danışmanı Jason Hochberg (Fred Hechinger) Pineway Kampı’na geldiğinde en büyük sorununun ergen iş arkadaşlarıyla bağ kuramayışı olduğunu düşünmektedir. Ancak kamp bölgesinde maskeli bir katilin gizlice dolaşıp danışmanları birer birer vahşice avladığından haberi yoktur. CEHENNEM GİBİ BİR YAZ filmi, oyuncular Billy Byrk ve Finn Wolfhard’ın ilk yazarlık ve yönetmenlik denemesi.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt11563598",
-      "type": "movie",
-      "name": "Bob Dylan: Tam Bir Bilinmez",
-      "poster": "https://image.tmdb.org/t/p/w500/rAQQn7tu55cCAsfmVvWyRDyb5o1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
-      "description": "New York, 1960'ların başları. Canlı müzik sahnesinin ve çalkantılı kültürel değişimin ortasında, Minnesota'dan 19 yaşındaki gizemli bir genç, gitarı ve devrimci yeteneğiyle West Village'a gelir. Amerikan müziğinin akışını sonsuza dek değiştirecektir.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt39143902",
       "type": "movie",
       "name": "Leviticus",
@@ -267,6 +210,28 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "Bob Dylan: Tam Bir Bilinmez",
+      "poster": "https://image.tmdb.org/t/p/w500/rAQQn7tu55cCAsfmVvWyRDyb5o1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
+      "description": "New York, 1960'ların başları. Canlı müzik sahnesinin ve çalkantılı kültürel değişimin ortasında, Minnesota'dan 19 yaşındaki gizemli bir genç, gitarı ve devrimci yeteneğiyle West Village'a gelir. Amerikan müziğinin akışını sonsuza dek değiştirecektir.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt32654916",
+      "type": "movie",
+      "name": "Soulm8te",
+      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+      "description": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve bir kaos dalgasını serbest bırakır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt36629665",
       "type": "movie",
       "name": "Onun Şahsi Cehennemi",
@@ -276,6 +241,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.4"
+    },
+    {
+      "id": "tt37209937",
+      "type": "movie",
+      "name": "Pizza Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
+      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt27813235",
+      "type": "movie",
+      "name": "Sörfçü",
+      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
+      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt22868010",
@@ -289,15 +276,15 @@
       "imdbRating": "5.3"
     },
     {
-      "id": "tt39131708",
+      "id": "tt8820258",
       "type": "movie",
-      "name": "ఇట్లు అర్జున",
-      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "name": "Süper Polisler 3",
+      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "6.3"
     },
     {
       "id": "tt30057084",
@@ -311,6 +298,17 @@
       "imdbRating": "5.7"
     },
     {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "Görünmez Kaza",
+      "poster": "https://image.tmdb.org/t/p/w500/eNYGj2DG3n8OrVPTfYunpPW9uas.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "description": "Azerbaycanlı araba tamircisi Vahid, bir zamanlar İran'da hapsedilmiş ve gözleri bağlı halde sorgulanmıştır. Bir gün, atölyesine İkbal adında bir adam gelir. Adamın protez bacağından çıkan gıcırtı sesi, Vahid'in ona işkence edenlerden birini tanıdığını düşünmesine neden olur.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt27847051",
       "type": "movie",
       "name": "Gizli Ajan",
@@ -322,36 +320,14 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt8820258",
+      "id": "tt39126701",
       "type": "movie",
-      "name": "Süper Polisler 3",
-      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
-      "description": "",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt30988739",
-      "type": "movie",
-      "name": "Kara Torba Operasyonu",
-      "poster": "https://image.tmdb.org/t/p/w500/zRPjDaRf7gslJ4f9SI2v9QMoR3B.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gxO51FVgADhYGGnnRPIlutVqb30.jpg",
-      "description": "Efsanevi gizli ajanlar George Woodhouse ve eşi Kathryn, Kathryn'in aniden vatana ihanetle suçlanmasıyla kendilerini siyasi bir fırtınanın ortasında bulurlar. Hem eşine hem de ülkesine koşulsuz sadık olan George için bir iç çatışma başlar. İddiaların ardındaki gerçeği ortaya çıkarmaya çalışırken sadakatinin gerçekte kime olduğuna, sevdiği kadına mı yoksa hizmet etmeye yemin ettiği ülkeye mi karar vermesi gerekir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt36491653",
-      "type": "movie",
-      "name": "Görünmez Kaza",
-      "poster": "https://image.tmdb.org/t/p/w500/eNYGj2DG3n8OrVPTfYunpPW9uas.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
-      "description": "Azerbaycanlı araba tamircisi Vahid, bir zamanlar İran'da hapsedilmiş ve gözleri bağlı halde sorgulanmıştır. Bir gün, atölyesine İkbal adında bir adam gelir. Adamın protez bacağından çıkan gıcırtı sesi, Vahid'in ona işkence edenlerden birini tanıdığını düşünmesine neden olur.",
-      "genres": [],
-      "releaseInfo": "2025",
       "imdbRating": "7.1"
     },
     {
@@ -366,26 +342,15 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt39126701",
+      "id": "tt30988739",
       "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
+      "name": "Kara Torba Operasyonu",
+      "poster": "https://image.tmdb.org/t/p/w500/zRPjDaRf7gslJ4f9SI2v9QMoR3B.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gxO51FVgADhYGGnnRPIlutVqb30.jpg",
+      "description": "Efsanevi gizli ajanlar George Woodhouse ve eşi Kathryn, Kathryn'in aniden vatana ihanetle suçlanmasıyla kendilerini siyasi bir fırtınanın ortasında bulurlar. Hem eşine hem de ülkesine koşulsuz sadık olan George için bir iç çatışma başlar. İddiaların ardındaki gerçeği ortaya çıkarmaya çalışırken sadakatinin gerçekte kime olduğuna, sevdiği kadına mı yoksa hizmet etmeye yemin ettiği ülkeye mi karar vermesi gerekir.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt38265603",
-      "type": "movie",
-      "name": "പ്രഥമ ദൃഷ്ട്യാ കുറ്റക്കാർ",
-      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt27714946",
@@ -397,6 +362,28 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.0"
+    },
+    {
+      "id": "tt31184028",
+      "type": "movie",
+      "name": "Birlikte",
+      "poster": "https://image.tmdb.org/t/p/w500/vEIrctCS6ESyJzgnxHSgSsREMyn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
+      "description": "Romantik dramayı kara komedi ve body horror öğeleriyle harmanlayan Birlikte (Together), 10 yıla yaklaşan yakın ilişkilerinde yeni bir sayfa açmak amacıyla kırsal bir bölgeye taşınmaya karar veren Tim ve Millie’nin başlarına gelen gizemli bir olayın onları alışılagelmedik ve korkutucu bir süreçle karşı karşıya getirmesini konu alıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt36463894",
+      "type": "movie",
+      "name": "Predator: Killer of Killers",
+      "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
+      "description": "Bu orijinal animasyon antolojisi, insanlık tarihinin en dişli üç savaşçısının izinden gidiyor: Genç oğlunu kanlı bir intikam yolculuğuna gönderen bir Viking akıncısı, feodal Japonya’da Samuray kardeşine karşı acımasız bir taht mücadelesine girişen bir ninja ve dünya dışı bir tehlikeyi araştırmak üzere gökyüzünü mesken tutan bir II. Dünya Savaşı pilotu",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt19035928",
@@ -421,25 +408,25 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt32909364",
+      "id": "tt27829510",
       "type": "movie",
-      "name": "மூக்குத்தி அம்மன் 2",
-      "poster": "https://image.tmdb.org/t/p/w500/48gNsyQg8CCTdcGEcqIdXiZWqIu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.0"
-    },
-    {
-      "id": "tt31184028",
-      "type": "movie",
-      "name": "Birlikte",
-      "poster": "https://image.tmdb.org/t/p/w500/vEIrctCS6ESyJzgnxHSgSsREMyn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/39Niij05MXfibXBsHiUU0Ml0POX.jpg",
-      "description": "Romantik dramayı kara komedi ve body horror öğeleriyle harmanlayan Birlikte (Together), 10 yıla yaklaşan yakın ilişkilerinde yeni bir sayfa açmak amacıyla kırsal bir bölgeye taşınmaya karar veren Tim ve Millie’nin başlarına gelen gizemli bir olayın onları alışılagelmedik ve korkutucu bir süreçle karşı karşıya getirmesini konu alıyor.",
+      "name": "High Rollers",
+      "poster": "https://image.tmdb.org/t/p/w500/hHowAaChDjwueySmwVbsjHmpWa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tsRtpoXBKWVe8B3qh3nqEjdq2Zj.jpg",
+      "description": "Usta hırsız Mason suçlunun hayalini yaşıyor; çalıntı para denizinde yüzerken mürettebatı ve hayatının aşkı Decker ile adadan adaya seyahat ediyor. Ancak düşmanı acımasız Salazar, Decker'ı kaçırıp Mason ve mürettebatını, Decker'ın geri dönmesi karşılığında neredeyse imkansız bir kumarhane soygunu yapmaya zorladığında hayali paramparça oluyor. Salazar'ın aynı derecede acımasız rakipleri tarafından kuşatılmış ve FBI peşindeyken Mason, hem büyük kazancı hem de nihai ikramiyeyi, Decker'ın hayatını elde etmek için her şeyi riske atıyor.",
       "genres": [],
       "releaseInfo": "2025",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt34966562",
+      "type": "movie",
+      "name": "Christopherlar",
+      "poster": "https://image.tmdb.org/t/p/w500/sNJnuDvfD3wngHHSf2az4LClDUR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/saEkWul1fGNixEug2w6RtOmTws2.jpg",
+      "description": "Uzun süredir ayrı yaşayan Christophers ailesi, önemli bir gelişme nedeniyle yeniden bir araya gelir. Bu buluşma, geçmişte saklanan sırların ortaya çıkmasına ve aile içindeki gerilimin hızla tırmanmasına yol açar.",
+      "genres": [],
+      "releaseInfo": "2026",
       "imdbRating": "6.9"
     },
     {
@@ -454,50 +441,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt27829510",
-      "type": "movie",
-      "name": "High Rollers",
-      "poster": "https://image.tmdb.org/t/p/w500/hHowAaChDjwueySmwVbsjHmpWa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tsRtpoXBKWVe8B3qh3nqEjdq2Zj.jpg",
-      "description": "Usta hırsız Mason suçlunun hayalini yaşıyor; çalıntı para denizinde yüzerken mürettebatı ve hayatının aşkı Decker ile adadan adaya seyahat ediyor. Ancak düşmanı acımasız Salazar, Decker'ı kaçırıp Mason ve mürettebatını, Decker'ın geri dönmesi karşılığında neredeyse imkansız bir kumarhane soygunu yapmaya zorladığında hayali paramparça oluyor. Salazar'ın aynı derecede acımasız rakipleri tarafından kuşatılmış ve FBI peşindeyken Mason, hem büyük kazancı hem de nihai ikramiyeyi, Decker'ın hayatını elde etmek için her şeyi riske atıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36463894",
-      "type": "movie",
-      "name": "Predator: Killer of Killers",
-      "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
-      "description": "Bu orijinal animasyon antolojisi, insanlık tarihinin en dişli üç savaşçısının izinden gidiyor: Genç oğlunu kanlı bir intikam yolculuğuna gönderen bir Viking akıncısı, feodal Japonya’da Samuray kardeşine karşı acımasız bir taht mücadelesine girişen bir ninja ve dünya dışı bir tehlikeyi araştırmak üzere gökyüzünü mesken tutan bir II. Dünya Savaşı pilotu",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt35522483",
-      "type": "movie",
-      "name": "Nirvanna the Band the Show the Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg",
-      "description": "Grup arkadaşı ve ayrılmaz dostlar olan Matt ve Jay, 17 yıldır hayalini kurdukları The Rivoli’de sahne alabilmek için son bir çılgın plana girişirler. Planın kontrolden çıkmasıyla kendilerini absürt bir zaman yolculuğunun ortasında ve 2008 yılında bulan ikili, geçmişte mahsur kalmadan bugüne dönmenin bir yolunu bulmak zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt35224721",
-      "type": "movie",
-      "name": "Neglected",
-      "poster": "https://image.tmdb.org/t/p/w500/A0gqKFmJ7OArcFob49PErNvzN66.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5nilYwx9jH6P27pnORwlrRdtCwZ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt29550683",
       "type": "movie",
       "name": "Ölümün Sesi",
@@ -509,26 +452,15 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt32298285",
+      "id": "tt27552099",
       "type": "movie",
-      "name": "Sırat",
-      "poster": "https://image.tmdb.org/t/p/w500/wYtiyMqWdM2NmDuj7cuLbg3KcSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
-      "description": "Sırat, bir babanın oğluyla beraber Fas’ın güneyindeki dağların derinliklerinde sırra kadem basan kızı Mar’ın izini sürmesini anlatıyor.  Süper 16mm filmin grenli dokusuyla göz alan, izleyicisini adının çağrıştırdığı gibi soluksuz bir gerginlikle sınayan Sırat, Laxe'ın 2020'de gösterilen Fire Will Come / Yangın Yeri filminden bu yana yönettiği ilk film.  Yönetmen Oliver Laxe, filmini şöyle tanımlıyor: “Sırat, sizi ölmeden ölüme sürükleyen bir içsel yol. Tıpkı ana karakterin deneyimlediği gibi. Aynı zamanda cehennemle cennet arasındaki köprünün adı. Umarım Sırat, içimizde saklı bir kıvılcımı tutuşturur ve ruhumuza dönüp bakmamıza vesile olur.”  Sırat İspanya'nın Oscar adayı oldu.",
+      "name": "Mike & Nick & Nick & Alice",
+      "poster": "https://image.tmdb.org/t/p/w500/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uNToXatdunyvWXyXMrTI1nLvh6r.jpg",
+      "description": "İki arkadaş, organize suçun tehlikeli dünyasında yol alırken suç dünyasının derinliklerine indikçe sadakatlerini ve hayatta kalma becerilerini sınarlar.",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt13964560",
-      "type": "movie",
-      "name": "Astronot",
-      "poster": "https://image.tmdb.org/t/p/w500/gC2aq87EyY56mC77dYf1XaRcUXb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3C01kAcKGR6FwsUUSOvJ8N82pqr.jpg",
-      "description": "Uzayın derinliklerinden dönen astronot Sam Walker, NASA’nın gözetiminde yüksek güvenlikli bir tesise yerleştirilir. Ancak geceleri yankılanan garip sesler, görünmeyen gölgeler ve açıklanamayan olaylar, onunla birlikte geri dönenin sadece kendisi olmadığını düşündürmeye başlar. Dünya’ya gerçekten yalnız mı döndü, yoksa bilinmeyen bir varlık da peşine mi takıldı?",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.1"
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt4216984",
@@ -542,15 +474,81 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt34966562",
+      "id": "tt35522483",
       "type": "movie",
-      "name": "Christopherlar",
-      "poster": "https://image.tmdb.org/t/p/w500/sNJnuDvfD3wngHHSf2az4LClDUR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/saEkWul1fGNixEug2w6RtOmTws2.jpg",
-      "description": "Uzun süredir ayrı yaşayan Christophers ailesi, önemli bir gelişme nedeniyle yeniden bir araya gelir. Bu buluşma, geçmişte saklanan sırların ortaya çıkmasına ve aile içindeki gerilimin hızla tırmanmasına yol açar.",
+      "name": "Nirvanna the Band the Show the Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/sm5TGX8WbnCd9Uo26cLyTxVwA1n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hs4QXgPuKJ4PPwYBWNTod61RKiA.jpg",
+      "description": "Grup arkadaşı ve ayrılmaz dostlar olan Matt ve Jay, 17 yıldır hayalini kurdukları The Rivoli’de sahne alabilmek için son bir çılgın plana girişirler. Planın kontrolden çıkmasıyla kendilerini absürt bir zaman yolculuğunun ortasında ve 2008 yılında bulan ikili, geçmişte mahsur kalmadan bugüne dönmenin bir yolunu bulmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt13964560",
+      "type": "movie",
+      "name": "Astronot",
+      "poster": "https://image.tmdb.org/t/p/w500/gC2aq87EyY56mC77dYf1XaRcUXb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3C01kAcKGR6FwsUUSOvJ8N82pqr.jpg",
+      "description": "Uzayın derinliklerinden dönen astronot Sam Walker, NASA’nın gözetiminde yüksek güvenlikli bir tesise yerleştirilir. Ancak geceleri yankılanan garip sesler, görünmeyen gölgeler ve açıklanamayan olaylar, onunla birlikte geri dönenin sadece kendisi olmadığını düşündürmeye başlar. Dünya’ya gerçekten yalnız mı döndü, yoksa bilinmeyen bir varlık da peşine mi takıldı?",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt32298285",
+      "type": "movie",
+      "name": "Sırat",
+      "poster": "https://image.tmdb.org/t/p/w500/wYtiyMqWdM2NmDuj7cuLbg3KcSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kOUV5WbisWMg56d8eB45ZHEVxYq.jpg",
+      "description": "Sırat, bir babanın oğluyla beraber Fas’ın güneyindeki dağların derinliklerinde sırra kadem basan kızı Mar’ın izini sürmesini anlatıyor.  Süper 16mm filmin grenli dokusuyla göz alan, izleyicisini adının çağrıştırdığı gibi soluksuz bir gerginlikle sınayan Sırat, Laxe'ın 2020'de gösterilen Fire Will Come / Yangın Yeri filminden bu yana yönettiği ilk film.  Yönetmen Oliver Laxe, filmini şöyle tanımlıyor: “Sırat, sizi ölmeden ölüme sürükleyen bir içsel yol. Tıpkı ana karakterin deneyimlediği gibi. Aynı zamanda cehennemle cennet arasındaki köprünün adı. Umarım Sırat, içimizde saklı bir kıvılcımı tutuşturur ve ruhumuza dönüp bakmamıza vesile olur.”  Sırat İspanya'nın Oscar adayı oldu.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt29713093",
+      "type": "movie",
+      "name": "We Bury the Dead",
+      "poster": "https://image.tmdb.org/t/p/w500/xZqo0yPARmyF8TACVNyaOACkYWG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vbkW4KerpshPZnP84w9qwSfYrhu.jpg",
+      "description": "Tazmanya'da yanlış giden bir askeri deneyin ardından ortaya çıkan korkunç sonuçlar, Ava Newman'ın (Daisy Ridley) hayatını alt üst eder. Kocasını bulmak için bir ceset toplama birimine katılan Ava, kurbanların bedenlerinin başka bir şeye dönüştüğünü keşfeder. Bu keşif, onu hem kişisel hem de korkunç bir gerçekle yüzleşmeye zorlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt12908150",
+      "type": "movie",
+      "name": "Chuck'ın Hayatı",
+      "poster": "https://image.tmdb.org/t/p/w500/oT1fpBjp1qJqcJD8nybJ2kMR4xx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1SgD8XMa6dDSBKbPU4TDe2cmfGK.jpg",
+      "description": "Stephen King'in aynı adlı kısa hikâyesinden uyarlanan bu film, Chuck Krantz'ın hayatının sonundan başlayarak geriye doğru anlatılan bir hikâyeyi konu alıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt14142060",
+      "type": "movie",
+      "name": "Kiralık Aile",
+      "poster": "https://image.tmdb.org/t/p/w500/39enxZX07Wtem5oyBpT2zZNJRmb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg",
+      "description": "Tokyo'da yaşayan Amerikalı bir aktör, sıra dışı bir iş bulana kadar hayatına anlam katmakta zorlanır: Yabancılar için \"kiralık aile\" ajansında çalışarak onların yerine geçer. Müşterilerinin dünyalarına daldıkça rol ile gerçeklik arasındaki sınırları bulanıklaştıran samimi bağlar kurmaya başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt38551209",
+      "type": "movie",
+      "name": "Kutudaki Koyun",
+      "poster": "https://image.tmdb.org/t/p/w500/mhZI81MPZgAZWUiuPWr7CvZCyE9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
+      "description": "Yakın gelecekte geçen bu hikâyede bir mimar olan Otone Komoto, bir inşaat şirketi işleten Kensuke Komoto ile evlidir. Bu evli çift, evlerine yakın zamanda kaybettikleri oğulları Kakeru'ya benzeyen insansı bir robotu evlerine kabul etmeye karar verir.  Film, duygusal ve etik karmaşıklıkları, yas, teknoloji ve değişen aile tanımı temalarını ele alıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
     }
   ]
 }

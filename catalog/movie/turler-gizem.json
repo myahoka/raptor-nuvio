@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Başkaları Adına",
-      "poster": "https://image.tmdb.org/t/p/w500/4g77pG5VsQzcWW660Q9ayFwUNCf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
@@ -21,6 +10,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.9"
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Başkaları Adına",
+      "poster": "https://image.tmdb.org/t/p/w500/4g77pG5VsQzcWW660Q9ayFwUNCf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "description": "Bir adam itirafte bulunmak için karakola gelir. Ancak kısa süre sonra, imkânsız görünen bir cinayetle bağlantılı akılalmaz bir oyunu başlatacak büyük bir planı açığa çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt27369017",
@@ -78,15 +78,26 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt50389959",
+      "id": "tt37281055",
       "type": "movie",
-      "name": "A Story of Derry",
-      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-      "description": "Pennywise'dan yüzlerce yıl önce, üç genç kız kimseye haber vermeden Batı Ormanı'na gider ve orada korkunç bir kadim ruhla karşılaşırlar.",
+      "name": "Buddy",
+      "poster": "https://image.tmdb.org/t/p/w500/qgypiPLlCo2BEAqB2Nk4E3pAMG9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+      "description": "Hatırladınız mı Buddy'yi? O klasik çocuk televizyon programının, salonunuza neşe ve hayat dersleri taşıyan, canlı turuncu renkli tek boynuzlu atı ve başrol oyuncusu... \"İşte Buddy!\" programının renkli dünyasında bir grup çocuk günlerini şarkı söyleyerek dans ederek ve Buddy'nin mutluluk yaymasına yardım ederek geçirir. Ancak çocuklardan biri oyuna katılmayı reddettiğinde Buddy bu durumdan hiç memnun kalmaz ve bu görünüşte kusursuz dünyada çatlaklar belirmeye başlar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "दृश्यम: आखिरी हिस्सा",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt27047903",
@@ -98,6 +109,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt50389959",
+      "type": "movie",
+      "name": "A Story of Derry",
+      "poster": "https://image.tmdb.org/t/p/w500/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
+      "description": "Pennywise'dan yüzlerce yıl önce, üç genç kız kimseye haber vermeden Batı Ormanı'na gider ve orada korkunç bir kadim ruhla karşılaşırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt32332915",
@@ -133,21 +155,21 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt27050858",
+      "id": "tt41617470",
       "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "",
+      "name": "Arzular",
+      "poster": "https://image.tmdb.org/t/p/w500/qSi09KODKYvzwsBdPFiBNzrbfeN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oBter8Y5p2ZFUwWgQ1T9pulGFTJ.jpg",
+      "description": "Evli bir avukat kızının yüzme koçu ile yasak bir ilişkiye başlayınca, kavurucu bir aşk herkesin kontrolü kaybettiği sapkın bir oyuna dönüşür.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt44878818",
       "type": "movie",
       "name": "ഭൗമ",
-      "poster": "https://image.tmdb.org/t/p/w500/CXXbgNP0IkNWtsYJ2T2USD394P.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4tD7acmUkvWklzOYEHjyYJ6VWMl.jpg",
       "description": "",
       "genres": [],
@@ -188,17 +210,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt41617470",
-      "type": "movie",
-      "name": "Arzular",
-      "poster": "https://image.tmdb.org/t/p/w500/qSi09KODKYvzwsBdPFiBNzrbfeN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oBter8Y5p2ZFUwWgQ1T9pulGFTJ.jpg",
-      "description": "Evli bir avukat kızının yüzme koçu ile yasak bir ilişkiye başlayınca, kavurucu bir aşk herkesin kontrolü kaybettiği sapkın bir oyuna dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt38213251",
       "type": "movie",
       "name": "Heartland",
@@ -208,28 +219,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt42192423",
-      "type": "movie",
-      "name": "You Can't Leave",
-      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "description": "Adli antropolog Meg, korkunç bir cinayet mahallinde bulunan ve 36 yıldır kayıp olan babasının cesedini incelemeye çağrılır. Bu gizemli keşif, onu babasının karanlık geçmişiyle yüzleşmeye sürükler.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt38238651",
@@ -243,15 +232,15 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt22868010",
+      "id": "tt32358390",
       "type": "movie",
-      "name": "Sessiz Tepe: Dönüş",
-      "poster": "https://image.tmdb.org/t/p/w500/1oWms9YonVlnpNXnoo96TlSBkgf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
-      "description": "Hayatının aşkı Mary'yi kaybetmesinin ardından ondan gizemli bir mesaj alan James, Sessiz Tepe'ye geri döner. Ancak Sessiz Tepe tamamen terk edilmiş ve hayalet şehre dönüşmüştür. Karanlığın ele geçirdiği bu yerde, hayatta kalmayı başarıp çok geç olmadan Mary'i kurtarabilecek midir?",
+      "name": "The Cycle",
+      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+      "description": "Adli antropolog Meg, korkunç bir cinayet mahallinde bulunan ve 36 yıldır kayıp olan babasının cesedini incelemeye çağrılır. Bu gizemli keşif, onu babasının karanlık geçmişiyle yüzleşmeye sürükler.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.3"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt30887701",
@@ -265,6 +254,17 @@
       "imdbRating": "6.3"
     },
     {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "പ്രഥമ ദൃഷ്ട്യാ കുറ്റക്കാർ",
+      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
       "id": "tt14523706",
       "type": "movie",
       "name": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
@@ -274,6 +274,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt22868010",
+      "type": "movie",
+      "name": "Sessiz Tepe: Dönüş",
+      "poster": "https://image.tmdb.org/t/p/w500/1oWms9YonVlnpNXnoo96TlSBkgf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
+      "description": "Hayatının aşkı Mary'yi kaybetmesinin ardından ondan gizemli bir mesaj alan James, Sessiz Tepe'ye geri döner. Ancak Sessiz Tepe tamamen terk edilmiş ve hayalet şehre dönüşmüştür. Karanlığın ele geçirdiği bu yerde, hayatta kalmayı başarıp çok geç olmadan Mary'i kurtarabilecek midir?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.3"
     },
     {
       "id": "tt8820258",
@@ -287,37 +298,26 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt27564844",
-      "type": "movie",
-      "name": "Iron Lung",
-      "poster": "https://image.tmdb.org/t/p/w500/trHKlXyZeUNXLBGXN1DXCVpGTf3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
-      "description": "“Quiet Rapture” adlı bir felaketin ardından yıldızların ve gezegenlerin ortadan kaybolduğu kıyamet sonrası bir gelecekte, bir mahkûm kayıp gök cisimlerini aramak için “Iron Lung” adlı bir denizaltıyla ıssız bir ayda bulunan kan okyanusunu keşfe çıkar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt34381258",
       "type": "movie",
       "name": "Uslu Çocuk",
       "poster": "https://image.tmdb.org/t/p/w500/ffMy2n455oReuVlkW0WuzMtxH0G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zeCuk7kwfhzRZMN2KoYTYODgpU3.jpg",
       "description": "19 yaşında, değişken bir genç olan Tommy, uyuşturucudan, partilerden ve şiddetten keyif alıyor. Sarhoş bir bükücüde arkadaşlarından ayrıldıktan sonra şüpheli bir kişi tarafından kaçırılır. Uyandığında kendisini çok tuhaf bir ailenin yaşadığı ücra bir Yorkshire evinin bodrumunda hapsedilmiş halde bulur. Ancak ortaya çıkan şey onun beklediği gibi değildir.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.2"
     },
     {
-      "id": "tt38265603",
+      "id": "tt42192423",
       "type": "movie",
-      "name": "പ്രഥമ ദൃഷ്ട്യാ കുറ്റക്കാർ",
-      "poster": "https://image.tmdb.org/t/p/w500/zrvnu0M5NkO7aniAhfLYi3xGK7E.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
+      "name": "You Can't Leave",
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt32278481",
@@ -331,15 +331,15 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt35892608",
+      "id": "tt27564844",
       "type": "movie",
-      "name": "undertone",
-      "poster": "https://image.tmdb.org/t/p/w500/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qXxFWyur7jFkg2aQgENcXuyYeHF.jpg",
-      "description": "Popüler bir paranormal podcast'in sunucusu, kendisine gönderilen gizemli, korkunç ses kayıtları ile rahatsız edilmeye başlar.",
+      "name": "Iron Lung",
+      "poster": "https://image.tmdb.org/t/p/w500/trHKlXyZeUNXLBGXN1DXCVpGTf3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
+      "description": "“Quiet Rapture” adlı bir felaketin ardından yıldızların ve gezegenlerin ortadan kaybolduğu kıyamet sonrası bir gelecekte, bir mahkûm kayıp gök cisimlerini aramak için “Iron Lung” adlı bir denizaltıyla ıssız bir ayda bulunan kan okyanusunu keşfe çıkar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.0"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt39602215",
@@ -351,6 +351,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt35892608",
+      "type": "movie",
+      "name": "undertone",
+      "poster": "https://image.tmdb.org/t/p/w500/2PFgFMnrdCPXWiZl1PUvky7Mo9D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qXxFWyur7jFkg2aQgENcXuyYeHF.jpg",
+      "description": "Popüler bir paranormal podcast'in sunucusu, kendisine gönderilen gizemli, korkunç ses kayıtları ile rahatsız edilmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt29550683",
@@ -373,6 +384,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt37333137",
+      "type": "movie",
+      "name": "मैं वापस आऊंगा",
+      "poster": "https://image.tmdb.org/t/p/w500/qI8hQwowUqkflq4Fz0tZsV7HJbi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt1764551",
@@ -408,39 +430,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt36472181",
-      "type": "movie",
-      "name": "Kurtuluş",
-      "poster": "https://image.tmdb.org/t/p/w500/zZykzNty5NxEJThZpfg3XiuLT8j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9LXbwBaFz4lvhLrIc1uxoSvp8n9.jpg",
-      "description": "Kurtuluş, korucu Hazeran Aşireti ile yıllar önce terk etmek zorunda kaldıkları köylerine geri dönen Bezariler arasında patlak veren toprak çatışmasını merkezine alıyor. Yıllarca süren sürgünün ardından bir aşiret, Türkiye'nin ücra bir dağ köyüne geri döner ve uzun süredir devam eden bir husumeti yeniden alevlendirir. Topluluk içinde, dini vizyonlarla yönlendirilen Mesut'un etkisi giderek artar. İnançları onu kardeşinin otoritesini sorgulamaya iter. Gelenek, inanç ve iç çatışma arasında kalan Mesut, klanın hayatta kalmasını sağlayacak bir yol bulmaya çalışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt37333137",
-      "type": "movie",
-      "name": "मैं वापस आऊंगा",
-      "poster": "https://image.tmdb.org/t/p/w500/qI8hQwowUqkflq4Fz0tZsV7HJbi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v4tFlu2kFJGumXHONjTe4FgzTFS.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt35519455",
-      "type": "movie",
-      "name": "Sonsuz",
-      "poster": "https://image.tmdb.org/t/p/w500/dZJkHK8Fv5c9ydDFnasQ0tMhQP9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9Wf1xwPOycnxvdVnpr6Di381Zf.jpg",
-      "description": "Yeni mezun bir grup arkadaş yolları ayrılmadan önce son bir gece geçirmek isterler ve atıştıracak bir şeyler bulmak için yola koyulurlar. Fakat yanlış bir sapaktan döndüklerinde bu yol onları sonu olmayan iki şeritli bir yola sürükler. Burada bir karar vermek zorunda kalırlar: ya kaderlerine razı geleceklerdir ya da bir çıkış arayacaklardır. Çevrelerini saran tarifsiz bir dehşet ve akıl sır ermez kozmik güçler, bu geceyi bir kâbusa dönüştürür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
-    },
-    {
       "id": "tt36647890",
       "type": "movie",
       "name": "Otopsi",
@@ -450,72 +439,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.2"
-    },
-    {
-      "id": "tt11662534",
-      "type": "movie",
-      "name": "Flavia",
-      "poster": "https://image.tmdb.org/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6t9nSqZpD1mlT9DLugyZNmC3SsQ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36282134",
-      "type": "movie",
-      "name": "劇場版モノノ怪 第三章 蛇神",
-      "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt38681832",
-      "type": "movie",
-      "name": "Kötülüğün Rengi: Siyah",
-      "poster": "https://image.tmdb.org/t/p/w500/reeKdj7BSznr7wSGzAtIMrPFgKo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2D3W3Jp0VYsLhXTEfnvhbMvQEzk.jpg",
-      "description": "Sakin bir kasabada genç bir çocuk ortadan kaybolur. Kasabaya yeni atanan savcı, bu olay ile eski bir kayıp vakası arasında beklenmedik bağlantılar keşfetmeye başlayacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt15532464",
-      "type": "movie",
-      "name": "Strung",
-      "poster": "https://image.tmdb.org/t/p/w500/exO0gvoZUXERxUaejyDchobOvjD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3yQV8aUxMYeSCVF6R5Q6xcaMZsl.jpg",
-      "description": "Yetenekli bir kemancının seçkin bir aileye özel ders verme işi, geçmişte ailenin reisiyle bağlantıları olduğunu fark etmesiyle akıl sağlığını koruma ve ardından hayatta kalma mücadelesine dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt37275992",
-      "type": "movie",
-      "name": "Gizemli Kadın",
-      "poster": "https://image.tmdb.org/t/p/w500/5FC5vUHFz0fbJOd0bhyzJpCSLrc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ziOpmyZufqM7IusfThzBr1E9wqa.jpg",
-      "description": "Norveç'in Hidra adasında minik bir kafe işleten Louise Andersen, partneri Joachim ile sakin bir hayat yaşamaktadır. Bir yaz günü bir yabancı, Louise'in üç yıl önce Danimarka'da sırra kadem basan Helene Söderberg olduğunu iddia eder ve böylece çiftin huzuru kaçar. Louise yalnızca evli değil aynı zamanda küçük bir erkek çocuğunun da annesi olduğunu öğrenir. Geçmişine dair gerçekleri ortaya çıkarmaya kararlı olan Louise, Joachim'i ve bildiği hayatı geride bırakarak kaybolduğu gece neler olduğunu anlamak için ailesini aramaya koyulur. Helene olarak bu sırrın derinliklerine daldıkça dünyasını altüst eden şoke edici bir gerçeği keşfeder.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36646880",
-      "type": "movie",
-      "name": "Kesişen Hayatlar",
-      "poster": "https://image.tmdb.org/t/p/w500/eK7CmUQm6cIP8kOekSW0n4a37Am.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
     },
     {
       "id": "tt15284556",
@@ -529,17 +452,6 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt39571626",
-      "type": "movie",
-      "name": "El deshielo",
-      "poster": "https://image.tmdb.org/t/p/w500/aTHNCoegE3YL2sweHTBsyAx5MeM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9OGwh7Q3YaggcmJqUSSu6JXhswC.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt35674521",
       "type": "movie",
       "name": "Nevada Gülü",
@@ -549,6 +461,94 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.1"
+    },
+    {
+      "id": "tt36282134",
+      "type": "movie",
+      "name": "劇場版モノノ怪 第三章 蛇神",
+      "poster": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5bMDrznr5P9GcClJF0OeE4NxZn9.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt35519455",
+      "type": "movie",
+      "name": "Sonsuz",
+      "poster": "https://image.tmdb.org/t/p/w500/dZJkHK8Fv5c9ydDFnasQ0tMhQP9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9Wf1xwPOycnxvdVnpr6Di381Zf.jpg",
+      "description": "Yeni mezun bir grup arkadaş yolları ayrılmadan önce son bir gece geçirmek isterler ve atıştıracak bir şeyler bulmak için yola koyulurlar. Fakat yanlış bir sapaktan döndüklerinde bu yol onları sonu olmayan iki şeritli bir yola sürükler. Burada bir karar vermek zorunda kalırlar: ya kaderlerine razı geleceklerdir ya da bir çıkış arayacaklardır. Çevrelerini saran tarifsiz bir dehşet ve akıl sır ermez kozmik güçler, bu geceyi bir kâbusa dönüştürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt36472181",
+      "type": "movie",
+      "name": "Kurtuluş",
+      "poster": "https://image.tmdb.org/t/p/w500/zZykzNty5NxEJThZpfg3XiuLT8j.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9LXbwBaFz4lvhLrIc1uxoSvp8n9.jpg",
+      "description": "Kurtuluş, korucu Hazeran Aşireti ile yıllar önce terk etmek zorunda kaldıkları köylerine geri dönen Bezariler arasında patlak veren toprak çatışmasını merkezine alıyor. Yıllarca süren sürgünün ardından bir aşiret, Türkiye'nin ücra bir dağ köyüne geri döner ve uzun süredir devam eden bir husumeti yeniden alevlendirir. Topluluk içinde, dini vizyonlarla yönlendirilen Mesut'un etkisi giderek artar. İnançları onu kardeşinin otoritesini sorgulamaya iter. Gelenek, inanç ve iç çatışma arasında kalan Mesut, klanın hayatta kalmasını sağlayacak bir yol bulmaya çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt34885279",
+      "type": "movie",
+      "name": "消失的人",
+      "poster": "https://image.tmdb.org/t/p/w500/v1mXfFXyAQRedKHIg1ji9gGKmSt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/49CFmJAkesNKgSr8YZHcOiwT0ks.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt11662534",
+      "type": "movie",
+      "name": "Flavia",
+      "poster": "https://image.tmdb.org/t/p/w500/xwm7TGTmQcM2PkVvMxTjpYYk600.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6t9nSqZpD1mlT9DLugyZNmC3SsQ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt15532464",
+      "type": "movie",
+      "name": "Strung",
+      "poster": "https://image.tmdb.org/t/p/w500/exO0gvoZUXERxUaejyDchobOvjD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3yQV8aUxMYeSCVF6R5Q6xcaMZsl.jpg",
+      "description": "Yetenekli bir kemancının seçkin bir aileye özel ders verme işi, geçmişte ailenin reisiyle bağlantıları olduğunu fark etmesiyle akıl sağlığını koruma ve ardından hayatta kalma mücadelesine dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt38681832",
+      "type": "movie",
+      "name": "Kötülüğün Rengi: Siyah",
+      "poster": "https://image.tmdb.org/t/p/w500/reeKdj7BSznr7wSGzAtIMrPFgKo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2D3W3Jp0VYsLhXTEfnvhbMvQEzk.jpg",
+      "description": "Sakin bir kasabada genç bir çocuk ortadan kaybolur. Kasabaya yeni atanan savcı, bu olay ile eski bir kayıp vakası arasında beklenmedik bağlantılar keşfetmeye başlayacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt36646880",
+      "type": "movie",
+      "name": "Kesişen Hayatlar",
+      "poster": "https://image.tmdb.org/t/p/w500/eK7CmUQm6cIP8kOekSW0n4a37Am.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
     }
   ]
 }

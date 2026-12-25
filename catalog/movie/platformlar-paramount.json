@@ -78,6 +78,17 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt31434030",
+      "type": "movie",
+      "name": "Drakula",
+      "poster": "https://image.tmdb.org/t/p/w500/ykyRfv7JDofLxXLAwtLXaSuaFfM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/be5SIsRGMckO8tU9lrLcIik70Dy.jpg",
+      "description": "15. yüzyılda karısının ölümü üzerine inancını yitiren ve ölümsüz bir vampire dönüşen Kont Drakula, 400 sene boyunca inzivaya çekilerek yaşamını sürdürür. Ancak günümüzde, geçmişteki büyük aşkına tıpatıp benzeyen bir kadının varlığını keşfetmesiyle yeniden harekete geçer. Bu süreçte bir grup bilim insanı ve din görevlisi, \"canlı bir örnek\" olarak nitelendirdikleri bu kadim varlığı ele geçirmek ve temsil ettiği karanlığı yok etmek için geniş çaplı bir araştırma başlatır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt3402138",
       "type": "movie",
       "name": "Çıplak Silah",
@@ -108,18 +119,7 @@
       "description": "1960’ların Mississippi ’sinde, genç bir Siyah FBI ajanı, bir dizi acımasız sivil haklar cinayetini soruşturmak için kötü şöhretli bir mafya tetikçisiyle ortak çalışmaya mecbur kalır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt31434030",
-      "type": "movie",
-      "name": "Drakula",
-      "poster": "https://image.tmdb.org/t/p/w500/ykyRfv7JDofLxXLAwtLXaSuaFfM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/be5SIsRGMckO8tU9lrLcIik70Dy.jpg",
-      "description": "15. yüzyılda karısının ölümü üzerine inancını yitiren ve ölümsüz bir vampire dönüşen Kont Drakula, 400 sene boyunca inzivaya çekilerek yaşamını sürdürür. Ancak günümüzde, geçmişteki büyük aşkına tıpatıp benzeyen bir kadının varlığını keşfetmesiyle yeniden harekete geçer. Bu süreçte bir grup bilim insanı ve din görevlisi, \"canlı bir örnek\" olarak nitelendirdikleri bu kadim varlığı ele geçirmek ve temsil ettiği karanlığı yok etmek için geniş çaplı bir araştırma başlatır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.3"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt23572848",
@@ -133,6 +133,17 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt33763941",
+      "type": "movie",
+      "name": "Yolcu",
+      "poster": "https://image.tmdb.org/t/p/w500/mpLywMTh1laNL3QOKdMiWY9T6os.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+      "description": "Genç çift, otoyolda meydana gelen korkunç bir kazaya tanık olduktan sonra, çok geçmeden kaza yerinden yalnız ayrılmadıklarını fark eder. \"Yolcu\" adındaki şeytani bir varlık, her ikisinin de canını alana kadar durmayacaktır ve bu durum, onların karavan maceralarını tam bir kâbusa dönüştürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
       "id": "tt32321803",
       "type": "movie",
       "name": "Çıkış Yolu",
@@ -144,12 +155,34 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt33763941",
+      "id": "tt33088452",
       "type": "movie",
-      "name": "Yolcu",
-      "poster": "https://image.tmdb.org/t/p/w500/mpLywMTh1laNL3QOKdMiWY9T6os.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
-      "description": "Genç çift, otoyolda meydana gelen korkunç bir kazaya tanık olduktan sonra, çok geçmeden kaza yerinden yalnız ayrılmadıklarını fark eder. \"Yolcu\" adındaki şeytani bir varlık, her ikisinin de canını alana kadar durmayacaktır ve bu durum, onların karavan maceralarını tam bir kâbusa dönüştürür.",
+      "name": "Pişmanım Ama",
+      "poster": "https://image.tmdb.org/t/p/w500/9IwLXJ3JTnpKvsIXx8ZAzc6rehE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m3WlBJJRbFPaut1QS0PbOG8Wezy.jpg",
+      "description": "Genç anne Morgan Grant  ve ergenlik çağındaki kızı Clara'nın fırtınalı ilişkisine odaklanıyor. Morgan'ın eşi Chris'in trajik ölümü, ikiliyi hayatın zorluklarına birlikte göğüs germeye iter.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt18069420",
+      "type": "movie",
+      "name": "Şirinler Filmi",
+      "poster": "https://image.tmdb.org/t/p/w500/8o6lkhL32xQJeB52IIG1us5BVey.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
+      "description": "Şirin Baba, kötü büyücüler Razamel ve Gargamel tarafından gizemli bir şekilde kaçırıldığında Şirine, onu kurtarmak için Şirinleri gerçek dünyada bir göreve götürür. Şirinler, yeni arkadaşlarının yardımıyla evreni kurtarmak için kaderlerini neyin belirlediğini keşfetmelidir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt39316472",
+      "type": "movie",
+      "name": "Jackass: Sonuncusu ve En İyisi",
+      "poster": "https://image.tmdb.org/t/p/w500/tfgccePxnswMqhmtxafliLlcCVR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
+      "description": "Jackass ekibinin, serinin sonunu işaret eden son tehlikeli gösteri ve şaka serisini gerçekleştirmesini konu alıyor.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.2"
@@ -166,50 +199,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt18069420",
-      "type": "movie",
-      "name": "Şirinler Filmi",
-      "poster": "https://image.tmdb.org/t/p/w500/8o6lkhL32xQJeB52IIG1us5BVey.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9whEVuKte4Qi0LI4TzPf7glinJW.jpg",
-      "description": "Şirin Baba, kötü büyücüler Razamel ve Gargamel tarafından gizemli bir şekilde kaçırıldığında Şirine, onu kurtarmak için Şirinleri gerçek dünyada bir göreve götürür. Şirinler, yeni arkadaşlarının yardımıyla evreni kurtarmak için kaderlerini neyin belirlediğini keşfetmelidir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt33088452",
-      "type": "movie",
-      "name": "Pişmanım Ama",
-      "poster": "https://image.tmdb.org/t/p/w500/9IwLXJ3JTnpKvsIXx8ZAzc6rehE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m3WlBJJRbFPaut1QS0PbOG8Wezy.jpg",
-      "description": "Genç anne Morgan Grant  ve ergenlik çağındaki kızı Clara'nın fırtınalı ilişkisine odaklanıyor. Morgan'ın eşi Chris'in trajik ölümü, ikiliyi hayatın zorluklarına birlikte göğüs germeye iter.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt39316472",
-      "type": "movie",
-      "name": "Jackass: Sonuncusu ve En İyisi",
-      "poster": "https://image.tmdb.org/t/p/w500/tfgccePxnswMqhmtxafliLlcCVR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dUbP1HNdI0aCq1zgRJw28PWSqmk.jpg",
-      "description": "Jackass ekibinin, serinin sonunu işaret eden son tehlikeli gösteri ve şaka serisini gerçekleştirmesini konu alıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt44866108",
-      "type": "movie",
-      "name": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
-      "poster": "https://image.tmdb.org/t/p/w500/x0aKCcBg68QE7iPIarMT6916zel.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qsMSEZu00dtDPSylOPh2Bs7kZE9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.6"
-    },
-    {
       "id": "tt24326458",
       "type": "movie",
       "name": "Bir Mil: Birinci Bölüm",
@@ -219,17 +208,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.6"
-    },
-    {
-      "id": "tt13165898",
-      "type": "movie",
-      "name": "Ballistic",
-      "poster": "https://image.tmdb.org/t/p/w500/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
     },
     {
       "id": "tt7967302",
@@ -243,6 +221,17 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt13165898",
+      "type": "movie",
+      "name": "Ballistic",
+      "poster": "https://image.tmdb.org/t/p/w500/mTcXNQHnabavseapSfcAKhTnC3V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
+    },
+    {
       "id": "tt7787524",
       "type": "movie",
       "name": "Henry Danger: The Movie",
@@ -252,17 +241,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt50289081",
-      "type": "movie",
-      "name": "True to the Game: Quadir's Redemption",
-      "poster": "https://image.tmdb.org/t/p/w500/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b0HcSDZk8c5spezk1Y515Rqr5m7.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
     },
     {
       "id": "tt13652286",
@@ -298,28 +276,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt9603060",
-      "type": "movie",
-      "name": "Star Trek: Birim 31",
-      "poster": "https://image.tmdb.org/t/p/w500/nTRTC2oIZU3jvdv1EqWNqupoe2F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3SOunz2Z0qcOVlrkYFj20HquziB.jpg",
-      "description": "İmparator Georgiou, Birleşik Gezegenler Federasyonu'nu korumakla görevli Starfleet'in gizli bir bölümü olan Section 31'e katılır. Bu süreçte geçmişinin günahlarıyla yüzleşmek zorunda kalacaktır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.6"
-    },
-    {
-      "id": "tt38721186",
-      "type": "movie",
-      "name": "A Loud House Christmas Movie: Naughty or Nice",
-      "poster": "https://image.tmdb.org/t/p/w500/x8etkE8pdopoHx8B8PJrinU01Wz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7GC7SLfKN6AoEU6SAMMSlTx4nHB.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt37752275",
       "type": "movie",
       "name": "Clash of the Thundermans",
@@ -329,50 +285,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt32490110",
-      "type": "movie",
-      "name": "Slanted",
-      "poster": "https://image.tmdb.org/t/p/w500/cr2SfN854IlEoZQBtIfpyC0zXR5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nHOs2CG7zgl7gJIdWA4KvIiDEBU.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt29494959",
-      "type": "movie",
-      "name": "The Deputy",
-      "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt5095076",
-      "type": "movie",
-      "name": "Wardriver",
-      "poster": "https://image.tmdb.org/t/p/w500/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cVhvKbZS8H0oqKDGzoKvgG9dS1B.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt18108824",
-      "type": "movie",
-      "name": "The Friend",
-      "poster": "https://image.tmdb.org/t/p/w500/xPAcaKFWvbB9fXAmhIr3leBCRVJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ctepmnTOnVKRLQXX4VdD2AsJFnv.jpg",
-      "description": "The Friend, merhum bir arkadaşına ve akıl hocasına ait olan bir Danua'yı evlat edinen bir yazarın, aşk, dostluk, keder ve iyileşme hikayesini konu ediyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt35003538",
@@ -386,26 +298,37 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt24515124",
+      "id": "tt9603060",
       "type": "movie",
-      "name": "Kış Bahar Yaz Ya Da Güz",
-      "poster": "https://image.tmdb.org/t/p/w500/mEPi5ISa5RmzpzeDfwkhX0CcNsf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6GGsUgmef5MIfJnnp2fGvkFWRg6.jpg",
-      "description": "Film, farklı karakterlere sahip iki gencin dört mevsim boyunca geçirdikleri dört günde birbirleriyle yollarının kesişmesini konu alıyor.Jenna Ortega ve Percy Hynes White’ın uyumuyla parlayan film, prömiyerini 2024 Tribeca Film Festivali’nde yaparak dikkatleri üzerine çekti. Dört mevsime yayılan sadece dört günde gelişen bu gençlik aşkı hikâyesi, hayatın dönüm noktalarında verilen duygusal kararları yalın ama derin bir dille işliyor.",
+      "name": "Star Trek: Birim 31",
+      "poster": "https://image.tmdb.org/t/p/w500/nTRTC2oIZU3jvdv1EqWNqupoe2F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3SOunz2Z0qcOVlrkYFj20HquziB.jpg",
+      "description": "İmparator Georgiou, Birleşik Gezegenler Federasyonu'nu korumakla görevli Starfleet'in gizli bir bölümü olan Section 31'e katılır. Bu süreçte geçmişinin günahlarıyla yüzleşmek zorunda kalacaktır.",
       "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.3"
+      "releaseInfo": "2025",
+      "imdbRating": "4.6"
     },
     {
-      "id": "tt9308022",
+      "id": "tt32490110",
       "type": "movie",
-      "name": "Acemi Sürücüler",
-      "poster": "https://image.tmdb.org/t/p/w500/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3fs6Encf71ChabAKV6VrnpQRrjV.jpg",
-      "description": "Lise son öğrencisi Jeremy, sevgilisi Samantha üniversiteye gidince ilişkilerine devam ederler. Gece sarhoşken arayan Samantha'nın ayrılmak istediğini zanneden Jeremy üç sınıf arkadaşıyla birlikte sürücü kursu arabası çalar ve onu geri kazanmak için Chapel Hill'e doğru yola çıkar. 24 kaotik saat boyunca güvenlik görevlileri, suçlular ve kendi kötü kararlarıyla baş etmek zorunda kalırlar.",
+      "name": "Slanted",
+      "poster": "https://image.tmdb.org/t/p/w500/cr2SfN854IlEoZQBtIfpyC0zXR5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nHOs2CG7zgl7gJIdWA4KvIiDEBU.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt18108824",
+      "type": "movie",
+      "name": "The Friend",
+      "poster": "https://image.tmdb.org/t/p/w500/xPAcaKFWvbB9fXAmhIr3leBCRVJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ctepmnTOnVKRLQXX4VdD2AsJFnv.jpg",
+      "description": "The Friend, merhum bir arkadaşına ve akıl hocasına ait olan bir Danua'yı evlat edinen bir yazarın, aşk, dostluk, keder ve iyileşme hikayesini konu ediyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt21272942",
@@ -419,48 +342,37 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt12706836",
+      "id": "tt24515124",
       "type": "movie",
-      "name": "Shell: Güzellik Merkezi",
-      "poster": "https://image.tmdb.org/t/p/w500/wn0XYFh06K7TzJFWZ27fdXW4klS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yGH7ke2rbeSI4IZx90UzIrMlWLq.jpg",
-      "description": "Kariyerini geri kazanmak için çırpınan, bir zamanlar çok sevilen oyuncu Samantha Lake, sağlık devi Zoe Shannon'ın göz alıcı dünyasına çekilir ancak kusursuz yüzeyinin altındaki korkunç gerçeği ortaya çıkarır.",
+      "name": "Kış Bahar Yaz Ya Da Güz",
+      "poster": "https://image.tmdb.org/t/p/w500/mEPi5ISa5RmzpzeDfwkhX0CcNsf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6GGsUgmef5MIfJnnp2fGvkFWRg6.jpg",
+      "description": "Film, farklı karakterlere sahip iki gencin dört mevsim boyunca geçirdikleri dört günde birbirleriyle yollarının kesişmesini konu alıyor.Jenna Ortega ve Percy Hynes White’ın uyumuyla parlayan film, prömiyerini 2024 Tribeca Film Festivali’nde yaparak dikkatleri üzerine çekti. Dört mevsime yayılan sadece dört günde gelişen bu gençlik aşkı hikâyesi, hayatın dönüm noktalarında verilen duygusal kararları yalın ama derin bir dille işliyor.",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.2"
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt37405791",
+      "id": "tt5095076",
       "type": "movie",
-      "name": "Hanging by a Wire",
-      "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
-      "description": "22 Ağustos 2023 Salı günü çocuklar, sıradan bir okul yolculuğu için teleferiğe binerler. Bu yolculuk, teleferik telinin kopmasıyla korkunç bir hal alır ve aralarında altısı öğrenci olan sekiz kişi, Himalaya Dağları'nın ücra eteklerinde 274 metre yüksekteyken havada asılı kalır. Hataya yer olmayan ve telin her an kopabileceği bir ortamda gönüllü bir kurtarma ekibi, zamana karşı yarışmak zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt39565775",
-      "type": "movie",
-      "name": "Rocky's Cat-astrophe",
-      "poster": "https://image.tmdb.org/t/p/w500/bdwtHeUoAZmmHbe425J2XiiwVhm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slgx2ur9DnHRVLBJYfONL4T7wyx.jpg",
+      "name": "Wardriver",
+      "poster": "https://image.tmdb.org/t/p/w500/rBZA12Hf4yZZgud6iPuFU49L7zk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cVhvKbZS8H0oqKDGzoKvgG9dS1B.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt31511689",
+      "id": "tt29494959",
       "type": "movie",
-      "name": "Kötülüğün Hediyesi",
-      "poster": "https://image.tmdb.org/t/p/w500/jgUTHskoIsaY9COlAtNFnQ4uiag.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/da1mXvCrQrFcw6BxovCavBFbIvz.jpg",
-      "description": "Genç bir kadın, gece yarısı beklenmedik bir ziyaretçinin bıraktığı gizemli bir hediye ile karşılaşır. Bu hediye, onu huzursuz edici bir tavşan deliğine çeker ve gece boyunca varoluşsal bir mücadeleye sürükler. Tavşan deliği, kadını kendi içsel korkularıyla yüzleşmeye zorlayarak, gerçekle hayal arasında gidip geldiği karmaşık bir yolculuğa çıkarır. Bu esrarengiz macera, kadının kendi benliğiyle hesaplaşmasını ve hayatına dair önemli keşifler yapmasını sağlar.",
+      "name": "The Deputy",
+      "poster": "https://image.tmdb.org/t/p/w500/qL654LNOfBu49e12jnnQIv6mny.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3WBGquZOd4iNl288BmWzkp0Fbdy.jpg",
+      "description": "",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.0"
+      "releaseInfo": "2026",
+      "imdbRating": "5.9"
     },
     {
       "id": "tt20254992",
@@ -474,37 +386,37 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt26697087",
+      "id": "tt9308022",
       "type": "movie",
-      "name": "The Cut: Son Raunt",
-      "poster": "https://image.tmdb.org/t/p/w500/6iseyProRsPyu3rOCzsXDDnDGrl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eHmyIxA2EFWyTtMr2kjiRxGUxXY.jpg",
-      "description": "Film, kariyerinin son fırsatını yakalayan bir boksörün, aşırı kilo verme süreciyle birlikte yaşadığı fiziksel ve ruhsal çöküşü ile kazanma hırsını anlatıyor.",
+      "name": "Acemi Sürücüler",
+      "poster": "https://image.tmdb.org/t/p/w500/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3fs6Encf71ChabAKV6VrnpQRrjV.jpg",
+      "description": "Lise son öğrencisi Jeremy, sevgilisi Samantha üniversiteye gidince ilişkilerine devam ederler. Gece sarhoşken arayan Samantha'nın ayrılmak istediğini zanneden Jeremy üç sınıf arkadaşıyla birlikte sürücü kursu arabası çalar ve onu geri kazanmak için Chapel Hill'e doğru yola çıkar. 24 kaotik saat boyunca güvenlik görevlileri, suçlular ve kendi kötü kararlarıyla baş etmek zorunda kalırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt31511689",
+      "type": "movie",
+      "name": "Kötülüğün Hediyesi",
+      "poster": "https://image.tmdb.org/t/p/w500/jgUTHskoIsaY9COlAtNFnQ4uiag.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/da1mXvCrQrFcw6BxovCavBFbIvz.jpg",
+      "description": "Genç bir kadın, gece yarısı beklenmedik bir ziyaretçinin bıraktığı gizemli bir hediye ile karşılaşır. Bu hediye, onu huzursuz edici bir tavşan deliğine çeker ve gece boyunca varoluşsal bir mücadeleye sürükler. Tavşan deliği, kadını kendi içsel korkularıyla yüzleşmeye zorlayarak, gerçekle hayal arasında gidip geldiği karmaşık bir yolculuğa çıkarır. Bu esrarengiz macera, kadının kendi benliğiyle hesaplaşmasını ve hayatına dair önemli keşifler yapmasını sağlar.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.9"
+      "imdbRating": "6.0"
     },
     {
-      "id": "tt42940046",
+      "id": "tt37405791",
       "type": "movie",
-      "name": "On the Last Day of Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/1IfozMOp09BtUVLhEQ5wpaU6iig.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kUZnShj8I8wJW3KA6fBqBKNo8fO.jpg",
-      "description": "",
+      "name": "Hanging by a Wire",
+      "poster": "https://image.tmdb.org/t/p/w500/duZIrDULyk3PBIxoUmKXm3uqlBv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
+      "description": "22 Ağustos 2023 Salı günü çocuklar, sıradan bir okul yolculuğu için teleferiğe binerler. Bu yolculuk, teleferik telinin kopmasıyla korkunç bir hal alır ve aralarında altısı öğrenci olan sekiz kişi, Himalaya Dağları'nın ücra eteklerinde 274 metre yüksekteyken havada asılı kalır. Hataya yer olmayan ve telin her an kopabileceği bir ortamda gönüllü bir kurtarma ekibi, zamana karşı yarışmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.5"
-    },
-    {
-      "id": "tt28500290",
-      "type": "movie",
-      "name": "Grizzly Night",
-      "poster": "https://image.tmdb.org/t/p/w500/3ppOwa6PEtGsIiDPdZHUbEqgIY7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/i275mAQP4KhPtYUpMUgBGMmK4WN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.7"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt32214413",
@@ -513,17 +425,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/oV6O4yUk86ghb2xiYeX2iYtCnDl.jpg",
       "background": "https://image.tmdb.org/t/p/w780/bqqthiW4JzYK3hz9LrqNZQWbNz6.jpg",
       "description": "Erkek arkadaşı Chris, onun spontane evlilik teklifini reddedince, Min en iyi arkadaşı Angela'yı evliliğe ikna eder ve kendi yeşil kartı karşılığında Angela'nın eşi Lee'nin tüp bebek tedavisi masraflarını öder. Belediyede hızlıca bir nikâh kıyma planları, Min'in büyükannesinin onlara abartılı bir Kore düğün ziyafeti vermek için şehire gelmesiyle alt üst olur.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt3331548",
-      "type": "movie",
-      "name": "Not Without Hope",
-      "poster": "https://image.tmdb.org/t/p/w500/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rJ7PB78ZcBaCPxQRLrZxh4M2Z0N.jpg",
-      "description": "",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.6"
@@ -540,15 +441,114 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt39298888",
+      "id": "tt12706836",
       "type": "movie",
-      "name": "Valiente: A Tracker Story",
-      "poster": "https://image.tmdb.org/t/p/w500/9BYv5epSgxgl293IlB8PsRVhd5a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6n9TvXnU9dbooBf0CIynTWyDPgV.jpg",
+      "name": "Shell: Güzellik Merkezi",
+      "poster": "https://image.tmdb.org/t/p/w500/wn0XYFh06K7TzJFWZ27fdXW4klS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yGH7ke2rbeSI4IZx90UzIrMlWLq.jpg",
+      "description": "Kariyerini geri kazanmak için çırpınan, bir zamanlar çok sevilen oyuncu Samantha Lake, sağlık devi Zoe Shannon'ın göz alıcı dünyasına çekilir ancak kusursuz yüzeyinin altındaki korkunç gerçeği ortaya çıkarır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.2"
+    },
+    {
+      "id": "tt26697087",
+      "type": "movie",
+      "name": "The Cut: Son Raunt",
+      "poster": "https://image.tmdb.org/t/p/w500/6iseyProRsPyu3rOCzsXDDnDGrl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eHmyIxA2EFWyTtMr2kjiRxGUxXY.jpg",
+      "description": "Film, kariyerinin son fırsatını yakalayan bir boksörün, aşırı kilo verme süreciyle birlikte yaşadığı fiziksel ve ruhsal çöküşü ile kazanma hırsını anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt39565775",
+      "type": "movie",
+      "name": "Rocky's Cat-astrophe",
+      "poster": "https://image.tmdb.org/t/p/w500/bdwtHeUoAZmmHbe425J2XiiwVhm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slgx2ur9DnHRVLBJYfONL4T7wyx.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt15220066",
+      "type": "movie",
+      "name": "Marshmallow",
+      "poster": "https://image.tmdb.org/t/p/w500/qZseaOw1BgLkJsfiEmNpS1KhH8d.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x6p8NZGyQt9dP7RDTLi1IXdqvtC.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt3331548",
+      "type": "movie",
+      "name": "Not Without Hope",
+      "poster": "https://image.tmdb.org/t/p/w500/w5WJMJ6DWPFK0Gx0Ongh0FZBAlK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rJ7PB78ZcBaCPxQRLrZxh4M2Z0N.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32621553",
+      "type": "movie",
+      "name": "Dora: Sol Dorado’nun Peşinde",
+      "poster": "https://image.tmdb.org/t/p/w500/r3d6u2n7iPoWNsSWwlJJWrDblOH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9A0wQG38VdEu3DYh8HzXKXKhA6g.jpg",
+      "description": "Dora, Diego ve yeni dostları, düşmanlarından önce kadim ve gizemli Sol Dorado hazinesini bulmak amacıyla Amazon’un zorlu ve risklerle dolu ormanlarına doğru unutulmaz bir maceraya atılırlar. Efsanelerle dolu bu hazineyi korumak için zamanla yarışırken, arkadaşlık, cesaret ve birlik olmanın önemini anlayacaklar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt29375937",
+      "type": "movie",
+      "name": "You're Dating a Narcissist!",
+      "poster": "https://image.tmdb.org/t/p/w500/j1O4BvAjGosDf9SdDemR4E1zDY3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7ww4Zc6XirdNJnj1nMsWq9ycxuz.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt29214162",
+      "type": "movie",
+      "name": "The Dutchman",
+      "poster": "https://image.tmdb.org/t/p/w500/v7CCosgX9LcSpt7bXmqw5OzTFTV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bUktSJyiZIs4qPpMopjz2NMY0s9.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.3"
+    },
+    {
+      "id": "tt34963732",
+      "type": "movie",
+      "name": "Predators",
+      "poster": "https://image.tmdb.org/t/p/w500/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ygy06SVakmwvtYMljQRA74S9P8T.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt31313835",
+      "type": "movie",
+      "name": "Stans",
+      "poster": "https://image.tmdb.org/t/p/w500/jqIvV9wWIA5h1UREfCcnBBlcr6Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cY6IXwtmc8xdznDlw2eegB8OGx1.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
     }
   ]
 }

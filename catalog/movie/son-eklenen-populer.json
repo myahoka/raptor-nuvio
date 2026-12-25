@@ -24,7 +24,7 @@
         "Sinemada"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt22084616",
@@ -51,6 +51,19 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "7.9"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "description": "📺 Platformda\nBir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt38973703",
@@ -89,7 +102,7 @@
         "Sinemada"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt37593192",
@@ -116,6 +129,19 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt16995302",
+      "type": "movie",
+      "name": "Sihirli Torba",
+      "poster": "https://image.tmdb.org/t/p/w500/3ts1m51RycnJSrDNK7kPYO7IGfy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "description": "📺 Platformda\nNoel Baba'nın simgesi olan kırmızı torbası, kin güden asi bir elf tarafından çalınınca, Noel birdenbire tehlikeye girer. Yılın en önemli gecesi hızla yaklaşırken Noel Baba, \"Yaramazlar Listesi\"nden bir hırsız seçer. Bu hırsız, elflerin ve ren geyiğinin de yardımıyla, suç işleme konusunda yetenekli bir ekip kurar ve hayatlarının en beklenmedik soygununu gerçekleştirir.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt38686316",
@@ -157,14 +183,14 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt16995302",
+      "id": "tt38077943",
       "type": "movie",
-      "name": "Sihirli Torba",
-      "poster": "https://image.tmdb.org/t/p/w500/3ts1m51RycnJSrDNK7kPYO7IGfy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "description": "📺 Platformda\nNoel Baba'nın simgesi olan kırmızı torbası, kin güden asi bir elf tarafından çalınınca, Noel birdenbire tehlikeye girer. Yılın en önemli gecesi hızla yaklaşırken Noel Baba, \"Yaramazlar Listesi\"nden bir hırsız seçer. Bu hırsız, elflerin ve ren geyiğinin de yardımıyla, suç işleme konusunda yetenekli bir ekip kurar ve hayatlarının en beklenmedik soygununu gerçekleştirir.",
+      "name": "Hexe: Sihir Krallığı",
+      "poster": "https://image.tmdb.org/t/p/w500/sFiKgO6BixQz3hSw3Gl9dvJA32L.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "description": "🎟️ Sinemada\nDüşünmeden hareket eden ve kurallara uymayan Billie, gizli sihirli yeteneklerini keşfeder ve bu yetenekler onu Hexe adı verilen uçsuz bucaksız bir cadı diyarına doğru muhteşem bir yolculuğa çıkarır. Annesi Alice'le birlikte Billie, cadıların dünyasını sonsuza dek değiştirebilecek sırları ortaya çıkarır.",
       "genres": [
-        "Platformda"
+        "Sinemada"
       ],
       "releaseInfo": "2026",
       "imdbRating": "6.5"
@@ -183,19 +209,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt38077943",
-      "type": "movie",
-      "name": "Hexe: Sihir Krallığı",
-      "poster": "https://image.tmdb.org/t/p/w500/sFiKgO6BixQz3hSw3Gl9dvJA32L.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "description": "🎟️ Sinemada\nDüşünmeden hareket eden ve kurallara uymayan Billie, gizli sihirli yeteneklerini keşfeder ve bu yetenekler onu Hexe adı verilen uçsuz bucaksız bir cadı diyarına doğru muhteşem bir yolculuğa çıkarır. Annesi Alice'le birlikte Billie, cadıların dünyasını sonsuza dek değiştirebilecek sırları ortaya çıkarır.",
-      "genres": [
-        "Sinemada"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt34966140",
       "type": "movie",
       "name": "Zor Baba 4",
@@ -207,6 +220,19 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt14413964",
+      "type": "movie",
+      "name": "Kardeş Kardeş",
+      "poster": "https://image.tmdb.org/t/p/w500/12DJAPsCIecxSYwcwrHQXMLVP2F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "description": "📺 Platformda\nBu eğlenceli ve sıra dışı aksiyon komedisinde Külkedisi'nin \"kötü\" üvey kardeşi Lilith, Peri Anne'nin asasını çalar ve bildiğimiz masalı kökten değiştirir.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt38192494",
@@ -235,30 +261,17 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt14413964",
+      "id": "tt38515310",
       "type": "movie",
-      "name": "Kardeş Kardeş",
-      "poster": "https://image.tmdb.org/t/p/w500/12DJAPsCIecxSYwcwrHQXMLVP2F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "📺 Platformda\nBu eğlenceli ve sıra dışı aksiyon komedisinde Külkedisi'nin \"kötü\" üvey kardeşi Lilith, Peri Anne'nin asasını çalar ve bildiğimiz masalı kökten değiştirir.",
+      "name": "Can Dostumun Mükemmel Noel'i",
+      "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+      "description": "📺 Platformda\nGoss ailesi acil bir sağlık sorunu sebebiyle dağılınca kararlı köpek Winstead, Noel Arifesi'nden önce ailesini yeniden bir araya getirmek için elinden gelen her şeyi yapar.",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt39379537",
-      "type": "movie",
-      "name": "Berbat Bir Doğum Günü",
-      "poster": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-      "description": "📺 Platformda\nEvlilik sorunları ve iptal edilen doğum günüyle boğuşan bir çift, aralarında bir medyumun da olduğu beklenmedik misafirlerin gelişiyle tüm sırların ortaya dökülmesine tanık olur.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "5.2"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt28228084",
@@ -271,20 +284,20 @@
         "Sinemada"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "5.0"
+      "imdbRating": "8.2"
     },
     {
-      "id": "tt38515310",
+      "id": "tt39379537",
       "type": "movie",
-      "name": "Can Dostumun Mükemmel Noel'i",
-      "poster": "https://image.tmdb.org/t/p/w500/6oDHMvftbOvaqL6q93hdm97gxL4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "description": "📺 Platformda\nGoss ailesi acil bir sağlık sorunu sebebiyle dağılınca kararlı köpek Winstead, Noel Arifesi'nden önce ailesini yeniden bir araya getirmek için elinden gelen her şeyi yapar.",
+      "name": "Berbat Bir Doğum Günü",
+      "poster": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "description": "📺 Platformda\nEvlilik sorunları ve iptal edilen doğum günüyle boğuşan bir çift, aralarında bir medyumun da olduğu beklenmedik misafirlerin gelişiyle tüm sırların ortaya dökülmesine tanık olur.",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "5.4"
     },
     {
       "id": "tt32432428",
@@ -313,32 +326,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt39370926",
-      "type": "movie",
-      "name": "Asla Teslim Olma",
-      "poster": "https://image.tmdb.org/t/p/w500/4BnZRwyrKoeF69Ksc1IRp8LAlvp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
-      "description": "📺 Platformda\nGözlerden ırak evi tehlikeli bir çetenin baskınına uğrayan vicdan azabı içindeki eski bir asker ile onun iyi tanımadığı torunlarının hayatta kalmak için birlik olması gerekir.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "Firavun Faresi",
-      "poster": "https://image.tmdb.org/t/p/w500/l80bthReoL08m8oU74R4ZMxgnGZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
-      "description": "📺 Platformda\nKaybedecek hiçbir şeyi olmayan, haksız yere suçlanan bir savaş kahramanı, eski Özel Kuvvetler taburundaki askerlerin yardımıyla, güvenli bir şekilde kaçmasını destekleyen ve olayları hayranlıkla izleyen halkın yakından takip ettiği, televizyonda yayınlanan, ülke çapında epik bir araba kovalamacasına polisle birlikte girişir.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt37803364",
       "type": "movie",
       "name": "Olası Aşklar",
@@ -352,6 +339,19 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt39370926",
+      "type": "movie",
+      "name": "Asla Teslim Olma",
+      "poster": "https://image.tmdb.org/t/p/w500/4BnZRwyrKoeF69Ksc1IRp8LAlvp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+      "description": "📺 Platformda\nGözlerden ırak evi tehlikeli bir çetenin baskınına uğrayan vicdan azabı içindeki eski bir asker ile onun iyi tanımadığı torunlarının hayatta kalmak için birlik olması gerekir.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt39316936",
       "type": "movie",
       "name": "Karlar Düşerken Aşk",
@@ -363,6 +363,19 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "6.1"
+    },
+    {
+      "id": "tt13611778",
+      "type": "movie",
+      "name": "Firavun Faresi",
+      "poster": "https://image.tmdb.org/t/p/w500/l80bthReoL08m8oU74R4ZMxgnGZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
+      "description": "📺 Platformda\nKaybedecek hiçbir şeyi olmayan, haksız yere suçlanan bir savaş kahramanı, eski Özel Kuvvetler taburundaki askerlerin yardımıyla, güvenli bir şekilde kaçmasını destekleyen ve olayları hayranlıkla izleyen halkın yakından takip ettiği, televizyonda yayınlanan, ülke çapında epik bir araba kovalamacasına polisle birlikte girişir.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt34691287",
@@ -391,17 +404,17 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt37522541",
+      "id": "tt27050858",
       "type": "movie",
-      "name": "Kıyamet Z: Yeni Dünya",
-      "poster": "https://image.tmdb.org/t/p/w500/hrZbnXZZod1INB4vBaxHHu7xjJn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
-      "description": "📺 Platformda\nTSJ virüsü salgınının ardından Kanarya Adaları Avrupa'nın son sığınağı hâline gelmiştir. Erzak bulmak için Madrid'e giden bir ekibe Roberto da şüpheli amaçlarla katılır. Enfektelerin kuşattığı ve aralarındaki bağ sarsılmış olan ekip zorlu bir ahlaki ikilemle yüzleşmek zorunda kalır. Kendilerini mi kurtaracaklar yoksa insanlıktan geriye kalanı korumak için her şeyi riske mi atacaklar?",
+      "name": "दृश्यम: आखिरी हिस्सा",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "description": "📺 Platformda\n",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt34382912",
@@ -417,19 +430,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt39385923",
-      "type": "movie",
-      "name": "Gerçek Şampiyonlar",
-      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
-      "description": "📺 Platformda\nYaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt39396318",
       "type": "movie",
       "name": "Permafrost",
@@ -441,6 +441,32 @@
       ],
       "releaseInfo": "2026",
       "imdbRating": "6.4"
+    },
+    {
+      "id": "tt22526100",
+      "type": "movie",
+      "name": "Aşk Hipotezi",
+      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "description": "📺 Platformda\nNew York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt37522541",
+      "type": "movie",
+      "name": "Kıyamet Z: Yeni Dünya",
+      "poster": "https://image.tmdb.org/t/p/w500/hrZbnXZZod1INB4vBaxHHu7xjJn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+      "description": "📺 Platformda\nTSJ virüsü salgınının ardından Kanarya Adaları Avrupa'nın son sığınağı hâline gelmiştir. Erzak bulmak için Madrid'e giden bir ekibe Roberto da şüpheli amaçlarla katılır. Enfektelerin kuşattığı ve aralarındaki bağ sarsılmış olan ekip zorlu bir ahlaki ikilemle yüzleşmek zorunda kalır. Kendilerini mi kurtaracaklar yoksa insanlıktan geriye kalanı korumak için her şeyi riske mi atacaklar?",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt36413910",
@@ -508,32 +534,6 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt22526100",
-      "type": "movie",
-      "name": "Aşk Hipotezi",
-      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "📺 Platformda\nNew York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "📺 Platformda\n",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt36073210",
       "type": "movie",
       "name": "Dayanılmaz Çekim",
@@ -547,30 +547,17 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt37654096",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "Son Gün Doğumu",
-      "poster": "https://image.tmdb.org/t/p/w500/xqqbvvvdwg2t5g1dK23bCTNk4yX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zFCWfU2ViMIm38G1W8UsnSpqmWn.jpg",
-      "description": "📺 Platformda\nSevilen romandan uyarlanan Son Gün Doğumu, kronik hastalığı olan üniversite öğrencisi Ry'ın, annesiyle Mallorca'ya yaptığı yaz tatilini konu alıyor. Ry, beklenmedik bir şekilde Julián'a âşık olup anı yaşamaya başlasa da kötüleşen durumu ve uzun süredir saklanan aile sırları, yaz bitmeden her şeyi altüst edebilecek bir tehdit oluşturur.",
+      "name": "Gerçek Şampiyonlar",
+      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "📺 Platformda\nYaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt37180686",
-      "type": "movie",
-      "name": "Sürüş - Yalancılar",
-      "poster": "https://image.tmdb.org/t/p/w500/wkIk82YOiFSay7qdFjihSE99CLy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
-      "description": "📺 Platformda\nGenç bir yarış arabası teknisyeni, yarış dünyasının skandallarıyla ünlü pilotuyla nişanlı numarası yapar. Görünürde amaç pilotun itibarını kurtarmaktır ama aslında direksiyon başına geçme fırsatı peşindedir. Ne var ki bu yalan çok geçmeden her şeyi, artık bir anlaşmadan çok daha fazlasına dönüşen ilişkilerini bile mahvetme tehlikesi yaratır",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt50016818",
@@ -586,43 +573,17 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt39313557",
+      "id": "tt37180686",
       "type": "movie",
-      "name": "Sadece Noel İçin",
-      "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
-      "description": "📺 Platformda\nSıkı çalışıp çılgınca eğlenen bir şehir kızı, hayatında bir değişiklik yapmak için evine düşkün kız kardeşiyle Noel'de yer değiştirince bambaşka bir karmaşa yaşanır.",
+      "name": "Sürüş - Yalancılar",
+      "poster": "https://image.tmdb.org/t/p/w500/wkIk82YOiFSay7qdFjihSE99CLy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
+      "description": "📺 Platformda\nGenç bir yarış arabası teknisyeni, yarış dünyasının skandallarıyla ünlü pilotuyla nişanlı numarası yapar. Görünürde amaç pilotun itibarını kurtarmaktır ama aslında direksiyon başına geçme fırsatı peşindedir. Ne var ki bu yalan çok geçmeden her şeyi, artık bir anlaşmadan çok daha fazlasına dönüşen ilişkilerini bile mahvetme tehlikesi yaratır",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt53142050",
-      "type": "movie",
-      "name": "Şarkını Söyle: Dans Yarışması",
-      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
-      "description": "📺 Platformda\nÇok sevilen \"Şarkını Söyle\" filmlerinin karakterlerini buluşturan bu neşeli kısa animasyonda genç Buster Moon, yeni yılı kutlamak için dans pistine çıkıyor.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt38213251",
-      "type": "movie",
-      "name": "Heartland",
-      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "description": "📺 Platformda\nCesur bir genç kız olan Amy, büyükbabasıyla at çiftliklerini kaybetme tehlikesiyle karşılaşınca annesinin ani ölümünü geride bırakmak zorunda kalır.",
-      "genres": [
-        "Platformda"
-      ],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt31049299",
@@ -638,17 +599,56 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt18351090",
+      "id": "tt53142050",
       "type": "movie",
-      "name": "Kusursuz Yalancılar",
-      "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
-      "description": "📺 Platformda\nJude Derry, gizli bir amaçla seçkin Tagus Üniversitesi'ne gelir: Cash kardeşlerin çevresine sızmak ve abisinin ölümünün ardındaki gerçeği ortaya çıkarmak. İntikam olarak başlayan bu yolculuk, baştan çıkarma, yasak aşk ve yalanlardan oluşan tehlikeli bir üçgen haline dönüşür ve onu, yüzleşmeye henüz hazır olmayabileceği bir gerçeğe doğru sürükler. Alex Mirez'in romanından uyarlanmıştır.",
+      "name": "Şarkını Söyle: Dans Yarışması",
+      "poster": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5tjugOHNlHX3JHew207GG044nsJ.jpg",
+      "description": "📺 Platformda\nÇok sevilen \"Şarkını Söyle\" filmlerinin karakterlerini buluşturan bu neşeli kısa animasyonda genç Buster Moon, yeni yılı kutlamak için dans pistine çıkıyor.",
       "genres": [
         "Platformda"
       ],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "UNABOMBER",
+      "poster": "https://image.tmdb.org/t/p/w500/bZyX85SsK8RpuKeUrIb53KVhicU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fADahnU1BPuErlIcALx65eJdtQo.jpg",
+      "description": "📺 Platformda\nGerçek olaylardan ilham alan bu dramada, FBI'ı peşine takan Ted Kaczynski'nin Harvardlı bir dâhi ve denekten Unabomber'lığa uzanan serüveni gözler önüne seriliyor.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt38213251",
+      "type": "movie",
+      "name": "Heartland",
+      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "description": "📺 Platformda\nCesur bir genç kız olan Amy, büyükbabasıyla at çiftliklerini kaybetme tehlikesiyle karşılaşınca annesinin ani ölümünü geride bırakmak zorunda kalır.",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt44090278",
+      "type": "movie",
+      "name": "பத்தா",
+      "poster": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
+      "description": "📺 Platformda\n",
+      "genres": [
+        "Platformda"
+      ],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
     }
   ]
 }

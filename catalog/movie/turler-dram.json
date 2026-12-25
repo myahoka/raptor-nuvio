@@ -9,7 +9,7 @@
       "description": "Artık acımasız bir İmparator olan Paul; eski müttefikler geri dönerken, dehşet verici yeni tehditler belirirken ve ihanet her gölgede pusuya yatarken saltanatının getirdiği sonuçlarla yüzleşmek zorundadır. İmparatorluğun çöküşüne dair görülerle ve uzun süredir ayrı düştüğü aşkının yeniden belirmesiyle sarsılırken, merkezinde Chani'nin yer aldığı, yavaş yavaş çözülen devasa bir komplonun içine çekilir. İsyan kazanları kaynarken ve düşmanlar çemberi daraltırken, gücün gerçek bedeliyle ve en çok sevdiklerinin kaderiyle hesaplaşmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt36408401",
@@ -20,7 +20,7 @@
       "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt11995650",
@@ -31,18 +31,7 @@
       "description": "Oyunculuk sektöründe var olma mücadelesi veren ve fiziksel özellikleri nedeniyle başrol için uygun görülmeyen Sylvester Stallone, kendi kariyerini şekillendirmek amacıyla kısa sürede bir senaryo yazar. Yapımcılar senaryoyu beğenmesine rağmen başrolde farklı tanınmış oyuncuları oynatmak ister ve projeyi devretmesi için Stallone'a yüksek para teklifleri sunar. Stallone, bu teklifleri reddederek kendi yazdığı karakteri canlandırmakta ısrar eder ve aktörlük kariyerini başlatma yönünde adım atar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Kağıttan Kaplan",
-      "poster": "https://image.tmdb.org/t/p/w500/gesJ73HGECrZ676cUI58kUClsuP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "1986 yılında New York’un Queens bölgesinde yaşayan Irwin Pearl, ailesine daha iyi bir gelecek sunma hayali kurarken ağabeyi Gary’nin önerdiği kazançlı bir iş fırsatına dahil olur. Ancak kardeşlerin Rus mafyasıyla ortaklık kurması, başlangıçta umut vadeden planı kısa sürede tehlikeli bir sürece dönüştürür. Yaşanan bir hata mafyanın dikkatini ailenin üzerine çekerken, giderek artan tehdit ve şiddet iki kardeş arasındaki güveni de sarsmaya başlar. Hayalini kurdukları fırsat, hem ailelerini hem de aralarındaki bağı sınayan bir mücadeleye dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt38058097",
@@ -56,10 +45,21 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Kağıttan Kaplan",
+      "poster": "https://image.tmdb.org/t/p/w500/gesJ73HGECrZ676cUI58kUClsuP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "description": "1986 yılında New York’un Queens bölgesinde yaşayan Irwin Pearl, ailesine daha iyi bir gelecek sunma hayali kurarken ağabeyi Gary’nin önerdiği kazançlı bir iş fırsatına dahil olur. Ancak kardeşlerin Rus mafyasıyla ortaklık kurması, başlangıçta umut vadeden planı kısa sürede tehlikeli bir sürece dönüştürür. Yaşanan bir hata mafyanın dikkatini ailenin üzerine çekerken, giderek artan tehdit ve şiddet iki kardeş arasındaki güveni de sarsmaya başlar. Hayalini kurdukları fırsat, hem ailelerini hem de aralarındaki bağı sınayan bir mücadeleye dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt38354266",
       "type": "movie",
       "name": "Çal Kaç 2",
-      "poster": "https://image.tmdb.org/t/p/w500/7LgKBqN05mDZcgRXXq4gh0I4qU4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
       "description": "Köşeye sıkışıp kaçan usta hırsız Neha, intikam peşindeki düşmanlarının şantajıyla bir yolcu gemisindeki kraliyet tacını çalması için imkânsız gibi görünen bir soyguna zorlanır.",
       "genres": [],
@@ -108,7 +108,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "imdbRating": "8.9"
     },
     {
       "id": "tt11378946",
@@ -122,17 +122,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt34491649",
-      "type": "movie",
-      "name": "Zero A.D.: The Birth of Christ",
-      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt31450459",
       "type": "movie",
       "name": "Digger",
@@ -142,6 +131,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt34491649",
+      "type": "movie",
+      "name": "Zero A.D.: The Birth of Christ",
+      "poster": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt28535715",
@@ -188,34 +188,23 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt34718200",
-      "type": "movie",
-      "name": "Ve Sahne",
-      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-      "description": "Küçük bir yerel tiyatroda ufak bir role seçilen Mona Friedman, utangaç ve kendi halindeki bir ev hanımından ateşli bir metot oyuncusuna dönüşür. Bu önemsiz rolünün sanatsal bütünlüğünü korumak, oyunun baskıcı yönetmenine savaş açmak anlamına gelse bile her şeyi yapmaya hazırdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Anneniz Anneniz Anneniz",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt34206385",
       "type": "movie",
       "name": "Primetime",
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "description": "2006 yılında, \"To Catch a Predator\" programının sunucusu Chris Hansen televizyon tarihine geçmek için yola çıkar. Ahlaki bir mücadele olarak başlayan program, hırs ve reyting takıntısıyla kontrolden çıkan bir güç oyununa dönüşür. Hansen ve ekibi, büyük bir \"av\" peşinde Teksas'a gittiğinde yaşananlar televizyonu sonsuza dek değiştirecektir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt34718200",
+      "type": "movie",
+      "name": "Ve Sahne",
+      "poster": "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "description": "Küçük bir yerel tiyatroda ufak bir role seçilen Mona Friedman, utangaç ve kendi halindeki bir ev hanımından ateşli bir metot oyuncusuna dönüşür. Bu önemsiz rolünün sanatsal bütünlüğünü korumak, oyunun baskıcı yönetmenine savaş açmak anlamına gelse bile her şeyi yapmaya hazırdır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.7"
@@ -232,26 +221,48 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt14371256",
+      "id": "tt37803364",
       "type": "movie",
-      "name": "Klara ile Güneş",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
-      "description": "Yapay Dost Klara, Josie'yle arkadaş olur ve onun karmaşık dünyasına ışık getirir.",
+      "name": "Olası Aşklar",
+      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
+      "description": "İşsiz kalan bir adamla karısının yolları bir belgesel yönetmeni ve onun eşiyle kesişince gizli kalmış tutkularıyla yüz yüze gelirler.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt37510326",
+      "id": "tt35856037",
       "type": "movie",
-      "name": "Sosyal Hesaplaşma",
-      "poster": "https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "description": "Facebook'ta çalışan genç bir mühendis olan Frances Haugen, Wall Street Journal muhabiri Jeff Horwitz'in yardımını alarak sosyal ağın en iyi korunan sırlarını ifşa edecek tehlikeli bir yolculuğa çıkar. (Türkiye gösterimi 9 Ekim 2026 olarak planlanan filmin gösteriminin 10 Eylül 2026 tarihinde iptal edildiği duyurulmuştur.)",
+      "name": "Anneniz Anneniz Anneniz",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt30057115",
+      "type": "movie",
+      "name": "Killing Castro",
+      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt34386754",
+      "type": "movie",
+      "name": "Orta Doğu'da Bir Zamanlar",
+      "poster": "https://image.tmdb.org/t/p/w500/zDS1cZbLrjbbkmbFBHYQNkGyEqG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
+      "description": "Ailesinin geçimini sağlamak ve borçlarını ödemek amacıyla yurt dışına giden Xu Fu, restoran müdürü Ma Junsheng ile birlikte zor durumdaki Dragon Restaurant’ı bölgenin gözde mekânlarından birine dönüştürür. Ancak bölgede patlak veren çatışmalar, kurdukları yeni hayatı altüst eder. Savaşın yıkımından kaçan insanların buraya sığınmasıyla restoranı işletme çabası, sivilleri hayatta tutma mücadelesine dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt34915693",
@@ -265,12 +276,34 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt39385923",
+      "id": "tt37510326",
       "type": "movie",
-      "name": "Gerçek Şampiyonlar",
-      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
-      "description": "Yaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
+      "name": "Sosyal Hesaplaşma",
+      "poster": "https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+      "description": "Facebook'ta çalışan genç bir mühendis olan Frances Haugen, Wall Street Journal muhabiri Jeff Horwitz'in yardımını alarak sosyal ağın en iyi korunan sırlarını ifşa edecek tehlikeli bir yolculuğa çıkar. (Türkiye gösterimi 9 Ekim 2026 olarak planlanan filmin gösteriminin 10 Eylül 2026 tarihinde iptal edildiği duyurulmuştur.)",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara ile Güneş",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+      "description": "Yapay Dost Klara, Josie'yle arkadaş olur ve onun karmaşık dünyasına ışık getirir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt33612209",
+      "type": "movie",
+      "name": "Şeytan Marka Giyer 2",
+      "poster": "https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+      "description": "Moda dünyasının efsanevi hikâyesi kaldığı yerden devam ediyor. Miranda Priestly, dergi yayıncılığının gerilemesiyle kariyerinde yeni bir dönemece girerken karşısında artık güçlü bir rakip vardır: Eski asistanı Emily Charlton. Lüks bir moda grubunun yüksek profilli yöneticisi olan Emily, reklam bütçeleriyle Miranda'nın dergisine hayat verecek güce sahiptir. İki kadın arasındaki bu mücadele, moda endüstrisinin değişen yüzünü ve güç savaşlarını gözler önüne serer.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
@@ -287,39 +320,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt17055444",
-      "type": "movie",
-      "name": "Hershey",
-      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt34386754",
-      "type": "movie",
-      "name": "Orta Doğu'da Bir Zamanlar",
-      "poster": "https://image.tmdb.org/t/p/w500/zDS1cZbLrjbbkmbFBHYQNkGyEqG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x4sR1INMC2cy66mrP2HHF10eju1.jpg",
-      "description": "Ailesinin geçimini sağlamak ve borçlarını ödemek amacıyla yurt dışına giden Xu Fu, restoran müdürü Ma Junsheng ile birlikte zor durumdaki Dragon Restaurant’ı bölgenin gözde mekânlarından birine dönüştürür. Ancak bölgede patlak veren çatışmalar, kurdukları yeni hayatı altüst eder. Savaşın yıkımından kaçan insanların buraya sığınmasıyla restoranı işletme çabası, sivilleri hayatta tutma mücadelesine dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt37803364",
-      "type": "movie",
-      "name": "Olası Aşklar",
-      "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "description": "İşsiz kalan bir adamla karısının yolları bir belgesel yönetmeni ve onun eşiyle kesişince gizli kalmış tutkularıyla yüz yüze gelirler.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt36834996",
       "type": "movie",
       "name": "Birdenbire",
@@ -331,26 +331,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt33612209",
+      "id": "tt37304295",
       "type": "movie",
-      "name": "Şeytan Marka Giyer 2",
-      "poster": "https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-      "description": "Moda dünyasının efsanevi hikâyesi kaldığı yerden devam ediyor. Miranda Priestly, dergi yayıncılığının gerilemesiyle kariyerinde yeni bir dönemece girerken karşısında artık güçlü bir rakip vardır: Eski asistanı Emily Charlton. Lüks bir moda grubunun yüksek profilli yöneticisi olan Emily, reklam bütçeleriyle Miranda'nın dergisine hayat verecek güce sahiptir. İki kadın arasındaki bu mücadele, moda endüstrisinin değişen yüzünü ve güç savaşlarını gözler önüne serer.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt30057115",
-      "type": "movie",
-      "name": "Killing Castro",
-      "poster": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
+      "name": "Ata yurdu",
+      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.4"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt34382912",
@@ -364,15 +353,37 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt37267166",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
+      "name": "Gerçek Şampiyonlar",
+      "poster": "https://image.tmdb.org/t/p/w500/aPxguh3m0exe4FUX0Z84DiqIusN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "Yaşadığı öfke patlamasının ardından kamu hizmeti cezası alan bir basketbol koçu, bilişsel engele sahip oyunculardan oluşan bir takımı turnuvaya hazırlamak zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt32897959",
+      "type": "movie",
+      "name": "“Uğultulu Tepeler”",
+      "poster": "https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
+      "description": "Yorkshire bozkırlarında geçen, tutkulu ve fırtınalı bir aşk hikayesi; Heathcliff ve Catherine Earnshaw arasındaki yoğun ve yıkıcı ilişkiyi konu alıyor.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt27844906",
+      "type": "movie",
+      "name": "Gül Budama",
+      "poster": "https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
+      "description": "İspanya'daki bir villada, Amerikalı kardeşler Jack, Ed, Anna ve Robert, miras yoluyla elde ettikleri servetin ve yalnızlığın içinde yaşamaktadırlar. Jack kız arkadaşıyla birlikte yaşamak isteyince ve Ed annelerinin ölümünün ardındaki gerçeği ortaya çıkarınca, ailenin dokusu çözülmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt36413910",
@@ -397,15 +408,15 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt37304295",
+      "id": "tt37267166",
       "type": "movie",
-      "name": "Ata yurdu",
-      "poster": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "description": "",
+      "name": "Notre Dame'ın Kamburu, Paris'in Ruhu",
+      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "description": "1830'da Paris kolera salgını tehdidi altındayken üzerinde tıbbi deneyler yapılması için peşine düşülen kambur bir adam, kendini siyasi kargaşa ve imkânsız bir aşk arasında bulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt13609648",
@@ -419,26 +430,48 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt27844906",
+      "id": "tt38775487",
       "type": "movie",
-      "name": "Gül Budama",
-      "poster": "https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
-      "description": "İspanya'daki bir villada, Amerikalı kardeşler Jack, Ed, Anna ve Robert, miras yoluyla elde ettikleri servetin ve yalnızlığın içinde yaşamaktadırlar. Jack kız arkadaşıyla birlikte yaşamak isteyince ve Ed annelerinin ölümünün ardındaki gerçeği ortaya çıkarınca, ailenin dokusu çözülmeye başlar.",
+      "name": "空枪",
+      "poster": "https://image.tmdb.org/t/p/w500/gT72HFCF4PBjMbNeqWpWToMkcAn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.5"
+      "imdbRating": "6.9"
     },
     {
-      "id": "tt32897959",
+      "id": "tt39328391",
       "type": "movie",
-      "name": "“Uğultulu Tepeler”",
-      "poster": "https://image.tmdb.org/t/p/w500/tBtungYBSGJZylDnXU6xyqySrex.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
-      "description": "Yorkshire bozkırlarında geçen, tutkulu ve fırtınalı bir aşk hikayesi; Heathcliff ve Catherine Earnshaw arasındaki yoğun ve yıkıcı ilişkiyi konu alıyor.",
+      "name": "Korkak",
+      "poster": "https://image.tmdb.org/t/p/w500/lQzGgKvg3Gq7oVdwRE1OIUZdjb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+      "description": "Birinci Dünya Savaşı sırasında savaş alanında kendini kanıtlamak isteyen genç Belçikalı asker Pierre, cephe gerisinde askerlerin morallerini yükseltmekle görevli Francis ile tanışır. Savaş amansızca devam ederken ikili, gerçeklikten kaçmaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt33318732",
+      "type": "movie",
+      "name": "Gardiyan 2",
+      "poster": "https://image.tmdb.org/t/p/w500/3Zgr2ksOrehFTzjSKNADvU37CCZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt36415529",
@@ -452,6 +485,17 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.5"
+    },
+    {
       "id": "tt33320124",
       "type": "movie",
       "name": "Halat",
@@ -463,37 +507,15 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt39328391",
+      "id": "tt32273171",
       "type": "movie",
-      "name": "Korkak",
-      "poster": "https://image.tmdb.org/t/p/w500/lQzGgKvg3Gq7oVdwRE1OIUZdjb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
-      "description": "Birinci Dünya Savaşı sırasında savaş alanında kendini kanıtlamak isteyen genç Belçikalı asker Pierre, cephe gerisinde askerlerin morallerini yükseltmekle görevli Francis ile tanışır. Savaş amansızca devam ederken ikili, gerçeklikten kaçmaya çalışır.",
+      "name": "Robin Hood'un Ölümü",
+      "poster": "https://image.tmdb.org/t/p/w500/arDhnrSib3xRUHw0rIqgt8qHNeC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "description": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Gardiyan 2",
-      "poster": "https://image.tmdb.org/t/p/w500/3Zgr2ksOrehFTzjSKNADvU37CCZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt38775487",
-      "type": "movie",
-      "name": "空枪",
-      "poster": "https://image.tmdb.org/t/p/w500/gT72HFCF4PBjMbNeqWpWToMkcAn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt32213169",
@@ -507,26 +529,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt50016818",
+      "id": "tt6262770",
       "type": "movie",
-      "name": "Son Yemek",
-      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "description": "Gizli bir görev sırasında yolları kesişen Bekir ve genç piyanist Sebahat’ın kaderleri birbirine bağlanır. Yıllar sonra Sebahat, komşularına ayrılıklar, özlem ve kavuşmalarla dolu, hayata meydan okuyan büyük aşklarını anlatır.",
+      "name": "Tenzing",
+      "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+      "description": "Olağanüstü gerçek bir hikâyeden uyarlanan bu film, Everest'in zirvesine ulaşan ilk insan olma hayalinin peşinden giden ve aşılması imkânsız gibi görünen tüm engellere meydan okuyan kararlı bir adamın nefes kesen mücadelesini konu alıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt32273171",
-      "type": "movie",
-      "name": "Robin Hood'un Ölümü",
-      "poster": "https://image.tmdb.org/t/p/w500/arDhnrSib3xRUHw0rIqgt8qHNeC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
-      "description": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt37654096",
@@ -537,18 +548,7 @@
       "description": "Sevilen romandan uyarlanan Son Gün Doğumu, kronik hastalığı olan üniversite öğrencisi Ry'ın, annesiyle Mallorca'ya yaptığı yaz tatilini konu alıyor. Ry, beklenmedik bir şekilde Julián'a âşık olup anı yaşamaya başlasa da kötüleşen durumu ve uzun süredir saklanan aile sırları, yaz bitmeden her şeyi altüst edebilecek bir tehdit oluşturur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt28553375",
-      "type": "movie",
-      "name": "La Bataille de Gaulle : L’Âge de fer",
-      "poster": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "6.8"
     }
   ]
 }

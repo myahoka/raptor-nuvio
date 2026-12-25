@@ -155,17 +155,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt27542951",
-      "type": "series",
-      "name": "Dona Beja",
-      "poster": "https://image.tmdb.org/t/p/w500/fB8khOzVqpQWhVfIXUQgCokP9XR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gSvEG4PrNiqBKxNrhrtWsquzIKK.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt37543147",
       "type": "series",
       "name": "Life, Larry and the Pursuit of Unhappiness: An Almost History of America",
@@ -210,17 +199,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt43644041",
-      "type": "series",
-      "name": "Tuzlu Kahve",
-      "poster": "https://image.tmdb.org/t/p/w500/8vjlsis5m7xJSDikg5YbijNgngf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tSngS6hIxyT8Sab0NWvk6byT6T5.jpg",
-      "description": "Yıllardır birbirine düşman olan İpekli ve Kutaygil ailelerinin kızları, farkında olmadan aynı ailenin iki oğluyla karşı karşıya gelir. Selin ve Murat evlilik hazırlıkları yaparken, diğer tarafta Murat’ın Amerika’dan yeni dönen abisi Mehmet’in yolu Derin’le kesişir. Hakan’la evlenmeye hazırlanan Derin, ihaneti öğrenmesiyle ilişkisini bitirirken, Mehmet’le arasında beklenmedik bir yakınlaşma başlar. Böylece geçmişten gelen büyük bir düşmanlığın ortasında, iki kızın kaderi Aydınoğlu ailesinin iki kardeşiyle birbirine bağlanır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt35949226",
       "type": "series",
       "name": "Youth",
@@ -254,17 +232,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt42498501",
-      "type": "series",
-      "name": "GIFT",
-      "poster": "https://image.tmdb.org/t/p/w500/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt39387632",
       "type": "series",
       "name": "ちるらん 新撰組鎮魂歌 江戸青春篇",
@@ -287,17 +254,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt36584526",
-      "type": "series",
-      "name": "Kaosun Anatomisi",
-      "poster": "https://image.tmdb.org/t/p/w500/z8mk1BCFDg6IF625t3mJhat5Cyq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5MTzX3ajVc7QCu8Dp2g3z9SiU3j.jpg",
-      "description": "Kaosun Anatomisi, yasadışı işlerle uğraşan bir adamla yolunun kesişmesiyle hayatı değişen bir doktorun hikayesini konu ediyor. Ozan, acil serviste çalışan idealist, genç bir doktordur. Türkiye’nin en güçlü yasadışı liderlerinden Kenan ile Ozan'ın yollarının beklenmedik bir şekilde kesişmesi her ikisinin hayatının değişmesine neden olur.Kız kardeşinin ani ölümünün ardından bir doktor (Ozan), kendini yerel bir suç örgütünün içinde bulur ve örgütün yeni lideriyle geçici bir ittifak kurmaya çalışır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt33362589",
       "type": "series",
       "name": "I Love LA",
@@ -307,28 +263,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt35474036",
-      "type": "series",
-      "name": "Who Saw the Peacock Dance in the Jungle?",
-      "poster": "https://image.tmdb.org/t/p/w500/hkIuKTn0YFLqdzumNWFbTYPVani.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r4JyuVML2roNjE4iJeJclGWsTTm.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt39373081",
-      "type": "series",
-      "name": "DREAM STAGE",
-      "poster": "https://image.tmdb.org/t/p/w500/hkf2trBm1G5p8DqWTnJE68Qz2sG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gdm4erlOIzyUuJzmsBtnGkqGbdK.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt33406999",
@@ -342,17 +276,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tmdb:286089",
-      "type": "series",
-      "name": "イグナイト –法の無法者–",
-      "poster": "https://image.tmdb.org/t/p/w500/cAi4OIvSo2yhNz7wcMS96yZaoQm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yumGl5KJSfNkeVfARUsxRNOc71M.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt38876090",
       "type": "series",
       "name": "Gomorra - Le Origini",
@@ -362,28 +285,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt37503786",
-      "type": "series",
-      "name": "初恋DOGs",
-      "poster": "https://image.tmdb.org/t/p/w500/9peJFKgtndZ3ZTVrVKxceGVP6yL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ljXBsfJjJppwgIfLOiQlSxQqC7v.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt39379411",
-      "type": "series",
-      "name": "Banksters",
-      "poster": "https://image.tmdb.org/t/p/w500/ntiVdQ1UbEu8h5HLXVhlf7ri7D1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gvINiAkXh2s9TpYm05KmAGga6HW.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.1"
     },
     {
       "id": "tt35503291",
@@ -408,17 +309,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt35477667",
-      "type": "series",
-      "name": "御上先生",
-      "poster": "https://image.tmdb.org/t/p/w500/w4DL1npho9wGUQV2EsISW7GufaN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iEJWrB9RNJnfulm42gO1TnOEBMM.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt12160826",
       "type": "series",
       "name": "Duster",
@@ -428,50 +318,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt43619474",
-      "type": "series",
-      "name": "ストレンジ -伊藤潤二の夜も眠れぬ奇妙な話-",
-      "poster": "https://image.tmdb.org/t/p/w500/w68snbt0cncQkBneXO3ibIl9fgq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6Ofj5BNqmYgI3g2rbriv9gZoRLy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt34555174",
-      "type": "series",
-      "name": "Celtics City",
-      "poster": "https://image.tmdb.org/t/p/w500/sPwE7NtveUK0lMUgr3g3ZygIsqB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oTFuVZoZNkspvDNbVKxbi4Cl46T.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt29078926",
-      "type": "series",
-      "name": "Lana Uzunsakal",
-      "poster": "https://image.tmdb.org/t/p/w500/uvremTDmx6buj3xBlCJlDF7Fz2Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5eQOdUDRyGTIz6O1R6FiIq8ACwc.jpg",
-      "description": "Lana, son derece cesur ve tutkulu 12 yaşında bir kızdır. Babası Andar Uzunsakal'ın kudretli gemisi Rüzgarkıran'ın yeni kaptanı olmayı beklemektedir.  Lana, kaptan babası ve çeşitli canlılardan oluşan tayfasıyla birlikte On Diyar'da yelken açarak tüm zamanların en büyük maceracılarından biri olmayı hedefler ve tayfasıyla bu uğurda mücadele eder.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt50688819",
-      "type": "series",
-      "name": "OOBAH: Scams for a Better Tomorrow",
-      "poster": "https://image.tmdb.org/t/p/w500/sMpn6t1NDcBDaEyRmenfl8w85Jg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z2e43le4BfA1l2g16nN9M9DEGyl.jpg",
-      "description": "Oobah Butler; dünyanın en büyük sektörlerini ve en güçlü kurumlarını hedef alıyor. Şarap, sağlıklı yaşam, kraliyet ailesi ve daha pek çok dünyanın içine sızmak için Oobah; çevrim içi değerlendirmeleri manipüle ederek, uydurma kimliklere bürünerek ve tamamen asılsız geçmiş hikâyelerine sahip sahte şirketler kurarak, giderek daha cüretkâr ve karmaşık planlar geliştiriyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
     },
     {
       "id": "tt38116565",
@@ -507,17 +353,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tmdb:320340",
-      "type": "series",
-      "name": "ちるらん 新撰組鎮魂歌 ～京都決戦篇～",
-      "poster": "https://image.tmdb.org/t/p/w500/1PIFw9fVdVsCvafST1HPylGqe0J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sBUXgNnQGlKkatrzHqVPWvtfaxI.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt34755671",
       "type": "series",
       "name": "Chespirito: Not really on purpose",
@@ -529,26 +364,191 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt36041664",
+      "id": "tt32327588",
       "type": "series",
-      "name": "Hollywood'un Şeytanları",
-      "poster": "https://image.tmdb.org/t/p/w500/ua0PnwSK1E3zNOGKBf4rlGIGRRC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yINZUBxBvXThLgv5rIzjvKWx1iD.jpg",
+      "name": "Rage (Furia)",
+      "poster": "https://image.tmdb.org/t/p/w500/mOiSt0rlRXZobcGzVHLH60kKswo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xWTgLbS1HLr2sqwZH9sD6zO16Jj.jpg",
+      "description": "Beş kadın olağan dışı şartlarla karşı karşıya kalır ve öfkeleri ortaya çıkar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt36985714",
+      "type": "series",
+      "name": "Cenazeci",
+      "poster": "https://image.tmdb.org/t/p/w500/vhJ3FFCtL5I3FKJmJ75WL5xdQgy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2qe5IhZFWccV5r6lo6pB2R0fPUo.jpg",
+      "description": "Güvenilir bir aile işletmesi olan bir cenaze evi, en savunmasız anlarında sevdiklerini sömürmek için nezaket ve görgü perdesinin arkasına saklanır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt32510765",
+      "type": "series",
+      "name": "The Seduction",
+      "poster": "https://image.tmdb.org/t/p/w500/vknbnvegsTrzjqa8fsPyXN4wCHI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iyPxER0i2XPPhK92kHmd7BAF7v0.jpg",
+      "description": "Bir soylunun ihanetine uğrayan Isabelle intikam peşinde koşarken, yetimlikten markizliğe doğru baş döndürücü bir yükselişe geçer.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt11897206",
+      "type": "series",
+      "name": "Cóyotl, héroe y bestia",
+      "poster": "https://image.tmdb.org/t/p/w500/5td7p5eV8JqrvaE62XUtAmu2tU8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/37uTdjd7s4FA8uQsN5LqwXr3MRF.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.9"
+      "imdbRating": "7.6"
     },
     {
-      "id": "tt36584543",
+      "id": "tt14419140",
       "type": "series",
-      "name": "Jasmine",
-      "poster": "https://image.tmdb.org/t/p/w500/ra2655lCb3OAgI28F4YVYdJ2p8n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kntwE5atwmYaqVH8sbVqp7VUXJQ.jpg",
-      "description": "Sağlık sorunlarıyla boğuşan Jasmine ile saplantılı kardeşi Tufan, hayatta kalma mücadelesi içinde karanlık ve tehlike dolu bir yola sürüklenir.",
+      "name": "Pee-wee as Himself",
+      "poster": "https://image.tmdb.org/t/p/w500/bWRo8dCVtkt1mMTXXaPkO3HKf0t.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g0gQOWjCBYUUYVw1dlN6Fg60CzY.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.0"
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt35663349",
+      "type": "series",
+      "name": "Portobello",
+      "poster": "https://image.tmdb.org/t/p/w500/4A49Sw7HfwPC9EqIZAehtitGJqZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ebaW4MeaKlWYSABcPlA5zFHGtKb.jpg",
+      "description": "Başarılarının zirvesindeyken, Enzo Tortora bir otel odasında İtalyan polisi tarafından tutuklanır. Bu olay, masum bir adamın trajik çöküşünün sadece başlangıcıdır; Tortora'yı yükseklere çıkardığı yerden uçurumun kenarına sürükleyecek bir yolculuk başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt33335242",
+      "type": "series",
+      "name": "Film Club",
+      "poster": "https://image.tmdb.org/t/p/w500/5koeXuj7klU2vfVEbLqYUfd0gqK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fFJigkZ4QoI0MFO1ZN3tKSn2Xnl.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt37025512",
+      "type": "series",
+      "name": "Viudas negras: P*tas y chorras",
+      "poster": "https://image.tmdb.org/t/p/w500/h71jvjjaJOzYeOCMJutkMh3TbhO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wVUfr3dOG1cHn9HwHS1Fv6FPTuf.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt28229356",
+      "type": "series",
+      "name": "When No One Sees Us",
+      "poster": "https://image.tmdb.org/t/p/w500/4Udqxo93q2AZ7w5sTYe62XZK1IX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tUAZh1KxRgT7a5tWNZ3ktOCYsHt.jpg",
+      "description": "İspanyol polisi Lucía Gutíerrez ve Amerikalı subay Magaly Castillo, iki gizemli davanın ardındaki gerçeği ortaya çıkarmak için birlikte çalışır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt35676401",
+      "type": "series",
+      "name": "The Yogurt Shop Murders",
+      "poster": "https://image.tmdb.org/t/p/w500/r25wcu2RZcWzq6GtR8MPD7i25OS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/46jbcYRNrVHfWITLTTlbjOdP6nI.jpg",
+      "description": "Bu dört bölümlük dizide, 6 Aralık 1991'de Austin, Teksas'taki bir yoğurtçuda gerçekleşen, dört genç kızın öldürülmesi olayı inceleniyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt35745132",
+      "type": "series",
+      "name": "Porządny człowiek",
+      "poster": "https://image.tmdb.org/t/p/w500/tc98DD2rscVfGTERHZ5e3FJPCYt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nWQjHUWeeQZh9jgDEbS6e5tcde.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt35400412",
+      "type": "series",
+      "name": "Diddy'nin Çöküşü",
+      "poster": "https://image.tmdb.org/t/p/w500/1igPXOqx7MUOBs9xjPHUHS3Ey7h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3BEBbtjkufTiPjJwBhqSBKJM3TK.jpg",
+      "description": "Müzik dünyasının güçlü ismi Sean “Diddy” Combs, düzenlediği partilerdeki istismar olayları ve cinsel saldırı iddialarıyla gündeme oturdu. Ünlü yapımcı, gizemli partilerde ne yaptı? Daha önce hiç dinlenmemiş tanıklar ve arşiv görüntüleri sadece Diddy'nin Çöküşü belgeselinde.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt36122460",
+      "type": "series",
+      "name": "Marcial Maciel, el lobo De Dios",
+      "poster": "https://image.tmdb.org/t/p/w500/tCc4SPjMtFGIT6KWlG6XqgzKOSd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b0mZzFVmHwudFgI4uLvxvRnLPUV.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt37432439",
+      "type": "series",
+      "name": "Culiacanazo: Herederos del narco",
+      "poster": "https://image.tmdb.org/t/p/w500/dAdAp5e2ruC3GZhjtunllNh3trT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jWaVZWIUHKIcOsjmPorVXhOyQjs.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt27542951",
+      "type": "series",
+      "name": "Dona Beja",
+      "poster": "https://image.tmdb.org/t/p/w500/fB8khOzVqpQWhVfIXUQgCokP9XR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gSvEG4PrNiqBKxNrhrtWsquzIKK.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt43644041",
+      "type": "series",
+      "name": "Tuzlu Kahve",
+      "poster": "https://image.tmdb.org/t/p/w500/8vjlsis5m7xJSDikg5YbijNgngf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tSngS6hIxyT8Sab0NWvk6byT6T5.jpg",
+      "description": "Yıllardır birbirine düşman olan İpekli ve Kutaygil ailelerinin kızları, farkında olmadan aynı ailenin iki oğluyla karşı karşıya gelir. Selin ve Murat evlilik hazırlıkları yaparken, diğer tarafta Murat’ın Amerika’dan yeni dönen abisi Mehmet’in yolu Derin’le kesişir. Hakan’la evlenmeye hazırlanan Derin, ihaneti öğrenmesiyle ilişkisini bitirirken, Mehmet’le arasında beklenmedik bir yakınlaşma başlar. Böylece geçmişten gelen büyük bir düşmanlığın ortasında, iki kızın kaderi Aydınoğlu ailesinin iki kardeşiyle birbirine bağlanır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt42498501",
+      "type": "series",
+      "name": "GIFT",
+      "poster": "https://image.tmdb.org/t/p/w500/izTAeoYtHNkT2o8MCgGHG5Zg59e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
     }
   ]
 }

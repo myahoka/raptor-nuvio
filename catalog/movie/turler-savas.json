@@ -20,7 +20,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.2"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt34386754",
@@ -53,7 +53,7 @@
       "description": "Birinci Dünya Savaşı sırasında savaş alanında kendini kanıtlamak isteyen genç Belçikalı asker Pierre, cephe gerisinde askerlerin morallerini yükseltmekle görevli Francis ile tanışır. Savaş amansızca devam ederken ikili, gerçeklikten kaçmaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt32547691",
@@ -111,17 +111,6 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt25868520",
-      "type": "movie",
-      "name": "Timur: Bir Fatih'in Yükselişi",
-      "poster": "https://image.tmdb.org/t/p/w500/95vwGyrJDfPdZ3mI4Qa5TwnPUC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
-      "description": "Genç bir savaşçı olan Timur’un hırsı ve dayanıklılığı; 1360’ların kaotik İpek Yolu döneminde onu Hindistan’dan Akdeniz’e uzanan büyük bir imparatorluğun kurucusuna dönüştürür. Savaşın dehşeti, ihanet ve stratejik zekâ ile örülü hikâye; Timur’un askeri dehasını ve kişisel kayıplarını birlikte işler.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt41475205",
       "type": "movie",
       "name": "Killhouse",
@@ -131,6 +120,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt25868520",
+      "type": "movie",
+      "name": "Timur: Bir Fatih'in Yükselişi",
+      "poster": "https://image.tmdb.org/t/p/w500/95vwGyrJDfPdZ3mI4Qa5TwnPUC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
+      "description": "Genç bir savaşçı olan Timur’un hırsı ve dayanıklılığı; 1360’ların kaotik İpek Yolu döneminde onu Hindistan’dan Akdeniz’e uzanan büyük bir imparatorluğun kurucusuna dönüştürür. Savaşın dehşeti, ihanet ve stratejik zekâ ile örülü hikâye; Timur’un askeri dehasını ve kişisel kayıplarını birlikte işler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt32104007",
@@ -177,6 +177,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt30387012",
+      "type": "movie",
+      "name": "Sınırda Savaş 2",
+      "poster": "https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nusKn1Kkjz4NsAKXBswjJVOwMXQ.jpg",
+      "description": "1971 Hindistan-Pakistan savaşı sırasında geçen bu filmde Hindistan kara, hava ve deniz kuvvetlerinde görev yapan üç asker, zorlu savaş şartlarıyla karşı karşıya kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt33510831",
       "type": "movie",
       "name": "Band of Brothers: Legacy",
@@ -199,26 +210,15 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt30387012",
+      "id": "tt15464188",
       "type": "movie",
-      "name": "Sınırda Savaş 2",
-      "poster": "https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nusKn1Kkjz4NsAKXBswjJVOwMXQ.jpg",
-      "description": "1971 Hindistan-Pakistan savaşı sırasında geçen bu filmde Hindistan kara, hava ve deniz kuvvetlerinde görev yapan üç asker, zorlu savaş şartlarıyla karşı karşıya kalır.",
+      "name": "इक्कीस",
+      "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt36899180",
-      "type": "movie",
-      "name": "Direniş",
-      "poster": "https://image.tmdb.org/t/p/w500/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6C4a3Ch5R3tawNplesAmbs2PwKo.jpg",
-      "description": "Haziran 1943’te Fransız Direnişi’nin önemli isimlerinden Jean Moulin, Gizli Ordu’nun farklı gruplarını tek bir yapı altında toplamaya çalışırken yakalanır. Lyon Gestapo’sunun başındaki Klaus Barbie tarafından sorgulanan Moulin, ağır baskı ve şiddete rağmen direnişe ilişkin bilgileri vermemekte kararlıdır. Sorgulamalar giderek sertleşirken Moulin’in sessizliği, yalnızca kendi yaşamını değil, işgal altındaki Fransa’da sürdürülen direniş mücadelesinin geleceğini de etkileyen bir sınava dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt28793125",
@@ -232,15 +232,15 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt15464188",
+      "id": "tt36899180",
       "type": "movie",
-      "name": "इक्कीस",
-      "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
-      "description": "",
+      "name": "Direniş",
+      "poster": "https://image.tmdb.org/t/p/w500/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6C4a3Ch5R3tawNplesAmbs2PwKo.jpg",
+      "description": "Haziran 1943’te Fransız Direnişi’nin önemli isimlerinden Jean Moulin, Gizli Ordu’nun farklı gruplarını tek bir yapı altında toplamaya çalışırken yakalanır. Lyon Gestapo’sunun başındaki Klaus Barbie tarafından sorgulanan Moulin, ağır baskı ve şiddete rağmen direnişe ilişkin bilgileri vermemekte kararlıdır. Sorgulamalar giderek sertleşirken Moulin’in sessizliği, yalnızca kendi yaşamını değil, işgal altındaki Fransa’da sürdürülen direniş mücadelesinin geleceğini de etkileyen bir sınava dönüşür.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt42941113",
@@ -252,17 +252,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt33078916",
-      "type": "movie",
-      "name": "用武之地",
-      "poster": "https://image.tmdb.org/t/p/w500/4hlydT6jWkKjSpqStjkunMRCEg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9HZ216SwRwYq8sndNxAp9Wuc4Ic.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt38891101",
@@ -331,17 +320,6 @@
       "imdbRating": null
     },
     {
-      "id": "tt34268352",
-      "type": "movie",
-      "name": "The Ghost and the Gun",
-      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.5"
-    },
-    {
       "id": "tt38952225",
       "type": "movie",
       "name": "Soul Patrol",
@@ -351,17 +329,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "2.0"
-    },
-    {
-      "id": "tmdb:1853521",
-      "type": "movie",
-      "name": "Wojna peloponeska",
-      "poster": "https://image.tmdb.org/t/p/w500/vlRtOyjnQNsJbr21sjZsc7ZzIiU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jK0koLPZveKhKjod995qKvDUHbi.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
     },
     {
       "id": "tt34463935",
@@ -375,6 +342,17 @@
       "imdbRating": "3.2"
     },
     {
+      "id": "tt34268352",
+      "type": "movie",
+      "name": "The Ghost and the Gun",
+      "poster": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/noDuq333yXzB9TbgIi1Fi7U64nF.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.5"
+    },
+    {
       "id": "tmdb:1524839",
       "type": "movie",
       "name": "Свинцовые небеса",
@@ -386,15 +364,37 @@
       "imdbRating": null
     },
     {
-      "id": "tt39369076",
+      "id": "tmdb:1830858",
       "type": "movie",
-      "name": "装甲騎兵ボトムズ 灰色の魔女 第1作",
-      "poster": "https://image.tmdb.org/t/p/w500/fsAnuFtXO1U4MPjdYY930VqVlts.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uNeXCzJUoKmrUr5Z1OFZlJ5ETyV.jpg",
+      "name": "Մոնթե",
+      "poster": "https://image.tmdb.org/t/p/w500/jGMKh7qdpzd8HL1KehDbWcwWZ1M.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9GauQAJopQ81vPmILqsmlDr34KR.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.5"
+      "imdbRating": "10.0"
+    },
+    {
+      "id": "tt39276601",
+      "type": "movie",
+      "name": "四渡",
+      "poster": "https://image.tmdb.org/t/p/w500/wlnltvu01zZvcC2dVAp4Xdwb1JG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lNJNIXfOILPwa6azUzkx3Y7JaeY.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tmdb:1853521",
+      "type": "movie",
+      "name": "Wojna peloponeska",
+      "poster": "https://image.tmdb.org/t/p/w500/vlRtOyjnQNsJbr21sjZsc7ZzIiU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jK0koLPZveKhKjod995qKvDUHbi.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
     },
     {
       "id": "tt10569744",
@@ -408,6 +408,17 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt39369076",
+      "type": "movie",
+      "name": "装甲騎兵ボトムズ 灰色の魔女 第1作",
+      "poster": "https://image.tmdb.org/t/p/w500/fsAnuFtXO1U4MPjdYY930VqVlts.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uNeXCzJUoKmrUr5Z1OFZlJ5ETyV.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.5"
+    },
+    {
       "id": "tmdb:1469518",
       "type": "movie",
       "name": "Особый пациент",
@@ -417,6 +428,50 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
+    },
+    {
+      "id": "tt14487192",
+      "type": "movie",
+      "name": "Jerusalem '67",
+      "poster": "https://image.tmdb.org/t/p/w500/91kMXz1DAjY4m6jmceSJx4eEIha.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uual6IvaJlumjdzCbxNb5ojQZcW.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:1740940",
+      "type": "movie",
+      "name": "Səmanın Cahangiri",
+      "poster": "https://image.tmdb.org/t/p/w500/l6cTh71uaFVU9LmvhwehATsw8d4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/do4H8lMsdTHfXkKV61sxOoqwgR9.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "10.0"
+    },
+    {
+      "id": "tmdb:1637152",
+      "type": "movie",
+      "name": "Živjećemo zajedno",
+      "poster": "https://image.tmdb.org/t/p/w500/5Ra4IbwZfjbkc1c0ZBJC2EDPZZO.jpg",
+      "background": null,
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tt39522260",
+      "type": "movie",
+      "name": "猎枭风暴",
+      "poster": "https://image.tmdb.org/t/p/w500/fIssIvkDSTOtVwtZGdK2kohy0Nf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h5q7Ig0x98M2pse4aWzHuhQHOvc.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt34376074",
@@ -441,67 +496,23 @@
       "imdbRating": "4.9"
     },
     {
-      "id": "tt14487192",
+      "id": "tt41240964",
       "type": "movie",
-      "name": "Jerusalem '67",
-      "poster": "https://image.tmdb.org/t/p/w500/91kMXz1DAjY4m6jmceSJx4eEIha.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uual6IvaJlumjdzCbxNb5ojQZcW.jpg",
+      "name": "ネルソンさん、あなたは人を殺しましたか？",
+      "poster": "https://image.tmdb.org/t/p/w500/7YT1n9VVPwLbW0QRAQqzKFqvjFY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w7xFie8wZtt6Wvib4B35ZYo9CJL.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": null
+      "imdbRating": "7.2"
     },
     {
-      "id": "tmdb:1637152",
+      "id": "tmdb:1628647",
       "type": "movie",
-      "name": "Živjećemo zajedno",
-      "poster": "https://image.tmdb.org/t/p/w500/5Ra4IbwZfjbkc1c0ZBJC2EDPZZO.jpg",
+      "name": "Кара урман",
+      "poster": "https://image.tmdb.org/t/p/w500/1MYWdWMlME77UYLAkQlOkV9L19F.jpg",
       "background": null,
       "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tt39276601",
-      "type": "movie",
-      "name": "四渡",
-      "poster": "https://image.tmdb.org/t/p/w500/wlnltvu01zZvcC2dVAp4Xdwb1JG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lNJNIXfOILPwa6azUzkx3Y7JaeY.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tmdb:1740940",
-      "type": "movie",
-      "name": "Səmanın Cahangiri",
-      "poster": "https://image.tmdb.org/t/p/w500/l6cTh71uaFVU9LmvhwehATsw8d4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/do4H8lMsdTHfXkKV61sxOoqwgR9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "10.0"
-    },
-    {
-      "id": "tt40977482",
-      "type": "movie",
-      "name": "De Illegale",
-      "poster": "https://image.tmdb.org/t/p/w500/ajAda6O4UTOSJjXh3GMnNkBwWSV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zrhmvH6DaXOCc3Nxc6FFXHkkGCC.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tt42669159",
-      "type": "movie",
-      "name": "Anlatılmamış Çocuk",
-      "poster": "https://image.tmdb.org/t/p/w500/1tDYLIaFpxNT40a7jV9BuxGAI7a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aZXUvmvfToqy6tq51loo9Lpsbh9.jpg",
-      "description": "Zaman 1945, savaş sona ermiş. Müzisyen babası tarafından sıradan bir hayat içinde büyütülen on iki yaşındaki Kotoko Kayano, savaşta evini ve ailesini kaybeder ve Tokyo'nun yanmış kalıntıları arasında tek başına hayatta kalmaya çalışır. Kız olmanın kendi hayatı için bir tehlike olduğunu fark eden Kotoko, cinsiyetini gizlemeye ve erkek olarak yaşamaya karar verir. Çok geçmeden Shokichi ve evlerini ve ailelerini kaybetmiş diğer çocuklarla tanışır ve kendine\"Shigeo Yoshida\" adını vererek onlarla birlikte yaşamaya başlar. Bu, savaşın her şeyi alt üst etmesinden sonra bile hayata tutunan çocukların parlak yaşamlarının ve bu yaşamlara inananların hikayesidir.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
@@ -518,37 +529,26 @@
       "imdbRating": "5.0"
     },
     {
-      "id": "tt41240964",
+      "id": "tt38223449",
       "type": "movie",
-      "name": "ネルソンさん、あなたは人を殺しましたか？",
-      "poster": "https://image.tmdb.org/t/p/w500/7YT1n9VVPwLbW0QRAQqzKFqvjFY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w7xFie8wZtt6Wvib4B35ZYo9CJL.jpg",
+      "name": "โอมุคาเดะ",
+      "poster": "https://image.tmdb.org/t/p/w500/rB495nxugPfNlBmFDUjN5kaTy90.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gpGfKkIFuwxTfkiN67P4HVokOpx.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "4.8"
     },
     {
-      "id": "tmdb:1830858",
+      "id": "tt39602576",
       "type": "movie",
-      "name": "Մոնթե",
-      "poster": "https://image.tmdb.org/t/p/w500/jGMKh7qdpzd8HL1KehDbWcwWZ1M.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9GauQAJopQ81vPmILqsmlDr34KR.jpg",
+      "name": "Winter: Battleground",
+      "poster": "https://image.tmdb.org/t/p/w500/3IKLg61qUiSsA1tx7SS50XJWa01.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oPKDTCKUdiKumIH6o6WFbim6y1B.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "10.0"
-    },
-    {
-      "id": "tt45021928",
-      "type": "movie",
-      "name": "Djamin Setia Selamanya",
-      "poster": "https://image.tmdb.org/t/p/w500/93RxLoAkzRkumB75TtrcoFEFgfJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/81QyKKQzfS7dbnOd4WtLenX28OI.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "4.0"
     }
   ]
 }

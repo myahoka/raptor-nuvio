@@ -31,7 +31,7 @@
       "description": "Yeni taşındıkları kasabada Gabby ve Sebastian adlı iki kardeşi neşelendirmekle görevlendirilen Şapkalı Kedi, işlerin kontrolden çıkmasının ardından sihirli şapkasını kaybetme riskiyle karşı karşıya kalıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt26735127",
@@ -144,15 +144,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt29611136",
+      "id": "tt32080771",
       "type": "movie",
-      "name": "İdeal Koca",
-      "poster": "https://image.tmdb.org/t/p/w500/uYvNy2fyFeGoAKndZiOMktbtcck.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "description": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
+      "name": "功夫",
+      "poster": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt32890033",
@@ -166,6 +166,17 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "İdeal Koca",
+      "poster": "https://image.tmdb.org/t/p/w500/uYvNy2fyFeGoAKndZiOMktbtcck.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "description": "Deniz kenarındaki bir köyün kıyısında yalnız ve sürekli alay edilen bir Balıkçı Kadın yaşar. Bir gün dar görüşlü ve bunaltıcı komşularından bıkan kadın, kendisi için bir koca sipariş eder. Hasırdan yapılmış kocanın kapısında belirmesiyle, muhafazakâr kasabada, bu alışılmadık aşk büyük bir öfke, kıskançlık ve kaos dalgasını tetikler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt29552248",
       "type": "movie",
       "name": "Yerime Geç",
@@ -175,17 +186,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.8"
-    },
-    {
-      "id": "tt27419466",
-      "type": "movie",
-      "name": "Moana",
-      "poster": "https://image.tmdb.org/t/p/w500/AddecwRjKUqiRaztmZwxgCz6eHr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-      "description": "Genç Moana, Okyanus'un çağrısına kulak verir ve halkına refahı geri getirmek için çıktığı unutulmaz bir yolculukta, kötü şöhretli yarı tanrı Maui ile birlikte ilk kez adası Motunui'nin resifinin ötesine açılır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt36583977",
@@ -199,6 +199,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt27419466",
+      "type": "movie",
+      "name": "Moana",
+      "poster": "https://image.tmdb.org/t/p/w500/AddecwRjKUqiRaztmZwxgCz6eHr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+      "description": "Genç Moana, Okyanus'un çağrısına kulak verir ve halkına refahı geri getirmek için çıktığı unutulmaz bir yolculukta, kötü şöhretli yarı tanrı Maui ile birlikte ilk kez adası Motunui'nin resifinin ötesine açılır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -210,15 +221,15 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt34691287",
+      "id": "tt0427340",
       "type": "movie",
-      "name": "En Uzun Noel",
-      "poster": "https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "description": "Aşk konusunda çok büyük bir hata yapan 20'li yaşlardaki amaçsız bir kadın, ailesinin dağ evinde aynı Noel'i tekrar tekrar yaşadığı ve onu gerçekten neyin mutlu ettiğini keşfetmeden içinden çıkamayacağı bir zaman döngüsünün içine hapsolur.",
+      "name": "Kâinatın Hâkimleri",
+      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt32588798",
@@ -232,15 +243,15 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt0427340",
+      "id": "tt34691287",
       "type": "movie",
-      "name": "Kâinatın Hâkimleri",
-      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
-      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
+      "name": "En Uzun Noel",
+      "poster": "https://image.tmdb.org/t/p/w500/jWxy9RrCGo6e61sY1w6fLUi0jdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "description": "Aşk konusunda çok büyük bir hata yapan 20'li yaşlardaki amaçsız bir kadın, ailesinin dağ evinde aynı Noel'i tekrar tekrar yaşadığı ve onu gerçekten neyin mutlu ettiğini keşfetmeden içinden çıkamayacağı bir zaman döngüsünün içine hapsolur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "6.1"
     },
     {
       "id": "tt37281055",
@@ -265,17 +276,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt38201958",
-      "type": "movie",
-      "name": "Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi",
-      "poster": "https://image.tmdb.org/t/p/w500/gdllrWFb9ffvGkCDQAflrdnTaAg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt29356163",
       "type": "movie",
       "name": "Paw Patrol: Dino Filmi",
@@ -285,6 +285,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt38201958",
+      "type": "movie",
+      "name": "Doraemon: Yeni Nobita Ve Şeytanların Denizaltı Kalesi",
+      "poster": "https://image.tmdb.org/t/p/w500/gdllrWFb9ffvGkCDQAflrdnTaAg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt40311603",
@@ -307,17 +318,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.0"
-    },
-    {
-      "id": "tt37209937",
-      "type": "movie",
-      "name": "Pizza Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
-      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt38872297",
@@ -353,6 +353,28 @@
       "imdbRating": "6.3"
     },
     {
+      "id": "tt34284946",
+      "type": "movie",
+      "name": "ഐ ആം ഗെയിം",
+      "poster": "https://image.tmdb.org/t/p/w500/7SU2PcJ3YivXBdklULFtOKohESm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qBq5WnciKVDc9gaVyP7pKKNeveY.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt37209937",
+      "type": "movie",
+      "name": "Pizza Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
+      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt14523706",
       "type": "movie",
       "name": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
@@ -364,15 +386,26 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt34284946",
+      "id": "tt43515101",
       "type": "movie",
-      "name": "ഐ ആം ഗെയിം",
-      "poster": "https://image.tmdb.org/t/p/w500/7SU2PcJ3YivXBdklULFtOKohESm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qBq5WnciKVDc9gaVyP7pKKNeveY.jpg",
+      "name": "八仙！",
+      "poster": "https://image.tmdb.org/t/p/w500/wJ9FLxq3Q6D4ve8TUepYsr0PL3p.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt32359586",
+      "type": "movie",
+      "name": "İçimdeki Yabancı",
+      "poster": "https://image.tmdb.org/t/p/w500/gzsGd8m7FcdQ54YOfoPsfEhOGsq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hHP8fvXcTSULxsONiXp2fqxYUpY.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt7734244",
@@ -386,15 +419,15 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt43515101",
+      "id": "tt39026173",
       "type": "movie",
-      "name": "八仙！",
-      "poster": "https://image.tmdb.org/t/p/w500/wJ9FLxq3Q6D4ve8TUepYsr0PL3p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aazqIVNIqgRp3YwUNv5nEhdJE0T.jpg",
+      "name": "映画ちいかわ 人魚の島のひみつ",
+      "poster": "https://image.tmdb.org/t/p/w500/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rVOll8XOde5BuIF4tGO1q0pfngQ.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt37232950",
@@ -419,17 +452,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt39026173",
-      "type": "movie",
-      "name": "映画ちいかわ 人魚の島のひみつ",
-      "poster": "https://image.tmdb.org/t/p/w500/2sapvk8OG1rmaS2PquLnfyoMvOS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rVOll8XOde5BuIF4tGO1q0pfngQ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt33988385",
       "type": "movie",
       "name": "கருப்பு",
@@ -450,50 +472,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt35514520",
-      "type": "movie",
-      "name": "Panda Planı 2",
-      "poster": "https://image.tmdb.org/t/p/w500/ph8CrRJIW8ORoaJUCFLGYYFNywr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jmWgUSrqvlLytWgBHvNuRyKq0WZ.jpg",
-      "description": "Sevimli Panda Hu Hu ve uluslararası süperstar Jackie Chan, gizli bir ilkel kabileye rastladıklarında, Hu Hu, kabileyi felaketten kurtarmanın anahtarı olduğuna inanılan \"ilahi bir canavar\" olarak kabul edilir. Tuhaf savaşçılar ve sihirli liderler yaklaşırken, Jackie, bu gizemli toprakların sırlarını ortaya çıkarırken Hu Hu'yu korumalıdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt46076002",
-      "type": "movie",
-      "name": "The Nights Before Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/313RVYAdotWQQRuUSrZj9CIoEdk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5qgG3WEdqHeB0mXwBtcQ86JeWVj.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt39120306",
-      "type": "movie",
-      "name": "El despertar",
-      "poster": "https://image.tmdb.org/t/p/w500/AhP971WogMHbF5iKJPKi6e6oaya.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt12446086",
-      "type": "movie",
-      "name": "Legend of the White Dragon",
-      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt23790696",
@@ -518,26 +496,15 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt41605854",
+      "id": "tt35514520",
       "type": "movie",
-      "name": "The Odyssey",
-      "poster": "https://image.tmdb.org/t/p/w500/b0z3ViIC5AkbJoqxmTpqyjgmoJs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z7OIUoVHZjB7aixSWR5FTAUoYTt.jpg",
-      "description": "",
+      "name": "Panda Planı 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ph8CrRJIW8ORoaJUCFLGYYFNywr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jmWgUSrqvlLytWgBHvNuRyKq0WZ.jpg",
+      "description": "Sevimli Panda Hu Hu ve uluslararası süperstar Jackie Chan, gizli bir ilkel kabileye rastladıklarında, Hu Hu, kabileyi felaketten kurtarmanın anahtarı olduğuna inanılan \"ilahi bir canavar\" olarak kabul edilir. Tuhaf savaşçılar ve sihirli liderler yaklaşırken, Jackie, bu gizemli toprakların sırlarını ortaya çıkarırken Hu Hu'yu korumalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.0"
-    },
-    {
-      "id": "tt34611082",
-      "type": "movie",
-      "name": "Önce Kadınlar",
-      "poster": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z1hekwU7a7FUP6XvqDwJjxAbrXJ.jpg",
-      "description": "Küstah ama karizmatik bir çapkının para, güç ve günübirlik ilişkilerle dolu hayatı, kadınların egemenliğindeki paralel bir dünyada uyanınca altüst olur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
+      "imdbRating": "6.3"
     },
     {
       "id": "tt47867242",
@@ -549,6 +516,39 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt39120306",
+      "type": "movie",
+      "name": "El despertar",
+      "poster": "https://image.tmdb.org/t/p/w500/AhP971WogMHbF5iKJPKi6e6oaya.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt12446086",
+      "type": "movie",
+      "name": "Legend of the White Dragon",
+      "poster": "https://image.tmdb.org/t/p/w500/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt34611082",
+      "type": "movie",
+      "name": "Önce Kadınlar",
+      "poster": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z1hekwU7a7FUP6XvqDwJjxAbrXJ.jpg",
+      "description": "Küstah ama karizmatik bir çapkının para, güç ve günübirlik ilişkilerle dolu hayatı, kadınların egemenliğindeki paralel bir dünyada uyanınca altüst olur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.9"
     }
   ]
 }

@@ -20,7 +20,7 @@
       "description": "Yeni taşındıkları kasabada Gabby ve Sebastian adlı iki kardeşi neşelendirmekle görevlendirilen Şapkalı Kedi, işlerin kontrolden çıkmasının ardından sihirli şapkasını kaybetme riskiyle karşı karşıya kalıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt2056785",
@@ -45,17 +45,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt38077943",
-      "type": "movie",
-      "name": "Hexe: Sihir Krallığı",
-      "poster": "https://image.tmdb.org/t/p/w500/sFiKgO6BixQz3hSw3Gl9dvJA32L.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "description": "Düşünmeden hareket eden ve kurallara uymayan Billie, gizli sihirli yeteneklerini keşfeder ve bu yetenekler onu Hexe adı verilen uçsuz bucaksız bir cadı diyarına doğru muhteşem bir yolculuğa çıkarır. Annesi Alice'le birlikte Billie, cadıların dünyasını sonsuza dek değiştirebilecek sırları ortaya çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt29355505",
       "type": "movie",
       "name": "Oyuncak Hikayesi 5",
@@ -67,15 +56,15 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt32333324",
+      "id": "tt38077943",
       "type": "movie",
-      "name": "Batman: Knightfall Part 1: Knightfall",
-      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-      "description": "",
+      "name": "Hexe: Sihir Krallığı",
+      "poster": "https://image.tmdb.org/t/p/w500/sFiKgO6BixQz3hSw3Gl9dvJA32L.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "description": "Düşünmeden hareket eden ve kurallara uymayan Billie, gizli sihirli yeteneklerini keşfeder ve bu yetenekler onu Hexe adı verilen uçsuz bucaksız bir cadı diyarına doğru muhteşem bir yolculuğa çıkarır. Annesi Alice'le birlikte Billie, cadıların dünyasını sonsuza dek değiştirebilecek sırları ortaya çıkarır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt1756855",
@@ -87,6 +76,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 1: Knightfall",
+      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.9"
     },
     {
       "id": "tt18259538",
@@ -177,6 +177,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt29356163",
+      "type": "movie",
+      "name": "Paw Patrol: Dino Filmi",
+      "poster": "https://image.tmdb.org/t/p/w500/g8Z3LC3EG9pgB1SNfDUEDPfk87o.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "description": "Gizemli bir fırtınaya yakalanan PAW Patrol ekibi, gemilerinin rotadan çıkmasıyla dinozorların yaşadığı keşfedilmemiş tropik bir adaya acil iniş yapmak zorunda kalır. Burada, yıllardır adada mahsur kalan ve dinozorlar konusunda uzmanlaşan Rex ile tanışan yavrular, kendilerini şimdiye kadarki en büyük maceralarının içinde bulur. Ancak adanın huzuru, PAW Patrol’un ezeli rakibi Belediye Başkanı Humdinger‘ın doğal kaynakları ele geçirmek amacıyla başlattığı sorumsuz kazı çalışmalarıyla bozulur. Humdinger’ın farkında olmadan uyandırdığı dev yanardağ, tüm adayı ve üzerinde yaşayan dinozorları büyük bir tehlikenin eşiğine getirir. PAW Patrol ekibi, Rex ve dinozor dostlarıyla güçlerini birleştirerek hem adayı hem de canlıları kurtarmak için zamana karşı yarışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt48503221",
       "type": "movie",
       "name": "Saftirik Greg’in Günlüğü: Tam Bir Felaket!",
@@ -197,17 +208,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt29356163",
-      "type": "movie",
-      "name": "Paw Patrol: Dino Filmi",
-      "poster": "https://image.tmdb.org/t/p/w500/g8Z3LC3EG9pgB1SNfDUEDPfk87o.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "description": "Gizemli bir fırtınaya yakalanan PAW Patrol ekibi, gemilerinin rotadan çıkmasıyla dinozorların yaşadığı keşfedilmemiş tropik bir adaya acil iniş yapmak zorunda kalır. Burada, yıllardır adada mahsur kalan ve dinozorlar konusunda uzmanlaşan Rex ile tanışan yavrular, kendilerini şimdiye kadarki en büyük maceralarının içinde bulur. Ancak adanın huzuru, PAW Patrol’un ezeli rakibi Belediye Başkanı Humdinger‘ın doğal kaynakları ele geçirmek amacıyla başlattığı sorumsuz kazı çalışmalarıyla bozulur. Humdinger’ın farkında olmadan uyandırdığı dev yanardağ, tüm adayı ve üzerinde yaşayan dinozorları büyük bir tehlikenin eşiğine getirir. PAW Patrol ekibi, Rex ve dinozor dostlarıyla güçlerini birleştirerek hem adayı hem de canlıları kurtarmak için zamana karşı yarışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt39123115",
@@ -243,17 +243,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt53055982",
-      "type": "movie",
-      "name": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
-      "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "3.5"
-    },
-    {
       "id": "tt38872297",
       "type": "movie",
       "name": "Cosmic Princess Kaguya!",
@@ -276,15 +265,15 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt36955518",
+      "id": "tt53055982",
       "type": "movie",
-      "name": "Jim Queen à la recherche de la Chloroqueer",
-      "poster": "https://image.tmdb.org/t/p/w500/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+      "name": "Marvel's Doctor Doom vs. The Avengers: Most Powerful Villain Yet!",
+      "poster": "https://image.tmdb.org/t/p/w500/8DBvNEIrieDpRiOJnHD7VIDgHIw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iqEDOvhCJsdfR56UbmonUUsz868.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "3.5"
     },
     {
       "id": "tt14523706",
@@ -298,17 +287,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt36164852",
-      "type": "movie",
-      "name": "Tad'ın Sihirli Lambası",
-      "poster": "https://image.tmdb.org/t/p/w500/AdDxZgNmRYgDuweY8899buyVqlr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-      "description": "Oli, Tad’in gözü pek iki yaşındaki kızı, onu aşırı korumacı bir babaya dönüştürmüş ve Mummy, onun gördüğü ilgiden dolayı kendini geri planda kalmış hisseder. Buckingham Sarayı’nda sihirli lambayı bulduklarında, Mummy lamba aracılığıyla zamanda geriye, 1502 yılında Peru’daki Paititi’ye gitmeyi diler. Tad, Sara ve tüm ekip, Mummy’nin tarihi değiştirmesini engellemek için onun peşinden geçmişe gitmek zorunda kalır… Yolculukları onları Peru’dan Yunanistan’a Atlantik Okyanusu’nu aşarak götürecek ve oradan da Orta Doğu’nun derinliklerine, Ali Baba ve Kırk Haramiler’in mağarasına kadar uzanacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt43515101",
       "type": "movie",
       "name": "八仙！",
@@ -318,28 +296,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt37232950",
-      "type": "movie",
-      "name": "Dasher",
-      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-      "description": "Adını inanılmaz hızından alan Dasher, dünyanın en hızlı ren geyiğidir. Gezgin bir sirkte, sıcak güneşin altında yaşarken hikâyelerde duyduğu soğuk ve karlı Kuzey Kutbu'nun hayalini kurar. Fırtınalı bir gecede kalbinin sesini dinleyip cesurca kaçtığında, Noel'i sonsuza dek değiştirecek ve yuvanın gerçek anlamını keşfedeceği çılgın bir maceraya atılır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt36639956",
-      "type": "movie",
-      "name": "Demir Çocuk",
-      "poster": "https://image.tmdb.org/t/p/w500/9KZCX31gI7q0dGMtY8gnxdaaYHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
-      "description": "10 yaşındaki Christophe, denge sorunları yaşayan ve hayatını ortopedik bir korseyle sürdürmek zorunda olan bir çocuktur. Christophe bir yandan bu fiziksel engellerle mücadele ederken, diğer yandan ailesinin geçim kaynağı olan çiftliğin maddi zorluklarına şahit olur. Kendisine olan güvenini kazanıp bağımsız bir birey olmak ile babasıyla arasını düzeltmek arasında sıkışıp kalan Christophe, hem ailesinin hem de kendisinin geleceğini şekillendirecek kararların eşiğindedir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
     },
     {
       "id": "tt39026173",
@@ -353,15 +309,59 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt47791876",
+      "id": "tt36955518",
       "type": "movie",
-      "name": "Snoopy Presents: 12 Days of Snoopy",
-      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
+      "name": "Jim Queen à la recherche de la Chloroqueer",
+      "poster": "https://image.tmdb.org/t/p/w500/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt37232950",
+      "type": "movie",
+      "name": "Dasher",
+      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
+      "description": "Adını inanılmaz hızından alan Dasher, dünyanın en hızlı ren geyiğidir. Gezgin bir sirkte, sıcak güneşin altında yaşarken hikâyelerde duyduğu soğuk ve karlı Kuzey Kutbu'nun hayalini kurar. Fırtınalı bir gecede kalbinin sesini dinleyip cesurca kaçtığında, Noel'i sonsuza dek değiştirecek ve yuvanın gerçek anlamını keşfedeceği çılgın bir maceraya atılır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt36164852",
+      "type": "movie",
+      "name": "Tad'ın Sihirli Lambası",
+      "poster": "https://image.tmdb.org/t/p/w500/AdDxZgNmRYgDuweY8899buyVqlr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+      "description": "Oli, Tad’in gözü pek iki yaşındaki kızı, onu aşırı korumacı bir babaya dönüştürmüş ve Mummy, onun gördüğü ilgiden dolayı kendini geri planda kalmış hisseder. Buckingham Sarayı’nda sihirli lambayı bulduklarında, Mummy lamba aracılığıyla zamanda geriye, 1502 yılında Peru’daki Paititi’ye gitmeyi diler. Tad, Sara ve tüm ekip, Mummy’nin tarihi değiştirmesini engellemek için onun peşinden geçmişe gitmek zorunda kalır… Yolculukları onları Peru’dan Yunanistan’a Atlantik Okyanusu’nu aşarak götürecek ve oradan da Orta Doğu’nun derinliklerine, Ali Baba ve Kırk Haramiler’in mağarasına kadar uzanacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt43589736",
+      "type": "movie",
+      "name": "Mickey Evde Tek Başına",
+      "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
+      "description": "Ekip yanlışlıkla Mickey ve Pluto'yu Noel'de evde yalnız bırakınca, ikili bayram yemeklerini tüylü hırsızlardan korumak zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt36639956",
+      "type": "movie",
+      "name": "Demir Çocuk",
+      "poster": "https://image.tmdb.org/t/p/w500/9KZCX31gI7q0dGMtY8gnxdaaYHp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/15xJ819H4W6bBt5buS9wHJ86HTp.jpg",
+      "description": "10 yaşındaki Christophe, denge sorunları yaşayan ve hayatını ortopedik bir korseyle sürdürmek zorunda olan bir çocuktur. Christophe bir yandan bu fiziksel engellerle mücadele ederken, diğer yandan ailesinin geçim kaynağı olan çiftliğin maddi zorluklarına şahit olur. Kendisine olan güvenini kazanıp bağımsız bir birey olmak ile babasıyla arasını düzeltmek arasında sıkışıp kalan Christophe, hem ailesinin hem de kendisinin geleceğini şekillendirecek kararların eşiğindedir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt27672817",
@@ -375,15 +375,15 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt43589736",
+      "id": "tt47791876",
       "type": "movie",
-      "name": "Mickey Evde Tek Başına",
-      "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
-      "description": "Ekip yanlışlıkla Mickey ve Pluto'yu Noel'de evde yalnız bırakınca, ikili bayram yemeklerini tüylü hırsızlardan korumak zorunda kalır.",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "poster": "https://image.tmdb.org/t/p/w500/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "description": "Noel Baba’nın yaramaz çocuklar listesinden çıkmak isteyen Snoopy şehrin en iyi köpeği olmak için her şeyi yapar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt43621069",
@@ -419,28 +419,6 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt43141030",
-      "type": "movie",
-      "name": "Yellow Mirror",
-      "poster": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt32263577",
-      "type": "movie",
-      "name": "Quantum Supremacy",
-      "poster": "https://image.tmdb.org/t/p/w500/oU9td2mvEu04rLGlynziVmNo16b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zEsFCfW7c8x2X7q3uLbZYoGka7O.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.6"
-    },
-    {
       "id": "tt38650409",
       "type": "movie",
       "name": "劇場版 転生したらスライムだった件 蒼海の涙編",
@@ -463,15 +441,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt32915652",
+      "id": "tt38649153",
       "type": "movie",
-      "name": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
-      "poster": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dp9FPgUwPc2XIXYct2cQ1PgFv7f.jpg",
-      "description": "",
+      "name": "劇場版「暗殺教室」みんなの時間",
+      "poster": "https://image.tmdb.org/t/p/w500/6fXv5b6Mbee6XozuHAVDLRXHbbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9y9HMou5hBGhRm8u9LvlEgEjDLv.jpg",
+      "description": "Suikast süresinin bitmesine yalnızca 15 gün kalmıştır. Mezuniyet yaklaşırken 3-E sınıfı ve süper yaratık öğretmenleri Koro-sensei, birlikte geçirdikleri yılı hatırlar: sanat, yüzme, okul dışı etkinlikler, Sevgililer Günü ve öğretmenin gizli mesai sonrası hayatı. Film, televizyon serisinde yer almayan hikâyeleri anlatıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt36282134",
@@ -485,6 +463,28 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt32915652",
+      "type": "movie",
+      "name": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
+      "poster": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dp9FPgUwPc2XIXYct2cQ1PgFv7f.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt32263577",
+      "type": "movie",
+      "name": "Quantum Supremacy",
+      "poster": "https://image.tmdb.org/t/p/w500/oU9td2mvEu04rLGlynziVmNo16b.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zEsFCfW7c8x2X7q3uLbZYoGka7O.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.6"
+    },
+    {
       "id": "tt37931873",
       "type": "movie",
       "name": "新劇場版 銀魂 -吉原大炎上-",
@@ -496,50 +496,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt12824390",
-      "type": "movie",
-      "name": "Of-Pof Balık",
-      "poster": "https://image.tmdb.org/t/p/w500/23rDP3SVZixP1tihDTwLvj67cjS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
-      "description": "Of-Pof Balık, dileklerini gerçekleştirecek ve su yaşam alanlarını kurtaracak efsanevi bir balığı bulmak için yola çıkan Bay Balık ve Pip'in hikayesini konu ediyor. Bay Balık, harabe haline gelmiş eski bir gemi enkazında huzurlu bir yaşam sürmektedir; ta ki bir gün, eşyalarını karıştıran hiperaktif genç deniz ejderhası Pip’i yakalayana dek. Pip, burayı bir hurdalık sanmıştır. Aralarında çıkan hararetli bir tartışma, hem dostluklarının hem de yaşadıkları evin altüst olmasına neden olur. Ancak her yıkım, yeni bir başlangıcın kapısını aralar. İkili, efsanelere konu olan ve bir dilek hakkı bahşedeceğine inanılan “Parıltı'yı bulmak için neredeyse imkansız bir yolculuğa çıkar. Fakat büyük bir sorun vardır: Onlardan önce Parıltı’nın peşine düşmüş başka biri daha vardır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt43596156",
-      "type": "movie",
-      "name": "A Proud Family Wizmas",
-      "poster": "https://image.tmdb.org/t/p/w500/11wLgcyi1712tk891oqT1SblmAY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a8syGZWwgV4ofi70OtvoIGsNjFz.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt45922240",
-      "type": "movie",
-      "name": "Barbie Fındıkkıran",
-      "poster": "https://image.tmdb.org/t/p/w500/togc8hHe2ZAsyIV1nsMUeMjTL9g.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aDc3Kd0nvII9feQjV0464jIO0ra.jpg",
-      "description": "\"Fındıkkıran\"ın bu ikonik uyarlamasında Barbie, Ken'i yaramaz Fare Kral'ın elinden kurtarmak ve içindeki sihri keşfetmek için büyülü diyarları aşıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "2.9"
-    },
-    {
-      "id": "tt37850679",
-      "type": "movie",
-      "name": "Spidey and the Avengers: Halloween Team-Up!",
-      "poster": "https://image.tmdb.org/t/p/w500/uYL9evXES3qtsEVJ3SF85krarrc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt38807889",
       "type": "movie",
       "name": "Canavarlar Okulu",
@@ -549,6 +505,50 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
+    },
+    {
+      "id": "tt43141030",
+      "type": "movie",
+      "name": "Yellow Mirror",
+      "poster": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt32192760",
+      "type": "movie",
+      "name": "花緑青が明ける日に",
+      "poster": "https://image.tmdb.org/t/p/w500/4GafNuDJud38SeXWCBJjx2nJsa1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt39228706",
+      "type": "movie",
+      "name": "Milky☆Subway: The Galactic Limited Express (Film)",
+      "poster": "https://image.tmdb.org/t/p/w500/brQf6Odu4S6WzfVLuXLbOcbsOP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wG2VyZvBjXwuZUvqK00UcUNIpCG.jpg",
+      "description": "Altı serseriye, kamu hizmeti programı kapsamında bir treni temizleme görevi verilir. Ancak tren aniden hareket edince kaos başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt43679852",
+      "type": "movie",
+      "name": "LEGO Star Wars: The Mandalorian",
+      "poster": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
+      "description": "Mandalorian ve Grogu, kahramanlıklarını kutlamak üzere sıra dışı dostlarıyla görkemli bir partide buluşur. Dostları kalabalığa onların maceralarını anlatırken yaklaşan bir korsan tehdidi belirir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
     }
   ]
 }

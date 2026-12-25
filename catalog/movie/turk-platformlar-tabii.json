@@ -12,17 +12,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt6820256",
-      "type": "movie",
-      "name": "Arktik",
-      "poster": "https://image.tmdb.org/t/p/w500/2iPkmn32arkXXQhNh32N0Y9tUMk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pRqnzllPyO3IO7PIvqJuvgH6kWJ.jpg",
-      "description": "Film, bir adamın Kuzey Kutup Bölgesi’nde hayatta kalma mücadelesini anlatıyor. Düşen uçağından sağ çıkmayı başaran Overgard, kurtarma ekibini beklemektedir. Fakat trajik bir kaza, umudunun tükenmesine yol açar. Overgard artık hiçliğin ortasında, sert doğa koşullarının karşısına çıkardığı engelleri yaratıcı yöntemlerle aşmak zorundadır. Kendine güvenli bir alan oluşturan Overgard’ın, yardım şansını son bir kez zorlamak için ölümcül bir yolculuğa çıkması gerekecektir.",
-      "genres": [],
-      "releaseInfo": "2018",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt6017756",
       "type": "movie",
       "name": "Radyoaktif",
@@ -31,6 +20,17 @@
       "description": "Marie Curie, daha gençken 1893'de kendisi gibi bilim insanı olan Pierre Curie ile tanışır. Evlenip iki kız çocuğu büyüten çift, 1903'te radyumu keşfederek birlikte Nobel ödülü kazanır ve bilimin seyrini sonsuza dek değiştirir. Kocasının ölümünün ardından araştırmalarına devam eden Marie, bir diğer ünlü bilim insanı Paul Langevin ile ilişkisi olduğu için skandallara davetiye çıkarır. Ancak Marie'nin bilime olan bağlılığı ve dünyayı değiştiren keşiflerle birlikte gelen sorumluluk her şeyi gölgede bırakacaktır...",
       "genres": [],
       "releaseInfo": "2020",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt6820256",
+      "type": "movie",
+      "name": "Arktik",
+      "poster": "https://image.tmdb.org/t/p/w500/2iPkmn32arkXXQhNh32N0Y9tUMk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pRqnzllPyO3IO7PIvqJuvgH6kWJ.jpg",
+      "description": "Film, bir adamın Kuzey Kutup Bölgesi’nde hayatta kalma mücadelesini anlatıyor. Düşen uçağından sağ çıkmayı başaran Overgard, kurtarma ekibini beklemektedir. Fakat trajik bir kaza, umudunun tükenmesine yol açar. Overgard artık hiçliğin ortasında, sert doğa koşullarının karşısına çıkardığı engelleri yaratıcı yöntemlerle aşmak zorundadır. Kendine güvenli bir alan oluşturan Overgard’ın, yardım şansını son bir kez zorlamak için ölümcül bir yolculuğa çıkması gerekecektir.",
+      "genres": [],
+      "releaseInfo": "2018",
       "imdbRating": "6.6"
     },
     {

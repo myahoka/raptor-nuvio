@@ -9,7 +9,7 @@
       "description": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri, beklenmedik şekilde sağ bulununca dedektif Jonah Lynn, hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer, cevaplara ulaşmak için gizlice katilin yanına sızar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt32375763",
@@ -76,17 +76,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt52101992",
-      "type": "series",
-      "name": "TIMBERLAKE",
-      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
-      "description": "Otuz yıl boyunca benzersiz bir başarı elde ettikten ve gözlerin amansızca üstünde olmasından sonra Justin Timberlake bugünkü hayatına bakıp tartışmalar, manşetler ve asla yavaşlamamanın bedeli ile yüzleşiyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
     },
     {
       "id": "tt23649128",
@@ -287,6 +276,83 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt28529513",
+      "type": "series",
+      "name": "Berlin ER",
+      "poster": "https://image.tmdb.org/t/p/w500/pNKkxCtuwBYYx3JtzO9Nq41izuD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5VpmjgqKpyZxtSY8PdTWFtrOYBm.jpg",
+      "description": "Genç bir doktor, özel hayatı altüst olduktan sonra sıfırdan başlamak için Berlin'in en zorlu, en kaotik hastanesinde acil bölümünün başına geçer. Zorluk çıkaran çalışanlar ve çökmüş bir sistemle boğuşurken insanların hayatlarını kurtarmak için başıboş ekibini bir araya getirmek zorundadır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt30428883",
+      "type": "series",
+      "name": "Government Cheese",
+      "poster": "https://image.tmdb.org/t/p/w500/7K1HAVNCPig4zY7uuZ71OAMsSJT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j3DVAa1jTL5l0ANA8faP8rbuqc9.jpg",
+      "description": "Hampton hapishaneden salındığında uzun zamandır beklediği aile buluşması planladığı gibi gitmez. Hampton'ın eşi ve oğulları onun yokluğunda alışılmadık bir aile düzeni kurmuşlardır ve geri dönüşü dünyalarını kaosa sürükler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "4.0"
+    },
+    {
+      "id": "tt6418084",
+      "type": "series",
+      "name": "Carême",
+      "poster": "https://image.tmdb.org/t/p/w500/8tQixGBd6qCPu8of0jtLPqAViYb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7vUmiPhYSgduTvGfRMZ4SdyTWKl.jpg",
+      "description": "Manipülasyonun kral olduğu Napolyon Fransasında dünyanın ilk ünlü şefi Antonin Carême'in yükselişine ve casusluk hayatına düşüşüne tanıklık edin. Gastronomi ve baştan çıkarma yetenekleriyle güç savaşındaki mükemmel silah hâline gelir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt33086602",
+      "type": "series",
+      "name": "The Hunt",
+      "poster": "https://image.tmdb.org/t/p/w500/ipf1giXcXX50ylcmDBtDcXHMTaa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oitb5QFxxhjYzb0KK4zoooO0LSX.jpg",
+      "description": "Bir av gezisinde diğer avcılarla ölümcül bir çatışmaya giren arkadaşlar, bunu gizli tutmaya yemin ederler. Ancak paranoyaklaşmaya başladıkça ve acımasız bir çete intikam peşine düştükçe hepsi ahlak anlayışlarıyla, aileleriyle ve vahşi içgüdüleriyle yüzleşmek zorunda kalırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt33096033",
+      "type": "series",
+      "name": "Long Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/1RwUnfSIChKVfsrS69ZMN51RhRA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4h1hvQ5ejTBtsceNP4KfZ4sBmoC.jpg",
+      "description": "İyi dostlar Ewan McGregor ve Charley Boorman dördüncü Long Way dizisi için hazırlanıyor. Bu sefer, huysuz, eski motorlarla Ewan’ın İskoçya’daki evinden Charley’nin İngiltere’deki evine doğru. Elbette 17 Avrupa ülkesinden geçen manzarası güzel bir rota seçecekler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt24512588",
+      "type": "series",
+      "name": "Side Quest",
+      "poster": "https://image.tmdb.org/t/p/w500/1DGS6UQ063QLAjLlBAvKY5GcsM4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jJGs55psP46D5rT5kFtGRsBQRz4.jpg",
+      "description": "Bu dört bağımsız hikâyeyle Mythic Quest evrenini daha derinlemesine keşfedin. Bir çevre, başarı ve aşk arayan oyuncuların, çizgi roman dükkânı sahiplerinin, tura çıkan orkestra müzisyenlerinin ve sanat departmanı üyelerinin hayatlarını takip edin.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt52101992",
+      "type": "series",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "description": "Otuz yıl boyunca benzersiz bir başarı elde ettikten ve gözlerin amansızca üstünde olmasından sonra Justin Timberlake bugünkü hayatına bakıp tartışmalar, manşetler ve asla yavaşlamamanın bedeli ile yüzleşiyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
+    },
+    {
       "id": "tt40822983",
       "type": "series",
       "name": "My Brother the Minotaur",
@@ -320,17 +386,6 @@
       "imdbRating": "4.8"
     },
     {
-      "id": "tt28529513",
-      "type": "series",
-      "name": "Berlin ER",
-      "poster": "https://image.tmdb.org/t/p/w500/pNKkxCtuwBYYx3JtzO9Nq41izuD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5VpmjgqKpyZxtSY8PdTWFtrOYBm.jpg",
-      "description": "Genç bir doktor, özel hayatı altüst olduktan sonra sıfırdan başlamak için Berlin'in en zorlu, en kaotik hastanesinde acil bölümünün başına geçer. Zorluk çıkaran çalışanlar ve çökmüş bir sistemle boğuşurken insanların hayatlarını kurtarmak için başıboş ekibini bir araya getirmek zorundadır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
       "id": "tt28074401",
       "type": "series",
       "name": "Love You to Death",
@@ -340,17 +395,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt30428883",
-      "type": "series",
-      "name": "Government Cheese",
-      "poster": "https://image.tmdb.org/t/p/w500/7K1HAVNCPig4zY7uuZ71OAMsSJT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j3DVAa1jTL5l0ANA8faP8rbuqc9.jpg",
-      "description": "Hampton hapishaneden salındığında uzun zamandır beklediği aile buluşması planladığı gibi gitmez. Hampton'ın eşi ve oğulları onun yokluğunda alışılmadık bir aile düzeni kurmuşlardır ve geri dönüşü dünyalarını kaosa sürükler.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.0"
     },
     {
       "id": "tt14348758",
@@ -364,17 +408,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt6418084",
-      "type": "series",
-      "name": "Carême",
-      "poster": "https://image.tmdb.org/t/p/w500/8tQixGBd6qCPu8of0jtLPqAViYb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7vUmiPhYSgduTvGfRMZ4SdyTWKl.jpg",
-      "description": "Manipülasyonun kral olduğu Napolyon Fransasında dünyanın ilk ünlü şefi Antonin Carême'in yükselişine ve casusluk hayatına düşüşüne tanıklık edin. Gastronomi ve baştan çıkarma yetenekleriyle güç savaşındaki mükemmel silah hâline gelir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt36005664",
       "type": "series",
       "name": "Number One on the Call Sheet",
@@ -384,17 +417,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "4.1"
-    },
-    {
-      "id": "tt33086602",
-      "type": "series",
-      "name": "The Hunt",
-      "poster": "https://image.tmdb.org/t/p/w500/ipf1giXcXX50ylcmDBtDcXHMTaa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oitb5QFxxhjYzb0KK4zoooO0LSX.jpg",
-      "description": "Bir av gezisinde diğer avcılarla ölümcül bir çatışmaya giren arkadaşlar, bunu gizli tutmaya yemin ederler. Ancak paranoyaklaşmaya başladıkça ve acımasız bir çete intikam peşine düştükçe hepsi ahlak anlayışlarıyla, aileleriyle ve vahşi içgüdüleriyle yüzleşmek zorunda kalırlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
     },
     {
       "id": "tt35511175",
@@ -439,28 +461,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.0"
-    },
-    {
-      "id": "tt33096033",
-      "type": "series",
-      "name": "Long Way Home",
-      "poster": "https://image.tmdb.org/t/p/w500/1RwUnfSIChKVfsrS69ZMN51RhRA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4h1hvQ5ejTBtsceNP4KfZ4sBmoC.jpg",
-      "description": "İyi dostlar Ewan McGregor ve Charley Boorman dördüncü Long Way dizisi için hazırlanıyor. Bu sefer, huysuz, eski motorlarla Ewan’ın İskoçya’daki evinden Charley’nin İngiltere’deki evine doğru. Elbette 17 Avrupa ülkesinden geçen manzarası güzel bir rota seçecekler.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt24512588",
-      "type": "series",
-      "name": "Side Quest",
-      "poster": "https://image.tmdb.org/t/p/w500/1DGS6UQ063QLAjLlBAvKY5GcsM4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jJGs55psP46D5rT5kFtGRsBQRz4.jpg",
-      "description": "Bu dört bağımsız hikâyeyle Mythic Quest evrenini daha derinlemesine keşfedin. Bir çevre, başarı ve aşk arayan oyuncuların, çizgi roman dükkânı sahiplerinin, tura çıkan orkestra müzisyenlerinin ve sanat departmanı üyelerinin hayatlarını takip edin.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
     },
     {
       "id": "tt27607776",

@@ -9,18 +9,7 @@
       "description": "Oyunculuk sektöründe var olma mücadelesi veren ve fiziksel özellikleri nedeniyle başrol için uygun görülmeyen Sylvester Stallone, kendi kariyerini şekillendirmek amacıyla kısa sürede bir senaryo yazar. Yapımcılar senaryoyu beğenmesine rağmen başrolde farklı tanınmış oyuncuları oynatmak ister ve projeyi devretmesi için Stallone'a yüksek para teklifleri sunar. Stallone, bu teklifleri reddederek kendi yazdığı karakteri canlandırmakta ısrar eder ve aktörlük kariyerini başlatma yönünde adım atar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt17055444",
-      "type": "movie",
-      "name": "Hershey",
-      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt30057115",
@@ -45,6 +34,17 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt32547691",
       "type": "movie",
       "name": "Fırtınadan Önce",
@@ -56,15 +56,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt28553375",
+      "id": "tt31179962",
       "type": "movie",
-      "name": "La Bataille de Gaulle : L’Âge de fer",
-      "poster": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "name": "Jimmy",
+      "poster": "https://image.tmdb.org/t/p/w500/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "8.5"
     },
     {
       "id": "tt6262770",
@@ -78,17 +78,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt37967547",
-      "type": "movie",
-      "name": "Mürekkep",
-      "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.1"
-    },
-    {
       "id": "tt36983905",
       "type": "movie",
       "name": "The Uprising",
@@ -100,6 +89,39 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt37967547",
+      "type": "movie",
+      "name": "Mürekkep",
+      "poster": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt28553375",
+      "type": "movie",
+      "name": "La Bataille de Gaulle : L’Âge de fer",
+      "poster": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt32324552",
+      "type": "movie",
+      "name": "రణబాలి",
+      "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
+    },
+    {
       "id": "tt34379051",
       "type": "movie",
       "name": "By Any Means",
@@ -108,7 +130,7 @@
       "description": "1960’ların Mississippi ’sinde, genç bir Siyah FBI ajanı, bir dizi acımasız sivil haklar cinayetini soruşturmak için kötü şöhretli bir mafya tetikçisiyle ortak çalışmaya mecbur kalır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt35518109",
@@ -133,17 +155,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt32324552",
-      "type": "movie",
-      "name": "రణబాలి",
-      "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
       "id": "tt39602215",
       "type": "movie",
       "name": "黒牢城",
@@ -166,17 +177,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt25868520",
-      "type": "movie",
-      "name": "Timur: Bir Fatih'in Yükselişi",
-      "poster": "https://image.tmdb.org/t/p/w500/95vwGyrJDfPdZ3mI4Qa5TwnPUC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
-      "description": "Genç bir savaşçı olan Timur’un hırsı ve dayanıklılığı; 1360’ların kaotik İpek Yolu döneminde onu Hindistan’dan Akdeniz’e uzanan büyük bir imparatorluğun kurucusuna dönüştürür. Savaşın dehşeti, ihanet ve stratejik zekâ ile örülü hikâye; Timur’un askeri dehasını ve kişisel kayıplarını birlikte işler.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt41475205",
       "type": "movie",
       "name": "Killhouse",
@@ -186,6 +186,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt25868520",
+      "type": "movie",
+      "name": "Timur: Bir Fatih'in Yükselişi",
+      "poster": "https://image.tmdb.org/t/p/w500/95vwGyrJDfPdZ3mI4Qa5TwnPUC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9gWrxuOJeArUbvnqrZALSjhPv9Y.jpg",
+      "description": "Genç bir savaşçı olan Timur’un hırsı ve dayanıklılığı; 1360’ların kaotik İpek Yolu döneminde onu Hindistan’dan Akdeniz’e uzanan büyük bir imparatorluğun kurucusuna dönüştürür. Savaşın dehşeti, ihanet ve stratejik zekâ ile örülü hikâye; Timur’un askeri dehasını ve kişisel kayıplarını birlikte işler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt32104007",
@@ -203,11 +214,22 @@
       "type": "movie",
       "name": "왕과 사는 남자",
       "poster": "https://image.tmdb.org/t/p/w500/3CnVA1jAA64Q3qNVAW8DekCu19b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1s1r4OOdnU8VX2inALVTA2q94uY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bapUcUy7pkQSwpeXeTtmu6CAkb3.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt33070884",
+      "type": "movie",
+      "name": "Savaşın Eşiğinde",
+      "poster": "https://image.tmdb.org/t/p/w500/vCIQeQ2ynVqEjIvtbOXGnKtcgAX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/E812GNXYQqjJwN0cVPY3icHpaj.jpg",
+      "description": "Ekim 1986'da, Soğuk Savaş'ın en gergin günlerinde ABD Başkanı Ronald Reagan ve Sovyet lideri Mihail Gorbaçov, İzlanda'nın Reykjavík kentinde gizli ve yüksek riskli bir zirve için bir araya gelir. Dünyayı nükleer yok oluşun eşiğinden döndürmek isteyen iki lider, küresel nükleer cephanelikleri ortadan kaldırmak için tarihin en kritik müzakeresine oturur. Ancak ideolojik ayrılıklar, danışmanların baskısı ve tek bir tavizin bile felakete yol açabileceği ihtimali, bu 72 saatlik görüşmeyi insanlığın kaderini belirleyecek sinir harbine dönüştürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt43682722",
@@ -221,15 +243,15 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt33070884",
+      "id": "tt35495035",
       "type": "movie",
-      "name": "Savaşın Eşiğinde",
-      "poster": "https://image.tmdb.org/t/p/w500/vCIQeQ2ynVqEjIvtbOXGnKtcgAX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/E812GNXYQqjJwN0cVPY3icHpaj.jpg",
-      "description": "Ekim 1986'da, Soğuk Savaş'ın en gergin günlerinde ABD Başkanı Ronald Reagan ve Sovyet lideri Mihail Gorbaçov, İzlanda'nın Reykjavík kentinde gizli ve yüksek riskli bir zirve için bir araya gelir. Dünyayı nükleer yok oluşun eşiğinden döndürmek isteyen iki lider, küresel nükleer cephanelikleri ortadan kaldırmak için tarihin en kritik müzakeresine oturur. Ancak ideolojik ayrılıklar, danışmanların baskısı ve tek bir tavizin bile felakete yol açabileceği ihtimali, bu 72 saatlik görüşmeyi insanlığın kaderini belirleyecek sinir harbine dönüştürür.",
+      "name": "L'Affaire Bojarski",
+      "poster": "https://image.tmdb.org/t/p/w500/9syq0YtiW9d9PpQ5fAgWBK6LAtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hKC8k08rgIyXFVQXrp1izEAWwL1.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt13570066",
@@ -265,17 +287,6 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt35495035",
-      "type": "movie",
-      "name": "L'Affaire Bojarski",
-      "poster": "https://image.tmdb.org/t/p/w500/9syq0YtiW9d9PpQ5fAgWBK6LAtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hKC8k08rgIyXFVQXrp1izEAWwL1.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt34819091",
       "type": "movie",
       "name": "Ann Lee Efsanesi",
@@ -285,72 +296,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.3"
-    },
-    {
-      "id": "tt33305882",
-      "type": "movie",
-      "name": "Büyük Uyanış",
-      "poster": "https://image.tmdb.org/t/p/w500/dXeeDRLGpTX1U97lWBAwQeeplsW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r19pit61EI91tnOv7U4SxHhRPlN.jpg",
-      "description": "Anayasa Konvansiyonu sırasında geçmişini hatırlayan yaşlı Franklin’in anıları üzerinden ilerliyor. Philadelphia’da Whitefield’ın etkileyici vaazlarıyla tanışan Franklin, onun sesi ve hitabetinden büyük ölçüde etkilenir; ikili zamanla yakın bir dostluk kurar ve Whitefield’ın vaazlarının yayımlanmasında birlikte çalışır. Yıllar sonra Franklin, Whitefield’ın kendisine yaptığı inanç çağrısını yeniden düşünmeye başlar. Deist görüşleri nedeniyle uzun süre mesafeli duran Franklin, sonunda Tanrı’ya yönelir ve bu içsel dönüşümün ardından Anayasa Konvansiyonu’nda delegeleri dua etmeye davet eden tarihi konuşmasını yapar. Film, dostluk, inanç ve Amerika’nın kuruluş sürecindeki manevi atmosfer üzerine duygusal bir anlatı sunuyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt43706402",
-      "type": "movie",
-      "name": "Barreda",
-      "poster": "https://image.tmdb.org/t/p/w500/hnr0QkZSDLlrJTvU2ecco65wcHo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt38109660",
-      "type": "movie",
-      "name": "Golden Kamuy 3 -The Abashiri Prison Raid-",
-      "poster": "https://image.tmdb.org/t/p/w500/a9W2203QLRqBT3a6EVDECc8g9Y2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
-      "description": "Ainu altınları uğruna verilen üçlü savaşta Asirpa ve Sugimoto, Abashiri Hapishanesi'ne gider ve onları orada Noppera-Bo ile Asirpa'nın babası hakkındaki gerçekler beklemektedir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt35919514",
-      "type": "movie",
-      "name": "Fukushima: A Nuclear Nightmare",
-      "poster": "https://image.tmdb.org/t/p/w500/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt41593304",
-      "type": "movie",
-      "name": "Devrinin Adamı",
-      "poster": "https://image.tmdb.org/t/p/w500/jHmSQUCVnjmlLQWxXhqYD63vIFR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt26452616",
-      "type": "movie",
-      "name": "Giant",
-      "poster": "https://image.tmdb.org/t/p/w500/RHgGB3VweOIWOvoheOl5OZykQO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/53Ey8CIdc9jeS7fB4TCyxQTCjm6.jpg",
-      "description": "Efsanevi İngiliz-Yemenli boks şampiyonu Prens Naseem \"Naz\" Hamed ve İrlandalı boks antrenörü Brendan Ingle arasındaki olağanüstü gerçek hikâyeye dayanan GIANT, Naz'ın Sheffield'deki mütevazı başlangıcından dünya şampiyonu olmasına kadar uzanan ilham verici, yoksulluktan zenginliğe uzanan başarı öyküsünü anlatıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
     },
     {
       "id": "tt37664358",
@@ -364,6 +309,28 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt41593304",
+      "type": "movie",
+      "name": "Devrinin Adamı",
+      "poster": "https://image.tmdb.org/t/p/w500/jHmSQUCVnjmlLQWxXhqYD63vIFR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iQMFLm9Te2IuJTr08RdBLKTGw8n.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt38109660",
+      "type": "movie",
+      "name": "Golden Kamuy 3 -The Abashiri Prison Raid-",
+      "poster": "https://image.tmdb.org/t/p/w500/a9W2203QLRqBT3a6EVDECc8g9Y2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eeiZikJBrnx5H5AQOaTD9Lt6DU3.jpg",
+      "description": "Ainu altınları uğruna verilen üçlü savaşta Asirpa ve Sugimoto, Abashiri Hapishanesi'ne gider ve onları orada Noppera-Bo ile Asirpa'nın babası hakkındaki gerçekler beklemektedir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt28089784",
       "type": "movie",
       "name": "सतलुज",
@@ -375,15 +342,48 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt41801280",
+      "id": "tt43706402",
       "type": "movie",
-      "name": "Perde Arkası - Birleşik Krallık: Liverpool'un İstanbul Mucizesi",
-      "poster": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
-      "description": "Liverpool, 2005 Şampiyonlar Ligi finalinin devre arasına 3-0 yenik girmişti. Sonrasında yaşananlar ise oyuncuların bu belgeselde söylediği gibi, futbol tarihine geçti.",
+      "name": "Barreda",
+      "poster": "https://image.tmdb.org/t/p/w500/hnr0QkZSDLlrJTvU2ecco65wcHo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4pXBWLKMew7Xmtq3OgMQxTHp060.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
+    },
+    {
+      "id": "tt35919514",
+      "type": "movie",
+      "name": "Fukushima: A Nuclear Nightmare",
+      "poster": "https://image.tmdb.org/t/p/w500/nL2f1g1cMPUsPmFWB71qHqjyVFd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt26452616",
+      "type": "movie",
+      "name": "Giant",
+      "poster": "https://image.tmdb.org/t/p/w500/RHgGB3VweOIWOvoheOl5OZykQO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/53Ey8CIdc9jeS7fB4TCyxQTCjm6.jpg",
+      "description": "Efsanevi İngiliz-Yemenli boks şampiyonu Prens Naseem \"Naz\" Hamed ve İrlandalı boks antrenörü Brendan Ingle arasındaki olağanüstü gerçek hikâyeye dayanan GIANT, Naz'ın Sheffield'deki mütevazı başlangıcından dünya şampiyonu olmasına kadar uzanan ilham verici, yoksulluktan zenginliğe uzanan başarı öyküsünü anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt33305882",
+      "type": "movie",
+      "name": "Büyük Uyanış",
+      "poster": "https://image.tmdb.org/t/p/w500/dXeeDRLGpTX1U97lWBAwQeeplsW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r19pit61EI91tnOv7U4SxHhRPlN.jpg",
+      "description": "Anayasa Konvansiyonu sırasında geçmişini hatırlayan yaşlı Franklin’in anıları üzerinden ilerliyor. Philadelphia’da Whitefield’ın etkileyici vaazlarıyla tanışan Franklin, onun sesi ve hitabetinden büyük ölçüde etkilenir; ikili zamanla yakın bir dostluk kurar ve Whitefield’ın vaazlarının yayımlanmasında birlikte çalışır. Yıllar sonra Franklin, Whitefield’ın kendisine yaptığı inanç çağrısını yeniden düşünmeye başlar. Deist görüşleri nedeniyle uzun süre mesafeli duran Franklin, sonunda Tanrı’ya yönelir ve bu içsel dönüşümün ardından Anayasa Konvansiyonu’nda delegeleri dua etmeye davet eden tarihi konuşmasını yapar. Film, dostluk, inanç ve Amerika’nın kuruluş sürecindeki manevi atmosfer üzerine duygusal bir anlatı sunuyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
     },
     {
       "id": "tt36187539",
@@ -395,6 +395,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt35019998",
+      "type": "movie",
+      "name": "பராசக்தி",
+      "poster": "https://image.tmdb.org/t/p/w500/rk13LEDnQ9Qbo5nVFT5LEtF7wVo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yMgpIzfqHZXbEN8ar9EAHJvdYJj.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
     },
     {
       "id": "tt35494574",
@@ -419,48 +430,26 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt35019998",
+      "id": "tt41801280",
       "type": "movie",
-      "name": "பராசக்தி",
-      "poster": "https://image.tmdb.org/t/p/w500/rk13LEDnQ9Qbo5nVFT5LEtF7wVo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yMgpIzfqHZXbEN8ar9EAHJvdYJj.jpg",
+      "name": "Perde Arkası - Birleşik Krallık: Liverpool'un İstanbul Mucizesi",
+      "poster": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
+      "description": "Liverpool, 2005 Şampiyonlar Ligi finalinin devre arasına 3-0 yenik girmişti. Sonrasında yaşananlar ise oyuncuların bu belgeselde söylediği gibi, futbol tarihine geçti.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt15464188",
+      "type": "movie",
+      "name": "इक्कीस",
+      "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt37961742",
-      "type": "movie",
-      "name": "Meksika 86",
-      "poster": "https://image.tmdb.org/t/p/w500/dj4MbmBrZXzNQpxsLBIxKohRp9b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5Dkv39CuytJDnJeZjkepFtOWqBr.jpg",
-      "description": "Cesaret, çılgınlık ve Meksikalıların pratik zekâsı. 1986'da Meksika, tüm olumsuzluklara rağmen futbolun en önemli turnuvasına ev sahipliği yaptı. Peki bu başarı nasıl elde edildi?",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt36899180",
-      "type": "movie",
-      "name": "Direniş",
-      "poster": "https://image.tmdb.org/t/p/w500/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6C4a3Ch5R3tawNplesAmbs2PwKo.jpg",
-      "description": "Haziran 1943’te Fransız Direnişi’nin önemli isimlerinden Jean Moulin, Gizli Ordu’nun farklı gruplarını tek bir yapı altında toplamaya çalışırken yakalanır. Lyon Gestapo’sunun başındaki Klaus Barbie tarafından sorgulanan Moulin, ağır baskı ve şiddete rağmen direnişe ilişkin bilgileri vermemekte kararlıdır. Sorgulamalar giderek sertleşirken Moulin’in sessizliği, yalnızca kendi yaşamını değil, işgal altındaki Fransa’da sürdürülen direniş mücadelesinin geleceğini de etkileyen bir sınava dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt28793125",
-      "type": "movie",
-      "name": "İsveç Bağlantısı",
-      "poster": "https://image.tmdb.org/t/p/w500/y5EyBB1FIjDAtsIgwNuxEC9caVF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/56VfTGANetZ5IIYQsXuciNePM28.jpg",
-      "description": "Pek bilinmeyen bu gerçek hikâyede İsveçli bir bürokrat, II. Dünya Savaşı'nın en karanlık günlerinde Yahudilerin hayatını kurtarmaya çalışırken beklenmedik bir savaş kahramanı olur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt32634330",
@@ -474,15 +463,48 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt15464188",
+      "id": "tt28793125",
       "type": "movie",
-      "name": "इक्कीस",
-      "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
+      "name": "İsveç Bağlantısı",
+      "poster": "https://image.tmdb.org/t/p/w500/y5EyBB1FIjDAtsIgwNuxEC9caVF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/56VfTGANetZ5IIYQsXuciNePM28.jpg",
+      "description": "Pek bilinmeyen bu gerçek hikâyede İsveçli bir bürokrat, II. Dünya Savaşı'nın en karanlık günlerinde Yahudilerin hayatını kurtarmaya çalışırken beklenmedik bir savaş kahramanı olur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt36899180",
+      "type": "movie",
+      "name": "Direniş",
+      "poster": "https://image.tmdb.org/t/p/w500/f3yopLJXRBcPvgkfRji1jloDrxd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6C4a3Ch5R3tawNplesAmbs2PwKo.jpg",
+      "description": "Haziran 1943’te Fransız Direnişi’nin önemli isimlerinden Jean Moulin, Gizli Ordu’nun farklı gruplarını tek bir yapı altında toplamaya çalışırken yakalanır. Lyon Gestapo’sunun başındaki Klaus Barbie tarafından sorgulanan Moulin, ağır baskı ve şiddete rağmen direnişe ilişkin bilgileri vermemekte kararlıdır. Sorgulamalar giderek sertleşirken Moulin’in sessizliği, yalnızca kendi yaşamını değil, işgal altındaki Fransa’da sürdürülen direniş mücadelesinin geleceğini de etkileyen bir sınava dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt37961742",
+      "type": "movie",
+      "name": "Meksika 86",
+      "poster": "https://image.tmdb.org/t/p/w500/dj4MbmBrZXzNQpxsLBIxKohRp9b.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5Dkv39CuytJDnJeZjkepFtOWqBr.jpg",
+      "description": "Cesaret, çılgınlık ve Meksikalıların pratik zekâsı. 1986'da Meksika, tüm olumsuzluklara rağmen futbolun en önemli turnuvasına ev sahipliği yaptı. Peki bu başarı nasıl elde edildi?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt41801288",
+      "type": "movie",
+      "name": "Untold UK: Vinnie Jones",
+      "poster": "https://image.tmdb.org/t/p/w500/AilC78z0a3wg0mBpBpurqjWCTxZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/29NF9iyZw2dztiKgV8r4dvHuTSx.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt35364812",
@@ -518,17 +540,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt41801288",
-      "type": "movie",
-      "name": "Untold UK: Vinnie Jones",
-      "poster": "https://image.tmdb.org/t/p/w500/AilC78z0a3wg0mBpBpurqjWCTxZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/29NF9iyZw2dztiKgV8r4dvHuTSx.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt38891101",
       "type": "movie",
       "name": "Oradour",
@@ -538,17 +549,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.8"
-    },
-    {
-      "id": "tt34973241",
-      "type": "movie",
-      "name": "À bras-le-corps",
-      "poster": "https://image.tmdb.org/t/p/w500/hPc6n20PAmF5zbdujKV2kGvnCrI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jwS6mEufcFZpQSBy75VnDdyPSeJ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
     }
   ]
 }

@@ -56,15 +56,15 @@
       "imdbRating": "8.8"
     },
     {
-      "id": "tt36885662",
+      "id": "tt38976904",
       "type": "series",
-      "name": "Best Medicine",
-      "poster": "https://image.tmdb.org/t/p/w500/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/LdlhYdSZmp34pBlxPJ2mfPS9Ew.jpg",
+      "name": "拷問バイトくんの日常",
+      "poster": "https://image.tmdb.org/t/p/w500/2oDNkS1JCIgQmX0aC6S67DgrG4w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gAwem2a2dFEpH8tKopWkqc9FwG9.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt40197357",
@@ -76,6 +76,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.7"
+    },
+    {
+      "id": "tt36885662",
+      "type": "series",
+      "name": "Best Medicine",
+      "poster": "https://image.tmdb.org/t/p/w500/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/LdlhYdSZmp34pBlxPJ2mfPS9Ew.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt30293074",
+      "type": "series",
+      "name": "Can This Love Be Translated?",
+      "poster": "https://image.tmdb.org/t/p/w500/iaFykXvbKC24mbXWdhOZZk9rnO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
+      "description": "Ünlü bir oyuncu ile çevirmeni, bir dizinin çekimleri için birlikte dünyayı dolaşırken birbirlerine olan hisleri çeviride kaybolur. Acaba aşk kendi dilini bulabilecek mi?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt36034547",
@@ -108,18 +130,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt38976904",
-      "type": "series",
-      "name": "拷問バイトくんの日常",
-      "poster": "https://image.tmdb.org/t/p/w500/2oDNkS1JCIgQmX0aC6S67DgrG4w.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gAwem2a2dFEpH8tKopWkqc9FwG9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt43650323",
@@ -131,17 +142,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.3"
-    },
-    {
-      "id": "tt30293074",
-      "type": "series",
-      "name": "Can This Love Be Translated?",
-      "poster": "https://image.tmdb.org/t/p/w500/iaFykXvbKC24mbXWdhOZZk9rnO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/svnZYhAboLrwHEtkKRm2mIdjocB.jpg",
-      "description": "Ünlü bir oyuncu ile çevirmeni, bir dizinin çekimleri için birlikte dünyayı dolaşırken birbirlerine olan hisleri çeviride kaybolur. Acaba aşk kendi dilini bulabilecek mi?",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
     },
     {
       "id": "tt39333617",
@@ -161,6 +161,17 @@
       "poster": "https://image.tmdb.org/t/p/w500/tSZ4aFpTGc8Oj52SuzPUUZ7WKL0.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mp2AFsWsuyxCzenJh3DTKw7z4jG.jpg",
       "description": "Hafızasını yitiren hırslı bir savcı, erkek arkadaşı olduğunu iddia eden bir boks antrenörünün yanına taşınır. Bu içinden çıkılması zor durumdan gerçek bir aşk filizlenebilir mi?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "name": "Even the Student Council Has Its Holes!",
+      "poster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+      "description": "Mizunoe Ume, sınıf tekrarından kurtulmak için öğrenci konseyine katılır. Konseyin üyeleri ise birbirinden tuhaf: biri dalgın, biri korkutucu, biri de gizli bir sapık. Ama hepsi çok sevimli! Biraz tuhaf, biraz da yaramaz bir günlük yaşam komedisi.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.7"
@@ -188,246 +199,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt43650242",
+      "id": "tt36290183",
       "type": "series",
-      "name": "Even the Student Council Has Its Holes!",
-      "poster": "https://image.tmdb.org/t/p/w500/lpjQKu1KfceCLeO8ga71gwJMieg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
-      "description": "Mizunoe Ume, sınıf tekrarından kurtulmak için öğrenci konseyine katılır. Konseyin üyeleri ise birbirinden tuhaf: biri dalgın, biri korkutucu, biri de gizli bir sapık. Ama hepsi çok sevimli! Biraz tuhaf, biraz da yaramaz bir günlük yaşam komedisi.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt37532722",
-      "type": "series",
-      "name": "多聞くん今どっち！？",
-      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
-      "description": "Utage Kinoshita, yarı zamanlı olarak ev temizliği yapan bir lise öğrencisidir. Hayatını, F/ACE grubundan en sevdiği idolü Tamon Fukuhara'ya adamıştır. Bir gün Utage, Tamon'un evine temizliğe yollanır. Utage, sahne dışında Tamon'un çılgın idol kişiliğinden tamamen farklı olduğunu görür. Özgüveni olmayan, kasvetli ve içe dönük bir çocuk olan Tamon'a yine de âşık olur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt37022512",
-      "type": "series",
-      "name": "The Other Bennet Sister",
-      "poster": "https://image.tmdb.org/t/p/w500/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt37737331",
-      "type": "series",
-      "name": "Take Charge of My Heart",
-      "poster": "https://image.tmdb.org/t/p/w500/ecRrKGXfflZmDZBD4irdkybClT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg",
-      "description": "Yapay kalp cihazı olan bir şirket vârisi, gerçek elektrik akımı iletebilen bir kadınla tanışır ve onunla, kalbinin birçok bakımdan atmasını sağlayacak bir anlaşma yapar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt27550719",
-      "type": "series",
-      "name": "The Hawk",
-      "poster": "https://image.tmdb.org/t/p/w500/6XCbqv7t0rYE2U1jzjh52fBxczj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
-      "description": "Kariyerinin son düzlüğüne giren golf efsanesi Lonnie \"The Hawk\" Hawkins, son bir büyük şampiyonluğun peşine düşerken sevdiği herkesi de bu kaosun içine sürükler.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt21066182",
-      "type": "series",
-      "name": "Wonder Man",
-      "poster": "https://image.tmdb.org/t/p/w500/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
-      "description": "Hayalindeki oyunculuk kariyerini başlatmakta zorlanan Hollywood oyuncusu Simon Williams, tesadüfen, en parlak dönemini geride bırakmış oyuncu Trevor Slattery ile tanışır. Bu karşılaşma sırasında, efsanevi yönetmen Von Kovak’ın “Wonder Man” adlı süper kahraman filmini yeniden çektiğini öğrenir. Kariyerlerinin zıt uçlarında yer alan bu iki oyuncu, hayatlarını değiştirecek rolleri elde edebilmek için rekabete girişir. Hikâye, izleyicilere eğlence dünyasının perde arkasına dair bir bakış sunar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt34440854",
-      "type": "series",
-      "name": "The WONDERfools",
-      "poster": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/y2u7d8evmnTivi3LaVql01Sfea4.jpg",
-      "description": "Yüzyıl dönümünde geçen bu çılgın aksiyon komedide, bir grup şapşal kasabalı aniden süper güçlere sahip olur ve kıyamet paniği artarken giderek güçlenen bir kötülüğe karşı savaşır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt39551330",
-      "type": "series",
-      "name": "ヤニねこ",
-      "poster": "https://image.tmdb.org/t/p/w500/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt37614297",
-      "type": "series",
-      "name": "Süpermarketin Arkasında, Seninle Bir Sigara",
-      "poster": "https://image.tmdb.org/t/p/w500/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gkmE41A5ev5M299hLgX3JrWAM16.jpg",
-      "description": "Yorgun bir kurumsal çalışan olan Sasaki, hayatındaki tek küçük mutluluğu sigara molalarında ve sık gittiği süpermarkette çalışan Yamada'nın sıcak ilgisinde buluyor. Zorlu bir iş gününün ardından biraz teselli aramak için markete gittiğinde Yamada'yı bulamaz, üstelik artık sigara içebileceği bir yer de kalmamıştır. Moralinin bozulduğu bu anda, \"burada içilebilir\" diyen biriyle karşılaşması, ikisi arasında beklenmedik ve tatlı bir bağın başlangıcı olur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt32020831",
-      "type": "series",
-      "name": "Elle",
-      "poster": "https://image.tmdb.org/t/p/w500/mrHrUOCk2FigPX3j8Q2FiY4liRa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
-      "description": "Elle Woods, Harvard'da kendini sudan çıkmış balık gibi hisseden bir öğrenci olmadan önce, onu 1995 yılında lisenin çalkantılı ortamında tanıyoruz; burada karmaşık dostluklar, yasak aşklar ve tartışmalı moda seçimleriyle karşı karşıya kalır. Ergenliğin bu beklenmedik döneminde, Elle'i tanıdığımız ve sevdiğimiz o ikonik genç kadına dönüştüren deneyimleri öğreniyoruz.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt41293320",
-      "type": "series",
-      "name": "うちの弟どもがすみません",
-      "poster": "https://image.tmdb.org/t/p/w500/x280gtjgwPxsVFqYmMEKXPjFgBr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/YZQGBP5nXPG3JjLoccdA13Oeea.jpg",
-      "description": "Lise birinci sınıfının bahar tatilinde İto, annesinin yeniden evleneceğini ve taşınmaları gerektiğini öğrenir. Beklemediği şey ise aynı çatı altında birden dört üvey erkek kardeşe sahip olmaktı. Yeni ailesiyle iyi geçinmeye kararlı olan İto elinden geleni yapar, ama en büyük ağabey Gen mesafeli ve ne düşündüğü belli olmayan biridir. Ancak birlikte zaman geçirdikçe, onun soğuk görünüşünün ardında saklı naifliğin izlerini görmeye başlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt38828946",
-      "type": "series",
-      "name": "Benim Asil Düşmanım",
-      "poster": "https://image.tmdb.org/t/p/w500/rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/p1ntnKJwn1URGv1xpU6NN33Y11O.jpg",
-      "description": "Adı bilinmeyen bir oyuncu olan Sin Seo Ri, Joseon döneminin ün salmış ölümcül bir kadının ruhu tarafından ele geçirilince zalim bir karaktere dönüşür. Bir zamanlar ülkenin baştan çıkarıcısı olarak anılan, en yüksek rütbeli saray cariyelerinden biri olan bu kadın, zehirle idama çarptırılmıştır. Ancak ruhu 21. yüzyıla savrulur ve burada bambaşka bir hayat kurmaya başlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt36329495",
-      "type": "series",
-      "name": "Honey",
-      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt31137273",
-      "type": "series",
-      "name": "Margo's Got Money Troubles",
-      "poster": "https://image.tmdb.org/t/p/w500/uqyiKpqtyqJElBKZIQGF9rFuYAD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
-      "description": "Eski bir Hooters garsonu ve emekli bir profesyonel güreşçinin kızı Margo yakın zamanda üniversiteyi bırakmıştır ve hayali yazar olmaktır. Yeni doğan bir bebek, biriken faturalar ve bu faturaları ödeyecek yolların azalması ile mücadele eden Margo'nun bir çıkar yol bulması gerekir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt27497393",
-      "type": "series",
-      "name": "Stuart Fails to Save the Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/txj8ujTZwGUjpCdhCsQBnTlh4aS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-      "description": "Çizgi roman dükkânı sahibi Stuart Bloom, yanlışlıkla çoklu evren kıyametini başlatınca gerçekliği eski hâline getirmekle görevlendirilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt41276828",
-      "type": "series",
-      "name": "花織さんは転生しても喧嘩がしたい",
-      "poster": "https://image.tmdb.org/t/p/w500/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
+      "name": "勇者のクズ",
+      "poster": "https://image.tmdb.org/t/p/w500/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1hS9huDDGeirdy1Regli71wo9ot.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt32604054",
-      "type": "series",
-      "name": "Sürekli Dizi: Kayıp Kasetler",
-      "poster": "https://image.tmdb.org/t/p/w500/bvZDxWM2uiDp15iVVhHHfvpOADm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "İki yakın arkadaş olan Mordecai ve Rigby yerel bir parkta çalışırlar ve onlar için sıradan işler her zaman gerçek dışı bir kaosa dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.6"
-    },
-    {
-      "id": "tt35932199",
-      "type": "series",
-      "name": "ด้วงกับเธอ",
-      "poster": "https://image.tmdb.org/t/p/w500/rsKjW0gKur2yhu4RQPpYlGPSWp5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ychH8vLDbBDKVWgZ6WC68iYNIzi.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tt37532971",
-      "type": "series",
-      "name": "クラスで２番目に可愛い女の子と友だちになった",
-      "poster": "https://image.tmdb.org/t/p/w500/giE27J6RyPMob0fUFxrCQuCs8k1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/q8vtAc81RluhMrh2QlaLgIm59Oa.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt43119470",
-      "type": "series",
-      "name": "FX戦士くるみちゃん",
-      "poster": "https://image.tmdb.org/t/p/w500/deXU3vulNCrUHp4EGPbI91hWBDF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt38732131",
-      "type": "series",
-      "name": "Organize İşler",
-      "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rMvfkMMITQXIMm44epyRaGwMaNw.jpg",
-      "description": "Ucunda hazine olan gizemli harita gün yüzüne çıkınca, bu “mesleği” geride bırakmaya niyetli organize suç duayeni, son bir vurguna imza atmaya karar verir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.4"
-    },
-    {
-      "id": "tt41296506",
-      "type": "series",
-      "name": "Magical Explorer",
-      "poster": "https://image.tmdb.org/t/p/w500/jQ90m50ZKL3m6bdt5V3xbIV4YL6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
-      "description": "Kousuke, en sevdiği bishoujo oyununun dünyasında yeniden doğar; ama kahraman olarak değil, kimsenin hatırlamadığı bir yan karakter olarak. Neyse ki oyunu ezbere biliyor ve dünyanın en büyük mana havuzuna sahip. Bu sayede kahramanı bile geçebilir ve kaderi yeniden yazarak kahramanları mutlu sonlara taşımaya çalışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
     },
     {
       "id": "tt38647911",
@@ -452,15 +232,92 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt35466672",
+      "id": "tt37022512",
       "type": "series",
-      "name": "Malcolm in the Middle: Life's Still Unfair",
-      "poster": "https://image.tmdb.org/t/p/w500/4uXAZRYtcMfoX2XtY1gcUxLHhjj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uekZzyLReK777QKO9xKwiPOelCQ.jpg",
-      "description": "Aradan yirmi yıl geçti ama Malcolm ve ailesi zerre kadar akıllanmadı.",
+      "name": "The Other Bennet Sister",
+      "poster": "https://image.tmdb.org/t/p/w500/esU4D2XSA7hNHC8G2bmMkvX5g5H.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt37737331",
+      "type": "series",
+      "name": "Take Charge of My Heart",
+      "poster": "https://image.tmdb.org/t/p/w500/ecRrKGXfflZmDZBD4irdkybClT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg",
+      "description": "Yapay kalp cihazı olan bir şirket vârisi, gerçek elektrik akımı iletebilen bir kadınla tanışır ve onunla, kalbinin birçok bakımdan atmasını sağlayacak bir anlaşma yapar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt34440854",
+      "type": "series",
+      "name": "The WONDERfools",
+      "poster": "https://image.tmdb.org/t/p/w500/jj7AYkz2OLRDL1wfJmjTXyWQ5I4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/y2u7d8evmnTivi3LaVql01Sfea4.jpg",
+      "description": "Yüzyıl dönümünde geçen bu çılgın aksiyon komedide, bir grup şapşal kasabalı aniden süper güçlere sahip olur ve kıyamet paniği artarken giderek güçlenen bir kötülüğe karşı savaşır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt37532722",
+      "type": "series",
+      "name": "多聞くん今どっち！？",
+      "poster": "https://image.tmdb.org/t/p/w500/1iTCxEIK1xlmIXjHcLjt0UyOU8w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bj1TPffyPj6WtKSIrq8hYiZS3Qe.jpg",
+      "description": "Utage Kinoshita, yarı zamanlı olarak ev temizliği yapan bir lise öğrencisidir. Hayatını, F/ACE grubundan en sevdiği idolü Tamon Fukuhara'ya adamıştır. Bir gün Utage, Tamon'un evine temizliğe yollanır. Utage, sahne dışında Tamon'un çılgın idol kişiliğinden tamamen farklı olduğunu görür. Özgüveni olmayan, kasvetli ve içe dönük bir çocuk olan Tamon'a yine de âşık olur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt38828946",
+      "type": "series",
+      "name": "Benim Asil Düşmanım",
+      "poster": "https://image.tmdb.org/t/p/w500/rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p1ntnKJwn1URGv1xpU6NN33Y11O.jpg",
+      "description": "Adı bilinmeyen bir oyuncu olan Sin Seo Ri, Joseon döneminin ün salmış ölümcül bir kadının ruhu tarafından ele geçirilince zalim bir karaktere dönüşür. Bir zamanlar ülkenin baştan çıkarıcısı olarak anılan, en yüksek rütbeli saray cariyelerinden biri olan bu kadın, zehirle idama çarptırılmıştır. Ancak ruhu 21. yüzyıla savrulur ve burada bambaşka bir hayat kurmaya başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt27550719",
+      "type": "series",
+      "name": "The Hawk",
+      "poster": "https://image.tmdb.org/t/p/w500/6XCbqv7t0rYE2U1jzjh52fBxczj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
+      "description": "Kariyerinin son düzlüğüne giren golf efsanesi Lonnie \"The Hawk\" Hawkins, son bir büyük şampiyonluğun peşine düşerken sevdiği herkesi de bu kaosun içine sürükler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt39123043",
+      "type": "series",
+      "name": "黒猫と魔女の教室",
+      "poster": "https://image.tmdb.org/t/p/w500/e850NPQg3a4ZJDWE2EmxmjGa6Ab.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tR8AoRgTCLS0y0iI1Eou8vZylfq.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt21066182",
+      "type": "series",
+      "name": "Wonder Man",
+      "poster": "https://image.tmdb.org/t/p/w500/2XSHwBHIvIDPpbcH4ntQIItlThG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ldz9THIHaV4orMsUrPT1nlQF51T.jpg",
+      "description": "Hayalindeki oyunculuk kariyerini başlatmakta zorlanan Hollywood oyuncusu Simon Williams, tesadüfen, en parlak dönemini geride bırakmış oyuncu Trevor Slattery ile tanışır. Bu karşılaşma sırasında, efsanevi yönetmen Von Kovak’ın “Wonder Man” adlı süper kahraman filmini yeniden çektiğini öğrenir. Kariyerlerinin zıt uçlarında yer alan bu iki oyuncu, hayatlarını değiştirecek rolleri elde edebilmek için rekabete girişir. Hikâye, izleyicilere eğlence dünyasının perde arkasına dair bir bakış sunar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt35231547",
@@ -472,6 +329,160 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt39551330",
+      "type": "series",
+      "name": "ヤニねこ",
+      "poster": "https://image.tmdb.org/t/p/w500/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Süpermarketin Arkasında, Seninle Bir Sigara",
+      "poster": "https://image.tmdb.org/t/p/w500/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gkmE41A5ev5M299hLgX3JrWAM16.jpg",
+      "description": "Yorgun bir kurumsal çalışan olan Sasaki, hayatındaki tek küçük mutluluğu sigara molalarında ve sık gittiği süpermarkette çalışan Yamada'nın sıcak ilgisinde buluyor. Zorlu bir iş gününün ardından biraz teselli aramak için markete gittiğinde Yamada'yı bulamaz, üstelik artık sigara içebileceği bir yer de kalmamıştır. Moralinin bozulduğu bu anda, \"burada içilebilir\" diyen biriyle karşılaşması, ikisi arasında beklenmedik ve tatlı bir bağın başlangıcı olur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart Fails to Save the Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/txj8ujTZwGUjpCdhCsQBnTlh4aS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "description": "Çizgi roman dükkânı sahibi Stuart Bloom, yanlışlıkla çoklu evren kıyametini başlatınca gerçekliği eski hâline getirmekle görevlendirilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt41293320",
+      "type": "series",
+      "name": "うちの弟どもがすみません",
+      "poster": "https://image.tmdb.org/t/p/w500/x280gtjgwPxsVFqYmMEKXPjFgBr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/YZQGBP5nXPG3JjLoccdA13Oeea.jpg",
+      "description": "Lise birinci sınıfının bahar tatilinde İto, annesinin yeniden evleneceğini ve taşınmaları gerektiğini öğrenir. Beklemediği şey ise aynı çatı altında birden dört üvey erkek kardeşe sahip olmaktı. Yeni ailesiyle iyi geçinmeye kararlı olan İto elinden geleni yapar, ama en büyük ağabey Gen mesafeli ve ne düşündüğü belli olmayan biridir. Ancak birlikte zaman geçirdikçe, onun soğuk görünüşünün ardında saklı naifliğin izlerini görmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt36329495",
+      "type": "series",
+      "name": "Honey",
+      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt31137273",
+      "type": "series",
+      "name": "Margo's Got Money Troubles",
+      "poster": "https://image.tmdb.org/t/p/w500/uqyiKpqtyqJElBKZIQGF9rFuYAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
+      "description": "Eski bir Hooters garsonu ve emekli bir profesyonel güreşçinin kızı Margo yakın zamanda üniversiteyi bırakmıştır ve hayali yazar olmaktır. Yeni doğan bir bebek, biriken faturalar ve bu faturaları ödeyecek yolların azalması ile mücadele eden Margo'nun bir çıkar yol bulması gerekir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt32604054",
+      "type": "series",
+      "name": "Sürekli Dizi: Kayıp Kasetler",
+      "poster": "https://image.tmdb.org/t/p/w500/bvZDxWM2uiDp15iVVhHHfvpOADm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
+      "description": "İki yakın arkadaş olan Mordecai ve Rigby yerel bir parkta çalışırlar ve onlar için sıradan işler her zaman gerçek dışı bir kaosa dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.6"
+    },
+    {
+      "id": "tt35932199",
+      "type": "series",
+      "name": "ด้วงกับเธอ",
+      "poster": "https://image.tmdb.org/t/p/w500/rsKjW0gKur2yhu4RQPpYlGPSWp5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ychH8vLDbBDKVWgZ6WC68iYNIzi.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.9"
+    },
+    {
+      "id": "tt39443399",
+      "type": "series",
+      "name": "キルアオ",
+      "poster": "https://image.tmdb.org/t/p/w500/lqly2Kha1aFu2lJ3e82ZxllEjBj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jOxZVOYxghHw6ofH1QFG6ZQUt2V.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt38732131",
+      "type": "series",
+      "name": "Organize İşler",
+      "poster": "https://image.tmdb.org/t/p/w500/5UCLCdz8CMTnrKrERAWUkhZhySQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rMvfkMMITQXIMm44epyRaGwMaNw.jpg",
+      "description": "Ucunda hazine olan gizemli harita gün yüzüne çıkınca, bu “mesleği” geride bırakmaya niyetli organize suç duayeni, son bir vurguna imza atmaya karar verir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.4"
+    },
+    {
+      "id": "tt32020831",
+      "type": "series",
+      "name": "Elle",
+      "poster": "https://image.tmdb.org/t/p/w500/mrHrUOCk2FigPX3j8Q2FiY4liRa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
+      "description": "Elle Woods, Harvard'da kendini sudan çıkmış balık gibi hisseden bir öğrenci olmadan önce, onu 1995 yılında lisenin çalkantılı ortamında tanıyoruz; burada karmaşık dostluklar, yasak aşklar ve tartışmalı moda seçimleriyle karşı karşıya kalır. Ergenliğin bu beklenmedik döneminde, Elle'i tanıdığımız ve sevdiğimiz o ikonik genç kadına dönüştüren deneyimleri öğreniyoruz.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt37532971",
+      "type": "series",
+      "name": "クラスで２番目に可愛い女の子と友だちになった",
+      "poster": "https://image.tmdb.org/t/p/w500/giE27J6RyPMob0fUFxrCQuCs8k1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/q8vtAc81RluhMrh2QlaLgIm59Oa.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt38646016",
+      "type": "series",
+      "name": "人外教室の人間嫌い教師",
+      "poster": "https://image.tmdb.org/t/p/w500/yOM6DxJblSheZwOeGwAzfIHxnCc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yrDQ24QE2qW2eNB2TGNafYT1Wnh.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt41296506",
+      "type": "series",
+      "name": "Magical Explorer",
+      "poster": "https://image.tmdb.org/t/p/w500/jQ90m50ZKL3m6bdt5V3xbIV4YL6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
+      "description": "Kousuke, en sevdiği bishoujo oyununun dünyasında yeniden doğar; ama kahraman olarak değil, kimsenin hatırlamadığı bir yan karakter olarak. Neyse ki oyunu ezbere biliyor ve dünyanın en büyük mana havuzuna sahip. Bu sayede kahramanı bile geçebilir ve kaderi yeniden yazarak kahramanları mutlu sonlara taşımaya çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt34385331",
@@ -496,6 +507,17 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt43691408",
+      "type": "series",
+      "name": "世界最強の魔女、始めました",
+      "poster": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt37729351",
       "type": "series",
       "name": "カナン様はあくまでチョロい",
@@ -507,37 +529,15 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt39123043",
+      "id": "tt38646611",
       "type": "series",
-      "name": "黒猫と魔女の教室",
-      "poster": "https://image.tmdb.org/t/p/w500/e850NPQg3a4ZJDWE2EmxmjGa6Ab.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tR8AoRgTCLS0y0iI1Eou8vZylfq.jpg",
+      "name": "花ざかりの君たちへ",
+      "poster": "https://image.tmdb.org/t/p/w500/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2RT3KHdE54JXchZJBQyQOFXUx5q.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt36290183",
-      "type": "series",
-      "name": "勇者のクズ",
-      "poster": "https://image.tmdb.org/t/p/w500/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1hS9huDDGeirdy1Regli71wo9ot.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt21952924",
-      "type": "series",
-      "name": "Phony",
-      "poster": "https://image.tmdb.org/t/p/w500/vuwpri7FVRbKuDoBe6zkd0hBS3A.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "description": "Lise öğrencisi Sonny Cooke, geçirdiği bir trafik kazasından sonra uyanır ve annesi Ellen'ın biraz farklı göründüğünü fark eder.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt36153709",

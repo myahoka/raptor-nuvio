@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter ve Felsefe Taşı",
+      "poster": "https://image.tmdb.org/t/p/w500/y69oduzO4uh47BXi5OGimmel9Hv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mXFq1Njk2qSIIe2ujTSQL4Mz55y.jpg",
+      "description": "Harry Potter özel biri değil, en azından teyzesi Petunia hep böyle söyler. On birinci doğum gününde Hogwarts Cadılık ve Büyücülük Okulu'na kabul mektubu alan Harry için gizli, eğlenceli, dostane ve sihir dolu bir dünyanın kapıları aralanır. Ancak bu yeni macera büyük bir risk de beraberinde getirir çünkü Harry geçmişinden gelen tehlikeli bir düşmanla yüzleşmek zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
       "id": "tt50252733",
       "type": "series",
       "name": "กฎหลังเที่ยงคืน",
@@ -31,7 +42,7 @@
       "description": "Kaçak durumdayken Blade Runner'a dönüşen Cora, ölmekte olan Replicant Olwen ile iş birliği yaparak, yeniden doğmuş Los Angeles'ta firari birini avlamaya girişir. İkili, kırılgan şehirlerini yok etmekle tehdit eden bir gerçeği gün yüzüne çıkarır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.5"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt39325975",
@@ -78,26 +89,15 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt36064406",
+      "id": "tt38976904",
       "type": "series",
-      "name": "Gölge Akademisi",
-      "poster": "https://image.tmdb.org/t/p/w500/ylLMEq4OsJ4XIforSNOu6tNSiVC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg",
-      "description": "New Yorklu Briar Roberts, New Orleans'taki gizemli bir sihir okuluna gelir ve kendini cadılarla vampirler arasındaki bir çatışmanın ortasında bulur. Annesinin akıbetinin ardındaki sır perdesini aralamaya çalışan Briar, acemi cadılardan oluşan meclisiyle birlikte yaklaşan karanlık bir tehdide karşı savaşmak zorundadır. Doğaüstü lisesinin tehlikeleriyle yüzleşirken yasak bir ilk aşk da kapısını çalar.",
+      "name": "拷問バイトくんの日常",
+      "poster": "https://image.tmdb.org/t/p/w500/2oDNkS1JCIgQmX0aC6S67DgrG4w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gAwem2a2dFEpH8tKopWkqc9FwG9.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "description": "İnsanların oksijen üretmek için bitkiye dönüştüğü güneşsiz bir gelecekte çaresiz bir genç adam, bu dönüşüme başlarken kökleri çok derinlere dayanan bir komployu açığa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
+      "imdbRating": "6.9"
     },
     {
       "id": "tt35854736",
@@ -111,6 +111,17 @@
       "imdbRating": "8.8"
     },
     {
+      "id": "tt36064406",
+      "type": "series",
+      "name": "Gölge Akademisi",
+      "poster": "https://image.tmdb.org/t/p/w500/ylLMEq4OsJ4XIforSNOu6tNSiVC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg",
+      "description": "New Yorklu Briar Roberts, New Orleans'taki gizemli bir sihir okuluna gelir ve kendini cadılarla vampirler arasındaki bir çatışmanın ortasında bulur. Annesinin akıbetinin ardındaki sır perdesini aralamaya çalışan Briar, acemi cadılardan oluşan meclisiyle birlikte yaklaşan karanlık bir tehdide karşı savaşmak zorundadır. Doğaüstü lisesinin tehlikeleriyle yüzleşirken yasak bir ilk aşk da kapısını çalar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt11540908",
       "type": "series",
       "name": "Carrie",
@@ -122,15 +133,15 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt43691353",
+      "id": "tt43613803",
       "type": "series",
-      "name": "Overgeared",
-      "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-      "description": "Sanal gerçeklik oyunu SATISFY'da şansı hiç yaver gitmeyen oyuncu Grid, bir görev sayesinde efsanevi bir demircinin varisi olur. Bunun bedeli olarak tüm istatistikleri sıfırlanır; ama artık tanrı seviyesinde eşyalar üretebilmektedir.",
+      "name": "Fool Night",
+      "poster": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "description": "İnsanların oksijen üretmek için bitkiye dönüştüğü güneşsiz bir gelecekte çaresiz bir genç adam, bu dönüşüme başlarken kökleri çok derinlere dayanan bir komployu açığa çıkarır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "8.2"
     },
     {
       "id": "tt43691412",
@@ -141,18 +152,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt38976904",
-      "type": "series",
-      "name": "拷問バイトくんの日常",
-      "poster": "https://image.tmdb.org/t/p/w500/2oDNkS1JCIgQmX0aC6S67DgrG4w.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gAwem2a2dFEpH8tKopWkqc9FwG9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt43650323",
@@ -166,6 +166,17 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt43691353",
+      "type": "series",
+      "name": "Overgeared",
+      "poster": "https://image.tmdb.org/t/p/w500/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "description": "Sanal gerçeklik oyunu SATISFY'da şansı hiç yaver gitmeyen oyuncu Grid, bir görev sayesinde efsanevi bir demircinin varisi olur. Bunun bedeli olarak tüm istatistikleri sıfırlanır; ama artık tanrı seviyesinde eşyalar üretebilmektedir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt33334216",
       "type": "series",
       "name": "追放された転生重騎士はゲーム知識で無双する",
@@ -177,6 +188,17 @@
       "imdbRating": "7.6"
     },
     {
+      "id": "tt41278620",
+      "type": "series",
+      "name": "猫と竜",
+      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt43650300",
       "type": "series",
       "name": "どうも、好きな人に惚れ薬を依頼された魔女です。",
@@ -186,6 +208,39 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt36290183",
+      "type": "series",
+      "name": "勇者のクズ",
+      "poster": "https://image.tmdb.org/t/p/w500/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1hS9huDDGeirdy1Regli71wo9ot.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt38647911",
+      "type": "series",
+      "name": "透明男と人間女～そのうち夫婦になるふたり～",
+      "poster": "https://image.tmdb.org/t/p/w500/oTCfWdiHM43rAjNrht2Hq47pNoz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8DEkl9AyRl8mvyvIirCsVvyYAg8.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt41293157",
+      "type": "series",
+      "name": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+      "poster": "https://image.tmdb.org/t/p/w500/yZHCMXL2xYS988rYxR1D8YrTzeD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iNhtAnOhqQjiw7NMHrWbUw8mh4w.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt32550889",
@@ -221,39 +276,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt32603995",
-      "type": "series",
-      "name": "Adventure Time: Yan Görevler",
-      "poster": "https://image.tmdb.org/t/p/w500/aZE6iDV6Lob5aCbYDFzLKIVjObA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg",
-      "description": "Finn ve köpeği Jake'in kardeşlik bağlarının ilk günlerine uzanan bu macerada, ikili birlikte destansı görevlere atılıyor ve yol boyunca tanıdık dostlarla vakit geçiriyorlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt37532356",
-      "type": "series",
-      "name": "Yomi no Tsugai",
-      "poster": "https://image.tmdb.org/t/p/w500/vIE1llfr1lcmzlsV4xn8vhgtlQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qc30hdrxHQgN5wiopU4bkRZow5L.jpg",
-      "description": "Dağların derinliklerinde küçük bir köyde yaşayan genç bir avcı olan Yuru, yabani hayvanları avlıyor ve ikiz kız kardeşi Asa ile mütevazı bir hayat sürüyor. Huzurlu hayatları, bir ejderhanın kükremesinin gökyüzünde yankılanmasıyla paramparça olur. Köylerinde hangi sırlar gizleniyor? Onları nasıl bir kader bekliyor? Heyecan verici Daemon savaşları gizemli ve doğaüstü olayları iç içe geçirirken nefes kesici mistik bir fantaziye girin.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt23734948",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt34440854",
       "type": "series",
       "name": "The WONDERfools",
@@ -265,15 +287,15 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt39551330",
+      "id": "tt37532356",
       "type": "series",
-      "name": "ヤニねこ",
-      "poster": "https://image.tmdb.org/t/p/w500/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
-      "description": "",
+      "name": "Yomi no Tsugai",
+      "poster": "https://image.tmdb.org/t/p/w500/vIE1llfr1lcmzlsV4xn8vhgtlQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qc30hdrxHQgN5wiopU4bkRZow5L.jpg",
+      "description": "Dağların derinliklerinde küçük bir köyde yaşayan genç bir avcı olan Yuru, yabani hayvanları avlıyor ve ikiz kız kardeşi Asa ile mütevazı bir hayat sürüyor. Huzurlu hayatları, bir ejderhanın kükremesinin gökyüzünde yankılanmasıyla paramparça olur. Köylerinde hangi sırlar gizleniyor? Onları nasıl bir kader bekliyor? Heyecan verici Daemon savaşları gizemli ve doğaüstü olayları iç içe geçirirken nefes kesici mistik bir fantaziye girin.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "8.2"
     },
     {
       "id": "tt38828946",
@@ -298,202 +320,26 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt39443204",
+      "id": "tt32603995",
       "type": "series",
-      "name": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
-      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
+      "name": "Adventure Time: Yan Görevler",
+      "poster": "https://image.tmdb.org/t/p/w500/aZE6iDV6Lob5aCbYDFzLKIVjObA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg",
+      "description": "Finn ve köpeği Jake'in kardeşlik bağlarının ilk günlerine uzanan bu macerada, ikili birlikte destansı görevlere atılıyor ve yol boyunca tanıdık dostlarla vakit geçiriyorlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.8"
+    },
+    {
+      "id": "tt23734948",
+      "type": "series",
+      "name": "The Pendragon Cycle: Rise of the Merlin",
+      "poster": "https://image.tmdb.org/t/p/w500/wXfTsO7pqAqo94f0AHaas9rjBNh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt41278620",
-      "type": "series",
-      "name": "猫と竜",
-      "poster": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u02TXrpVxJXxbh9odWbrqbymPKC.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt27497393",
-      "type": "series",
-      "name": "Stuart Fails to Save the Universe",
-      "poster": "https://image.tmdb.org/t/p/w500/txj8ujTZwGUjpCdhCsQBnTlh4aS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-      "description": "Çizgi roman dükkânı sahibi Stuart Bloom, yanlışlıkla çoklu evren kıyametini başlatınca gerçekliği eski hâline getirmekle görevlendirilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt43650419",
-      "type": "series",
-      "name": "貸した魔力は【リボ払い】で強制徴収",
-      "poster": "https://image.tmdb.org/t/p/w500/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt41276828",
-      "type": "series",
-      "name": "花織さんは転生しても喧嘩がしたい",
-      "poster": "https://image.tmdb.org/t/p/w500/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt32604054",
-      "type": "series",
-      "name": "Sürekli Dizi: Kayıp Kasetler",
-      "poster": "https://image.tmdb.org/t/p/w500/bvZDxWM2uiDp15iVVhHHfvpOADm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "description": "İki yakın arkadaş olan Mordecai ve Rigby yerel bir parkta çalışırlar ve onlar için sıradan işler her zaman gerçek dışı bir kaosa dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.6"
-    },
-    {
-      "id": "tt42727894",
-      "type": "series",
-      "name": "ロメリア戦記",
-      "poster": "https://image.tmdb.org/t/p/w500/xOhx5KpSAlrEbqsu9TaCdmdIb72.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt35046984",
-      "type": "series",
-      "name": "月鳞绮纪",
-      "poster": "https://image.tmdb.org/t/p/w500/y5d81ViUlIBXxeEKsDAayxvEdAv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aiB8FUWA2suTybceLsOnfBWk8L6.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt27486290",
-      "type": "series",
-      "name": "Stranger Things: Sene 1985",
-      "poster": "https://image.tmdb.org/t/p/w500/nHgk5QOvPbMHNT3K4unaSrfj07B.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
-      "description": "Kış mevsimi. Hawkins. 1985. Sırlarla dolu bir kasabaya tekrar hoş geldiniz. Çok sevilen kahramanlarımız yeni gizemlerle ve tuhaflığın yepyeni bir türüyle karşı karşıya kalıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt38647911",
-      "type": "series",
-      "name": "透明男と人間女～そのうち夫婦になるふたり～",
-      "poster": "https://image.tmdb.org/t/p/w500/oTCfWdiHM43rAjNrht2Hq47pNoz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8DEkl9AyRl8mvyvIirCsVvyYAg8.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt36594331",
-      "type": "series",
-      "name": "Star Wars: Maul - Shadow Lord",
-      "poster": "https://image.tmdb.org/t/p/w500/fTfLd3s9yBNOzbFHD2aXvwEs93H.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
-      "description": "\"Klon Savaşları\" olaylarını izleyen dönemde Maul, İmparatorluk etkisinden uzak bir gezegende suç örgütünü yeniden kurmayı planlar. Bu yolculukta, amansız intikam arayışına ortak olabilecek, umudunu yitirmiş genç bir Jedi Padawan ile yolları kesişir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt38939446",
-      "type": "series",
-      "name": "Sparks of Tomorrow",
-      "poster": "https://image.tmdb.org/t/p/w500/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
-      "description": "Alternatif bir geçmişte uyumsuz bir ikili, Kyoto'nun duman içindeki sokaklarına elektriği getirecek kayıp kataloğu aramak için birlik olur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt41293157",
-      "type": "series",
-      "name": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
-      "poster": "https://image.tmdb.org/t/p/w500/yZHCMXL2xYS988rYxR1D8YrTzeD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iNhtAnOhqQjiw7NMHrWbUw8mh4w.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt38646634",
-      "type": "series",
-      "name": "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ はじまりの召喚士",
-      "poster": "https://image.tmdb.org/t/p/w500/9m8MgXfAHbR4ELxrsQR8w0b5NQM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gf62V8UBVBMFPpD9yI0UFvkFvq2.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt37729351",
-      "type": "series",
-      "name": "カナン様はあくまでチョロい",
-      "poster": "https://image.tmdb.org/t/p/w500/dtHxVfPw44U1FqODiIu3LTC2x0x.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mCJWUo6Np2y5daruzt7fhh5TiIA.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt43717420",
-      "type": "series",
-      "name": "The Vampire Lestat",
-      "poster": "https://image.tmdb.org/t/p/w500/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iw1knpC8Jg5davMn2MPxNVxBF8N.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt39122739",
-      "type": "series",
-      "name": "神の庭付き楠木邸",
-      "poster": "https://image.tmdb.org/t/p/w500/fZgfrsmBPFkZLmhVilfFjPDSsF6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cXPaWWolacjHHKYvLlpOQ0j8o0X.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt32140872",
-      "type": "series",
-      "name": "Star City",
-      "poster": "https://image.tmdb.org/t/p/w500/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg",
-      "description": "For All Mankind'dan esinlenen heyecan verici bir bölüme adım atın. Aynı alternatif tarih evreni ama bu kez Sovyetler'in bakış açısıyla. Ay yarışında her şeyi riske atan kozmonotların, mühendislerin ve istihbarat görevlilerinin yanında Demir Perde'nin ardına geçin.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt39123043",
@@ -507,48 +353,202 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt36290183",
+      "id": "tt39551330",
       "type": "series",
-      "name": "勇者のクズ",
-      "poster": "https://image.tmdb.org/t/p/w500/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1hS9huDDGeirdy1Regli71wo9ot.jpg",
+      "name": "ヤニねこ",
+      "poster": "https://image.tmdb.org/t/p/w500/m7AnmAtTDC5qfEp3BcLSSJerBzM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pKfEyF6LvtqeIv49uXJiZai5nQw.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "8.0"
     },
     {
-      "id": "tt27557289",
+      "id": "tt38939446",
       "type": "series",
-      "name": "The Boroughs",
-      "poster": "https://image.tmdb.org/t/p/w500/oKxBWbXmnWFO2Wh1QRTtshdfIRa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iftYIh1OjJb99EOTHIrDcx59zWb.jpg",
-      "description": "Görünüşte kusursuz olan bir huzurevinde yaşayan bir grup beklenmedik kahraman, dünya dışı bir tehdidin sahip olmadıkları tek şeyi, yani zamanlarını çalmasını engellemelidir.",
+      "name": "Sparks of Tomorrow",
+      "poster": "https://image.tmdb.org/t/p/w500/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fx5JyhFvPn1GSm5ITtNNM6hmpUa.jpg",
+      "description": "Alternatif bir geçmişte uyumsuz bir ikili, Kyoto'nun duman içindeki sokaklarına elektriği getirecek kayıp kataloğu aramak için birlik olur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt38049145",
+      "id": "tt27497393",
       "type": "series",
-      "name": "さよならララ",
-      "poster": "https://image.tmdb.org/t/p/w500/b6MTa4eZA9uQBEBeSRnGXLjutc5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2ZiCNiuOiUGfAF0j73RI8DX1Z1N.jpg",
+      "name": "Stuart Fails to Save the Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/txj8ujTZwGUjpCdhCsQBnTlh4aS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "description": "Çizgi roman dükkânı sahibi Stuart Bloom, yanlışlıkla çoklu evren kıyametini başlatınca gerçekliği eski hâline getirmekle görevlendirilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt27486290",
+      "type": "series",
+      "name": "Stranger Things: Sene 1985",
+      "poster": "https://image.tmdb.org/t/p/w500/nHgk5QOvPbMHNT3K4unaSrfj07B.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
+      "description": "Kış mevsimi. Hawkins. 1985. Sırlarla dolu bir kasabaya tekrar hoş geldiniz. Çok sevilen kahramanlarımız yeni gizemlerle ve tuhaflığın yepyeni bir türüyle karşı karşıya kalıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt35046984",
+      "type": "series",
+      "name": "月鳞绮纪",
+      "poster": "https://image.tmdb.org/t/p/w500/y5d81ViUlIBXxeEKsDAayxvEdAv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aiB8FUWA2suTybceLsOnfBWk8L6.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt43650419",
+      "type": "series",
+      "name": "貸した魔力は【リボ払い】で強制徴収",
+      "poster": "https://image.tmdb.org/t/p/w500/jPItUZ3PnbkGii2JS0QCeyNgLxt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt32604054",
+      "type": "series",
+      "name": "Sürekli Dizi: Kayıp Kasetler",
+      "poster": "https://image.tmdb.org/t/p/w500/bvZDxWM2uiDp15iVVhHHfvpOADm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
+      "description": "İki yakın arkadaş olan Mordecai ve Rigby yerel bir parkta çalışırlar ve onlar için sıradan işler her zaman gerçek dışı bir kaosa dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.6"
+    },
+    {
+      "id": "tt39122739",
+      "type": "series",
+      "name": "神の庭付き楠木邸",
+      "poster": "https://image.tmdb.org/t/p/w500/fZgfrsmBPFkZLmhVilfFjPDSsF6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cXPaWWolacjHHKYvLlpOQ0j8o0X.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt38646634",
+      "type": "series",
+      "name": "ヘルモード ～やり込み好きのゲーマーは廃設定の異世界で無双する～ はじまりの召喚士",
+      "poster": "https://image.tmdb.org/t/p/w500/9m8MgXfAHbR4ELxrsQR8w0b5NQM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gf62V8UBVBMFPpD9yI0UFvkFvq2.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt33078239",
+      "id": "tt38647635",
       "type": "series",
-      "name": "Eternally Yours",
-      "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "name": "エリスの聖杯",
+      "poster": "https://image.tmdb.org/t/p/w500/1rwm3nle6jWdJSQbe2TX7NxwHFY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jK9HlovnISpiraw75B0o6qxlMbw.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt43691383",
+      "type": "series",
+      "name": "転生ゴブリンだけど質問ある？",
+      "poster": "https://image.tmdb.org/t/p/w500/3EMDTHdIMRRKbNCjTkAGg1hMiCG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt43691408",
+      "type": "series",
+      "name": "世界最強の魔女、始めました",
+      "poster": "https://image.tmdb.org/t/p/w500/kiEzCgnCMTiYP5nhgcv2njstWTf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bM9pGax5PQCvipy7zifscXsVJ8Z.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt36594331",
+      "type": "series",
+      "name": "Star Wars: Maul - Shadow Lord",
+      "poster": "https://image.tmdb.org/t/p/w500/fTfLd3s9yBNOzbFHD2aXvwEs93H.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
+      "description": "\"Klon Savaşları\" olaylarını izleyen dönemde Maul, İmparatorluk etkisinden uzak bir gezegende suç örgütünü yeniden kurmayı planlar. Bu yolculukta, amansız intikam arayışına ortak olabilecek, umudunu yitirmiş genç bir Jedi Padawan ile yolları kesişir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt37729351",
+      "type": "series",
+      "name": "カナン様はあくまでチョロい",
+      "poster": "https://image.tmdb.org/t/p/w500/dtHxVfPw44U1FqODiIu3LTC2x0x.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mCJWUo6Np2y5daruzt7fhh5TiIA.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt39113208",
+      "type": "series",
+      "name": "鬼の花嫁",
+      "poster": "https://image.tmdb.org/t/p/w500/oZHzniVRilau9vY7mOe36smC09T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o2BUR8LQAVu7oRp76v7jH7ZWpOk.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt39443204",
+      "type": "series",
+      "name": "ここは俺に任せて先に行けと言ってから10年がたったら伝説になっていた。",
+      "poster": "https://image.tmdb.org/t/p/w500/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ttcHr50V6A4JNKUlkIhhLsX9c04.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt40547960",
+      "type": "series",
+      "name": "女神『異世界転生何になりたいですか』俺『勇者の肋骨で』",
+      "poster": "https://image.tmdb.org/t/p/w500/cMWbu2oD199St13sQEIxBMGzPHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zheGPQDo6pOM4Dg1sE6GB246Usp.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt41276828",
+      "type": "series",
+      "name": "花織さんは転生しても喧嘩がしたい",
+      "poster": "https://image.tmdb.org/t/p/w500/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rGpovV6h1XSyksXyHRn0zzQNW8V.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
     }
   ]
 }

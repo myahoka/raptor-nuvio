@@ -34,17 +34,6 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://image.tmdb.org/t/p/w500/ah7Flh6FSq8WWxMkzRlazSFp2AX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.9"
-    },
-    {
       "id": "tt36849871",
       "type": "series",
       "name": "Marshals",
@@ -133,50 +122,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt36122656",
-      "type": "series",
-      "name": "Wylde Pak Ailesi",
-      "poster": "https://image.tmdb.org/t/p/w500/mpXrwjDBwDaU9g9wAF0IY9hDDAp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/asUoYapHJK4ndaH1Znj8ifzqt8X.jpg",
-      "description": "Lily ve Jack, yaz tatillerini birlikte geçirmek zorunda kalan üvey kardeşlerdir ve hem yeni aile dinamiklerine uyum sağlamayı öğrenmeli hem de Wylde Pak ailesinin kaotik evcil hayvan bakım işine yardımcı olmalıdırlar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tmdb:283846",
-      "type": "series",
-      "name": "Į sveikatą!",
-      "poster": "https://image.tmdb.org/t/p/w500/bonSiLZ9ISCx5MwTVPBsAUMlskU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n15ijRKa999R7yQkeBMSjd208VN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt40476444",
-      "type": "series",
-      "name": "Garfield",
-      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt32268798",
-      "type": "series",
-      "name": "Hollywood Squares",
-      "poster": "https://image.tmdb.org/t/p/w500/ndaQ2k2iTz4Gp29OKEnsJk9L8b9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nuHRZ7HyyB3Z8vw7kRQXDz9aDRR.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.4"
-    },
-    {
       "id": "tt33078239",
       "type": "series",
       "name": "Eternally Yours",
@@ -243,17 +188,6 @@
       "imdbRating": "8.9"
     },
     {
-      "id": "tt41814550",
-      "type": "series",
-      "name": "NCIS: New York",
-      "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt33078075",
       "type": "series",
       "name": "DMV",
@@ -276,28 +210,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt44082819",
-      "type": "series",
-      "name": "Who the Hell Is Hamish?",
-      "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt35926686",
-      "type": "series",
-      "name": "It Gets Worse",
-      "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt36825547",
       "type": "series",
       "name": "Tyler Perry's Divorced Sistas",
@@ -307,17 +219,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt21063508",
-      "type": "series",
-      "name": "Super Duper Bunny League",
-      "poster": "https://image.tmdb.org/t/p/w500/giZgqdjJ5UZ44s7TkttUcVv00Dh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zmPgMueIUN5yqPbl5ISc6aAU20q.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.7"
     },
     {
       "id": "tt32132697",
@@ -342,17 +243,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt36852013",
-      "type": "series",
-      "name": "Harlan Coben's Final Twist",
-      "poster": "https://image.tmdb.org/t/p/w500/qwUeHTIRGKWZr2rnpqSh21PvMLS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.2"
-    },
-    {
       "id": "tt32149571",
       "type": "series",
       "name": "Golden Axe",
@@ -362,6 +252,138 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt32778097",
+      "type": "series",
+      "name": "Coldwater",
+      "poster": "https://image.tmdb.org/t/p/w500/oguBhjxw7hwwCyq2G4ujFRy6kbX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yufA0LfNVYYFApA07cgs3V45yJK.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt35562988",
+      "type": "series",
+      "name": "The Guest",
+      "poster": "https://image.tmdb.org/t/p/w500/amPFS0P9eZSgu23mmNTZS8cpnHF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tdUxBzgtMeEbFa9hgbrq4PIT6mU.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://image.tmdb.org/t/p/w500/ah7Flh6FSq8WWxMkzRlazSFp2AX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qkwz8uBrGgESbw8J6ujmtwSVs2w.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt36122656",
+      "type": "series",
+      "name": "Wylde Pak Ailesi",
+      "poster": "https://image.tmdb.org/t/p/w500/mpXrwjDBwDaU9g9wAF0IY9hDDAp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/asUoYapHJK4ndaH1Znj8ifzqt8X.jpg",
+      "description": "Lily ve Jack, yaz tatillerini birlikte geçirmek zorunda kalan üvey kardeşlerdir ve hem yeni aile dinamiklerine uyum sağlamayı öğrenmeli hem de Wylde Pak ailesinin kaotik evcil hayvan bakım işine yardımcı olmalıdırlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.9"
+    },
+    {
+      "id": "tmdb:283846",
+      "type": "series",
+      "name": "Į sveikatą!",
+      "poster": "https://image.tmdb.org/t/p/w500/bonSiLZ9ISCx5MwTVPBsAUMlskU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n15ijRKa999R7yQkeBMSjd208VN.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt40476444",
+      "type": "series",
+      "name": "Garfield",
+      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt32268798",
+      "type": "series",
+      "name": "Hollywood Squares",
+      "poster": "https://image.tmdb.org/t/p/w500/ndaQ2k2iTz4Gp29OKEnsJk9L8b9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nuHRZ7HyyB3Z8vw7kRQXDz9aDRR.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "4.4"
+    },
+    {
+      "id": "tt41814550",
+      "type": "series",
+      "name": "NCIS: New York",
+      "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt44082819",
+      "type": "series",
+      "name": "Who the Hell Is Hamish?",
+      "poster": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt35926686",
+      "type": "series",
+      "name": "It Gets Worse",
+      "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lwPDW0D2m5GiUSE8MR1sqlIoh4a.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt21063508",
+      "type": "series",
+      "name": "Super Duper Bunny League",
+      "poster": "https://image.tmdb.org/t/p/w500/giZgqdjJ5UZ44s7TkttUcVv00Dh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zmPgMueIUN5yqPbl5ISc6aAU20q.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt36852013",
+      "type": "series",
+      "name": "Harlan Coben's Final Twist",
+      "poster": "https://image.tmdb.org/t/p/w500/qwUeHTIRGKWZr2rnpqSh21PvMLS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cWpmxJNlQWOVF2wPH4TjzIozRZ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.2"
     },
     {
       "id": "tt31598078",
@@ -408,17 +430,6 @@
       "imdbRating": "5.2"
     },
     {
-      "id": "tt32778097",
-      "type": "series",
-      "name": "Coldwater",
-      "poster": "https://image.tmdb.org/t/p/w500/oguBhjxw7hwwCyq2G4ujFRy6kbX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yufA0LfNVYYFApA07cgs3V45yJK.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt33400507",
       "type": "series",
       "name": "Ghosts Australia",
@@ -450,17 +461,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt35562988",
-      "type": "series",
-      "name": "The Guest",
-      "poster": "https://image.tmdb.org/t/p/w500/amPFS0P9eZSgu23mmNTZS8cpnHF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tdUxBzgtMeEbFa9hgbrq4PIT6mU.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt32305967",

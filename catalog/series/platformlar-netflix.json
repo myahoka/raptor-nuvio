@@ -27,7 +27,7 @@
       "type": "series",
       "name": "The Body",
       "poster": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "description": "Cadılar Bayramı gecesinde bir kabul töreni kâbusa dönünce, kızlardan oluşan bir dans grubu manevi suçluluk duygusunun, şeytani arzuların ve tekinsiz hayallerin içine sürüklenir.",
       "genres": [],
       "releaseInfo": "2026",
@@ -67,6 +67,17 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt39123061",
+      "type": "series",
+      "name": "氷の城壁",
+      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "description": "Atlatamadığı kötü anıların ağırlığı altında ezilen lise öğrencisi Koyuki Hikawa, herkesle arasına mesafe koyar. Ardından okuldaki üç arkadaşı onu kabuğundan çıkarmayı başarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
       "id": "tt47021035",
       "type": "series",
       "name": "Cunk on Cinema",
@@ -89,17 +100,6 @@
       "imdbRating": "9.3"
     },
     {
-      "id": "tt39973316",
-      "type": "series",
-      "name": "Sonra Gözler Görür",
-      "poster": "https://image.tmdb.org/t/p/w500/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
-      "description": "Cesur bir gazetecinin önüne düşen cinayet dosyasıyla sakin bir kasabanın kördüğüm olmuş bağları ve gömülü sırları birer birer çözülmeye başlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.1"
-    },
-    {
       "id": "tt39395275",
       "type": "series",
       "name": "ドラゴンボール超 ビルス",
@@ -111,17 +111,6 @@
       "imdbRating": "9.6"
     },
     {
-      "id": "tt39123061",
-      "type": "series",
-      "name": "氷の城壁",
-      "poster": "https://image.tmdb.org/t/p/w500/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt39201866",
       "type": "series",
       "name": "100 Days of Deception",
@@ -131,17 +120,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.9"
-    },
-    {
-      "id": "tt36634761",
-      "type": "series",
-      "name": "Unaccustomed Earth",
-      "poster": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg",
-      "description": "Fedakâr bir anne ve ailesi, sağlık sorunları nedeniyle ABD'ye dönmek zorunda kalınca buradaki Hint-Amerikan çevresini sarsan gizli kalmış arzularla yüzleşir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt37433759",
@@ -166,17 +144,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt35609216",
-      "type": "series",
-      "name": "国民クイズ",
-      "poster": "https://image.tmdb.org/t/p/w500/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.3"
-    },
-    {
       "id": "tt42127457",
       "type": "series",
       "name": "Agent Kim Reactivated",
@@ -186,17 +153,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.4"
-    },
-    {
-      "id": "tt36596607",
-      "type": "series",
-      "name": "The Melody of Love",
-      "poster": "https://image.tmdb.org/t/p/w500/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-      "description": "Gözlerden uzak yaşayan efsanevi müzisyen Yue Yangyang ile gizli bir müzik ruhu olan Shao Yi, kutsal müzik ruhlarını bir araya getirme arayışında beklenmedik müttefikler haline gelirler. Rekabetlerle yüzleşip sırları açığa çıkarırken, çıktıkları bu yolculuk, ilahi notalara ait efsanevi ezgileri gün yüzüne çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
     },
     {
       "id": "tt26471411",
@@ -265,17 +221,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt47963072",
-      "type": "series",
-      "name": "기프트",
-      "poster": "https://image.tmdb.org/t/p/w500/jqHyLazMYJ370X4zoOfhFjhwfVt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt43613803",
       "type": "series",
       "name": "Fool Night",
@@ -328,7 +273,7 @@
       "description": "Mütevazı A-Chou, tıpatıp benzediği zengin bir vârisin kimliğine bürünür ve ağır hasta durumdaki bir soyluyla evlendirilir. Ancak bu yeni hayatı sürdürmek çok tehlikeli olacaktır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt31806037",
@@ -460,7 +405,7 @@
       "description": "1900'lerin başında Londra'da, ünlü bir sanat okuluna kaydolan genç bir Japon kadın, yetenekli sınıf arkadaşıyla olan rekabetinin aşka dönüşmesi karşısında şaşkına döner.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "imdbRating": "8.9"
     },
     {
       "id": "tmdb:286801",
@@ -507,17 +452,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt39390491",
-      "type": "series",
-      "name": "Alicia'nın Kanunları",
-      "poster": "https://image.tmdb.org/t/p/w500/lTCIPNTaNfPH0W0QYpDSkE6z2hB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
-      "description": "İlmek ilmek ördüğü hayatı darmadağın olunca avukatlığa geri dönen Alicia, kariyerini yeniden inşa etmenin aynı zamanda kendini de baştan yaratmak olduğunu keşfeder.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt37532356",
       "type": "series",
       "name": "Yomi no Tsugai",
@@ -529,17 +463,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt49276654",
-      "type": "series",
-      "name": "LOST10",
-      "poster": "https://image.tmdb.org/t/p/w500/7uNny81R25IPRLyJrNgjnSJHwSR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/blB4qv0LlOUriouoPqkFJlLe6Ki.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt35934755",
       "type": "series",
       "name": "Below",
@@ -549,6 +472,83 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt38797595",
+      "type": "series",
+      "name": "あかね噺",
+      "poster": "https://image.tmdb.org/t/p/w500/wqpVouqT0vX8CQ0hO3DUdDQbZcP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6QwDoRZ7tiRXeMlsYtNto5sSMUg.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt38828946",
+      "type": "series",
+      "name": "Benim Asil Düşmanım",
+      "poster": "https://image.tmdb.org/t/p/w500/rYLQbyIvbEd0lF84iXrx7CbPcBB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/p1ntnKJwn1URGv1xpU6NN33Y11O.jpg",
+      "description": "Adı bilinmeyen bir oyuncu olan Sin Seo Ri, Joseon döneminin ün salmış ölümcül bir kadının ruhu tarafından ele geçirilince zalim bir karaktere dönüşür. Bir zamanlar ülkenin baştan çıkarıcısı olarak anılan, en yüksek rütbeli saray cariyelerinden biri olan bu kadın, zehirle idama çarptırılmıştır. Ancak ruhu 21. yüzyıla savrulur ve burada bambaşka bir hayat kurmaya başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt38201910",
+      "type": "series",
+      "name": "BAKI-DOU: The Invincible Samurai",
+      "poster": "https://image.tmdb.org/t/p/w500/frtzbwANetYd0M4zdrZ5gx0E89q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1M8uW8o6fdDaa3zqmBD2UUKu0VZ.jpg",
+      "description": "Baki ve Yer Altı Arenası'nın en güçlü dövüşçüleri, Japonya'nın tarihî bir tehdit niteliğindeki en büyük samurayı olan ve yeniden dirilen Musashi Miyamoto ile karşı karşıya gelir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt27550719",
+      "type": "series",
+      "name": "The Hawk",
+      "poster": "https://image.tmdb.org/t/p/w500/6XCbqv7t0rYE2U1jzjh52fBxczj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
+      "description": "Kariyerinin son düzlüğüne giren golf efsanesi Lonnie \"The Hawk\" Hawkins, son bir büyük şampiyonluğun peşine düşerken sevdiği herkesi de bu kaosun içine sürükler.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt15716776",
+      "type": "series",
+      "name": "Devil May Cry",
+      "poster": "https://image.tmdb.org/t/p/w500/mX9tqfpjqwreONJHhap7SnSSowe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg",
+      "description": "İyiyle kötünün destansı mücadelesinde dünyayı ancak şeytani bir yakışıklılığa sahip iblis avcısı kurtarabilir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt30826447",
+      "type": "series",
+      "name": "Dört Mevsim",
+      "poster": "https://image.tmdb.org/t/p/w500/5ygPxb8wPZsomrqTAgoh9mB3oQB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xJATsbyFLf4LMtJBOco08RNxqPE.jpg",
+      "description": "Üç evli çiftin uzun yıllara dayanan dostluğu, çiftlerden birinin boşanmasıyla sınanır ve üç ayda bir yaptıkları hafta sonu kaçamakları karmaşık bir hâl alır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt27995114",
+      "type": "series",
+      "name": "Dept. Q",
+      "poster": "https://image.tmdb.org/t/p/w500/8WdxigrmISyE84bxViHDX2hTI4T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wIoxMHbyUJnx5Fm9tI26hIYGI1D.jpg",
+      "description": "Küstah ama zeki bir polis, emniyette kurulan yeni bir departmanın başına getirilir ve aykırı tiplerden oluşan alışılmadık bir ekiple Edinburgh'daki çözülmemiş vakaları araştırır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
     }
   ]
 }

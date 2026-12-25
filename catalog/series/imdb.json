@@ -155,17 +155,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt8050756",
-      "type": "series",
-      "name": "Baykuş Evi",
-      "poster": "https://image.tmdb.org/t/p/w500/cq2potjBjJ7WiaQJcqJU63zdLJL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bGqKaVROpz7pWUNuBxgU8hbcXYn.jpg",
-      "description": "Luz Noceda, sıradan bir kızdır. Okulda fazla yaramazlık yaptığı için annesi onu akıl kampına yollamıştır. Annesi ona hayal ürünü kitapları bırakmasını söyler. O da annesini kandırmak için kitabı çöpe atar. Ancak tam kitabı geri alacakkken küçük bir baykuş kitabı çalar. O baykuşun peşinden giderken fark etmeden bir kulübeye girer ve Kaynayan Adalar adlı fantastik bir dünyaya adım atar ve orada Baykuş Kadın lakaplı Edalyn Clawthorne adlı bir cadı ile tanışır.",
-      "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt0481256",
       "type": "series",
       "name": "Hajime no Ippo: The Fighting!",
@@ -174,6 +163,17 @@
       "description": "Makunouchi Ippo Japonya'da sıradan bir lise öğrencisidir. Okuldan uzakta geçirdiği zamanın çoğunu annesinin aile işini yürütmesine yardım derek geçirdiğinden, çoğu genç gibi genç yıllarının tadını çıkaramıyor. Okulda her zaman zorbalık için bir hedef (aile balıkçılık işi ona belirgin bir koku verir), Ippo'nun hayatı zorluklardan biridir. Bu okul sonrası zorbalık seanslarından biri, Takamura adlı bir boksör tarafından kurtarıldığı için Ippo'nun hayatını daha iyiye çevirir. Takamura'nın izinden gitmeye ve boksör olmak için antrenman yapmaya karar verir, yaşam yönünü ve amacını verir. Ippo'nun pugilistic hünerini mükemmelleştirme yolu daha yeni başlıyor...",
       "genres": [],
       "releaseInfo": "2000",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "Baykuş Evi",
+      "poster": "https://image.tmdb.org/t/p/w500/cq2potjBjJ7WiaQJcqJU63zdLJL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bGqKaVROpz7pWUNuBxgU8hbcXYn.jpg",
+      "description": "Luz Noceda, sıradan bir kızdır. Okulda fazla yaramazlık yaptığı için annesi onu akıl kampına yollamıştır. Annesi ona hayal ürünü kitapları bırakmasını söyler. O da annesini kandırmak için kitabı çöpe atar. Ancak tam kitabı geri alacakkken küçük bir baykuş kitabı çalar. O baykuşun peşinden giderken fark etmeden bir kulübeye girer ve Kaynayan Adalar adlı fantastik bir dünyaya adım atar ve orada Baykuş Kadın lakaplı Edalyn Clawthorne adlı bir cadı ile tanışır.",
+      "genres": [],
+      "releaseInfo": "2020",
       "imdbRating": "8.7"
     },
     {
@@ -196,6 +196,17 @@
       "description": "İki düşman Londra suç ailesi olan Harrigan’lar ve Stevenson’lar arasında, imparatorlukları yıkma ve hayatları mahvetme tehdidi oluşturan öl ya da öldür savaşında güç ele geçirilmeyi bekliyor. Çatışmanın ortasında kalan ve tehlikeli olduğu kadar yakışıklı da olan ’çözümleyici’ Harry Da Souza, karşıt güçler çarpıştığında sadakatin nerede yattığını çok iyi biliyor. Krallıklar karşı karşıya gelirken, sınırlar aşılacak ve tek kurtuluş garantisi var: Her şeyin üstünde aile.",
       "genres": [],
       "releaseInfo": "2025",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0965547",
+      "type": "series",
+      "name": "Slam Dunk",
+      "poster": "https://image.tmdb.org/t/p/w500/nmmOKeydeeO4TKucpvyMA2o6gdD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eklM8HZeGKB5KMKRqkuff0yW0Oq.jpg",
+      "description": "Hanamichi Sakuragi, sürekli kavga eden, sürekli aşık olan ve de sürekli ret edilen, liseli bıçkın bir delikanlıdır. En son aşık olduğu Haruko Akagi, tarafından da ret edilir. Ama Haruko, Hanamichi’yi neden ret ettiğinin açıklamasını da yapar. Basketbol klübünden biriyle çıkmak istemektedir. Sevdiği kızın kalbini kazanmak ve onunla çıkmak için, o zamana kadar amatör olarak yaptığı dövüş sporlarından başka sporla ilgilenmemiş Hanamichi, basketbol klübüne katılmaya karar verir.",
+      "genres": [],
+      "releaseInfo": "1993",
       "imdbRating": "8.7"
     },
     {
@@ -276,17 +287,6 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt6922826",
-      "type": "series",
-      "name": "İlk 11",
-      "poster": "https://image.tmdb.org/t/p/w500/d4vPg3QsTJJh6C5MHARTb5CyqOu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yLyKDdCqSuUXWhAW3TtoXTvmpHo.jpg",
-      "description": "Dizi, Buenos Aires'in prestijli Spor Akademik Enstitüsü'nden (IAD) aldığı bursla, okulun ünlü amatör takımı Los Halcones Dorados'ta oynama hayalini ve aynı zamanda profesyonel bir futbolcu olma arzusunu gerçekleştirecek olan futbol tutkunu genç Gabo'nun etrafında şekilleniyor.",
-      "genres": [],
-      "releaseInfo": "2017",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt9335498",
       "type": "series",
       "name": "İblis Keser",
@@ -295,6 +295,17 @@
       "description": "Bir iblis saldırısında ailesi katledilen ve kız kardeşi lanetlenen Tanjiro, laneti kaldırmanın bir yolunu bulmak ve intikam almak için tehlikeli bir yolculuğa çıkar.",
       "genres": [],
       "releaseInfo": "2019",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt6922826",
+      "type": "series",
+      "name": "İlk 11",
+      "poster": "https://image.tmdb.org/t/p/w500/d4vPg3QsTJJh6C5MHARTb5CyqOu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yLyKDdCqSuUXWhAW3TtoXTvmpHo.jpg",
+      "description": "Dizi, Buenos Aires'in prestijli Spor Akademik Enstitüsü'nden (IAD) aldığı bursla, okulun ünlü amatör takımı Los Halcones Dorados'ta oynama hayalini ve aynı zamanda profesyonel bir futbolcu olma arzusunu gerçekleştirecek olan futbol tutkunu genç Gabo'nun etrafında şekilleniyor.",
+      "genres": [],
+      "releaseInfo": "2017",
       "imdbRating": "8.6"
     },
     {
@@ -331,17 +342,6 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt0096686",
-      "type": "series",
-      "name": "らんま1/2",
-      "poster": "https://image.tmdb.org/t/p/w500/qb1R5iLZcjIgdDIfXFQXmJadQPI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dI2O0d5Dkk8tpuTvCkUKQw3LNMv.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1989",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt0799922",
       "type": "series",
       "name": "Waverly Büyücüleri",
@@ -350,6 +350,17 @@
       "description": "Waverly Büyücüleri, 12 Ekim 2007’den 6 Ekim 2012’ye kadar Disney Channel’da yayınlanan bir Amerikan sitkomudur. Dizi Todd J. Greenwald tarafından yaratılmıştır, başrollerinde olan Selena Gomez, David Henrie ve Jake T. Austin sihirli güçleriyle Aile Büyücüsü olmak için birbirleriyle rakip olan üç büyücü kardeşi canlandırmaktadırlar. Ayrıca kadroda Jennifer Stone, María Canals Barrera ve David DeLuise de vardır.",
       "genres": [],
       "releaseInfo": "2007",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0185906",
+      "type": "series",
+      "name": "Kardeşler Takımı",
+      "poster": "https://image.tmdb.org/t/p/w500/pGzV187ogXzgJrvPRy2YPi29ofH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
+      "description": "2. Dünya Savaşı'nı anlatan en başarılı TV dizisi olarak gösterilen Kardeşler Takımı, askerler arasındaki görev duygusu, dostluk, güveni son derece etkileyici sahnelerle sergileyen bir cesaret öyküsü.\n\nBand of Brothers / Kardeşler Takımı, tarihçi ve biografçı Stephen Ambrose tarafından yazılan aynı adlı romanından uyarlanan, II. Dünya Savaşı temalı, 10 bölümlük televizyon dizisi serisidir. Ortak yapımcılığını, Akademi Ödüllü Er Ryan'ı Kurtarmak filminde beraber çalışan Steven Spielberg ve Tom Hanks üstlenmiştir.\n\nDizi, II. Dünya Savaşı sırasında Amerikan ordusunun 506. Alay'ın 101. Hava Gücüne bağlı Easy Bölüğü askerlerinin yaşadıkları tecrübeler esas alınarak kurgulanmıştır. Dizi, öncelikle askerlerin temel eğitim aldığı Georgia'daki Toccoa kampından başlamıştır. Devamında ise Normandiya Çıkarması, Operasyon Market Garden ve savaşın sonunda doğru gerçekleşen Bastogne Savaşı ile sona ermiştir.\n\nDizideki olaylar Ambrose'nin Easy Bölüğünden hayatta olanlar ile gerçekleştirdiği bire bir röportajlar ile şekillendirilmiştir. Ayrıca savaş sonrası hayatta kalmayı başaran askerlerin yazdıkları kitaplardan da yararlanılmıştır.",
+      "genres": [],
+      "releaseInfo": "2001",
       "imdbRating": "8.6"
     },
     {
@@ -364,14 +375,14 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt0185906",
+      "id": "tt0096686",
       "type": "series",
-      "name": "Kardeşler Takımı",
-      "poster": "https://image.tmdb.org/t/p/w500/pGzV187ogXzgJrvPRy2YPi29ofH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
-      "description": "2. Dünya Savaşı'nı anlatan en başarılı TV dizisi olarak gösterilen Kardeşler Takımı, askerler arasındaki görev duygusu, dostluk, güveni son derece etkileyici sahnelerle sergileyen bir cesaret öyküsü.\n\nBand of Brothers / Kardeşler Takımı, tarihçi ve biografçı Stephen Ambrose tarafından yazılan aynı adlı romanından uyarlanan, II. Dünya Savaşı temalı, 10 bölümlük televizyon dizisi serisidir. Ortak yapımcılığını, Akademi Ödüllü Er Ryan'ı Kurtarmak filminde beraber çalışan Steven Spielberg ve Tom Hanks üstlenmiştir.\n\nDizi, II. Dünya Savaşı sırasında Amerikan ordusunun 506. Alay'ın 101. Hava Gücüne bağlı Easy Bölüğü askerlerinin yaşadıkları tecrübeler esas alınarak kurgulanmıştır. Dizi, öncelikle askerlerin temel eğitim aldığı Georgia'daki Toccoa kampından başlamıştır. Devamında ise Normandiya Çıkarması, Operasyon Market Garden ve savaşın sonunda doğru gerçekleşen Bastogne Savaşı ile sona ermiştir.\n\nDizideki olaylar Ambrose'nin Easy Bölüğünden hayatta olanlar ile gerçekleştirdiği bire bir röportajlar ile şekillendirilmiştir. Ayrıca savaş sonrası hayatta kalmayı başaran askerlerin yazdıkları kitaplardan da yararlanılmıştır.",
+      "name": "らんま1/2",
+      "poster": "https://image.tmdb.org/t/p/w500/qb1R5iLZcjIgdDIfXFQXmJadQPI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dI2O0d5Dkk8tpuTvCkUKQw3LNMv.jpg",
+      "description": "",
       "genres": [],
-      "releaseInfo": "2001",
+      "releaseInfo": "1989",
       "imdbRating": "8.6"
     },
     {
@@ -463,23 +474,23 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt3895150",
-      "type": "series",
-      "name": "Your Lie in April",
-      "poster": "https://image.tmdb.org/t/p/w500/rRjfH3ckTYz8z8aSkJshFL4VyK9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x6jWDL4H9TaBLGEvyej0qKiirBU.jpg",
-      "description": "Piano dahisi Arima Kousei, çocuk müzisyenler yarışmasını kazandıktan sonra herkes onun adını öğrenmiştir. Fakat; ona en çok destek veren annesinin ölümünden sonra zihinsel ve duygusal bir çöküş yaşayan Kousei, artık kendi piyanosunun sesini bile duyamaz olmuştur. Bu olayın üstünden iki sene geçtikten sonra bile, piyanoya dokunamayan Kousei, bütün yaşamını böyle gideceğini düşünürken tanıştığı bir kız her şeyi değiştirecektir.\n\nBaşına buyruk bir kemancı olan Miyazono Kaori, Kousei’nin müzik hayatına geri dönmesine yardım eder ve onu alışık olmadığı bir stilin içine sürükleyerek yeni şeyler keşfetmesini sağlar.\n\nHikâyemiz, ikilinin ve arkadaşlarının müzik ile yaşadıkları maceraları konu alıyor.\n\nAynı adlı mangasından uyarlanmıştır.",
-      "genres": [],
-      "releaseInfo": "2014",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt3718778",
       "type": "series",
       "name": "Bahçe Duvarının Ötesinde",
       "poster": "https://image.tmdb.org/t/p/w500/j22YBQrA9lTeEAj3OnuOADbWUQD.jpg",
       "background": "https://image.tmdb.org/t/p/w780/hozufHEzqIRpqJrlyGDqnsyFrAQ.jpg",
       "description": "İki kardeş, Wirt ve Greg, kendilerini Bilinmeyenler'de kaybolmuş bulurlar; tuhaf bir orman zamanla sürükleniyor. Wirt ve Greg, bilge, yaşlı bir Ormancı ve Beatrice adında huysuz bir mavi kuşun yardımıyla, eve dönüş yolunu bulma umuduyla bu garip ülkeyi dolaşmak zorundadır. Ormanda yolculuklarında sürprizler ve engellerle karşılaştıklarında onlara katılın.",
+      "genres": [],
+      "releaseInfo": "2014",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt3895150",
+      "type": "series",
+      "name": "Your Lie in April",
+      "poster": "https://image.tmdb.org/t/p/w500/rRjfH3ckTYz8z8aSkJshFL4VyK9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x6jWDL4H9TaBLGEvyej0qKiirBU.jpg",
+      "description": "Piano dahisi Arima Kousei, çocuk müzisyenler yarışmasını kazandıktan sonra herkes onun adını öğrenmiştir. Fakat; ona en çok destek veren annesinin ölümünden sonra zihinsel ve duygusal bir çöküş yaşayan Kousei, artık kendi piyanosunun sesini bile duyamaz olmuştur. Bu olayın üstünden iki sene geçtikten sonra bile, piyanoya dokunamayan Kousei, bütün yaşamını böyle gideceğini düşünürken tanıştığı bir kız her şeyi değiştirecektir.\n\nBaşına buyruk bir kemancı olan Miyazono Kaori, Kousei’nin müzik hayatına geri dönmesine yardım eder ve onu alışık olmadığı bir stilin içine sürükleyerek yeni şeyler keşfetmesini sağlar.\n\nHikâyemiz, ikilinin ve arkadaşlarının müzik ile yaşadıkları maceraları konu alıyor.\n\nAynı adlı mangasından uyarlanmıştır.",
       "genres": [],
       "releaseInfo": "2014",
       "imdbRating": "8.6"
@@ -518,17 +529,6 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt10638036",
-      "type": "series",
-      "name": "Heartstopper",
-      "poster": "https://image.tmdb.org/t/p/w500/wJJt1HG62h3WoGnLcRIbO2nNNkg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
-      "description": "Bu dizi, T.C. Aile ve Sosyal Hizmetler Bakanlığı Muzır Neşriyat Kurulunca küçükler için uygun olmadığı karara bağlanan “Kalp Çarpıntısı” kitabından uyarlanmıştır.",
-      "genres": [],
-      "releaseInfo": "2022",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt0412142",
       "type": "series",
       "name": "House, M.D.",
@@ -540,15 +540,15 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt10166602",
+      "id": "tt10638036",
       "type": "series",
-      "name": "Love, Victor",
-      "poster": "https://image.tmdb.org/t/p/w500/pcT1vivabBnBk0tZgVBO1I8aK75.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kCwltJmhhXkFoTr0XNnmOREVcBj.jpg",
-      "description": "Dizi, Creekwood Lisesi'nde yeni bir öğrenci olan Victor'un kendini keşfetme yolculuğunu, evde yaşadığı zorlukları, yeni bir şehre alışmasını ve cinsel yönelimiyle mücadele edişini konu alır. Her şey üst üste gelir, lisenin iniş ve yokuşlarında ona yol göstermesi için Simon'dan yardım ister.",
+      "name": "Heartstopper",
+      "poster": "https://image.tmdb.org/t/p/w500/wJJt1HG62h3WoGnLcRIbO2nNNkg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+      "description": "Bu dizi, T.C. Aile ve Sosyal Hizmetler Bakanlığı Muzır Neşriyat Kurulunca küçükler için uygun olmadığı karara bağlanan “Kalp Çarpıntısı” kitabından uyarlanmıştır.",
       "genres": [],
-      "releaseInfo": "2020",
-      "imdbRating": "8.5"
+      "releaseInfo": "2022",
+      "imdbRating": "8.6"
     }
   ]
 }

@@ -31,7 +31,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.4"
+      "imdbRating": "8.3"
     },
     {
       "id": "tt43673968",
@@ -43,6 +43,50 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt45584297",
+      "type": "series",
+      "name": "Afrika: Vahşi Yuvamız",
+      "poster": "https://image.tmdb.org/t/p/w500/bwjiFaxRJWBrADFxdksciwoD4wv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/17ZgS7G4tVvJsuMfMxkFMHumXog.jpg",
+      "description": "Afrika'nın eşi benzeri yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve uçsuz bucaksız savanalarına ev sahipliği yapar. Bu görkemli kıtanın en ücra köşelerine yolculuk edin, keşfedilmemiş dünyaları görün, bilimin yeni keşfettiği canlılarla tanışın ve bu dinamik toprakların, burayı YUVA edinen tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt38992068",
+      "type": "series",
+      "name": "Awkwafina: Beklenmedik Şef",
+      "poster": "https://image.tmdb.org/t/p/w500/bRGP11pxI9wQJYs0ui4p9E6frgT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
+      "description": "Hollywood’da oyuncu ve komedyen olan Nora Lum (namıdiğer Awkwafina), bir restoran hanedanı soyundan gelse de yemek yapmayı bilmiyor. Yemek yapmayı öğrenirken ve ailesinin kıymetli Çin restoranını yeniden canlandırmak için çabalarken siz de ilham verici mutfak yolculuğunda bu yıldıza eşlik edin.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.8"
+    },
+    {
+      "id": "tt41508977",
+      "type": "series",
+      "name": "Hulk Hogan: Real American",
+      "poster": "https://image.tmdb.org/t/p/w500/pdEEOQystKjHtC71RV6yRobY8bk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg",
+      "description": "Hulk Hogan olmadan önce, o Terry Bollea'ydı. Son röportajının da yer aldığı bu sansürsüz belgeselde efsanenin ardındaki adamı keşfedin.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt35051210",
+      "type": "series",
+      "name": "TYSON",
+      "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
+      "description": "Dört bölümlük bu sürükleyici belgesel dizisi, spor tarihinin en korkulan ve en büyüleyici figürlerinden biri olan Mike Tyson'ın fırtınalı hayatını mercek altına alıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt50986405",
@@ -67,28 +111,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt35051210",
-      "type": "series",
-      "name": "TYSON",
-      "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
-      "description": "Dört bölümlük bu sürükleyici belgesel dizisi, spor tarihinin en korkulan ve en büyüleyici figürlerinden biri olan Mike Tyson'ın fırtınalı hayatını mercek altına alıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt41508977",
-      "type": "series",
-      "name": "Hulk Hogan: Real American",
-      "poster": "https://image.tmdb.org/t/p/w500/pdEEOQystKjHtC71RV6yRobY8bk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg",
-      "description": "Hulk Hogan olmadan önce, o Terry Bollea'ydı. Son röportajının da yer aldığı bu sansürsüz belgeselde efsanenin ardındaki adamı keşfedin.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt21157588",
       "type": "series",
       "name": "Surviving Earth",
@@ -98,28 +120,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt38992068",
-      "type": "series",
-      "name": "Awkwafina: Beklenmedik Şef",
-      "poster": "https://image.tmdb.org/t/p/w500/bRGP11pxI9wQJYs0ui4p9E6frgT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1csFLrwh28PrWyWyeUXzgyt4930.jpg",
-      "description": "Hollywood’da oyuncu ve komedyen olan Nora Lum (namıdiğer Awkwafina), bir restoran hanedanı soyundan gelse de yemek yapmayı bilmiyor. Yemek yapmayı öğrenirken ve ailesinin kıymetli Çin restoranını yeniden canlandırmak için çabalarken siz de ilham verici mutfak yolculuğunda bu yıldıza eşlik edin.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.8"
-    },
-    {
-      "id": "tt45584297",
-      "type": "series",
-      "name": "Afrika: Vahşi Yuvamız",
-      "poster": "https://image.tmdb.org/t/p/w500/bwjiFaxRJWBrADFxdksciwoD4wv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/17ZgS7G4tVvJsuMfMxkFMHumXog.jpg",
-      "description": "Afrika'nın eşi benzeri yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve uçsuz bucaksız savanalarına ev sahipliği yapar. Bu görkemli kıtanın en ücra köşelerine yolculuk edin, keşfedilmemiş dünyaları görün, bilimin yeni keşfettiği canlılarla tanışın ve bu dinamik toprakların, burayı YUVA edinen tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt34688214",
@@ -133,6 +133,28 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt43661815",
+      "type": "series",
+      "name": "Aslan Kralın Doğuşu",
+      "poster": "https://image.tmdb.org/t/p/w500/jscn9LjrhDxSSjFjyOx6SZoHlxf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xc5PQ22igs1F3OyJ1vXVTZW6793.jpg",
+      "description": "Afrika'nın kalbinde, tahtın tek bir varisi var: Kio. Dört bölümlük büyüleyici belgesel serisi Aslan Kralın Doğuşu, bir aslan yavrusunun liderliğe uzanan zorlu ve kanlı yolunu anlatıyor. Vahşi doğanın acımasız kuralları altında geçen yıllar; Kio'yu ihanet, kayıp ve sürgünle sınayacak. Kendi bölgesini korumak ve ailesinin geleceğini güvenceye almak için Kio, bir savaşçıya ve nihayetinde bir krala dönüşmek zorundadır. Gerçekçi anlatımı yüksek bir dramatik güçle birleştiren bu yapım, vahşi doğada hayatta kalmanın ötesine geçerek gerçek bir liderin doğuşunu ilan ediyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt33035435",
+      "type": "series",
+      "name": "Mel Brooks: The 99 Year Old Man!",
+      "poster": "https://image.tmdb.org/t/p/w500/htSwFYOyepCbLUUuyCtvC0uCQ3b.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5ECEMrt5DbTcXQqGfVwhtOtdcJl.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt39656291",
       "type": "series",
       "name": "The Dark Wizard",
@@ -142,6 +164,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.5"
+    },
+    {
+      "id": "tt46683025",
+      "type": "series",
+      "name": "The Pet Cemetery Murders: A Ghost Story",
+      "poster": "https://image.tmdb.org/t/p/w500/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt42873612",
@@ -166,28 +199,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt46683025",
-      "type": "series",
-      "name": "The Pet Cemetery Murders: A Ghost Story",
-      "poster": "https://image.tmdb.org/t/p/w500/6g4KLwY6jt4iICk3zDsGX2nrc6y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/Ag8tSoa5uLQ6W9m3YR1qS0FAUyh.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt33035435",
-      "type": "series",
-      "name": "Mel Brooks: The 99 Year Old Man!",
-      "poster": "https://image.tmdb.org/t/p/w500/htSwFYOyepCbLUUuyCtvC0uCQ3b.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5ECEMrt5DbTcXQqGfVwhtOtdcJl.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt35052852",
       "type": "series",
       "name": "Rafael Nadal",
@@ -210,17 +221,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt43661815",
-      "type": "series",
-      "name": "Aslan Kralın Doğuşu",
-      "poster": "https://image.tmdb.org/t/p/w500/jscn9LjrhDxSSjFjyOx6SZoHlxf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xc5PQ22igs1F3OyJ1vXVTZW6793.jpg",
-      "description": "Afrika'nın kalbinde, tahtın tek bir varisi var: Kio. Dört bölümlük büyüleyici belgesel serisi Aslan Kralın Doğuşu, bir aslan yavrusunun liderliğe uzanan zorlu ve kanlı yolunu anlatıyor. Vahşi doğanın acımasız kuralları altında geçen yıllar; Kio'yu ihanet, kayıp ve sürgünle sınayacak. Kendi bölgesini korumak ve ailesinin geleceğini güvenceye almak için Kio, bir savaşçıya ve nihayetinde bir krala dönüşmek zorundadır. Gerçekçi anlatımı yüksek bir dramatik güçle birleştiren bu yapım, vahşi doğada hayatta kalmanın ötesine geçerek gerçek bir liderin doğuşunu ilan ediyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt38639981",
       "type": "series",
       "name": "Titanic Sinks Tonight",
@@ -230,72 +230,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt43725623",
-      "type": "series",
-      "name": "Conversations with a Killer: The Charles Manson Tapes",
-      "poster": "https://image.tmdb.org/t/p/w500/tCVHTlGdco73etaNGsRdFXx0LPy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cQ3lyswcCNGxBnyrwHbEBOqGsXE.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt18069218",
-      "type": "series",
-      "name": "Will Smith İle Kutuplar Arasında",
-      "poster": "https://image.tmdb.org/t/p/w500/mnKDupS6dBjMgr7UrrvpnxKaEoX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
-      "description": "Rahmetli akıl hocasından ilham alan Will Smith, bilim insanları, kaşifler ve uzmanlarla birlikte kutuptan kutba yolculuk ederek 100 gün boyunca aşırı zorluklarla yüzleşiyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt33004920",
-      "type": "series",
-      "name": "Karen Read Davası",
-      "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt40826306",
-      "type": "series",
-      "name": "Haydi Bahçeye!",
-      "poster": "https://image.tmdb.org/t/p/w500/73dpQI4dVkq5ajPOn0muqSPBKYD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gIeD6FGxdwmfqDjTGYaAqPE0xO5.jpg",
-      "description": "Bahçecilik dünyasına dalan Zach Galifianakis, meraklı çocuklar ve eksantrik uzmanlarla konuştuğu bu komik ve sıra dışı programda bahçelerden soframıza gelen yiyecekleri ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt26351133",
-      "type": "series",
-      "name": "Arıların Gizemli Dünyası",
-      "poster": "https://image.tmdb.org/t/p/w500/2ER2DlTayajUvSlk11ZUj16ZlzX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5jybpfzbMbBu1QTPkWKYHkwrJhY.jpg",
-      "description": "Entomolog ve National Geographic kâşiflerinden Dr. Samuel Ramsey’in uzmanlığından yararlanan bu dizi, çığır açan çekim teknolojileri kullanarak arıların olağanüstü dünyasını gözler önüne seriyor; onların şaşırtıcı mimarilerini ve zekâlarını açığa çıkarıp sırlarını gün yüzüne çıkarırken, daha önce hiç görüntülenmemiş anları da ekranlara taşıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt37041367",
-      "type": "series",
-      "name": "Ronaldinho Efsanesi",
-      "poster": "https://image.tmdb.org/t/p/w500/rgZrU9ETwzpfNAgzSKJv9Zy4LEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eBna9nTSwL89wsR3fmA5AVDxzxR.jpg",
-      "description": "Brezilyalı futbol yıldızı Ronaldinho'nun hayatını ve kariyerini konu alan bu dizi, onun genç bir dehadan nasıl dünya çapında efsanevi bir sporcuya dönüştüğünü anlatıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt35636900",
@@ -309,48 +243,48 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt43476716",
+      "id": "tt18069218",
       "type": "series",
-      "name": "Gelmiş Geçmiş En Kötü Komşu",
-      "poster": "https://image.tmdb.org/t/p/w500/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/68DV2CjqHpH8PsO76Ssrv4T47os.jpg",
-      "description": "Yoldan çıkan komşuların gerçek öykülerini ayrıntılarıyla anlatan bu etkileyici belgesel dizisi, korkunç dolandırıcılık planları ve vahşet dolu hesaplaşmalarla dolu.",
+      "name": "Will Smith İle Kutuplar Arasında",
+      "poster": "https://image.tmdb.org/t/p/w500/mnKDupS6dBjMgr7UrrvpnxKaEoX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dF5w4FpM62F4wygVUJMiDhAGwX8.jpg",
+      "description": "Rahmetli akıl hocasından ilham alan Will Smith, bilim insanları, kaşifler ve uzmanlarla birlikte kutuptan kutba yolculuk ederek 100 gün boyunca aşırı zorluklarla yüzleşiyor.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
     },
     {
-      "id": "tt40233617",
+      "id": "tt43725623",
       "type": "series",
-      "name": "Hanedan: Murdoch Ailesi",
-      "poster": "https://image.tmdb.org/t/p/w500/3Kk8jGWxZv0UIoEui5ZimXCamgG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/drWappLrpSgPuQ3wcY9LbvIwgH7.jpg",
-      "description": "Kendini yoktan var etmiş bir dev. Onun kurduğu imparatorluk için yarışan rakip mirasçılar. Bu belgesel, Murdoch ailesini parçalayan veliahtlık yarışını masaya yatırıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt39398591",
-      "type": "series",
-      "name": "Reality Check: Inside America's Next Top Model",
-      "poster": "https://image.tmdb.org/t/p/w500/lxlsvsgvEYlf2wrSV9qUipHRAuk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fRiAJB6VxyG0QcjSXW4BoHIGsnu.jpg",
+      "name": "Conversations with a Killer: The Charles Manson Tapes",
+      "poster": "https://image.tmdb.org/t/p/w500/tCVHTlGdco73etaNGsRdFXx0LPy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cQ3lyswcCNGxBnyrwHbEBOqGsXE.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "7.0"
     },
     {
-      "id": "tt41993588",
+      "id": "tt26351133",
       "type": "series",
-      "name": "Kylie",
-      "poster": "https://image.tmdb.org/t/p/w500/89qQzMmXD5r0UOOxH6ob8U6T8ei.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wTehSVPfmzggbLIAH9UBvrHxjzC.jpg",
+      "name": "Arıların Gizemli Dünyası",
+      "poster": "https://image.tmdb.org/t/p/w500/2ER2DlTayajUvSlk11ZUj16ZlzX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5jybpfzbMbBu1QTPkWKYHkwrJhY.jpg",
+      "description": "Entomolog ve National Geographic kâşiflerinden Dr. Samuel Ramsey’in uzmanlığından yararlanan bu dizi, çığır açan çekim teknolojileri kullanarak arıların olağanüstü dünyasını gözler önüne seriyor; onların şaşırtıcı mimarilerini ve zekâlarını açığa çıkarıp sırlarını gün yüzüne çıkarırken, daha önce hiç görüntülenmemiş anları da ekranlara taşıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt33004920",
+      "type": "series",
+      "name": "Karen Read Davası",
+      "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.5"
+      "imdbRating": "5.7"
     },
     {
       "id": "tt44113382",
@@ -359,6 +293,28 @@
       "poster": "https://image.tmdb.org/t/p/w500/xiWvfNFokJraUDDdF9HzWCJakp.jpg",
       "background": "https://image.tmdb.org/t/p/w780/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
       "description": "Mica Miller'a ne oldu? Bu belgesel dizisi, gelecek vadeden Miller'ın keder dolu evliliğini ve gizemli ölümünün ardındaki koşulları inceliyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt37041367",
+      "type": "series",
+      "name": "Ronaldinho Efsanesi",
+      "poster": "https://image.tmdb.org/t/p/w500/rgZrU9ETwzpfNAgzSKJv9Zy4LEi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eBna9nTSwL89wsR3fmA5AVDxzxR.jpg",
+      "description": "Brezilyalı futbol yıldızı Ronaldinho'nun hayatını ve kariyerini konu alan bu dizi, onun genç bir dehadan nasıl dünya çapında efsanevi bir sporcuya dönüştüğünü anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt40826306",
+      "type": "series",
+      "name": "Haydi Bahçeye!",
+      "poster": "https://image.tmdb.org/t/p/w500/73dpQI4dVkq5ajPOn0muqSPBKYD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gIeD6FGxdwmfqDjTGYaAqPE0xO5.jpg",
+      "description": "Bahçecilik dünyasına dalan Zach Galifianakis, meraklı çocuklar ve eksantrik uzmanlarla konuştuğu bu komik ve sıra dışı programda bahçelerden soframıza gelen yiyecekleri ele alıyor.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.2"
@@ -375,15 +331,37 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt41370270",
+      "id": "tt41993588",
       "type": "series",
-      "name": "Michael Jackson: An American Tragedy",
-      "poster": "https://image.tmdb.org/t/p/w500/vSdcBSnBRDY29Tz4We4TlKmjtLA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uMjerMT5CmzBcT7cwWPtDtrSCPp.jpg",
+      "name": "Kylie",
+      "poster": "https://image.tmdb.org/t/p/w500/89qQzMmXD5r0UOOxH6ob8U6T8ei.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wTehSVPfmzggbLIAH9UBvrHxjzC.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt39398591",
+      "type": "series",
+      "name": "Reality Check: Inside America's Next Top Model",
+      "poster": "https://image.tmdb.org/t/p/w500/lxlsvsgvEYlf2wrSV9qUipHRAuk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fRiAJB6VxyG0QcjSXW4BoHIGsnu.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt40233617",
+      "type": "series",
+      "name": "Hanedan: Murdoch Ailesi",
+      "poster": "https://image.tmdb.org/t/p/w500/3Kk8jGWxZv0UIoEui5ZimXCamgG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/drWappLrpSgPuQ3wcY9LbvIwgH7.jpg",
+      "description": "Kendini yoktan var etmiş bir dev. Onun kurduğu imparatorluk için yarışan rakip mirasçılar. Bu belgesel, Murdoch ailesini parçalayan veliahtlık yarışını masaya yatırıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt49250618",
@@ -408,6 +386,39 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt43476716",
+      "type": "series",
+      "name": "Gelmiş Geçmiş En Kötü Komşu",
+      "poster": "https://image.tmdb.org/t/p/w500/1WarGMl1xR0l7ut72putZcgrCJS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/68DV2CjqHpH8PsO76Ssrv4T47os.jpg",
+      "description": "Yoldan çıkan komşuların gerçek öykülerini ayrıntılarıyla anlatan bu etkileyici belgesel dizisi, korkunç dolandırıcılık planları ve vahşet dolu hesaplaşmalarla dolu.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt41370270",
+      "type": "series",
+      "name": "Michael Jackson: An American Tragedy",
+      "poster": "https://image.tmdb.org/t/p/w500/vSdcBSnBRDY29Tz4We4TlKmjtLA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uMjerMT5CmzBcT7cwWPtDtrSCPp.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt43681696",
+      "type": "series",
+      "name": "Kayıp Vakası: Natalee Holloway",
+      "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
+      "description": "2005 yılında Natalee Holloway, Aruba'da ortadan kayboldu. Bu gerçek suç dizisi, onun annesini asıl şüpheliyle karşı karşıya getiren ve yıllarca süren arayışı ekrana getiriyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt39205787",
       "type": "series",
       "name": "Fabrizio Corona: Io sono notizia",
@@ -417,17 +428,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt41082351",
-      "type": "series",
-      "name": "Bir Katille Evlenilir mi?",
-      "poster": "https://image.tmdb.org/t/p/w500/wu8iopmnuCDZ45FMD3Gh7IgQaCI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A1DSMj6VQcvvJmNNBTSSLqQ5bzF.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt41450549",
@@ -452,15 +452,15 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt43681696",
+      "id": "tt39049745",
       "type": "series",
-      "name": "Kayıp Vakası: Natalee Holloway",
-      "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
-      "description": "2005 yılında Natalee Holloway, Aruba'da ortadan kayboldu. Bu gerçek suç dizisi, onun annesini asıl şüpheliyle karşı karşıya getiren ve yıllarca süren arayışı ekrana getiriyor.",
+      "name": "Take That",
+      "poster": "https://image.tmdb.org/t/p/w500/6XIjXmnuOWdU0G86ClBtS0uNf8X.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jyMyGmLQ5kuKURs1OR2me7PHpbV.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt40029064",
@@ -474,26 +474,26 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt39049745",
+      "id": "tt41082351",
       "type": "series",
-      "name": "Take That",
-      "poster": "https://image.tmdb.org/t/p/w500/6XIjXmnuOWdU0G86ClBtS0uNf8X.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jyMyGmLQ5kuKURs1OR2me7PHpbV.jpg",
+      "name": "Bir Katille Evlenilir mi?",
+      "poster": "https://image.tmdb.org/t/p/w500/wu8iopmnuCDZ45FMD3Gh7IgQaCI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/A1DSMj6VQcvvJmNNBTSSLqQ5bzF.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "6.8"
     },
     {
-      "id": "tt47730406",
+      "id": "tt39676538",
       "type": "series",
-      "name": "Tragedia en el Estadio Corregidora",
-      "poster": "https://image.tmdb.org/t/p/w500/aYQDNPmBifsiNdLFrvWLT19lb6w.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7JfkmNgRd8POgIUV7Qi9hfs9wRY.jpg",
+      "name": "The Scream Murder: A True Teen Horror Story",
+      "poster": "https://image.tmdb.org/t/p/w500/pIC0ekeWk1KKVN7j5eEGC8AIV8n.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vne1uNiDV92uggQ0Wc8XUoILe6N.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.3"
+      "imdbRating": "7.2"
     },
     {
       "id": "tt42369871",
@@ -507,15 +507,15 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt39676538",
+      "id": "tt47730406",
       "type": "series",
-      "name": "The Scream Murder: A True Teen Horror Story",
-      "poster": "https://image.tmdb.org/t/p/w500/pIC0ekeWk1KKVN7j5eEGC8AIV8n.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vne1uNiDV92uggQ0Wc8XUoILe6N.jpg",
+      "name": "Tragedia en el Estadio Corregidora",
+      "poster": "https://image.tmdb.org/t/p/w500/aYQDNPmBifsiNdLFrvWLT19lb6w.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7JfkmNgRd8POgIUV7Qi9hfs9wRY.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "8.3"
     },
     {
       "id": "tt39086382",

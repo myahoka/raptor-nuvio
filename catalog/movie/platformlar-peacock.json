@@ -45,15 +45,15 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt42694116",
+      "id": "tt36983905",
       "type": "movie",
-      "name": "the eternal sunshine tour",
-      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-      "description": "",
+      "name": "The Uprising",
+      "poster": "https://image.tmdb.org/t/p/w500/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "description": "14. yüzyıl İngiltere'sinde savaş ve veba kasıp kavururken, mütevazı bir köylü isyan başlatır ve adalet ve hayatta kalma için umutsuz bir mücadelede kralın gücüne meydan okumak üzere halktan oluşan bir orduyu birleştirir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt37853455",
@@ -67,26 +67,15 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt36983905",
+      "id": "tt42694116",
       "type": "movie",
-      "name": "The Uprising",
-      "poster": "https://image.tmdb.org/t/p/w500/7TUl15TOsIvndKlgMWTtLgtEzZP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
-      "description": "14. yüzyıl İngiltere'sinde savaş ve veba kasıp kavururken, mütevazı bir köylü isyan başlatır ve adalet ve hayatta kalma için umutsuz bir mücadelede kralın gücüne meydan okumak üzere halktan oluşan bir orduyu birleştirir.",
+      "name": "the eternal sunshine tour",
+      "poster": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt30840798",
-      "type": "movie",
-      "name": "Fenike Planı",
-      "poster": "https://image.tmdb.org/t/p/w500/4bWqlT7Q8mXi6cti1rgvZIZddxZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bajke0ThKJ2V2iHE9DDYOJGdS7a.jpg",
-      "description": "Oldukça eksantrik bir ailenin geleneksel şirketi gizemli bir casusluk olayına karışır. Ailenin son derece karizmatik reisi Zsa-Zsa Korda, belirsiz koşullar altında birkaç uçak kazasından sağ kurtulur. Ancak bunların kaza olmadığı, aksine onu ve hayatının eserini yok etmeyi amaçlayan hedefli saldırılar olduğu yönündeki kanıtlar hızla artar. Bu sırada aile içindeki gerginlikler artmaya devam eder. Zsa-Zsa'nın, artık bir rahibe olarak inzivaya çekilen kızı Liesl'le ilişkisi özellikle kırılgandır. Ancak baba ve kızı birlikte riskli bir yolculuğa çıkarlar ve bu yolculuk sırasında çözülememiş birçok çatışma ortaya çıkar ve uzun yıllardır süregelen sadakatler sınanır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.5"
+      "imdbRating": "7.9"
     },
     {
       "id": "tt30887701",
@@ -98,6 +87,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.3"
+    },
+    {
+      "id": "tt30840798",
+      "type": "movie",
+      "name": "Fenike Planı",
+      "poster": "https://image.tmdb.org/t/p/w500/4bWqlT7Q8mXi6cti1rgvZIZddxZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bajke0ThKJ2V2iHE9DDYOJGdS7a.jpg",
+      "description": "Oldukça eksantrik bir ailenin geleneksel şirketi gizemli bir casusluk olayına karışır. Ailenin son derece karizmatik reisi Zsa-Zsa Korda, belirsiz koşullar altında birkaç uçak kazasından sağ kurtulur. Ancak bunların kaza olmadığı, aksine onu ve hayatının eserini yok etmeyi amaçlayan hedefli saldırılar olduğu yönündeki kanıtlar hızla artar. Bu sırada aile içindeki gerginlikler artmaya devam eder. Zsa-Zsa'nın, artık bir rahibe olarak inzivaya çekilen kızı Liesl'le ilişkisi özellikle kırılgandır. Ancak baba ve kızı birlikte riskli bir yolculuğa çıkarlar ve bu yolculuk sırasında çözülememiş birçok çatışma ortaya çıkar ve uzun yıllardır süregelen sadakatler sınanır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt43677301",
@@ -122,17 +122,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt32149847",
-      "type": "movie",
-      "name": "Drop: Kabul Et veya Reddet",
-      "poster": "https://image.tmdb.org/t/p/w500/nZykmFHYKoC4k96USJE6VMcrB0R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/akBGSguhkAj1TXOdZUcL11e1hpH.jpg",
-      "description": "Yıllar sonra ilk randevusuna çıkan dul bir anne olan Violet, beklediğinden daha yakışıklı ve çekici olan randevusu Henry ile şık bir restorana geldiğinde rahatlar. Ancak Violet, telefonuna gelen anonim mesajlarla önce sinirlenmeye, sonra korkmaya başlar ve ikilinin kimyaları bozulmaya başlar. Violet’a kimseye söylememesi ve verilen talimatları takip etmesi söylenir, yoksa evinin güvenlik kameralarında gördüğü kapüşonlu kişi, Violet’ın küçük oğlunu ve bakıcı kız kardeşini öldürecektir. Violet, sevdiklerinin hayatlarını kurtarmak için tam olarak verilen talimatları yerine getirmek zorundadır. Görünmeyen zalimin son talimatı? Henry’i öldür.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt32063050",
       "type": "movie",
       "name": "Bridget Jones: Onun İçin Çıldırıyor",
@@ -142,17 +131,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.3"
-    },
-    {
-      "id": "tt26342662",
-      "type": "movie",
-      "name": "Megan 2.0",
-      "poster": "https://image.tmdb.org/t/p/w500/oekamLQrwlJjRNmfaBE4llIvkir.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cT9ZfwoPDk8JbgkessmQgxAWiaM.jpg",
-      "description": "Efsanevi katil bebek M3GAN'ın kanlı katliamının üzerinden iki yıl geçmiştir. Bebeğin yaratıcısı Gemma, artık ünlü bir yazar olmuştur ve yapay zekanın kontrolü için mücadele etmektedir. Yeğeni Cady ise çoktan asi bir genç olmuştur. Bu arada güçlü bir askeri şirket, M3GAN'ın temel teknolojisini kullanarak hızlı, zeki ve insanlardan emir almayan yeni bir süper silah yaratır: Amelia. Gemma, dünyayı kurtarmak için M3GAN'ı geri almak zorunda kalır. Ancak bu sefer daha güçlü, daha tehlikeli ve daha çılgın olmak zorundadır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt1633359",
@@ -166,48 +144,26 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt29781139",
+      "id": "tt26342662",
       "type": "movie",
-      "name": "Lezbiyen Uzay Prensesi",
-      "poster": "https://image.tmdb.org/t/p/w500/bmf6spk0WZ10lz4eAK95P1zRB4F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rS0ewRtB2ugDvbaVUoCXOpBOppM.jpg",
-      "description": "Bir uzay prensesi, korunaklı hayatından koparılıp, ödül avcısı eski kız arkadaşını \"Düz Beyaz Erkek-yenciler\"den kurtarmak için galaktik bir maceraya atılır.",
+      "name": "Megan 2.0",
+      "poster": "https://image.tmdb.org/t/p/w500/oekamLQrwlJjRNmfaBE4llIvkir.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cT9ZfwoPDk8JbgkessmQgxAWiaM.jpg",
+      "description": "Efsanevi katil bebek M3GAN'ın kanlı katliamının üzerinden iki yıl geçmiştir. Bebeğin yaratıcısı Gemma, artık ünlü bir yazar olmuştur ve yapay zekanın kontrolü için mücadele etmektedir. Yeğeni Cady ise çoktan asi bir genç olmuştur. Bu arada güçlü bir askeri şirket, M3GAN'ın temel teknolojisini kullanarak hızlı, zeki ve insanlardan emir almayan yeni bir süper silah yaratır: Amelia. Gemma, dünyayı kurtarmak için M3GAN'ı geri almak zorunda kalır. Ancak bu sefer daha güçlü, daha tehlikeli ve daha çılgın olmak zorundadır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "3.8"
+      "imdbRating": "7.1"
     },
     {
-      "id": "tt34895535",
+      "id": "tt32149847",
       "type": "movie",
-      "name": "Nimrods",
-      "poster": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt32499466",
-      "type": "movie",
-      "name": "Finding Emily",
-      "poster": "https://image.tmdb.org/t/p/w500/bfEQ6C702oPsN4kzIiY7n4JsrxF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Ja28gO6OwncmCA94q2qPyeRrsA.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt30645201",
-      "type": "movie",
-      "name": "Tatlım, Yapma!",
-      "poster": "https://image.tmdb.org/t/p/w500/j6laA8XRkzNuBSpqG8DquVdTjMr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cjhq1eBLXgKq1xHDFeUnYzu61H6.jpg",
-      "description": "Tatlım, Yapma!, küçük bir kasabada yaşayan özel dedektif Honey O'Donahue'nun, gizemli bir kiliseyle bağlantılı bir dizi tuhaf ölümü araştırmasını konu alan bir kara mizah yapımıdır.",
+      "name": "Drop: Kabul Et veya Reddet",
+      "poster": "https://image.tmdb.org/t/p/w500/nZykmFHYKoC4k96USJE6VMcrB0R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/akBGSguhkAj1TXOdZUcL11e1hpH.jpg",
+      "description": "Yıllar sonra ilk randevusuna çıkan dul bir anne olan Violet, beklediğinden daha yakışıklı ve çekici olan randevusu Henry ile şık bir restorana geldiğinde rahatlar. Ancak Violet, telefonuna gelen anonim mesajlarla önce sinirlenmeye, sonra korkmaya başlar ve ikilinin kimyaları bozulmaya başlar. Violet’a kimseye söylememesi ve verilen talimatları takip etmesi söylenir, yoksa evinin güvenlik kameralarında gördüğü kapüşonlu kişi, Violet’ın küçük oğlunu ve bakıcı kız kardeşini öldürecektir. Violet, sevdiklerinin hayatlarını kurtarmak için tam olarak verilen talimatları yerine getirmek zorundadır. Görünmeyen zalimin son talimatı? Henry’i öldür.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.5"
+      "imdbRating": "6.3"
     },
     {
       "id": "tt34508974",
@@ -221,6 +177,17 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt29781139",
+      "type": "movie",
+      "name": "Lezbiyen Uzay Prensesi",
+      "poster": "https://image.tmdb.org/t/p/w500/bmf6spk0WZ10lz4eAK95P1zRB4F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rS0ewRtB2ugDvbaVUoCXOpBOppM.jpg",
+      "description": "Bir uzay prensesi, korunaklı hayatından koparılıp, ödül avcısı eski kız arkadaşını \"Düz Beyaz Erkek-yenciler\"den kurtarmak için galaktik bir maceraya atılır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "3.8"
+    },
+    {
       "id": "tt39150120",
       "type": "movie",
       "name": "The AI Doc: Or How I Became an Apocaloptimist",
@@ -232,37 +199,37 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt52316149",
+      "id": "tt30645201",
       "type": "movie",
-      "name": "the eternal sunshine diaries: the making of the tour",
-      "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
-      "description": "",
+      "name": "Tatlım, Yapma!",
+      "poster": "https://image.tmdb.org/t/p/w500/j6laA8XRkzNuBSpqG8DquVdTjMr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cjhq1eBLXgKq1xHDFeUnYzu61H6.jpg",
+      "description": "Tatlım, Yapma!, küçük bir kasabada yaşayan özel dedektif Honey O'Donahue'nun, gizemli bir kiliseyle bağlantılı bir dizi tuhaf ölümü araştırmasını konu alan bir kara mizah yapımıdır.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "releaseInfo": "2025",
+      "imdbRating": "5.5"
     },
     {
-      "id": "tt49997479",
+      "id": "tt32499466",
       "type": "movie",
-      "name": "NBC100: The Live Celebration",
-      "poster": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tULNfeksGQiZAVnGNxuUdjbwzsL.jpg",
+      "name": "Finding Emily",
+      "poster": "https://image.tmdb.org/t/p/w500/bfEQ6C702oPsN4kzIiY7n4JsrxF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Ja28gO6OwncmCA94q2qPyeRrsA.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "7.0"
     },
     {
-      "id": "tt36303063",
+      "id": "tt34895535",
       "type": "movie",
-      "name": "Unbearable Christmas",
-      "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
+      "name": "Nimrods",
+      "poster": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt0800175",
@@ -276,15 +243,15 @@
       "imdbRating": "5.5"
     },
     {
-      "id": "tt29544253",
+      "id": "tt31314296",
       "type": "movie",
-      "name": "Night of the Zoopocalypse",
-      "poster": "https://image.tmdb.org/t/p/w500/nCejOVZcOxKS27nnbh28NKXOdXF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h2SEtzuABKmcZAnKBJ1za3kETTY.jpg",
-      "description": "Bir meteorun saldığı virüs hayvanat bahçesindeki hayvanları zombiye dönüştürünce, bir kurt ve bir dağ aslanı güçlerini birleştiriyor. Bu ikili, hayvanat bahçesini kurtarmak ve delirmiş mutant liderin virüsü yaymasını engellemek için diğer hayatta kalanlarla birlikte mücadele ediyor.",
+      "name": "Bahçedeki Kadın",
+      "poster": "https://image.tmdb.org/t/p/w500/1jZLxesPLnpR04P0DgqsdVbGIP2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3lEV4CoKoeT2cZ4fbKEJugZcw6Z.jpg",
+      "description": "Hiçbir açıklama olmadan ailenin ön bahçesinde beliren siyahlar içindeki yalnız, hortlak gibi bir kadın onları \"O gün geldi\" diye uyarır. Kadın nereden geldi? Ne istiyor? Ne zaman gidecek? Bunu sadece Bahçedeki Kadın biliyor. Dünyaca ünlü korku ustası Blumhouse 'tan başrolde BAFTA ve SAG adayı Danielle Deadwyler'ın yer aldığı özgün bir gerilim. Kocasının canını alan trafik kazasından ağır yaralı kurtulan Ramonaaq bir yandan kederle boğuşurken bir yandan da 14 yaşındaki oğlu ve 6 yaşındaki kızına çiftlik evinde tek başına bakmak zorundadır. Derken bir gün bahçelerinde bir kadın belirir. Ramona, kadının kaybolduğunu ya da demans hastası olduğunu düşünür. Ama kadın eve gitgide yaklaştıkça sıradan biri olmadığı ve niyetinin iyi olmadığı anlaşılır. Ramona kendini ve çocuklarını bir türlü gitmek bilmeyen bu kadından korumak için harekete geçmek zorundadır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.7"
+      "imdbRating": "5.6"
     },
     {
       "id": "tt13650814",
@@ -298,26 +265,15 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt31314296",
+      "id": "tt29544253",
       "type": "movie",
-      "name": "Bahçedeki Kadın",
-      "poster": "https://image.tmdb.org/t/p/w500/1jZLxesPLnpR04P0DgqsdVbGIP2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3lEV4CoKoeT2cZ4fbKEJugZcw6Z.jpg",
-      "description": "Hiçbir açıklama olmadan ailenin ön bahçesinde beliren siyahlar içindeki yalnız, hortlak gibi bir kadın onları \"O gün geldi\" diye uyarır. Kadın nereden geldi? Ne istiyor? Ne zaman gidecek? Bunu sadece Bahçedeki Kadın biliyor. Dünyaca ünlü korku ustası Blumhouse 'tan başrolde BAFTA ve SAG adayı Danielle Deadwyler'ın yer aldığı özgün bir gerilim. Kocasının canını alan trafik kazasından ağır yaralı kurtulan Ramonaaq bir yandan kederle boğuşurken bir yandan da 14 yaşındaki oğlu ve 6 yaşındaki kızına çiftlik evinde tek başına bakmak zorundadır. Derken bir gün bahçelerinde bir kadın belirir. Ramona, kadının kaybolduğunu ya da demans hastası olduğunu düşünür. Ama kadın eve gitgide yaklaştıkça sıradan biri olmadığı ve niyetinin iyi olmadığı anlaşılır. Ramona kendini ve çocuklarını bir türlü gitmek bilmeyen bu kadından korumak için harekete geçmek zorundadır.",
+      "name": "Night of the Zoopocalypse",
+      "poster": "https://image.tmdb.org/t/p/w500/nCejOVZcOxKS27nnbh28NKXOdXF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h2SEtzuABKmcZAnKBJ1za3kETTY.jpg",
+      "description": "Bir meteorun saldığı virüs hayvanat bahçesindeki hayvanları zombiye dönüştürünce, bir kurt ve bir dağ aslanı güçlerini birleştiriyor. Bu ikili, hayvanat bahçesini kurtarmak ve delirmiş mutant liderin virüsü yaymasını engellemek için diğer hayatta kalanlarla birlikte mücadele ediyor.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt33057137",
-      "type": "movie",
-      "name": "Prisoner of War",
-      "poster": "https://image.tmdb.org/t/p/w500/1XET89sjRm9mUuHXhGIlKTNd5uD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dztZteSrSSt5Po1w1PUdsY8P9yw.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt15532464",
@@ -331,26 +287,15 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt31308201",
+      "id": "tt33057137",
       "type": "movie",
-      "name": "Tinsel Town",
-      "poster": "https://image.tmdb.org/t/p/w500/9YxpBl5CRAaBiQhQG7uZ86Jw2Hv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/psAGX272PFGdpKmSJI4x8sGPciZ.jpg",
+      "name": "Prisoner of War",
+      "poster": "https://image.tmdb.org/t/p/w500/1XET89sjRm9mUuHXhGIlKTNd5uD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dztZteSrSSt5Po1w1PUdsY8P9yw.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt37542974",
-      "type": "movie",
-      "name": "A Christmas Murder Mystery",
-      "poster": "https://image.tmdb.org/t/p/w500/rotc7GM3PMdvHs1a9yQVtvDb55W.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ewtPu1qSYVDl5Mv5SP6Du08XQHN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.2"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt23621682",
@@ -364,15 +309,15 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt35635144",
+      "id": "tt31308201",
       "type": "movie",
-      "name": "SNL50: The Homecoming Concert",
-      "poster": "https://image.tmdb.org/t/p/w500/xpl8VM3bLmPWXPpaW9Vhsn3olto.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jtw94phTSBp4j65sKp1XLr00DAu.jpg",
+      "name": "Tinsel Town",
+      "poster": "https://image.tmdb.org/t/p/w500/9YxpBl5CRAaBiQhQG7uZ86Jw2Hv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/psAGX272PFGdpKmSJI4x8sGPciZ.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.8"
+      "imdbRating": "5.9"
     },
     {
       "id": "tt14119302",
@@ -408,6 +353,105 @@
       "imdbRating": "5.7"
     },
     {
+      "id": "tt36963991",
+      "type": "movie",
+      "name": "Wicked: One Wonderful Night",
+      "poster": "https://image.tmdb.org/t/p/w500/vI8gfZVhPnYo0gjK6vSP7p3idpV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wf7CNDldqDKKJKLij3xzwwSRsEH.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt35076584",
+      "type": "movie",
+      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
+      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt27307826",
+      "type": "movie",
+      "name": "Soğuk Cüzdan",
+      "poster": "https://image.tmdb.org/t/p/w500/m6ZGxUu0JyV7Cyj9xDR8capgrzb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4fCfhUqth5hac6TxczJZ3qgOlux.jpg",
+      "description": "Bir kripto para dolandırıcılığında her şeyini kaybeden, derme çatma bir grup Reddit kullanıcısı, kendilerini dolandıran elebaşını kaçırmak için harekete geçer.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt33362807",
+      "type": "movie",
+      "name": "Popeye's Revenge",
+      "poster": "https://image.tmdb.org/t/p/w500/aHHCXbPjI6xHJoo5fkBNmPm2lo1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kSKC5GilSW3IXejH7Pp4sp2lzF1.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.1"
+    },
+    {
+      "id": "tt49997479",
+      "type": "movie",
+      "name": "NBC100: The Live Celebration",
+      "poster": "https://image.tmdb.org/t/p/w500/21c1eKzfZxtx5Q5Lp8M2L4fR9U8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tULNfeksGQiZAVnGNxuUdjbwzsL.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt36303063",
+      "type": "movie",
+      "name": "Unbearable Christmas",
+      "poster": "https://image.tmdb.org/t/p/w500/8GFwwkwj4X7a5ejPlsRGuWSZ6PU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/l5F9srTwYesGHzhPdBZDrktWYk1.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt52316149",
+      "type": "movie",
+      "name": "the eternal sunshine diaries: the making of the tour",
+      "poster": "https://image.tmdb.org/t/p/w500/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vyZFySUnPX2M4gZXyvhxdZYFwQi.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt35635144",
+      "type": "movie",
+      "name": "SNL50: The Homecoming Concert",
+      "poster": "https://image.tmdb.org/t/p/w500/xpl8VM3bLmPWXPpaW9Vhsn3olto.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jtw94phTSBp4j65sKp1XLr00DAu.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt37542974",
+      "type": "movie",
+      "name": "A Christmas Murder Mystery",
+      "poster": "https://image.tmdb.org/t/p/w500/rotc7GM3PMdvHs1a9yQVtvDb55W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ewtPu1qSYVDl5Mv5SP6Du08XQHN.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.2"
+    },
+    {
       "id": "tt32869440",
       "type": "movie",
       "name": "Thick Trip",
@@ -428,17 +472,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.0"
-    },
-    {
-      "id": "tt38492786",
-      "type": "movie",
-      "name": "Have We Met This Christmas?",
-      "poster": "https://image.tmdb.org/t/p/w500/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6FdzOGQFh72iv0TwUBo1hSfH1zN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.5"
     },
     {
       "id": "tt37964718",
@@ -463,15 +496,15 @@
       "imdbRating": "2.0"
     },
     {
-      "id": "tt36963991",
+      "id": "tt13852542",
       "type": "movie",
-      "name": "Wicked: One Wonderful Night",
-      "poster": "https://image.tmdb.org/t/p/w500/vI8gfZVhPnYo0gjK6vSP7p3idpV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wf7CNDldqDKKJKLij3xzwwSRsEH.jpg",
+      "name": "False Profits",
+      "poster": "https://image.tmdb.org/t/p/w500/kL0Yw7T5HyOpkXLqWCTnI34ROuH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qZmQz1PYPTAuWFGIgAkaUhleDoq.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "8.0"
+      "imdbRating": "3.5"
     },
     {
       "id": "tt36454258",
@@ -482,40 +515,18 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "5.6"
+      "imdbRating": "5.4"
     },
     {
-      "id": "tt38611134",
+      "id": "tt38492786",
       "type": "movie",
-      "name": "Downey Wrote That",
-      "poster": "https://image.tmdb.org/t/p/w500/cSAD12zaiEyPMc15pEHBsurkSfD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4dMpnynX8hiPtwmWL800bZIKx8W.jpg",
+      "name": "Have We Met This Christmas?",
+      "poster": "https://image.tmdb.org/t/p/w500/8zmJbO0UmWWnM2KL5QAorRskYvi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6FdzOGQFh72iv0TwUBo1hSfH1zN.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "3.5"
-    },
-    {
-      "id": "tt35076584",
-      "type": "movie",
-      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
-      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tmdb:1637692",
-      "type": "movie",
-      "name": "The Rise: The Inaugural Season of the PWHL",
-      "poster": "https://image.tmdb.org/t/p/w500/1jIlGDVwDlgxaROTjntZx64vzmx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cjHLhrIMJ1SOE2d4nijbdaBjQ1T.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
+      "imdbRating": "7.5"
     },
     {
       "id": "tt41355670",
@@ -529,26 +540,15 @@
       "imdbRating": null
     },
     {
-      "id": "tt38630826",
+      "id": "tt38611134",
       "type": "movie",
-      "name": "The Sheriffs of Savage Wells",
-      "poster": "https://image.tmdb.org/t/p/w500/sVrVzynNg4KMvnx5uN0inzvshm5.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qErq9KRrUm9sngwvSrhcnkHUo7y.jpg",
+      "name": "Downey Wrote That",
+      "poster": "https://image.tmdb.org/t/p/w500/cSAD12zaiEyPMc15pEHBsurkSfD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4dMpnynX8hiPtwmWL800bZIKx8W.jpg",
       "description": "",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt32368538",
-      "type": "movie",
-      "name": "Influenced",
-      "poster": "https://image.tmdb.org/t/p/w500/n08ZWeT73Li3wS7Qu5EDfiPth8e.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dpKIksMq2LRFgtLezPVpdgZGL6e.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "releaseInfo": "2025",
+      "imdbRating": "3.5"
     }
   ]
 }

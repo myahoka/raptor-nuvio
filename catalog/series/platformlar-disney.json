@@ -45,28 +45,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt34714068",
-      "type": "series",
-      "name": "ワンダンス",
-      "poster": "https://image.tmdb.org/t/p/w500/tb09vxLJ5yf7pMbmWqRvWE6bL5y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b6ZtSMxji30liJBCDViqqcK3gPD.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt39222526",
-      "type": "series",
-      "name": "Yeraltı",
-      "poster": "https://image.tmdb.org/t/p/w500/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "description": "Ailesinin katilini öldürerek intikamını alan Haydar Ali, cezaevine düştüğünde kendini Türkiye’nin en tehlikeli yeraltı kartellerinden birinin ortasında bulur. Ancak asıl ölümcül yüzleşme üç yıl sonra özgürlüğüne kavuştuğunda başlar: Haydar Ali’nin hâlâ unutamadığı kadın, artık onun en yakınındaki adamın karısıdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -98,17 +76,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt39333720",
-      "type": "series",
-      "name": "Ömür Usta",
-      "poster": "https://image.tmdb.org/t/p/w500/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pqnN9TY5Jedb36RJ19PsdCvj1iX.jpg",
-      "description": "Aile bağları, ihanet, aşk, sınıf çatışmaları ve ikinci şanslar üzerine kurulan “Ömür Usta”; tüm yaralarına rağmen hayata tutunmayı başaran bir kadının, kendi ışığını yeniden keşfetme hikayesini anlatacak.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt33310730",
@@ -177,17 +144,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt33997565",
-      "type": "series",
-      "name": "Iron Man ve Muhteşem Arkadaşları",
-      "poster": "https://image.tmdb.org/t/p/w500/3NlFaIdOkBg2VC3Imi1kbeeGynw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tHWW3xDD49UZuoirqzUQT046dWi.jpg",
-      "description": "Üç dahi süper kahraman; Demir Adam, Demir Yürek ve Demir Hulk, Demir Çeyrek üssünden Vision ve Demir Yavru ile birlikte çalışırken benzersiz yeteneklerini kullanarak sorunları çözmek ve şehirlerini korumak için demir kıyafetler içinde birlikte çalışırlar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.3"
-    },
-    {
       "id": "tt30291387",
       "type": "series",
       "name": "All's Fair",
@@ -254,28 +210,6 @@
       "imdbRating": "5.2"
     },
     {
-      "id": "tt38411336",
-      "type": "series",
-      "name": "Halef: Köklerin Çağrısı",
-      "poster": "https://image.tmdb.org/t/p/w500/kpGNC7yOcHRUN7wQ40ePre9ZybH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z5CT05RSHbR1CTDfSFDOykGjsIC.jpg",
-      "description": "Doğduğu toprakların ona biçtiği kadere meydan okuyarak başarılı bir cerrah olan Serhat, sevdiği kadın Melek’le ailesinden gizlice evlenir. Ancak kısa süre sonra, Urfa’ya dönmek zorunda kalır ve yöredeki iki köklü aile arasındaki kan davası nedeniyle Yıldız’la da imam nikahı kıymaya zorlanır.\n\nBir cerrahken ağaya dönüşen Serhat’ın yalnızca gücü değil, aşkı da büyük bir sınavdan geçecektir. Melek’in konağa gelişiyle birlikte Serhat, iki kadının ailesi ve geçmişlerinden gelen sırlarla yüzleşmek zorunda kalır. Çünkü bu konakta hiç kimse masum değildir. Herkesin sakladığı bir geçmişi, gömdüğü bir sırrı vardır...",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt19872918",
-      "type": "series",
-      "name": "RoboGobo",
-      "poster": "https://image.tmdb.org/t/p/w500/nI9JsdCI14oH9w3CqQg58E8UMQv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a6ixPC7QmBLRp21VsYBi2dxwGra.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "2.3"
-    },
-    {
       "id": "tt21441010",
       "type": "series",
       "name": "Good American Family",
@@ -285,28 +219,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt28076195",
-      "type": "series",
-      "name": "StuGo",
-      "poster": "https://image.tmdb.org/t/p/w500/9wFxvTx9ge2Ge8AAnrztTQ9oKXZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fyIrxMiPe9egL4xWDGxGILsD4tR.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "3.8"
-    },
-    {
-      "id": "tt28689687",
-      "type": "series",
-      "name": "Mickey'nin Kulüp Evi+",
-      "poster": "https://image.tmdb.org/t/p/w500/jF6KAK8RhXkgeQNQrFgkxuEpUev.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ahedBn0bqv3XZdMufCF9zmOcP9j.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.9"
     },
     {
       "id": "tt36594331",
@@ -441,17 +353,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt23731346",
-      "type": "series",
-      "name": "Prenses Sofia Kraliyet Sihri",
-      "poster": "https://image.tmdb.org/t/p/w500/btMAULyx0ecn7slCxJYQ1aNX7yx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wGeYd7lVxOzZsbJV7iipK8298hT.jpg",
-      "description": "Enchancia Prensesi Sofia, yepyeni bir okula başlıyor: Sihirliköy Kraliyet Sihri Okulu. Kraliyet arkadaşları Prenses Layla, Prenses Camila, Prens Zane ve okulun evcil hayvanı Pıtırcık Pepper ile Sofia, Ebedi Krallık'taki en sihirli prenses olmanın ne anlama geldiğini öğrenecek. Yeni ve eski dostları, kraliyet ailesi ve sadık hayvan arkadaşlarıyla heyecan verici maceralara atılan Sofia'yı yepyeni, büyülü bir dünya bekliyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt30252752",
       "type": "series",
       "name": "Dying for Sex",
@@ -549,6 +450,105 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt28228082",
+      "type": "series",
+      "name": "The Stolen Girl",
+      "poster": "https://image.tmdb.org/t/p/w500/jfEEnO3zHWrJNVMQuv3TCNLrIzZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dDx7bjxtJcMwUhowCn7VhPwLEzp.jpg",
+      "description": "İki çocuk annesi Elisa, Josephine'in annesi Rebecca ile güzel evinde tanıştıktan sonra kızı Lucia'nın yeni en iyi arkadaşı Josephine ile birlikte spontane bir pijama partisine gitmesine izin verir. Fakat Elisa ertesi gün Lucia'yı almaya geldiğinde evin boş bir lüks kiralık ev olduğu ve Lucia'nın kaçırıldığı ortaya çıkar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt35823838",
+      "type": "series",
+      "name": "Not Suitable for Work",
+      "poster": "https://image.tmdb.org/t/p/w500/hpucDFIvWwcn6sXk8EOEX0dbY0C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nApVs1jPXXXBc7Ge2PnaFpBfCVW.jpg",
+      "description": "Not Suitable For Work, Manhattan'ın en göz alıcı semti Murray Hill'de, mesleki başarı ve vakit bulabildiklerinde, kişisel mutluluk için çabalayan işkolik yirmili yaşlardaki beş gencin hayatına odaklanıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt34385400",
+      "type": "series",
+      "name": "Vampirina Genç Vampir",
+      "poster": "https://image.tmdb.org/t/p/w500/adGnQ5CWNBw93YUshdfEgMjlL70.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uoxufQOHw6qv49bjTQgT0SzrEVY.jpg",
+      "description": "Genç vampir Vampirina'nın Transilvanya'daki evinden ayrılıp bir insan topluluğundaki sanat okuluna gitmesini konu alır; burada müziğe olan tutkusunu sürdürürken vampir kimliğini gizlemeye çalışır, ancak babasının gönderdiği aşırı hevesli bir hayalet ve kendisi de bir Van Helsing olan bir sınıf arkadaşı sayesinde bu durum daha da zorlaşır ve insanlarla ilk kez yaşamanın getirdiği zorluklarla başa çıkar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt34995624",
+      "type": "series",
+      "name": "Aşkı Hatırla",
+      "poster": "https://image.tmdb.org/t/p/w500/3n4yxdUxGuhGcqzM1xKWi8rwU57.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fjFQ67nfMbNY1aEknktqqeJWReV.jpg",
+      "description": "Evlilik yolundayken altı ay önce ayrılma kararı alan güvenilir ünlü mimar Deniz ve fenomen bir editör olan Güneş, tesadüfen karşılaştıkları günün akşamında telefonlarına düşen bir mesajla hayatlarını değiştirecek bir yolculuğun içine çekilirler. Bu yeni macera onları eski ilişkilerindeki eksik parçaların peşine düşürecek ve aşkı hatırlatacaktır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt39184653",
+      "type": "series",
+      "name": "닥터 섬보이",
+      "poster": "https://image.tmdb.org/t/p/w500/zwEYhe03vN1rbjF8Bsf9Dng0W8e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7KpvkMnbRsyrAlnrZpbnEWC42AE.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt32641461",
+      "type": "series",
+      "name": "Mid-Century Modern",
+      "poster": "https://image.tmdb.org/t/p/w500/tiOqjhKjaxXlkKs5IPlmvR02ELv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dzXOHSFN55qimKTLLpruSNpazzs.jpg",
+      "description": "Belli bir yaşa gelmiş zarif beyefendilerden oluşan üç yakın dost, beklenmedik bir kaybın ardından, içlerinden en varlıklısının annesiyle yaşadığı Palm Springs'te emeklilik hayatlarını birlikte geçirmeye karar verir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt37253311",
+      "type": "series",
+      "name": "골드랜드",
+      "poster": "https://image.tmdb.org/t/p/w500/qhbwTTeSnIGctR4CEmHc9RQBwtT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AoJgqEYpxRWd58gNQKNwYlPUFeZ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt23052950",
+      "type": "series",
+      "name": "Deli Boys",
+      "poster": "https://image.tmdb.org/t/p/w500/zsjiNaXqbWUCKFyU72N5HpALcUu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/giFTuZsgQK97HqxuVaMlGBgydG6.jpg",
+      "description": "Pakistan kökenli Amerikalı iki şımarık kardeş, market sahibi babalarının ani ölümüyle her şeylerini kaybeder ve babalarının gizli suç dünyasıyla yüzleşerek, yeraltı dünyası mirasını devralmaya çalışırlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt36414431",
+      "type": "series",
+      "name": "Star Wars: Tales of the Underworld",
+      "poster": "https://image.tmdb.org/t/p/w500/qv1hagzp08cDJF6C04LyJVhcI1x.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pBeromoLUKlw7TNjus5glQnJTD9.jpg",
+      "description": "İki kanun kaçağı, kaderlerini çizerken galaksinin tehlikeli yeraltı dünyasında yol alır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
     }
   ]
 }

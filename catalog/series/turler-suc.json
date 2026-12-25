@@ -20,12 +20,23 @@
       "description": "Nam salmış seri katil Jurek Walter'ın kurbanlarından biri, beklenmedik şekilde sağ bulununca dedektif Jonah Lynn, hâlâ kayıp olan son kişiyi bulmak için zamana karşı yarışırken öğrencisi Saga Bauer, cevaplara ulaşmak için gizlice katilin yanına sızar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "description": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
     },
     {
       "id": "tt52075430",
       "type": "series",
-      "name": "Rauls",
+      "name": "Dolandırıcılar",
       "poster": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
       "background": "https://image.tmdb.org/t/p/w780/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
       "description": "Parasızlıktan ve ailesinin borçlarından bunalan Gabriel, internet dolandırıcılığıyla lüks bir hayat süren tokatçı arkadaşlarına katılmanın cazibesine kapılır.",
@@ -43,17 +54,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "description": "Bir soygunun planlanması 12 ay, uygulanması 12 saat sürer ve bir hırsız 12 gün içinde yakalanmazsa asla yakalanmaz. Bir FBI ajanıyla kariyer suçlusu üç heyecan dolu zaman çizgisi boyunca Avrupa'da ölümcül bir kedi fare oyunu için karşı karşıya geliyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
     },
     {
       "id": "tt45246384",
@@ -100,6 +100,17 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt42127457",
+      "type": "series",
+      "name": "Agent Kim Reactivated",
+      "poster": "https://image.tmdb.org/t/p/w500/mxa7YxVln3Rwnd2Va82PoclTznj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
+      "description": "Kızı ortadan kaybolan sıradan bir baba, onu bulmak için gizli ajanlık yıllarından gelen becerilerini devreye sokar. Ancak bu durum, yanlış kişilerin dikkatini çekmesine neden olur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tmdb:299939",
       "type": "series",
       "name": "Canavar: Lizzie Borden'ın Hikâyesi",
@@ -111,15 +122,15 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt42127457",
+      "id": "tt30460310",
       "type": "series",
-      "name": "Agent Kim Reactivated",
-      "poster": "https://image.tmdb.org/t/p/w500/mxa7YxVln3Rwnd2Va82PoclTznj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
-      "description": "Kızı ortadan kaybolan sıradan bir baba, onu bulmak için gizli ajanlık yıllarından gelen becerilerini devreye sokar. Ancak bu durum, yanlış kişilerin dikkatini çekmesine neden olur.",
+      "name": "Spider-Noir",
+      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "description": "Özel dedektif Ben Reilly, birkaç basit gözüken dava alır. Ancak gangsterler, canavarlar ve gizemli can alıcı bir kadın onu, New York'un tek süper kahramanı Örümcek geçmişiyle yüzleştirir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.4"
+      "imdbRating": "8.2"
     },
     {
       "id": "tt31614143",
@@ -142,17 +153,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt30460310",
-      "type": "series",
-      "name": "Spider-Noir",
-      "poster": "https://image.tmdb.org/t/p/w500/oD8WSVqz84ZRfelkr7JPeJwR9Iv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
-      "description": "Özel dedektif Ben Reilly, birkaç basit gözüken dava alır. Ancak gangsterler, canavarlar ve gizemli can alıcı bir kadın onu, New York'un tek süper kahramanı Örümcek geçmişiyle yüzleştirir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt39328047",
@@ -188,17 +188,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt33035373",
-      "type": "series",
-      "name": "Ne Yaptığını Biliyorum",
-      "poster": "https://image.tmdb.org/t/p/w500/m2zNxqbhQvijp2F23WypUgm7kGv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
-      "description": "Ayrı yaşayan ve biri muhabir, diğeriyse dedektif olan bir karı koca, birbirlerini baş şüpheli olarak gördükleri bir cinayet davasını çözmek için yarışırlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt33539520",
       "type": "series",
       "name": "Neagley",
@@ -221,15 +210,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt37063558",
+      "id": "tt33035373",
       "type": "series",
-      "name": "R.J. Decker",
-      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uahJs4jteV8pfVXPlBgBzjmoqFa.jpg",
-      "description": "",
+      "name": "Ne Yaptığını Biliyorum",
+      "poster": "https://image.tmdb.org/t/p/w500/m2zNxqbhQvijp2F23WypUgm7kGv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
+      "description": "Ayrı yaşayan ve biri muhabir, diğeriyse dedektif olan bir karı koca, birbirlerini baş şüpheli olarak gördükleri bir cinayet davasını çözmek için yarışırlar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt34866681",
@@ -243,28 +232,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt33298903",
-      "type": "series",
-      "name": "Made in Korea",
-      "poster": "https://image.tmdb.org/t/p/w500/2yEXTvaCPUe9In5MZJBLFwiq0NL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fRR6jHutlHuYxMeZp4cZfjgafzd.jpg",
-      "description": "1970'lerde geçen hikayede, Baek Gi Tae zenginlik ve güce susamış hırslı bir adamdır. Jang Gun Yeong ise vahşi içgüdüleri ve korkutucu azmiyle tanınan bir savcıdır. Büyük bir olayla karşı karşıya kalan Jang Gun Yeong, Baek Gi Tae'yi durdurmak için her şeyini ortaya koyar. Çevrelerindeki kişiler arasında lobici Choi Yu Ji, müfettiş O Ye Jin, Bae Geum Ji ve baş sekreter Cheon Seok Jeong yer almaktadır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt49795345",
-      "type": "series",
-      "name": "ポリティカルパン",
-      "poster": "https://image.tmdb.org/t/p/w500/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7xTvFsxac5k3xIH0cTOkNsEDcm1.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt38973594",
       "type": "series",
       "name": "The Judge Returns",
@@ -274,6 +241,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://image.tmdb.org/t/p/w500/iNOXveSqB5tUTmGKxp5flQuQ72f.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uahJs4jteV8pfVXPlBgBzjmoqFa.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt36329495",
@@ -298,17 +276,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt14786934",
-      "type": "series",
-      "name": "Scarpetta",
-      "poster": "https://image.tmdb.org/t/p/w500/zvkcHCJUPqv7R9ukaiDNkm75jy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oHnlulBoE3XbI3HIYWY0dZfh5RH.jpg",
-      "description": "Ünlü adli tıp uzmanı Dr. Kay Scarpetta, Virginia Baş Adli Tabibi olarak eski görevine döner ve burada, yıllar önce ele aldığı ilk büyük davasını anımsatan tüyler ürpertici bir cinayeti araştırır. 1998 yılında Scarpetta, Dedektif Pete Marino ve FBI Ajanı Benton Wesley ile birlikte bir dizi vahşi boğma cinayetini araştırmaktadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
       "id": "tt35707374",
       "type": "series",
       "name": "Memory of a Killer",
@@ -331,15 +298,15 @@
       "imdbRating": "4.4"
     },
     {
-      "id": "tt32499731",
+      "id": "tt14786934",
       "type": "series",
-      "name": "Soygun",
-      "poster": "https://image.tmdb.org/t/p/w500/v9m6Q7y0DKzbEMZyCODfYg8fvVb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tSFndbpoEctuYviiSRJHjyC31V9.jpg",
-      "description": "Lochmill Sermaye'de sıradan bir gün, silahlı hırsızların gelip Zara ve yakın arkadaşı Luke'u, taleplerini yerine getirmeye zorlamasıyla altüst olur. Ardından, çelişkilerle boğuşan dedektif Rhys, 4 milyar sterlinlik emeklilik fonunu kimin neden çaldığını bulmak için zamanla yarışır.",
+      "name": "Scarpetta",
+      "poster": "https://image.tmdb.org/t/p/w500/zvkcHCJUPqv7R9ukaiDNkm75jy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oHnlulBoE3XbI3HIYWY0dZfh5RH.jpg",
+      "description": "Ünlü adli tıp uzmanı Dr. Kay Scarpetta, Virginia Baş Adli Tabibi olarak eski görevine döner ve burada, yıllar önce ele aldığı ilk büyük davasını anımsatan tüyler ürpertici bir cinayeti araştırır. 1998 yılında Scarpetta, Dedektif Pete Marino ve FBI Ajanı Benton Wesley ile birlikte bir dizi vahşi boğma cinayetini araştırmaktadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt43357366",
@@ -353,12 +320,23 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt31810018",
+      "id": "tt49795345",
       "type": "series",
-      "name": "Harry Hole",
-      "poster": "https://image.tmdb.org/t/p/w500/j61dmzEq4aRWJZk5tPyjzpHj8T2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/e9HhOb3o22t89lnpN511GzZE0Fp.jpg",
-      "description": "Ritüeli andıran bir dizi cinayet Oslo'yu sarstığında yetenekli bir dedektif, katili yakalamak için bulmacalarla, yozlaşmayla ve kişisel sorunlarıyla boğuşur.",
+      "name": "ポリティカルパン",
+      "poster": "https://image.tmdb.org/t/p/w500/hZtrOm4lgEcGtzidBThjhVxoaTx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7xTvFsxac5k3xIH0cTOkNsEDcm1.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt32499731",
+      "type": "series",
+      "name": "Soygun",
+      "poster": "https://image.tmdb.org/t/p/w500/v9m6Q7y0DKzbEMZyCODfYg8fvVb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tSFndbpoEctuYviiSRJHjyC31V9.jpg",
+      "description": "Lochmill Sermaye'de sıradan bir gün, silahlı hırsızların gelip Zara ve yakın arkadaşı Luke'u, taleplerini yerine getirmeye zorlamasıyla altüst olur. Ardından, çelişkilerle boğuşan dedektif Rhys, 4 milyar sterlinlik emeklilik fonunu kimin neden çaldığını bulmak için zamanla yarışır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.4"
@@ -375,26 +353,15 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt35726020",
+      "id": "tt35149250",
       "type": "series",
-      "name": "KILL JACKIE",
-      "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
-      "description": "20 yıldır sessiz, lüks ama sıkıcı bir hayat süren eski kokain satıcısı Jackie Price, sıradan bir kararla beklenmedik olaylar yaşanınca, seçkin suikastçı ekibi Yedi Şeytan'ın kendisini öldürmek için görevlendirildiğini öğrenir. Jackie, onları avlamak için Avrupa'da çılgın bir yolculuğa çıkar ama kısa süre sonra kendi şeytanlarının çok daha korkunç olduğunu fark eder...",
+      "name": "The Art of Sarah",
+      "poster": "https://image.tmdb.org/t/p/w500/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
+      "description": "Şehrin göbeğinde bulunan bir ceset, yükselişte olan lüks bir marka... Bir dedektif, bir kadının sürekli değiştirdiği hikâyesinin her bir kelimesini irdeler. Gerçek nedir?",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt42178219",
-      "type": "series",
-      "name": "Berlin ve Kakımlı Kadın",
-      "poster": "https://image.tmdb.org/t/p/w500/sTumew0Q01ZHmFneA9cJRi3QUYC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ntPgSYKwPg9xKO4VvLJYfInSyZa.jpg",
-      "description": "Yeni bir soygun için avuçları kaşınan Berlin, ekibini Sevilla'da toplar ve da Vinci'nin bir başyapıtını çalmayı planlayan hırslı bir Dük'ü kendi kazdığı kuyuya düşürür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt28077038",
@@ -408,70 +375,15 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt38336631",
+      "id": "tt35726020",
       "type": "series",
-      "name": "The Blue Road",
-      "poster": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-      "description": "Farklı ülkelerde yaşayan iki dedektif, vahşi cinayetler ve şifreli mesajlarla karşılaşınca iş birliği yapar. Ama ölümcül gerçek, her an tehlike yaratabilecek kadar yakındır.",
+      "name": "KILL JACKIE",
+      "poster": "https://image.tmdb.org/t/p/w500/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
+      "description": "20 yıldır sessiz, lüks ama sıkıcı bir hayat süren eski kokain satıcısı Jackie Price, sıradan bir kararla beklenmedik olaylar yaşanınca, seçkin suikastçı ekibi Yedi Şeytan'ın kendisini öldürmek için görevlendirildiğini öğrenir. Jackie, onları avlamak için Avrupa'da çılgın bir yolculuğa çıkar ama kısa süre sonra kendi şeytanlarının çok daha korkunç olduğunu fark eder...",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt31842126",
-      "type": "series",
-      "name": "The Good Daughter",
-      "poster": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt35045308",
-      "type": "series",
-      "name": "生命树",
-      "poster": "https://image.tmdb.org/t/p/w500/8WMTHOMwSd6LZIAto8DXSmGLOvF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A0GTs2ESXdVFba0fcw4syEuNjJy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt39303992",
-      "type": "series",
-      "name": "Bir Siren'in Öpücüğü",
-      "poster": "https://image.tmdb.org/t/p/w500/8xVxtDhMoU6tAJBTdGzMXrQcLwE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dWSR0GpWsgnLZCEe6bGZZIzw8YP.jpg",
-      "description": "'Onu seversen ölürsün.' Sigorta müfettişi Cha Woo-seok, müzayedeci Han Seol-ah'la bağlantılı ölümleri izler. Bir meslektaşının ölümü ve eski sevgililerin aynı sonu paylaşması, Seol-ah'ın suçlu mu kurban mı olduğu şüphesini doğurur. Gerçeğe yaklaşmak için sevgili rolüne giren ikili, sanat sahteciliği, sigorta dolandırıcılığı ve takıntının beslediği cinayetlere sürüklenir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt44079238",
-      "type": "series",
-      "name": "Canavar Yasası",
-      "poster": "https://image.tmdb.org/t/p/w500/jnftYgGREN8IN1SgbYRdvHTUkJC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
-      "description": "Hükümlü bir çocuk katilinin tahliyesi yaklaşırken Polonya’da panik artıyor; davanın müfettişi ve psikiyatristi arasındaki ahlaki çatışma yeniden alevleniyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt33253070",
-      "type": "series",
-      "name": "M.I.A.",
-      "poster": "https://image.tmdb.org/t/p/w500/szRt55O3qiw1qCSbDyrQOI2tcaI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg",
-      "description": "M.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt43616775",
@@ -483,28 +395,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.3"
-    },
-    {
-      "id": "tt36022742",
-      "type": "series",
-      "name": "Nemesis",
-      "poster": "https://image.tmdb.org/t/p/w500/NY7ZwSMw5PjoJdK2CObqiTj7Bm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pxnJeLSBdUikUOrWdNgrK1HQy2u.jpg",
-      "description": "Los Angeles Polis Teşkilatında çalışan amansız bir polis, bir dizi cüretkâr soyguna imza atan usta bir hırsızı yakalamayı kafasına koyduğunda yalnızca biri galip gelebilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt39019156",
-      "type": "series",
-      "name": "Gone",
-      "poster": "https://image.tmdb.org/t/p/w500/qnxKB5HlkAZZcyIiITIV7dAUX7u.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c43frTJmf5SkVT7AZ2RTnxNqDRF.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt39219419",
@@ -529,6 +419,72 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt31810018",
+      "type": "series",
+      "name": "Harry Hole",
+      "poster": "https://image.tmdb.org/t/p/w500/j61dmzEq4aRWJZk5tPyjzpHj8T2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/e9HhOb3o22t89lnpN511GzZE0Fp.jpg",
+      "description": "Ritüeli andıran bir dizi cinayet Oslo'yu sarstığında yetenekli bir dedektif, katili yakalamak için bulmacalarla, yozlaşmayla ve kişisel sorunlarıyla boğuşur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt44079238",
+      "type": "series",
+      "name": "Canavar Yasası",
+      "poster": "https://image.tmdb.org/t/p/w500/jnftYgGREN8IN1SgbYRdvHTUkJC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+      "description": "Hükümlü bir çocuk katilinin tahliyesi yaklaşırken Polonya’da panik artıyor; davanın müfettişi ve psikiyatristi arasındaki ahlaki çatışma yeniden alevleniyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt38336631",
+      "type": "series",
+      "name": "The Blue Road",
+      "poster": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+      "description": "Farklı ülkelerde yaşayan iki dedektif, vahşi cinayetler ve şifreli mesajlarla karşılaşınca iş birliği yapar. Ama ölümcül gerçek, her an tehlike yaratabilecek kadar yakındır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt31842126",
+      "type": "series",
+      "name": "The Good Daughter",
+      "poster": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt42178219",
+      "type": "series",
+      "name": "Berlin ve Kakımlı Kadın",
+      "poster": "https://image.tmdb.org/t/p/w500/sTumew0Q01ZHmFneA9cJRi3QUYC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ntPgSYKwPg9xKO4VvLJYfInSyZa.jpg",
+      "description": "Yeni bir soygun için avuçları kaşınan Berlin, ekibini Sevilla'da toplar ve da Vinci'nin bir başyapıtını çalmayı planlayan hırslı bir Dük'ü kendi kazdığı kuyuya düşürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt33253070",
+      "type": "series",
+      "name": "M.I.A.",
+      "poster": "https://image.tmdb.org/t/p/w500/szRt55O3qiw1qCSbDyrQOI2tcaI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg",
+      "description": "M.I.A.'da, uyuşturucu ticareti Etta Tiger Jonze için bir aile meselesidir. Ancak ailesi gözlerinin önünde katledildiğinde, Etta sorumlulardan öz ailesinin intikamını almak için yola koyulur. Aynı zamanda, kendi seçtiği ailesini de kurar ve güçsüz bir yetimden Güney Florida'nın en güçlü suç kraliçesine dönüşme yolculuğuna başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt38742795",
       "type": "series",
       "name": "Sins of Kujo",
@@ -540,15 +496,59 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt35149250",
+      "id": "tt33265765",
       "type": "series",
-      "name": "The Art of Sarah",
-      "poster": "https://image.tmdb.org/t/p/w500/8hZqZB4DAC1Ebzbk80zc0H80SNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg",
-      "description": "Şehrin göbeğinde bulunan bir ceset, yükselişte olan lüks bir marka... Bir dedektif, bir kadının sürekli değiştirdiği hikâyesinin her bir kelimesini irdeler. Gerçek nedir?",
+      "name": "Legends",
+      "poster": "https://image.tmdb.org/t/p/w500/cJxlnz1vNKJd74ZivoCDTnXEaPf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "description": "90’ların Britanyası'nda uyuşturucu sokakları istila ederken bir grup devlet memuru, çeteleri çökertmek için gizli bir göreve gönderilir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt39019156",
+      "type": "series",
+      "name": "Gone",
+      "poster": "https://image.tmdb.org/t/p/w500/qnxKB5HlkAZZcyIiITIV7dAUX7u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c43frTJmf5SkVT7AZ2RTnxNqDRF.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt33083249",
+      "type": "series",
+      "name": "Human Vapor",
+      "poster": "https://image.tmdb.org/t/p/w500/gSYPd4icODc7QdRA7BK0VqBxBYp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tDjLCYMaJK27PEZHiAtCYujXdRo.jpg",
+      "description": "Canlı yayında bir ölüm. Gaza dönüşen bir suçlu. Bunların ardında, savunmasız insanları kullanıp bir kenara atan gizli bir proje. Bir dedektif karanlık gerçeğin peşine düşer.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt39245629",
+      "type": "series",
+      "name": "The Scarecrow",
+      "poster": "https://image.tmdb.org/t/p/w500/4buHiyaXkkzIdFDu66GOhvXEqbK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dfLjomSCGwjDe1fQy1QZBHNqgDS.jpg",
+      "description": "Emekli profil uzmanı Kang Taeju, hapsedilmiş bir katilin yalnızca kendisinin masumiyetini kanıtlayabileceğini iddia etmesiyle, on yıllar öncesine dayanan bir seri cinayet davasına geri döner. Geçmişinden bir savcıyla yeniden bir araya gelen Taeju, \"Korkuluk\" cinayetleri beklenmedik bir şekilde gelişirken, gömülü gerçekleri ve kendisiyle olası bağlantıları ortaya çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt27331527",
+      "type": "series",
+      "name": "Man on Fire",
+      "poster": "https://image.tmdb.org/t/p/w500/9cZzmT8rhBXbZ1QFBPs3ggABYB3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dMCfHJRnAZfKoPTjYyZk2QCL8au.jpg",
+      "description": "Geçmişiyle boğuşan ve düşmanları peşini bırakmayan eski bir Özel Kuvvetler mensubu, Rio de Janeiro'nun ölümcül sokaklarında bir genç kızı hayatta tutmak için mücadele eder.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
     }
   ]
 }

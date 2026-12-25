@@ -20,7 +20,7 @@
       "description": "Artık acımasız bir İmparator olan Paul; eski müttefikler geri dönerken, dehşet verici yeni tehditler belirirken ve ihanet her gölgede pusuya yatarken saltanatının getirdiği sonuçlarla yüzleşmek zorundadır. İmparatorluğun çöküşüne dair görülerle ve uzun süredir ayrı düştüğü aşkının yeniden belirmesiyle sarsılırken, merkezinde Chani'nin yer aldığı, yavaş yavaş çözülen devasa bir komplonun içine çekilir. İsyan kazanları kaynarken ve düşmanlar çemberi daraltırken, gücün gerçek bedeliyle ve en çok sevdiklerinin kaderiyle hesaplaşmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt22084616",
@@ -100,17 +100,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt34384661",
-      "type": "movie",
-      "name": "Godzilla Minus Zero",
-      "poster": "https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-      "description": "1949 yılı... Godzilla Minus One’ın kaotik olaylarından iki yıl sonra, Shikishima ailesi için yepyeni bir yıkım kapıda.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt15047880",
       "type": "movie",
       "name": "İfşa Günü",
@@ -120,6 +109,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.4"
+    },
+    {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "description": "1949 yılı... Godzilla Minus One’ın kaotik olaylarından iki yıl sonra, Shikishima ailesi için yepyeni bir yıkım kapıda.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt27165187",
@@ -166,17 +166,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Köpek ve Yıldızlar",
-      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt30825738",
       "type": "movie",
       "name": "Star Wars: Mandalorian ve Grogu",
@@ -188,15 +177,15 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt14371256",
+      "id": "tt21285562",
       "type": "movie",
-      "name": "Klara ile Güneş",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
-      "description": "Yapay Dost Klara, Josie'yle arkadaş olur ve onun karmaşık dünyasına ışık getirir.",
+      "name": "Köpek ve Yıldızlar",
+      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt26443616",
@@ -205,17 +194,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eYjLQ3ULyr3nWj218Cu7YYU0Z8x.jpg",
       "background": "https://image.tmdb.org/t/p/w780/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
       "description": "Hayvansever Mabel, insan bilincini gerçeğe yakın robotik hayvanlara aktarmak için tasarlanmış akıllı yeni bir teknolojiyi kullanır. Bu sayede kunduzlarla iletişim kurar ve hayvanlar dünyasında hayal edebileceğinin ötesinde gizemleri açığa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt34385135",
-      "type": "movie",
-      "name": "Koloni",
-      "poster": "https://image.tmdb.org/t/p/w500/aNpUGsSQXiLMP4jRxX6dV5gzH1I.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
-      "description": "Biyoteknoloji profesörü Se-jeong, bir biyoteknoloji konferansına katılır; ancak hızla mutasyona uğrayan bir virüsün ortaya çıkmasıyla etkinlik kısa sürede felakete dönüşür. Salgın yayılıp enfekte olanlar dönüşmeye başlarken, yetkililer tüm tesisi karantinaya alır ve hayatta kalanlar giderek büyüyen tehditle içeride mahsur kalır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
@@ -230,6 +208,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt14371256",
+      "type": "movie",
+      "name": "Klara ile Güneş",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hvOwnZAskObHN3jAffyXV1X1rg2.jpg",
+      "description": "Yapay Dost Klara, Josie'yle arkadaş olur ve onun karmaşık dünyasına ışık getirir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt34385135",
+      "type": "movie",
+      "name": "Koloni",
+      "poster": "https://image.tmdb.org/t/p/w500/aNpUGsSQXiLMP4jRxX6dV5gzH1I.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
+      "description": "Biyoteknoloji profesörü Se-jeong, bir biyoteknoloji konferansına katılır; ancak hızla mutasyona uğrayan bir virüsün ortaya çıkmasıyla etkinlik kısa sürede felakete dönüşür. Salgın yayılıp enfekte olanlar dönüşmeye başlarken, yetkililer tüm tesisi karantinaya alır ve hayatta kalanlar giderek büyüyen tehditle içeride mahsur kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt32141377",
@@ -254,17 +254,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt37983543",
-      "type": "movie",
-      "name": "Juste après l'aube",
-      "poster": "https://image.tmdb.org/t/p/w500/4T8oaMVk9UPQteeBWhrOUjt7Y0c.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g2VSUA3aCJ20xL3bE8ZICxeqq2j.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
       "id": "tt1341338",
       "type": "movie",
       "name": "Bol Şans, İyi Eğlenceler, Ölme!",
@@ -274,6 +263,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
+    },
+    {
+      "id": "tt37983543",
+      "type": "movie",
+      "name": "Juste après l'aube",
+      "poster": "https://image.tmdb.org/t/p/w500/4T8oaMVk9UPQteeBWhrOUjt7Y0c.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/g2VSUA3aCJ20xL3bE8ZICxeqq2j.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt31050594",
@@ -309,17 +309,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt14850054",
-      "type": "movie",
-      "name": "Greenland: Kıyamet",
-      "poster": "https://image.tmdb.org/t/p/w500/AnF3A3TRkFgYyXcC3KO6g6ssfnu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
-      "description": "Dünyayı vuran büyük bir felaketler zincirinden Grönland sığınağına gitmeyi başararak kurtulan John Garrity ve ailesinin, güvenlik gerekçesiyle sığınaktan ayrılarak kendilerine yeni bir yaşam yeri bulmak için zorlu bir yolculuğa çıkarlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt36841161",
       "type": "movie",
       "name": "Kuzular Firarda: Gizemli Canavar",
@@ -329,6 +318,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt14850054",
+      "type": "movie",
+      "name": "Greenland: Kıyamet",
+      "poster": "https://image.tmdb.org/t/p/w500/AnF3A3TRkFgYyXcC3KO6g6ssfnu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
+      "description": "Dünyayı vuran büyük bir felaketler zincirinden Grönland sığınağına gitmeyi başararak kurtulan John Garrity ve ailesinin, güvenlik gerekçesiyle sığınaktan ayrılarak kendilerine yeni bir yaşam yeri bulmak için zorlu bir yolculuğa çıkarlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt32654916",
@@ -364,17 +364,6 @@
       "imdbRating": "5.4"
     },
     {
-      "id": "tt27564844",
-      "type": "movie",
-      "name": "Iron Lung",
-      "poster": "https://image.tmdb.org/t/p/w500/trHKlXyZeUNXLBGXN1DXCVpGTf3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
-      "description": "“Quiet Rapture” adlı bir felaketin ardından yıldızların ve gezegenlerin ortadan kaybolduğu kıyamet sonrası bir gelecekte, bir mahkûm kayıp gök cisimlerini aramak için “Iron Lung” adlı bir denizaltıyla ıssız bir ayda bulunan kan okyanusunu keşfe çıkar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt30827810",
       "type": "movie",
       "name": "I Love Boosters",
@@ -386,12 +375,12 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt8879928",
+      "id": "tt27564844",
       "type": "movie",
-      "name": "Dikkat: Kıyamet!",
-      "poster": "https://image.tmdb.org/t/p/w500/9slRK7tfDgSHgrFVH70dUz91goa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
-      "description": "Oldukça bulaşıcı ve sürekli mutasyona uğrayan bir mantar kapalı bir tesisten kaçınca, iki genç çalışan ile deneyimli bir biyoterör uzmanı güçlerini birleştirir. Mikroorganizmanın hızla yayılarak karşısına çıkan her şeyi yok ettiği, hayatlarının en çılgın gece vardiyasında, insanlığı yok oluşun eşiğinden kurtarmak için hayatta kalmak zorundadırlar.",
+      "name": "Iron Lung",
+      "poster": "https://image.tmdb.org/t/p/w500/trHKlXyZeUNXLBGXN1DXCVpGTf3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
+      "description": "“Quiet Rapture” adlı bir felaketin ardından yıldızların ve gezegenlerin ortadan kaybolduğu kıyamet sonrası bir gelecekte, bir mahkûm kayıp gök cisimlerini aramak için “Iron Lung” adlı bir denizaltıyla ıssız bir ayda bulunan kan okyanusunu keşfe çıkar.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.7"
@@ -406,6 +395,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "4.1"
+    },
+    {
+      "id": "tt8879928",
+      "type": "movie",
+      "name": "Dikkat: Kıyamet!",
+      "poster": "https://image.tmdb.org/t/p/w500/9slRK7tfDgSHgrFVH70dUz91goa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
+      "description": "Oldukça bulaşıcı ve sürekli mutasyona uğrayan bir mantar kapalı bir tesisten kaçınca, iki genç çalışan ile deneyimli bir biyoterör uzmanı güçlerini birleştirir. Mikroorganizmanın hızla yayılarak karşısına çıkan her şeyi yok ettiği, hayatlarının en çılgın gece vardiyasında, insanlığı yok oluşun eşiğinden kurtarmak için hayatta kalmak zorundadırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt27552099",
+      "type": "movie",
+      "name": "Mike & Nick & Nick & Alice",
+      "poster": "https://image.tmdb.org/t/p/w500/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uNToXatdunyvWXyXMrTI1nLvh6r.jpg",
+      "description": "İki arkadaş, organize suçun tehlikeli dünyasında yol alırken suç dünyasının derinliklerine indikçe sadakatlerini ve hayatta kalma becerilerini sınarlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt35522483",
@@ -430,48 +441,15 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt27552099",
+      "id": "tt13884466",
       "type": "movie",
-      "name": "Mike & Nick & Nick & Alice",
-      "poster": "https://image.tmdb.org/t/p/w500/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uNToXatdunyvWXyXMrTI1nLvh6r.jpg",
-      "description": "İki arkadaş, organize suçun tehlikeli dünyasında yol alırken suç dünyasının derinliklerine indikçe sadakatlerini ve hayatta kalma becerilerini sınarlar.",
+      "name": "Model Citizen",
+      "poster": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt38551209",
-      "type": "movie",
-      "name": "Kutudaki Koyun",
-      "poster": "https://image.tmdb.org/t/p/w500/mhZI81MPZgAZWUiuPWr7CvZCyE9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
-      "description": "Yakın gelecekte geçen bu hikâyede bir mimar olan Otone Komoto, bir inşaat şirketi işleten Kensuke Komoto ile evlidir. Bu evli çift, evlerine yakın zamanda kaybettikleri oğulları Kakeru'ya benzeyen insansı bir robotu evlerine kabul etmeye karar verir.  Film, duygusal ve etik karmaşıklıkları, yas, teknoloji ve değişen aile tanımı temalarını ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt2467700",
-      "type": "movie",
-      "name": "Hayvan Çiftliği",
-      "poster": "https://image.tmdb.org/t/p/w500/haQ0ucbcwwy2OsdFvYu4aYZH7vL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
-      "description": "Bir grup çiftlik hayvanı, eşitlik ve özgürlük hayaliyle kendilerini ihmal eden sahiplerine karşı ayaklanır. Ancak domuzlar kontrolü ele geçirdikçe devrim; gerçeklerin yeniden yazıldığı, farklı seslerin bastırıldığı bir zorbalığa dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt37675123",
-      "type": "movie",
-      "name": "Allen",
-      "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "description": "Bir uzaylıyla karşılaşmasının üzerinden 20 yıl geçmiş olsa bile Petey bu durumu aşamamıştır. Ancak eski dostu, karmaşık ve beklenmedik bir bahaneyle geri dönecektir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "imdbRating": "5.8"
     },
     {
       "id": "tt30850718",
@@ -485,37 +463,37 @@
       "imdbRating": "5.0"
     },
     {
-      "id": "tt36809539",
+      "id": "tt2467700",
       "type": "movie",
-      "name": "After Impact",
-      "poster": "https://image.tmdb.org/t/p/w500/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg",
-      "description": "Dünya'ya yaklaşan yıkıcı bir asteroit tehdidi ve babasının ölümünün ardından ülkenin en büyük seralarından birini miras alan Ethan Nichols'ın kıyamet sonrası hayatta kalma mücadelesini konu almaktadır.",
+      "name": "Hayvan Çiftliği",
+      "poster": "https://image.tmdb.org/t/p/w500/haQ0ucbcwwy2OsdFvYu4aYZH7vL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/msl0OTRGavjjzzPZmNuXbC0gv9M.jpg",
+      "description": "Bir grup çiftlik hayvanı, eşitlik ve özgürlük hayaliyle kendilerini ihmal eden sahiplerine karşı ayaklanır. Ancak domuzlar kontrolü ele geçirdikçe devrim; gerçeklerin yeniden yazıldığı, farklı seslerin bastırıldığı bir zorbalığa dönüşür.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.5"
+      "imdbRating": "6.2"
     },
     {
-      "id": "tt13884466",
+      "id": "tt38551209",
       "type": "movie",
-      "name": "Model Citizen",
-      "poster": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jwNH0YUhtClIxtbNtUQEPXXHtuA.jpg",
-      "description": "",
+      "name": "Kutudaki Koyun",
+      "poster": "https://image.tmdb.org/t/p/w500/mhZI81MPZgAZWUiuPWr7CvZCyE9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/amb1K8scReOvlUjRAyntKoZ7MLJ.jpg",
+      "description": "Yakın gelecekte geçen bu hikâyede bir mimar olan Otone Komoto, bir inşaat şirketi işleten Kensuke Komoto ile evlidir. Bu evli çift, evlerine yakın zamanda kaybettikleri oğulları Kakeru'ya benzeyen insansı bir robotu evlerine kabul etmeye karar verir.  Film, duygusal ve etik karmaşıklıkları, yas, teknoloji ve değişen aile tanımı temalarını ele alıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
+      "imdbRating": "6.5"
     },
     {
-      "id": "tt43141030",
+      "id": "tt37675123",
       "type": "movie",
-      "name": "Yellow Mirror",
-      "poster": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rFjlsx5IygrHmBqr0KsVolAHhy7.jpg",
-      "description": "",
+      "name": "Allen",
+      "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
+      "description": "Bir uzaylıyla karşılaşmasının üzerinden 20 yıl geçmiş olsa bile Petey bu durumu aşamamıştır. Ancak eski dostu, karmaşık ve beklenmedik bir bahaneyle geri dönecektir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt12446086",
@@ -529,6 +507,39 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt36809539",
+      "type": "movie",
+      "name": "After Impact",
+      "poster": "https://image.tmdb.org/t/p/w500/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/k22XyPbce7zvzzf5OnT4uaY8ZD1.jpg",
+      "description": "Dünya'ya yaklaşan yıkıcı bir asteroit tehdidi ve babasının ölümünün ardından ülkenin en büyük seralarından birini miras alan Ethan Nichols'ın kıyamet sonrası hayatta kalma mücadelesini konu almaktadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt38649153",
+      "type": "movie",
+      "name": "劇場版「暗殺教室」みんなの時間",
+      "poster": "https://image.tmdb.org/t/p/w500/6fXv5b6Mbee6XozuHAVDLRXHbbf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9y9HMou5hBGhRm8u9LvlEgEjDLv.jpg",
+      "description": "Suikast süresinin bitmesine yalnızca 15 gün kalmıştır. Mezuniyet yaklaşırken 3-E sınıfı ve süper yaratık öğretmenleri Koro-sensei, birlikte geçirdikleri yılı hatırlar: sanat, yüzme, okul dışı etkinlikler, Sevgililer Günü ve öğretmenin gizli mesai sonrası hayatı. Film, televizyon serisinde yer almayan hikâyeleri anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt32915652",
+      "type": "movie",
+      "name": "機動戦士ガンダム  閃光のハサウェイ キルケーの魔女",
+      "poster": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dp9FPgUwPc2XIXYct2cQ1PgFv7f.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt32263577",
       "type": "movie",
       "name": "Quantum Supremacy",
@@ -538,17 +549,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "4.6"
-    },
-    {
-      "id": "tt6341826",
-      "type": "movie",
-      "name": "Göz Açıp Kapayıncaya Kadar",
-      "poster": "https://image.tmdb.org/t/p/w500/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uM5i623wwNfoGD97iwwQWQ7GlZL.jpg",
-      "description": "Binlerce yıla yayılan üç hikaye kesişiyor ve umut, bağ ve yaşam döngüsü üzerine düşünceler sunuyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
     }
   ]
 }

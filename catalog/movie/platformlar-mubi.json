@@ -34,17 +34,6 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt27813235",
-      "type": "movie",
-      "name": "Sörfçü",
-      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
-      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
       "id": "tt1527793",
       "type": "movie",
       "name": "Başka Yolu Yok",
@@ -76,6 +65,17 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.1"
+    },
+    {
+      "id": "tt27813235",
+      "type": "movie",
+      "name": "Sörfçü",
+      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
+      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt36491653",
@@ -111,15 +111,15 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt28690468",
+      "id": "tt29002950",
       "type": "movie",
-      "name": "In die Sonne schauen",
-      "poster": "https://image.tmdb.org/t/p/w500/mv2edAI0vmheVVcv4mIVW5X8GNP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cXr5YOMJKZBkokgNogHjEyFZLc6.jpg",
-      "description": "",
+      "name": "Diriliş",
+      "poster": "https://image.tmdb.org/t/p/w500/n4YEPanrb976XfPKjSsHaIrlSt9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg",
+      "description": "İnsanlığın ölümsüzlük karşılığında rüya görme yetisinden vazgeçtiği bir gelecekte, dışlanmış bir adam kendi yarattığı sarhoş edici bir dünyada illüzyonlar, kabus gibi vizyonlar ve güzellik bulur.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.0"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt31189315",
@@ -133,15 +133,15 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt29002950",
+      "id": "tt28690468",
       "type": "movie",
-      "name": "Diriliş",
-      "poster": "https://image.tmdb.org/t/p/w500/n4YEPanrb976XfPKjSsHaIrlSt9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg",
-      "description": "İnsanlığın ölümsüzlük karşılığında rüya görme yetisinden vazgeçtiği bir gelecekte, dışlanmış bir adam kendi yarattığı sarhoş edici bir dünyada illüzyonlar, kabus gibi vizyonlar ve güzellik bulur.",
+      "name": "In die Sonne schauen",
+      "poster": "https://image.tmdb.org/t/p/w500/mv2edAI0vmheVVcv4mIVW5X8GNP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cXr5YOMJKZBkokgNogHjEyFZLc6.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.1"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt32252801",
@@ -166,26 +166,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt17538632",
+      "id": "tt32204858",
       "type": "movie",
-      "name": "Sıcak Süt",
-      "poster": "https://image.tmdb.org/t/p/w500/iKSWi7RQ1czT3qKoYeZuYxlUkak.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hBi7KXBAo258ai6tOFPU526CWWE.jpg",
-      "description": "Sofia, gizemli bir hastalıktan mustarip annesi Rose ile birlikte Doktor Gómez'i görmek için İspanya kıyılarında bulunan Almería kasabasına gelir. Anne ile kız arasındaki kemikleşmiş gerginlikler su yüzüne çıkarken, Sofia özgür ruhlu olan Ingrid'in büyüsüne kapılır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt8667404",
-      "type": "movie",
-      "name": "Suyun Kronolojisi",
-      "poster": "https://image.tmdb.org/t/p/w500/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
+      "name": "Heldin",
+      "poster": "https://image.tmdb.org/t/p/w500/2X2FZIYdXYNwDbStJhgeoVn0pWH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hBTOBzXTa5q1Hpxo7sWfXVBkpv3.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.7"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt34886821",
@@ -199,15 +188,26 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt32204858",
+      "id": "tt8667404",
       "type": "movie",
-      "name": "Heldin",
-      "poster": "https://image.tmdb.org/t/p/w500/2X2FZIYdXYNwDbStJhgeoVn0pWH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hBTOBzXTa5q1Hpxo7sWfXVBkpv3.jpg",
+      "name": "Suyun Kronolojisi",
+      "poster": "https://image.tmdb.org/t/p/w500/pU3GZI6C9lxzxUnBccIQLThDLVY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vTiI8auKiV8KnewOqySCZkXB19t.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.8"
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt17538632",
+      "type": "movie",
+      "name": "Sıcak Süt",
+      "poster": "https://image.tmdb.org/t/p/w500/iKSWi7RQ1czT3qKoYeZuYxlUkak.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hBi7KXBAo258ai6tOFPU526CWWE.jpg",
+      "description": "Sofia, gizemli bir hastalıktan mustarip annesi Rose ile birlikte Doktor Gómez'i görmek için İspanya kıyılarında bulunan Almería kasabasına gelir. Anne ile kız arasındaki kemikleşmiş gerginlikler su yüzüne çıkarken, Sofia özgür ruhlu olan Ingrid'in büyüsüne kapılır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt33455099",
@@ -221,61 +221,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt37538491",
-      "type": "movie",
-      "name": "旅と日々",
-      "poster": "https://image.tmdb.org/t/p/w500/peOymUmbUL3e3x3DJLDNpHbNFNW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aJM7KIdC5mNPjqKp8NdwvzyHceS.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt43656794",
-      "type": "movie",
-      "name": "Making Marie Antoinette",
-      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt38525400",
-      "type": "movie",
-      "name": "İnziva",
-      "poster": "https://image.tmdb.org/t/p/w500/m6QrBQfMBCGc46BxEVHjgaepf2x.jpg",
-      "background": null,
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": null
-    },
-    {
-      "id": "tt30519830",
-      "type": "movie",
-      "name": "Sokço'da Kış",
-      "poster": "https://image.tmdb.org/t/p/w500/lcF0ONrEqKoJMApMTEiORUGmLca.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9c8AaLr1eeC6kGiyyWTUkQ6V0El.jpg",
-      "description": "Karlı bir sahil kasabası olan Sokcho'da yaşayan 25 yaşındaki Soo-Ha, bir pansiyonda çalışmaktadır. Soo-Haa; annesinin balık tezgahıyla erkek arkadaşı arasında gidip gelirken Fransız bir sanatçının gelişi, kendi kimliğiyle ilgili soruları gündemine getirir. Kış sertleştikçe Soo-Ha ve sanatçı, yemek ve sanat aracılığıyla diyalogsuz bir bağ kurar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt38871399",
-      "type": "movie",
-      "name": "Risa y la cabina del viento",
-      "poster": "https://image.tmdb.org/t/p/w500/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sWaTZpotExFAYzW9OgOLLBT5s82.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt36544524",
       "type": "movie",
       "name": "Bir Şair",
@@ -285,17 +230,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "8.7"
-    },
-    {
-      "id": "tt39386463",
-      "type": "movie",
-      "name": "Plan contraplan",
-      "poster": "https://image.tmdb.org/t/p/w500/dAGnjuY6QmM8SqanAkhcItBHSXF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9VfkOK336HqVmMAZVx27T7cIdgN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.6"
     },
     {
       "id": "tt22530226",
@@ -309,6 +243,17 @@
       "imdbRating": "6.3"
     },
     {
+      "id": "tt38871399",
+      "type": "movie",
+      "name": "Risa y la cabina del viento",
+      "poster": "https://image.tmdb.org/t/p/w500/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sWaTZpotExFAYzW9OgOLLBT5s82.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt35695538",
       "type": "movie",
       "name": "Babamın Gölgesi",
@@ -320,15 +265,15 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt48912544",
+      "id": "tt30519830",
       "type": "movie",
-      "name": "Discipline",
-      "poster": "https://image.tmdb.org/t/p/w500/vi3ZmURc3qMdrUCnFDtYpJkPhqM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bDHN4TOWHIkDQzjaq3yzCItChxx.jpg",
-      "description": "",
+      "name": "Sokço'da Kış",
+      "poster": "https://image.tmdb.org/t/p/w500/lcF0ONrEqKoJMApMTEiORUGmLca.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9c8AaLr1eeC6kGiyyWTUkQ6V0El.jpg",
+      "description": "Karlı bir sahil kasabası olan Sokcho'da yaşayan 25 yaşındaki Soo-Ha, bir pansiyonda çalışmaktadır. Soo-Haa; annesinin balık tezgahıyla erkek arkadaşı arasında gidip gelirken Fransız bir sanatçının gelişi, kendi kimliğiyle ilgili soruları gündemine getirir. Kış sertleştikçe Soo-Ha ve sanatçı, yemek ve sanat aracılığıyla diyalogsuz bir bağ kurar.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt14186876",
@@ -340,39 +285,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt36543744",
-      "type": "movie",
-      "name": "Bouchra",
-      "poster": "https://image.tmdb.org/t/p/w500/vphG0OWe7kL0P5xzQJiGNwKZ4EU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt13868840",
-      "type": "movie",
-      "name": "İyi Erkek Yok",
-      "poster": "https://image.tmdb.org/t/p/w500/l08yVCNk1IrdyXZb1xhdvsJkbO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
-      "description": "2021, Afganistan, Taliban'ın dönüşünden hemen önce. Kabil'in ana televizyon kanalındaki tek kameraman olan Naru, seri dolandırıcı kocasından ayrıldıktan sonra üç yaşındaki oğlunun velayetini elinde tutmakta zorlanır. Ülkesinde iyi bir adamın olmadığına inanan Naru, Kabil TV'nin en önemli gazetecisi Qodrat'ın ona bir kariyer fırsatı vermesiyle hazırlıksız yakalanır. İkili şehrin çaprazında özgürlüğün son günlerini anlatırken kıvılcımlar uçuşur ve Naru kendinden şüphe etmeye başlar: Orada gerçekten iyi bir adam olabilir mi?",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt31065630",
-      "type": "movie",
-      "name": "Yetim",
-      "poster": "https://image.tmdb.org/t/p/w500/sYVE4A6Fg7ODUPcevyBXyU0xDIC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o30iuvWcb09UtxW5gDIPVhYkdb7.jpg",
-      "description": "László Nemes, Oscar ödüllü ilk filmi Saul'un Oğlu ve Günbatımı’ndan altı yıl sonra yeniden tarihten bir hikâyeyi beyazperdeye aktarıyor. Savaş ve isyan sonrası yaralarını sarmaya çalışan bir ülkenin portresini duygusal bir büyüme öyküsüyle birlikte çizen film 1957 yılında, komünist rejime karşı başarısız olan ayaklanmanın hemen ardından Budapeşte'de geçiyor. Annesinin ölen babası hakkında anlattığı kahramanlık hikayeleriyle büyüyen küçük Yahudi oğlan Andor'un dünyası, gerçek babası olduğunu iddia eden kaba saba bir adamın birdenbire eve gelişiyle altüst oluyor. Yönetmenin kendi aile geçmişinden esinlenerek geliştirdiği ve 35mm filme çekilerek olağanüstü bir atmosfer yaratan Yetim, eylül ayında Venedik'te ana yarışmada dünya prömiyerini yaptı ve Macaristan’ın Oscar adayı oldu.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.1"
     },
     {
       "id": "tt31350080",
@@ -397,17 +309,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt43596978",
-      "type": "movie",
-      "name": "Pulp Son Bir Şarkı Daha",
-      "poster": "https://image.tmdb.org/t/p/w500/iOdcLIc1mAlczfD1Mq6dg4IupIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7VDiAet6Cj0G5TQMdu3DibuJte2.jpg",
-      "description": "Pulp, 24 yıl aradan sonra çıkardığı ilk albümle birlikte yeniden yollara düşüyor. Garth Jennings, grubun dönüş turnesinden yola çıkarak Sheffield’daki başlangıçlarına, 90’lar pop kültüründe bıraktıkları ize ve Jarvis Cocker’ın kendini baştan yaratma hikayesine uzanıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
       "id": "tt26245982",
       "type": "movie",
       "name": "Yalnızlık Dolu Öğleden Sonraları",
@@ -419,15 +320,26 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt35890662",
+      "id": "tt22237964",
       "type": "movie",
-      "name": "Agon",
-      "poster": "https://image.tmdb.org/t/p/w500/sA9jDFJBJdYGCFFZeOr9vqF693R.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zbvuRgUe2XsnEQu5pyfUkfSjJh2.jpg",
-      "description": "",
+      "name": "Flamingonun Gizemli Bakışı",
+      "poster": "https://image.tmdb.org/t/p/w500/xfPhni21LIEmuV8HiDfrLhcmTwr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kAwN3UWRUWauNK1l4oh7TfdOsJ7.jpg",
+      "description": "1980'lerin başında, Şili çöllerindeki bir maden kasabasının hemen dışındayız. Madenciler arasında ölümcül bir salgın yayılmaya başlamıştır; güya bu hastalığın bulaşması için tek bir bakış yeterlidir. On bir yaşındaki Lidia, aile bildiği sıradışı kuir kabarenin üyeleri hedef gösterilince, tıpkı western filmlerindeki gibi, intikam peşine düşecektir. Kendi çocukluk günlerinden esinlenen yönetmen Diego Céspedes, “sevgiye doğru bir yolculuk” olarak tanımladığı ilk uzun metrajlı filmini hayatta ve aşkta olduğu gibi hem kederli ve endişeli hem de neşe ve sürprizlerle dolu, renkli bir yapıyla kuruyor. Film, Şili'nin Oscar adayı oldu.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.1"
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt36874833",
+      "type": "movie",
+      "name": "Bulutların Altında",
+      "poster": "https://image.tmdb.org/t/p/w500/xbmmOezxwLIOdjq7adujO6RyjTs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iW32nm4xEn8Ku9NUBQM1zZNjECi.jpg",
+      "description": "Napoli, Vezüv ve Campi Flegrei'den gelen çifte volkanik tehdit altındadır. Artan sarsıntıların ortasında, bölge sakinleri Pompeii'nin kaderinin anısıyla endişe içinde yaşarken, arkeologlar çalışmalarını sürdürür ve acil durum servisleri kapasitelerinin sınırına ulaşır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt34250044",
@@ -452,59 +364,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt34798924",
+      "id": "tt30327762",
       "type": "movie",
-      "name": "The Non-Actor",
-      "poster": "https://image.tmdb.org/t/p/w500/6IxsnLmPxKALEpiz9ktwh3GAdAd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/atyAMBZQH1W2ko0XQeTfMJJCxHv.jpg",
-      "description": "Elliot, yakın zamanda yaşadığı ve nedeni açıklanamayan işitme kaybına yönelik bir tıbbi deneye katıldığı süreçte, eski sevgilisinin yeni kız arkadaşının yanında kalmaktadır. Çevresiyle ve kendisiyle olan işitsel ilişkisini yeniden yapılandırırken, bu iki kadın arasında samimi bir bağ filizlenir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt37675860",
-      "type": "movie",
-      "name": "Dieu est timide",
-      "poster": "https://image.tmdb.org/t/p/w500/9TcNiAZoVHVtvUhlAHJ1kObsqaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mHH06LwSeYt0bqSLswZTXgoUOem.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tmdb:1552308",
-      "type": "movie",
-      "name": "Feridun",
-      "poster": "https://image.tmdb.org/t/p/w500/dLo817PoswWDBslx4w2AsDZVIaC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kxYA29BBFKXffIN090kBRsZzuuB.jpg",
+      "name": "Akiplėša",
+      "poster": "https://image.tmdb.org/t/p/w500/knG84vSv8kRMeopgIcrTpsYYHSs.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/koHoI4EebSVv4vgI1Fh3KAIaYo6.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": null
-    },
-    {
-      "id": "tt22023622",
-      "type": "movie",
-      "name": "Meçhule Giden Yol",
-      "poster": "https://image.tmdb.org/t/p/w500/wjr6q8kw1HkkpoeodvUOjQXFlom.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/49CjA88b278yvTswsJs1jUJTAbx.jpg",
-      "description": "Kuzen olan Chatila ve Reda, Atina'dan kaçabilmek için sahte pasaport parası biriktirmektedir. Ancak Reda'nın, zorlukla kazandıkları parayı uyuşturucu bağımlılığı yüzünden kaybetmesi üzerine Chatila radikal bir plan yapmak zorunda kalır: Çok geç olmadan bu çaresiz durumdan kurtulabilmek için, kendileri de kaçakçı taklidi yapacaklardır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt36874833",
-      "type": "movie",
-      "name": "Bulutların Altında",
-      "poster": "https://image.tmdb.org/t/p/w500/xbmmOezxwLIOdjq7adujO6RyjTs.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iW32nm4xEn8Ku9NUBQM1zZNjECi.jpg",
-      "description": "Napoli, Vezüv ve Campi Flegrei'den gelen çifte volkanik tehdit altındadır. Artan sarsıntıların ortasında, bölge sakinleri Pompeii'nin kaderinin anısıyla endişe içinde yaşarken, arkeologlar çalışmalarını sürdürür ve acil durum servisleri kapasitelerinin sınırına ulaşır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.0"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt35431236",
@@ -518,6 +386,127 @@
       "imdbRating": "6.2"
     },
     {
+      "id": "tt34966919",
+      "type": "movie",
+      "name": "Magic Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/9XGkkT6KAx5ZYNPGNEF6U34sUf7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5rsOD7Ihsh6OxNW8VEm3v5ypkaR.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt37538491",
+      "type": "movie",
+      "name": "旅と日々",
+      "poster": "https://image.tmdb.org/t/p/w500/peOymUmbUL3e3x3DJLDNpHbNFNW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aJM7KIdC5mNPjqKp8NdwvzyHceS.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt43656794",
+      "type": "movie",
+      "name": "Making Marie Antoinette",
+      "poster": "https://image.tmdb.org/t/p/w500/1vt7dhpq5dYA5H5VDEf7IITMbSg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/x0jpUyJ5ETwRn5LmAKvDzEVHgb7.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt48912544",
+      "type": "movie",
+      "name": "Discipline",
+      "poster": "https://image.tmdb.org/t/p/w500/vi3ZmURc3qMdrUCnFDtYpJkPhqM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bDHN4TOWHIkDQzjaq3yzCItChxx.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt38525400",
+      "type": "movie",
+      "name": "İnziva",
+      "poster": "https://image.tmdb.org/t/p/w500/m6QrBQfMBCGc46BxEVHjgaepf2x.jpg",
+      "background": null,
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": null
+    },
+    {
+      "id": "tt13868840",
+      "type": "movie",
+      "name": "İyi Erkek Yok",
+      "poster": "https://image.tmdb.org/t/p/w500/l08yVCNk1IrdyXZb1xhdvsJkbO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uP6t1cY1IZhFEk1MS1LU6HyGFXG.jpg",
+      "description": "2021, Afganistan, Taliban'ın dönüşünden hemen önce. Kabil'in ana televizyon kanalındaki tek kameraman olan Naru, seri dolandırıcı kocasından ayrıldıktan sonra üç yaşındaki oğlunun velayetini elinde tutmakta zorlanır. Ülkesinde iyi bir adamın olmadığına inanan Naru, Kabil TV'nin en önemli gazetecisi Qodrat'ın ona bir kariyer fırsatı vermesiyle hazırlıksız yakalanır. İkili şehrin çaprazında özgürlüğün son günlerini anlatırken kıvılcımlar uçuşur ve Naru kendinden şüphe etmeye başlar: Orada gerçekten iyi bir adam olabilir mi?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt39386463",
+      "type": "movie",
+      "name": "Plan contraplan",
+      "poster": "https://image.tmdb.org/t/p/w500/dAGnjuY6QmM8SqanAkhcItBHSXF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9VfkOK336HqVmMAZVx27T7cIdgN.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.6"
+    },
+    {
+      "id": "tt31065630",
+      "type": "movie",
+      "name": "Yetim",
+      "poster": "https://image.tmdb.org/t/p/w500/sYVE4A6Fg7ODUPcevyBXyU0xDIC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o30iuvWcb09UtxW5gDIPVhYkdb7.jpg",
+      "description": "László Nemes, Oscar ödüllü ilk filmi Saul'un Oğlu ve Günbatımı’ndan altı yıl sonra yeniden tarihten bir hikâyeyi beyazperdeye aktarıyor. Savaş ve isyan sonrası yaralarını sarmaya çalışan bir ülkenin portresini duygusal bir büyüme öyküsüyle birlikte çizen film 1957 yılında, komünist rejime karşı başarısız olan ayaklanmanın hemen ardından Budapeşte'de geçiyor. Annesinin ölen babası hakkında anlattığı kahramanlık hikayeleriyle büyüyen küçük Yahudi oğlan Andor'un dünyası, gerçek babası olduğunu iddia eden kaba saba bir adamın birdenbire eve gelişiyle altüst oluyor. Yönetmenin kendi aile geçmişinden esinlenerek geliştirdiği ve 35mm filme çekilerek olağanüstü bir atmosfer yaratan Yetim, eylül ayında Venedik'te ana yarışmada dünya prömiyerini yaptı ve Macaristan’ın Oscar adayı oldu.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt36543744",
+      "type": "movie",
+      "name": "Bouchra",
+      "poster": "https://image.tmdb.org/t/p/w500/vphG0OWe7kL0P5xzQJiGNwKZ4EU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zWK4BJMWFqlTQqa6S5Ta2kWJ8jE.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt22023622",
+      "type": "movie",
+      "name": "Meçhule Giden Yol",
+      "poster": "https://image.tmdb.org/t/p/w500/wjr6q8kw1HkkpoeodvUOjQXFlom.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/49CjA88b278yvTswsJs1jUJTAbx.jpg",
+      "description": "Kuzen olan Chatila ve Reda, Atina'dan kaçabilmek için sahte pasaport parası biriktirmektedir. Ancak Reda'nın, zorlukla kazandıkları parayı uyuşturucu bağımlılığı yüzünden kaybetmesi üzerine Chatila radikal bir plan yapmak zorunda kalır: Çok geç olmadan bu çaresiz durumdan kurtulabilmek için, kendileri de kaçakçı taklidi yapacaklardır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt43596978",
+      "type": "movie",
+      "name": "Pulp Son Bir Şarkı Daha",
+      "poster": "https://image.tmdb.org/t/p/w500/iOdcLIc1mAlczfD1Mq6dg4IupIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7VDiAet6Cj0G5TQMdu3DibuJte2.jpg",
+      "description": "Pulp, 24 yıl aradan sonra çıkardığı ilk albümle birlikte yeniden yollara düşüyor. Garth Jennings, grubun dönüş turnesinden yola çıkarak Sheffield’daki başlangıçlarına, 90’lar pop kültüründe bıraktıkları ize ve Jarvis Cocker’ın kendini baştan yaratma hikayesine uzanıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt39386522",
       "type": "movie",
       "name": "Taxi Moto",
@@ -529,26 +518,37 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt22237964",
+      "id": "tt35890662",
       "type": "movie",
-      "name": "Flamingonun Gizemli Bakışı",
-      "poster": "https://image.tmdb.org/t/p/w500/xfPhni21LIEmuV8HiDfrLhcmTwr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kAwN3UWRUWauNK1l4oh7TfdOsJ7.jpg",
-      "description": "1980'lerin başında, Şili çöllerindeki bir maden kasabasının hemen dışındayız. Madenciler arasında ölümcül bir salgın yayılmaya başlamıştır; güya bu hastalığın bulaşması için tek bir bakış yeterlidir. On bir yaşındaki Lidia, aile bildiği sıradışı kuir kabarenin üyeleri hedef gösterilince, tıpkı western filmlerindeki gibi, intikam peşine düşecektir. Kendi çocukluk günlerinden esinlenen yönetmen Diego Céspedes, “sevgiye doğru bir yolculuk” olarak tanımladığı ilk uzun metrajlı filmini hayatta ve aşkta olduğu gibi hem kederli ve endişeli hem de neşe ve sürprizlerle dolu, renkli bir yapıyla kuruyor. Film, Şili'nin Oscar adayı oldu.",
+      "name": "Agon",
+      "poster": "https://image.tmdb.org/t/p/w500/sA9jDFJBJdYGCFFZeOr9vqF693R.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zbvuRgUe2XsnEQu5pyfUkfSjJh2.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.5"
+      "imdbRating": "7.1"
     },
     {
-      "id": "tt34965172",
+      "id": "tmdb:1552308",
       "type": "movie",
-      "name": "Sonsuz Kurabiye",
-      "poster": "https://image.tmdb.org/t/p/w500/m4QlGRQ8dSXIEPTYvKB54YvMGyE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7wSdWSscNpeNV0faXUQBJVO4Gyp.jpg",
-      "description": "Biri yerli diğeri beyaz iki üvey kardeş, zaman ve mekanda yolculuğa çıkarlar. Ücra memleketleri Shamattawa’dan 1980’lerin capcanlı kent manzaralarına uzanırlar",
+      "name": "Feridun",
+      "poster": "https://image.tmdb.org/t/p/w500/dLo817PoswWDBslx4w2AsDZVIaC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kxYA29BBFKXffIN090kBRsZzuuB.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.8"
+      "imdbRating": null
+    },
+    {
+      "id": "tt34798924",
+      "type": "movie",
+      "name": "The Non-Actor",
+      "poster": "https://image.tmdb.org/t/p/w500/6IxsnLmPxKALEpiz9ktwh3GAdAd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/atyAMBZQH1W2ko0XQeTfMJJCxHv.jpg",
+      "description": "Elliot, yakın zamanda yaşadığı ve nedeni açıklanamayan işitme kaybına yönelik bir tıbbi deneye katıldığı süreçte, eski sevgilisinin yeni kız arkadaşının yanında kalmaktadır. Çevresiyle ve kendisiyle olan işitsel ilişkisini yeniden yapılandırırken, bu iki kadın arasında samimi bir bağ filizlenir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
     }
   ]
 }

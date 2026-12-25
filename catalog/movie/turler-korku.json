@@ -34,6 +34,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "poster": "https://image.tmdb.org/t/p/w500/a8WhTnXf1i6SjydX609WMZeMYyj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "description": "Adanmışlık, lanetlenme ve insanın içinde saklanan şeytan üzerine ürpertici bir hikâye.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt34384661",
       "type": "movie",
       "name": "Godzilla Minus Zero",
@@ -56,6 +67,17 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt41927454",
+      "type": "movie",
+      "name": "Hansel & Gretel's Halloween",
+      "poster": "https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt36586020",
       "type": "movie",
       "name": "Diğer Anne",
@@ -67,15 +89,15 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt41927454",
+      "id": "tt32393988",
       "type": "movie",
-      "name": "Hansel & Gretel's Halloween",
-      "poster": "https://image.tmdb.org/t/p/w500/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
-      "description": "",
+      "name": "Ruhlar Bölgesi: Aramızdalar",
+      "poster": "https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
+      "description": "Çocukluğunun geçtiği evde kızını büyüten genç bir anne olan Gemma, \"Öte\" olarak bilinen karanlık boyuta geçebildiğini fark eder. Ancak bu tekinsiz alemdeki varlıkları gerçek dünyaya taşıyabildiğini keşfetmesi, hem kendisini hem de kızını büyük bir tehlikenin ortasına atar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt28535715",
@@ -97,18 +119,7 @@
       "description": "Sıra dışı genç mürebbiye Winifred Notty ücra bir gotik malikâneye vardığında, bir dizi tedirgin edici olay ev halkının onun iddia ettiği kişi olmadığından şüphelenmesine yol açar, ancak gerçek hayal ettiklerinden çok daha tehlikeli olabilir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt32393988",
-      "type": "movie",
-      "name": "Ruhlar Bölgesi: Aramızdalar",
-      "poster": "https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
-      "description": "Çocukluğunun geçtiği evde kızını büyüten genç bir anne olan Gemma, \"Öte\" olarak bilinen karanlık boyuta geçebildiğini fark eder. Ancak bu tekinsiz alemdeki varlıkları gerçek dünyaya taşıyabildiğini keşfetmesi, hem kendisini hem de kızını büyük bir tehlikenin ortasına atar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "6.4"
     },
     {
       "id": "tt10377864",
@@ -166,6 +177,17 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt27047903",
+      "type": "movie",
+      "name": "Çığlık 7",
+      "poster": "https://image.tmdb.org/t/p/w500/zCgNJJXXYmajAW5qPxRKO0vSsQ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+      "description": "Sidney Prescott'un yeni bir hayat kurduğu sakin kasabada, yeni bir Hayalet Maskeli katil ortaya çıktığında en karanlık korkuları gerçeğe dönüşür. Kızı, bir sonraki hedef haline geldiğinde Sidney, ailesini korumaya kararlıdır. Ancak bunu başarmak için geçmişinin dehşetleriyle yüzleşmeli ve kanlı döngüyü sonsuza dek bitirmelidir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
       "id": "tt9213874",
       "type": "movie",
       "name": "Breeder",
@@ -210,17 +232,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt27047903",
-      "type": "movie",
-      "name": "Çığlık 7",
-      "poster": "https://image.tmdb.org/t/p/w500/zCgNJJXXYmajAW5qPxRKO0vSsQ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
-      "description": "Sidney Prescott'un yeni bir hayat kurduğu sakin kasabada, yeni bir Hayalet Maskeli katil ortaya çıktığında en karanlık korkuları gerçeğe dönüşür. Kızı, bir sonraki hedef haline geldiğinde Sidney, ailesini korumaya kararlıdır. Ancak bunu başarmak için geçmişinin dehşetleriyle yüzleşmeli ve kanlı döngüyü sonsuza dek bitirmelidir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
       "id": "tt35298123",
       "type": "movie",
       "name": "Miyazma Kampında Ergenlik Arzuları ve Ölüm",
@@ -262,7 +273,7 @@
       "description": "Genetiği değiştirilmiş süper askerlerden oluşan kontrolden çıkmış bir tim çölde serbest kaldığında, çetin bir ordu keskin nişancısı küçük kızını korumak için cehennemi yaşatmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
+      "imdbRating": "5.7"
     },
     {
       "id": "tt32273171",
@@ -273,7 +284,7 @@
       "description": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt36893729",
@@ -285,17 +296,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "5.2"
-    },
-    {
-      "id": "tt40855841",
-      "type": "movie",
-      "name": "Nayyi Navelli",
-      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "4.5"
     },
     {
       "id": "tt35672862",
@@ -331,6 +331,17 @@
       "imdbRating": "6.0"
     },
     {
+      "id": "tt40855841",
+      "type": "movie",
+      "name": "Nayyi Navelli",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "4.5"
+    },
+    {
       "id": "tt31728330",
       "type": "movie",
       "name": "Seni Öldürecekler",
@@ -340,39 +351,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
-    },
-    {
-      "id": "tt32654916",
-      "type": "movie",
-      "name": "Soulm8te",
-      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
-      "description": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve bir kaos dalgasını serbest bırakır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt42192423",
-      "type": "movie",
-      "name": "You Can't Leave",
-      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt33244668",
-      "type": "movie",
-      "name": "Anakonda",
-      "poster": "https://image.tmdb.org/t/p/w500/cIFMjt5MllFA6TJFkNufJ7uxHvT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg",
-      "description": "Yıllardır en sevdikleri film olan Anakonda'yı yeniden çekmenin hayalini kuran iki arkadaş Doug ve Griff, orta yaş krizine girdikleri bir dönemde büyük hayallerini gerçekleştirmek için bir maceraya atılırlar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.8"
     },
     {
       "id": "tt39143902",
@@ -386,15 +364,26 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt32358390",
+      "id": "tt38907741",
       "type": "movie",
-      "name": "The Cycle",
-      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "description": "Adli antropolog Meg, korkunç bir cinayet mahallinde bulunan ve 36 yıldır kayıp olan babasının cesedini incelemeye çağrılır. Bu gizemli keşif, onu babasının karanlık geçmişiyle yüzleşmeye sürükler.",
+      "name": "Confinement",
+      "poster": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt32654916",
+      "type": "movie",
+      "name": "Soulm8te",
+      "poster": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+      "description": "Acımasız bir teknoloji devinin şirketini satın almasının ardından, kederli bir mühendis şirketin yeni yapay zeka yoldaşını test etmekle görevlendirilir. Ancak onu gerçekten bilinçli bir ruh eşi olacak şekilde programlamaya çalıştığında, yapay zekanın kendi ihtiyaçları ortaya çıkar ve bir kaos dalgasını serbest bırakır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt36629665",
@@ -408,15 +397,15 @@
       "imdbRating": "5.4"
     },
     {
-      "id": "tt22868010",
+      "id": "tt32358390",
       "type": "movie",
-      "name": "Sessiz Tepe: Dönüş",
-      "poster": "https://image.tmdb.org/t/p/w500/1oWms9YonVlnpNXnoo96TlSBkgf.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
-      "description": "Hayatının aşkı Mary'yi kaybetmesinin ardından ondan gizemli bir mesaj alan James, Sessiz Tepe'ye geri döner. Ancak Sessiz Tepe tamamen terk edilmiş ve hayalet şehre dönüşmüştür. Karanlığın ele geçirdiği bu yerde, hayatta kalmayı başarıp çok geç olmadan Mary'i kurtarabilecek midir?",
+      "name": "The Cycle",
+      "poster": "https://image.tmdb.org/t/p/w500/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+      "description": "Adli antropolog Meg, korkunç bir cinayet mahallinde bulunan ve 36 yıldır kayıp olan babasının cesedini incelemeye çağrılır. Bu gizemli keşif, onu babasının karanlık geçmişiyle yüzleşmeye sürükler.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.3"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt30887701",
@@ -441,12 +430,67 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt32329539",
+      "type": "movie",
+      "name": "Araknofobi: Kabus",
+      "poster": "https://image.tmdb.org/t/p/w500/wepXnGTUEhjKpEOG9v2WbTHYUNT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
+      "description": "Apartmanlarını basan ölümcül örümcek istilasına karşı hayatta kalma savaşı veren Paradiso Palms sakinleri, kurnaz bina yöneticisine güvenmek zorunda kalınca tehlikeli sonuçlar doğar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.9"
+    },
+    {
       "id": "tt9000310",
       "type": "movie",
       "name": "Hücredeki Hayalet",
       "poster": "https://image.tmdb.org/t/p/w500/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
       "background": "https://image.tmdb.org/t/p/w780/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
       "description": "Kötü şöhretli bir hapishanede beliren görünmez bir güç, mahkûmları acımasızca öldürmeye başlar. Giderek artan bu vahşetin ortasında hayatta kalmak isteyen düşman çeteler ve yozlaşmış gardiyanlar, mecburen birlikte hareket etmek zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt22868010",
+      "type": "movie",
+      "name": "Sessiz Tepe: Dönüş",
+      "poster": "https://image.tmdb.org/t/p/w500/1oWms9YonVlnpNXnoo96TlSBkgf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/v0NEB75SZjxY8GS3ho8WeEvjIT3.jpg",
+      "description": "Hayatının aşkı Mary'yi kaybetmesinin ardından ondan gizemli bir mesaj alan James, Sessiz Tepe'ye geri döner. Ancak Sessiz Tepe tamamen terk edilmiş ve hayalet şehre dönüşmüştür. Karanlığın ele geçirdiği bu yerde, hayatta kalmayı başarıp çok geç olmadan Mary'i kurtarabilecek midir?",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.3"
+    },
+    {
+      "id": "tt34381258",
+      "type": "movie",
+      "name": "Uslu Çocuk",
+      "poster": "https://image.tmdb.org/t/p/w500/ffMy2n455oReuVlkW0WuzMtxH0G.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zeCuk7kwfhzRZMN2KoYTYODgpU3.jpg",
+      "description": "19 yaşında, değişken bir genç olan Tommy, uyuşturucudan, partilerden ve şiddetten keyif alıyor. Sarhoş bir bükücüde arkadaşlarından ayrıldıktan sonra şüpheli bir kişi tarafından kaçırılır. Uyandığında kendisini çok tuhaf bir ailenin yaşadığı ücra bir Yorkshire evinin bodrumunda hapsedilmiş halde bulur. Ancak ortaya çıkan şey onun beklediği gibi değildir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt33763941",
+      "type": "movie",
+      "name": "Yolcu",
+      "poster": "https://image.tmdb.org/t/p/w500/mpLywMTh1laNL3QOKdMiWY9T6os.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+      "description": "Genç çift, otoyolda meydana gelen korkunç bir kazaya tanık olduktan sonra, çok geçmeden kaza yerinden yalnız ayrılmadıklarını fark eder. \"Yolcu\" adındaki şeytani bir varlık, her ikisinin de canını alana kadar durmayacaktır ve bu durum, onların karavan maceralarını tam bir kâbusa dönüştürür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt42192423",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "poster": "https://image.tmdb.org/t/p/w500/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
@@ -463,6 +507,17 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt32315584",
+      "type": "movie",
+      "name": "Black Box",
+      "poster": "https://image.tmdb.org/t/p/w500/x6dsUKxz8O5rD3lzayJgvFpW58s.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ce0RjYfcgzQeiT3PjaARWv5PVQO.jpg",
+      "description": "Sıradan bir iç hat uçuşu, bir dizi açıklanamayan doğaüstü olay ve saf dehşet nedeniyle adeta bir cehennem yolculuğuna dönüşür. Gerçeküstü karşılaşmalar, gerçeklik ile kâbus arasındaki sınırları muğlaklaştırır. Yolcular; tuhaf teknolojik arızalarla, giderek tırmanan doğaüstü olaylarla ve uzaylı etkileriyle mücadele ederken hayatta kalabilmek için tüm imkânsızlıklara karşı savaşır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
       "id": "tt27564844",
       "type": "movie",
       "name": "Iron Lung",
@@ -474,39 +529,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt32329539",
-      "type": "movie",
-      "name": "Araknofobi: Kabus",
-      "poster": "https://image.tmdb.org/t/p/w500/wepXnGTUEhjKpEOG9v2WbTHYUNT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-      "description": "Apartmanlarını basan ölümcül örümcek istilasına karşı hayatta kalma savaşı veren Paradiso Palms sakinleri, kurnaz bina yöneticisine güvenmek zorunda kalınca tehlikeli sonuçlar doğar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt33763941",
-      "type": "movie",
-      "name": "Yolcu",
-      "poster": "https://image.tmdb.org/t/p/w500/mpLywMTh1laNL3QOKdMiWY9T6os.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
-      "description": "Genç çift, otoyolda meydana gelen korkunç bir kazaya tanık olduktan sonra, çok geçmeden kaza yerinden yalnız ayrılmadıklarını fark eder. \"Yolcu\" adındaki şeytani bir varlık, her ikisinin de canını alana kadar durmayacaktır ve bu durum, onların karavan maceralarını tam bir kâbusa dönüştürür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt34381258",
-      "type": "movie",
-      "name": "Uslu Çocuk",
-      "poster": "https://image.tmdb.org/t/p/w500/ffMy2n455oReuVlkW0WuzMtxH0G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
-      "description": "19 yaşında, değişken bir genç olan Tommy, uyuşturucudan, partilerden ve şiddetten keyif alıyor. Sarhoş bir bükücüde arkadaşlarından ayrıldıktan sonra şüpheli bir kişi tarafından kaçırılır. Uyandığında kendisini çok tuhaf bir ailenin yaşadığı ücra bir Yorkshire evinin bodrumunda hapsedilmiş halde bulur. Ancak ortaya çıkan şey onun beklediği gibi değildir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt40210362",
       "type": "movie",
       "name": "The Last Temptation of Becky",
@@ -515,7 +537,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt30691214",
@@ -526,29 +548,7 @@
       "description": "Özgür Cennet çalışanı Elma, mesai bitince, Kiraz ve İncir ile birlikte, AVM'deki mağazanın bodrumunda gizli bir kadın tarikatını yönetmektedir. Yeni eleman Bal Kabağı bu sahte kardeşliğe meydan okuyunca gerilim tırmanır ve uzun süredir bastırılmış kırgınlıkların yüzeye çıkmasıyla kadınlar kendi içlerindeki zehirle yüzleşmek ya da kanlı bir kadere boyun eğmek zorunda kalırlar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt8879928",
-      "type": "movie",
-      "name": "Dikkat: Kıyamet!",
-      "poster": "https://image.tmdb.org/t/p/w500/9slRK7tfDgSHgrFVH70dUz91goa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
-      "description": "Oldukça bulaşıcı ve sürekli mutasyona uğrayan bir mantar kapalı bir tesisten kaçınca, iki genç çalışan ile deneyimli bir biyoterör uzmanı güçlerini birleştirir. Mikroorganizmanın hızla yayılarak karşısına çıkan her şeyi yok ettiği, hayatlarının en çılgın gece vardiyasında, insanlığı yok oluşun eşiğinden kurtarmak için hayatta kalmak zorundadırlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt33028778",
-      "type": "movie",
-      "name": "Primat",
-      "poster": "https://image.tmdb.org/t/p/w500/vElU6SotbFhUjDkkE9d8rb1XmkY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9uakM2woks0JV8HKIc4oatIVS88.jpg",
-      "description": "Üniversiteden eve dönen Lucy, evcil şempanze Ben de dâhil olmak üzere ailesiyle yeniden bir araya gelir. Bir havuz partisinde Ben, kuduz kapar ve saldırganlaşır. Lucy ve arkadaşları, vahşi şempanzeden kurtulmanın yollarını bulmak için havuzda barikat kurarak hayatta kalmaya çalışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "imdbRating": "5.7"
     }
   ]
 }

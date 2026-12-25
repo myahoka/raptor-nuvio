@@ -12,17 +12,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt27813235",
-      "type": "movie",
-      "name": "Sörfçü",
-      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
-      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
       "id": "tt14107334",
       "type": "movie",
       "name": "Ölüme Koşan Adam",
@@ -56,6 +45,17 @@
       "imdbRating": "6.8"
     },
     {
+      "id": "tt27813235",
+      "type": "movie",
+      "name": "Sörfçü",
+      "poster": "https://image.tmdb.org/t/p/w500/zB7KSbc5YfZsjkNTMwik71uwJ0V.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iuW4CPRcaTZzTRDr8iLg2KYdKCM.jpg",
+      "description": "Bir adam, ABD'de kendine bir hayat kurmasının üzerinden yıllar geçtikten sonra Avustralya'daki sahil kasabasına döndüğünde çocukluğunu geçirdiği tenha plajın üzerinde kesin bir mülkiyet iddia eden yerel bir sörfçü çetesi tarafından ergenlik çağındaki oğlunun önünde aşağılanır. Yaralı bir şekilde, körfezin kontrolünü elinde bulunduranlara savaş ilan ederek plajda kalmaya karar verir. Ancak çatışma ilerledikçe durum, çılgın bir biçimde kontrolden çıkar ve adamı akıl sağlığının sınırlarını zorlayacak hale getirir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
       "id": "tt30057084",
       "type": "movie",
       "name": "Babygirl",
@@ -71,7 +71,7 @@
       "type": "movie",
       "name": "Uslu Çocuk",
       "poster": "https://image.tmdb.org/t/p/w500/ffMy2n455oReuVlkW0WuzMtxH0G.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zeCuk7kwfhzRZMN2KoYTYODgpU3.jpg",
       "description": "19 yaşında, değişken bir genç olan Tommy, uyuşturucudan, partilerden ve şiddetten keyif alıyor. Sarhoş bir bükücüde arkadaşlarından ayrıldıktan sonra şüpheli bir kişi tarafından kaçırılır. Uyandığında kendisini çok tuhaf bir ailenin yaşadığı ücra bir Yorkshire evinin bodrumunda hapsedilmiş halde bulur. Ancak ortaya çıkan şey onun beklediği gibi değildir.",
       "genres": [],
       "releaseInfo": "2026",
@@ -89,15 +89,15 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt8879928",
+      "id": "tt33088452",
       "type": "movie",
-      "name": "Dikkat: Kıyamet!",
-      "poster": "https://image.tmdb.org/t/p/w500/9slRK7tfDgSHgrFVH70dUz91goa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
-      "description": "Oldukça bulaşıcı ve sürekli mutasyona uğrayan bir mantar kapalı bir tesisten kaçınca, iki genç çalışan ile deneyimli bir biyoterör uzmanı güçlerini birleştirir. Mikroorganizmanın hızla yayılarak karşısına çıkan her şeyi yok ettiği, hayatlarının en çılgın gece vardiyasında, insanlığı yok oluşun eşiğinden kurtarmak için hayatta kalmak zorundadırlar.",
+      "name": "Pişmanım Ama",
+      "poster": "https://image.tmdb.org/t/p/w500/9IwLXJ3JTnpKvsIXx8ZAzc6rehE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/m3WlBJJRbFPaut1QS0PbOG8Wezy.jpg",
+      "description": "Genç anne Morgan Grant  ve ergenlik çağındaki kızı Clara'nın fırtınalı ilişkisine odaklanıyor. Morgan'ın eşi Chris'in trajik ölümü, ikiliyi hayatın zorluklarına birlikte göğüs germeye iter.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt18069420",
@@ -111,15 +111,15 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt33088452",
+      "id": "tt8879928",
       "type": "movie",
-      "name": "Pişmanım Ama",
-      "poster": "https://image.tmdb.org/t/p/w500/9IwLXJ3JTnpKvsIXx8ZAzc6rehE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m3WlBJJRbFPaut1QS0PbOG8Wezy.jpg",
-      "description": "Genç anne Morgan Grant  ve ergenlik çağındaki kızı Clara'nın fırtınalı ilişkisine odaklanıyor. Morgan'ın eşi Chris'in trajik ölümü, ikiliyi hayatın zorluklarına birlikte göğüs germeye iter.",
+      "name": "Dikkat: Kıyamet!",
+      "poster": "https://image.tmdb.org/t/p/w500/9slRK7tfDgSHgrFVH70dUz91goa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/puqQGxK9HYITUKhCdREg3XOLlZd.jpg",
+      "description": "Oldukça bulaşıcı ve sürekli mutasyona uğrayan bir mantar kapalı bir tesisten kaçınca, iki genç çalışan ile deneyimli bir biyoterör uzmanı güçlerini birleştirir. Mikroorganizmanın hızla yayılarak karşısına çıkan her şeyi yok ettiği, hayatlarının en çılgın gece vardiyasında, insanlığı yok oluşun eşiğinden kurtarmak için hayatta kalmak zorundadırlar.",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt7708226",
@@ -133,17 +133,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt32063050",
-      "type": "movie",
-      "name": "Bridget Jones: Onun İçin Çıldırıyor",
-      "poster": "https://image.tmdb.org/t/p/w500/hNsNO1BGm2JjHn1Ryz0OZ1pOhQe.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zwSDvbnN51JqU1ULzPnEc22DkqV.jpg",
-      "description": "Bridget, ilk eşi Mark Darcy, Sudan’da  öldürüldüğünde dul kalmıştır. Artık 9 yaşındaki Billy ve 4 yaşındaki Mabel’ın bekâr annesidir ve çocuklarını sadık arkadaşlarının ve hatta eski sevgilisi Daniel Cleaver’ın yardımıyla yetiştirerek duygusal bir belirsizlik içinde sıkışıp kalmıştır. Jones, Urban ailesinden hayata ve aşka doğru yeni bir yol çizmesi için baskı görmeye başlar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.3"
-    },
-    {
       "id": "tt8008948",
       "type": "movie",
       "name": "Suç Takımı 2: Pantera",
@@ -153,6 +142,17 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32063050",
+      "type": "movie",
+      "name": "Bridget Jones: Onun İçin Çıldırıyor",
+      "poster": "https://image.tmdb.org/t/p/w500/hNsNO1BGm2JjHn1Ryz0OZ1pOhQe.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zwSDvbnN51JqU1ULzPnEc22DkqV.jpg",
+      "description": "Bridget, ilk eşi Mark Darcy, Sudan’da  öldürüldüğünde dul kalmıştır. Artık 9 yaşındaki Billy ve 4 yaşındaki Mabel’ın bekâr annesidir ve çocuklarını sadık arkadaşlarının ve hatta eski sevgilisi Daniel Cleaver’ın yardımıyla yetiştirerek duygusal bir belirsizlik içinde sıkışıp kalmıştır. Jones, Urban ailesinden hayata ve aşka doğru yeni bir yol çizmesi için baskı görmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt24326458",
@@ -166,28 +166,6 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt7574556",
-      "type": "movie",
-      "name": "Zemheri",
-      "poster": "https://image.tmdb.org/t/p/w500/5DcrN62sGAiRJxt8rXSRlSRLwIE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/djl7KcGWpuARfzCi5RMSllQIInH.jpg",
-      "description": "Kuzey Minnesota'nın karla kaplı topraklarında tek başına seyahat eden dul bir balıkçı kadın, genç bir kızın kaçırılmasına engel olur. En yakın kasabaya saatlerce uzaklıkta ve telefonun çekmediği bir noktada, genç kızın tek umudunun kendisi olduğunu fark eder.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt33852162",
-      "type": "movie",
-      "name": "Özel Hayat",
-      "poster": "https://image.tmdb.org/t/p/w500/dFdjppzbLDh07A2ecQEYTRUG2gP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3fZ5HvkrjaS34sZERshWm9koXdF.jpg",
-      "description": "Psikiyatrist Lilian Steiner, uzun süredir hastalarından biri olan Paula öldüğünden beri amatör dedektif olarak ek iş yapmaktadır. Paula'nın intihar ettiği varsayılan ölümünün aslında çözülememiş bir cinayet olduğuna ikna olan Lilian, Paula'nın içini kemiren şüphelerin peşine düşer.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.5"
-    },
-    {
       "id": "tt35231039",
       "type": "movie",
       "name": "Kokuho",
@@ -197,28 +175,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt36943034",
-      "type": "movie",
-      "name": "Hind Rajab'ın Sesi",
-      "poster": "https://image.tmdb.org/t/p/w500/q7M8kQB46T11vmDMD6E239jsqTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
-      "description": "29 Ocak 2024. Kızılay gönüllüleri bir acil durum çağrısı alır. 6 yaşındaki bir kız, Gazze'de ateş altındaki bir arabada mahsur kalmış, kurtarılmak için yalvarmaktadır. Onu telefonda tutmaya çalışırken, bir ambulansın ona ulaşması için ellerinden gelen her şeyi yaparlar. Adı Hind Rajab'dı.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt34688195",
-      "type": "movie",
-      "name": "Moda",
-      "poster": "https://image.tmdb.org/t/p/w500/fVsL8LvbDryydYYFv7haIVGtvRk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
-      "description": "Paris Moda Haftası’nın yoğun atmosferinde, farklı geçmişlere sahip üç kadının hikâyesi kesişir. Amerikalı bir yönetmen olan Maxine, kariyerinin ortasında aldığı sarsıcı bir haberle hem hayatını hem de önceliklerini sorgulamaya başlar. Öte yandan genç bir model, kendi geleceğini belirlemek için alıştığı hayatın dışına çıkarken; sahne arkasında çalışan bir makyaj sanatçısı da görünmeyen bir dünyada var olma mücadelesi verir. Bu üç karakterin yolları, moda dünyasının parıltılı ama sert gerçekliği içinde kesişirken, her biri kendi kimliği ve seçimleriyle yüzleşmek zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
     },
     {
       "id": "tt31710990",
@@ -232,59 +188,37 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt32386654",
+      "id": "tt36943034",
       "type": "movie",
-      "name": "Kremlin'in Büyücüsü",
-      "poster": "https://image.tmdb.org/t/p/w500/wONhHMQa5GwyvAJbsnXIMAhnGg9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bDBVzSp24aesVWJBBmWxDcoOSRw.jpg",
-      "description": "Kremlin’in Büyücüsü, Vladimir Putin’in karanlık bir portresini çizerken, Soğuk Savaş sonrası Rusya’nın kapalı kapılar ardındaki ilginç tarihini aktaran etkileyici bir siyasi gerilim. Üstelik Putin’i Jude Law canlandırıyor. Venedik’te dünya prömiyerini yapan film, 1990’ların başında Rusya’da, tiyatrodan televizyonculuğa geçen kurnaz genç Vadim Baranov’un, yükselen KGB ajanı Vladimir Putin’in akıl hocası ve sağ koluna dönüşmesini izliyor. Bir dönem iktidarın tam da odağında yer alan Baranov, gerçekle yalan, inançla manipülasyon arasındaki sınırları bulandırarak yeni Rusya’nın şekillendirilmesinde ve otoriterliğin yükselişinde büyük rol oynuyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt28131433",
-      "type": "movie",
-      "name": "Akbaba Kahramanlar Efsanesi",
-      "poster": "https://image.tmdb.org/t/p/w500/tM91pIUxVxhF5Vj7aRwAyhSxo1K.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1DTIRhw4cpLJlHlrPPbKzq6amHc.jpg",
-      "description": "Çin’in dövüş sanatları kurgu ustası Louis Cha’nın aynı adlı romanından uyarlanan filmin yönetmeni efsanevi filmci Hark Tsui. Çin’in Güney Song Hanedanı döneminde (1127-1279) geçen film, dövüş sanatları ustası ve ulusal kahraman olan Guo Jing’in hikâyesini anlatırken Çin dövüş sanatlarının eşsiz cazibesini gözler önüne seriyor.",
+      "name": "Hind Rajab'ın Sesi",
+      "poster": "https://image.tmdb.org/t/p/w500/q7M8kQB46T11vmDMD6E239jsqTz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nBraEAWIC4DMf5lybx8fNiidtW3.jpg",
+      "description": "29 Ocak 2024. Kızılay gönüllüleri bir acil durum çağrısı alır. 6 yaşındaki bir kız, Gazze'de ateş altındaki bir arabada mahsur kalmış, kurtarılmak için yalvarmaktadır. Onu telefonda tutmaya çalışırken, bir ambulansın ona ulaşması için ellerinden gelen her şeyi yaparlar. Adı Hind Rajab'dı.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.1"
+      "imdbRating": "8.1"
     },
     {
-      "id": "tt32298494",
+      "id": "tt33852162",
       "type": "movie",
-      "name": "Geç Gelen Şöhret",
-      "poster": "https://image.tmdb.org/t/p/w500/bcyXE0p4XmZUlcxvTDbvdG9lgsN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg",
-      "description": "Uzun zaman önce Ed Saxberger, kimsenin umursamadığı bir şiir kitabı yazmıştır. Bir grup genç sanatçı onun eserini yeniden keşfettiğinde, kendi dehasını yeniden değerlendirmek zorunda kalır. Gruptaki joker karakter, yetenekli ve değişken mizaçlı bir tiyatro oyuncusu olan ve Saxberger tarafından takdir edilmeye hazır olan Gloria'dır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt23060698",
-      "type": "movie",
-      "name": "Mısır Tarlasındaki Palyaço",
-      "poster": "https://image.tmdb.org/t/p/w500/ombHyZqE3AMkRlCkgWBZUhw1Atk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gIwG9UWJLsiSBfaG5GJWGj9ghXD.jpg",
-      "description": "Quinn ve babası yeni bir başlangıç yapma umuduyla sakin kasaba Kettle Springs’e taşınmışlardır. Ancak Quinn zor zamanlar yaşamış, kırılmış bir topluluk olduklarını anlar. Yerel halk didişip tansiyon yükselirken mısır tarlalarından uğursuz bir figür, kasabayı her seferinde kanlı bir kurbanla yüklerinden kurtarmak için ortaya çıkar. Palyaço Frendo oyun oynamak için gelince asıl eğlence başlar.",
+      "name": "Özel Hayat",
+      "poster": "https://image.tmdb.org/t/p/w500/dFdjppzbLDh07A2ecQEYTRUG2gP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3fZ5HvkrjaS34sZERshWm9koXdF.jpg",
+      "description": "Psikiyatrist Lilian Steiner, uzun süredir hastalarından biri olan Paula öldüğünden beri amatör dedektif olarak ek iş yapmaktadır. Paula'nın intihar ettiği varsayılan ölümünün aslında çözülememiş bir cinayet olduğuna ikna olan Lilian, Paula'nın içini kemiren şüphelerin peşine düşer.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.0"
+      "imdbRating": "5.5"
     },
     {
-      "id": "tt28249919",
+      "id": "tt7574556",
       "type": "movie",
-      "name": "Varlık",
-      "poster": "https://image.tmdb.org/t/p/w500/izD4xrhkwz482CSiGT3kDTPBxQv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eT1L3IVcHUL58wLn48E5dxlea3Z.jpg",
-      "description": "Bir aile, banliyödeki yeni evlerine yerleştikten sonra burada yalnız olmadıklarını fark eder.",
+      "name": "Zemheri",
+      "poster": "https://image.tmdb.org/t/p/w500/5DcrN62sGAiRJxt8rXSRlSRLwIE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/djl7KcGWpuARfzCi5RMSllQIInH.jpg",
+      "description": "Kuzey Minnesota'nın karla kaplı topraklarında tek başına seyahat eden dul bir balıkçı kadın, genç bir kızın kaçırılmasına engel olur. En yakın kasabaya saatlerce uzaklıkta ve telefonun çekmediği bir noktada, genç kızın tek umudunun kendisi olduğunu fark eder.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.1"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt32221196",
@@ -298,6 +232,61 @@
       "imdbRating": "6.7"
     },
     {
+      "id": "tt28131433",
+      "type": "movie",
+      "name": "Akbaba Kahramanlar Efsanesi",
+      "poster": "https://image.tmdb.org/t/p/w500/tM91pIUxVxhF5Vj7aRwAyhSxo1K.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1DTIRhw4cpLJlHlrPPbKzq6amHc.jpg",
+      "description": "Çin’in dövüş sanatları kurgu ustası Louis Cha’nın aynı adlı romanından uyarlanan filmin yönetmeni efsanevi filmci Hark Tsui. Çin’in Güney Song Hanedanı döneminde (1127-1279) geçen film, dövüş sanatları ustası ve ulusal kahraman olan Guo Jing’in hikâyesini anlatırken Çin dövüş sanatlarının eşsiz cazibesini gözler önüne seriyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt23060698",
+      "type": "movie",
+      "name": "Mısır Tarlasındaki Palyaço",
+      "poster": "https://image.tmdb.org/t/p/w500/ombHyZqE3AMkRlCkgWBZUhw1Atk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gIwG9UWJLsiSBfaG5GJWGj9ghXD.jpg",
+      "description": "Quinn ve babası yeni bir başlangıç yapma umuduyla sakin kasaba Kettle Springs’e taşınmışlardır. Ancak Quinn zor zamanlar yaşamış, kırılmış bir topluluk olduklarını anlar. Yerel halk didişip tansiyon yükselirken mısır tarlalarından uğursuz bir figür, kasabayı her seferinde kanlı bir kurbanla yüklerinden kurtarmak için ortaya çıkar. Palyaço Frendo oyun oynamak için gelince asıl eğlence başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt32386654",
+      "type": "movie",
+      "name": "Kremlin'in Büyücüsü",
+      "poster": "https://image.tmdb.org/t/p/w500/wONhHMQa5GwyvAJbsnXIMAhnGg9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bDBVzSp24aesVWJBBmWxDcoOSRw.jpg",
+      "description": "Kremlin’in Büyücüsü, Vladimir Putin’in karanlık bir portresini çizerken, Soğuk Savaş sonrası Rusya’nın kapalı kapılar ardındaki ilginç tarihini aktaran etkileyici bir siyasi gerilim. Üstelik Putin’i Jude Law canlandırıyor. Venedik’te dünya prömiyerini yapan film, 1990’ların başında Rusya’da, tiyatrodan televizyonculuğa geçen kurnaz genç Vadim Baranov’un, yükselen KGB ajanı Vladimir Putin’in akıl hocası ve sağ koluna dönüşmesini izliyor. Bir dönem iktidarın tam da odağında yer alan Baranov, gerçekle yalan, inançla manipülasyon arasındaki sınırları bulandırarak yeni Rusya’nın şekillendirilmesinde ve otoriterliğin yükselişinde büyük rol oynuyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt28249919",
+      "type": "movie",
+      "name": "Varlık",
+      "poster": "https://image.tmdb.org/t/p/w500/izD4xrhkwz482CSiGT3kDTPBxQv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eT1L3IVcHUL58wLn48E5dxlea3Z.jpg",
+      "description": "Bir aile, banliyödeki yeni evlerine yerleştikten sonra burada yalnız olmadıklarını fark eder.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt30781967",
+      "type": "movie",
+      "name": "Cumhuriyet'in Kartalları",
+      "poster": "https://image.tmdb.org/t/p/w500/f9MzpMfbBL4PknhKqoQpIUdskTl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/84DgFoFDppvf3i5MKZzOctx9HFz.jpg",
+      "description": "Mısır'ın en sevilen aktörü George Fahmy, en yüksek makamlar tarafından sipariş edilen bir filmde oynaması için baskı görür. Rolü isteksizce kabul eder ve kendini iktidarın merkezinde bulur. Ateşe çekilen bir pervane gibi, filmi denetleyen generalin gizemli karısıyla bir ilişkiye başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt34910018",
       "type": "movie",
       "name": "Keskin Nişancı: Son Direniş",
@@ -307,17 +296,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt31314745",
-      "type": "movie",
-      "name": "Güven",
-      "poster": "https://image.tmdb.org/t/p/w500/n9GS1mUAVMiC3gBn9rb8jrDoK4D.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aJgTPBIkB5rovcF9FjUMl05W10D.jpg",
-      "description": "Hollywood'un ünlü bir aktrisi, yaşadığı büyük bir skandalın ardından gözlerden uzak bir dağ kulübesine sığınarak bir süreliğine ortadan kaybolmak ister. Hayatının kaotik döneminden uzaklaşmak ve huzur bulmak için seçtiği bu izole yaşam, beklediği gibi sakin geçmez. Bir zamanlar çok güvendiği birinin, kendisine ihanet ettiğini fark eder. Başta sakin ve huzurlu görünen bu kaçış, kısa sürede hayatta kalma mücadelesine dönüşür. Aktris, bir zamanlar yakın dostu olarak bildiği kişinin tehlikeli niyetleriyle yüzleşmek zorunda kalır. Zamanla, olayların göründüğünden çok daha karmaşık olduğunu anlar. Bir yandan geçmişte yaptığı hatalarla yüzleşirken, diğer yandan da bilinmezlikle dolu bu ortamda güvenliği için savaşmak zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.3"
     },
     {
       "id": "tt29468874",
@@ -342,59 +320,37 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt15042300",
+      "id": "tt34688195",
       "type": "movie",
-      "name": "Dörtnala",
-      "poster": "https://image.tmdb.org/t/p/w500/erNSrD16bS43QwMO164Y0lqBiLO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jKMbP0rwEkJYxkNRFQXFkVIIzGP.jpg",
-      "description": "Muriel, Kore Savaşı'ndan dönen kocası Lee ile California'da umut dolu, yeni bir hayata başlar. Ama bu yeni istikrarlı hayatları, Lee'nin karizmatik kardeşi Julius'un gelişiyle altüst olur ve tehlikeli bir aşk üçgeni şekillenir. Julius bir üçkâğıtçının peşine düşünce Muriel de kendi gizli hayatına başlar, at yarışı oynar ve hiç hayal bile edemediği bir aşkı keşfeder.",
+      "name": "Moda",
+      "poster": "https://image.tmdb.org/t/p/w500/fVsL8LvbDryydYYFv7haIVGtvRk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9GBiwvuJahvlfEQtuGhpS384Ei5.jpg",
+      "description": "Paris Moda Haftası’nın yoğun atmosferinde, farklı geçmişlere sahip üç kadının hikâyesi kesişir. Amerikalı bir yönetmen olan Maxine, kariyerinin ortasında aldığı sarsıcı bir haberle hem hayatını hem de önceliklerini sorgulamaya başlar. Öte yandan genç bir model, kendi geleceğini belirlemek için alıştığı hayatın dışına çıkarken; sahne arkasında çalışan bir makyaj sanatçısı da görünmeyen bir dünyada var olma mücadelesi verir. Bu üç karakterin yolları, moda dünyasının parıltılı ama sert gerçekliği içinde kesişirken, her biri kendi kimliği ve seçimleriyle yüzleşmek zorunda kalır.",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.2"
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt30781967",
+      "id": "tt31314745",
       "type": "movie",
-      "name": "Cumhuriyet'in Kartalları",
-      "poster": "https://image.tmdb.org/t/p/w500/f9MzpMfbBL4PknhKqoQpIUdskTl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/84DgFoFDppvf3i5MKZzOctx9HFz.jpg",
-      "description": "Mısır'ın en sevilen aktörü George Fahmy, en yüksek makamlar tarafından sipariş edilen bir filmde oynaması için baskı görür. Rolü isteksizce kabul eder ve kendini iktidarın merkezinde bulur. Ateşe çekilen bir pervane gibi, filmi denetleyen generalin gizemli karısıyla bir ilişkiye başlar.",
+      "name": "Güven",
+      "poster": "https://image.tmdb.org/t/p/w500/n9GS1mUAVMiC3gBn9rb8jrDoK4D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aJgTPBIkB5rovcF9FjUMl05W10D.jpg",
+      "description": "Hollywood'un ünlü bir aktrisi, yaşadığı büyük bir skandalın ardından gözlerden uzak bir dağ kulübesine sığınarak bir süreliğine ortadan kaybolmak ister. Hayatının kaotik döneminden uzaklaşmak ve huzur bulmak için seçtiği bu izole yaşam, beklediği gibi sakin geçmez. Bir zamanlar çok güvendiği birinin, kendisine ihanet ettiğini fark eder. Başta sakin ve huzurlu görünen bu kaçış, kısa sürede hayatta kalma mücadelesine dönüşür. Aktris, bir zamanlar yakın dostu olarak bildiği kişinin tehlikeli niyetleriyle yüzleşmek zorunda kalır. Zamanla, olayların göründüğünden çok daha karmaşık olduğunu anlar. Bir yandan geçmişte yaptığı hatalarla yüzleşirken, diğer yandan da bilinmezlikle dolu bu ortamda güvenliği için savaşmak zorunda kalır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.9"
+      "imdbRating": "5.3"
     },
     {
-      "id": "tt26677014",
+      "id": "tt32298494",
       "type": "movie",
-      "name": "Penguen Dersleri",
-      "poster": "https://image.tmdb.org/t/p/w500/yo9ZE9od7c6qcyNNtMnCjVefVBK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bNTUgxHYaDmLo1SfRtahcM16XMi.jpg",
-      "description": "Film, 1976'da Arjantin'deki bir okulda çalışmaya giden bir İngiliz'in gerçek hikâyesinden uyarlanmıştır. İşinin kolay olduğunu sanan Tom, karşısında bölünmüş bir ülke ve haylaz öğrenciler bulur. Fakat petrole bulanmış bir sahildeki pengueni kurtardıktan sonra hayatı değişir.",
+      "name": "Geç Gelen Şöhret",
+      "poster": "https://image.tmdb.org/t/p/w500/bcyXE0p4XmZUlcxvTDbvdG9lgsN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vZtrJjhxMUhlnvdNd83nFJsWZsO.jpg",
+      "description": "Uzun zaman önce Ed Saxberger, kimsenin umursamadığı bir şiir kitabı yazmıştır. Bir grup genç sanatçı onun eserini yeniden keşfettiğinde, kendi dehasını yeniden değerlendirmek zorunda kalır. Gruptaki joker karakter, yetenekli ve değişken mizaçlı bir tiyatro oyuncusu olan ve Saxberger tarafından takdir edilmeye hazır olan Gloria'dır.",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt30400277",
-      "type": "movie",
-      "name": "Örümcek Kadının Öpücüğü",
-      "poster": "https://image.tmdb.org/t/p/w500/c8zDeDq0Uatjly6Fh4ycmWuoLYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o2jF7uNrTm29659o7k45lRTHJIH.jpg",
-      "description": "Manuel Puig’in ünlü romanını temel alarak sahnelenen ve Broadway’i kasıp kavuran Kander & Ebb müzikalinin sinema uyarlaması, üç başrol oyuncusunun olağanüstü performanslarıyla dikkat çekiyor: filme adını veren rolde Jennifer Lopez, Diego Luna ve Tonatiuh. Örümcek Kadının Öpücüğü, siyasi mahkûm Valentin ile aynı hücreyi paylaşan, ahlâka aykırı davranıştan hüküm giymiş Molina’nın sıradışı dostluklarını anlatıyor. Molina Valentin’e, bayıldığı film yıldızı Ingrid Luna'nın başrolünü oynadığı şatafatlı bir Hollywood müzikalinin hikâyesini anlatıyor; küçük, karanlık hücreleri böylece ışıl ışıl canlanıyor. Bu sahnelerde Technicolor renk tonları ve muhteşem danslarla izleyicinin gözlerini kamaştıran Örümcek Kadının Öpücüğü, The Greatest Showman ve Chicago gibi hit müzikal filmlerin senaryolarını yazan, Dreamgirls’ün de yönetmenliğini üstlenen Bill Condon tarafından beyazperdeye aktarıldı. Film, Sundance’te prömiyerini yaptı ve Locarno Film Festivali'nin kapanış filmi olarak gösterildi.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt36243564",
-      "type": "movie",
-      "name": "Yabancı",
-      "poster": "https://image.tmdb.org/t/p/w500/e5x1I1eWKhtrgGGRhtejeYAo1Fd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aTjFGxR7K32HPxrdvJOVeXX1UCe.jpg",
-      "description": "Cezayir, 1938. Otuzlu yaşlarının başında, sessiz ve gösterişsiz bir çalışan olan Meursault, annesinin cenazesine tek damla gözyaşı dökmeden katılır. Ertesi gün, iş arkadaşı Marie ile sıradan bir ilişkiye başlar ve kısa sürede alışılmış rutinine geri döner. Ancak günlük yaşamı, onu karanlık işlerine sürükleyen komşusu Raymond Sintès yüzünden altüst olur. Ta ki kavurucu derecede sıcak bir günde, bir plajda trajik bir olay yaşanana kadar…",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt38264211",
@@ -408,26 +364,37 @@
       "imdbRating": "5.1"
     },
     {
-      "id": "tt20212786",
+      "id": "tt15042300",
       "type": "movie",
-      "name": "Kefenler",
-      "poster": "https://image.tmdb.org/t/p/w500/xXoueIHdllGo5m0ChKvSATJYWBw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kpzMKQyKbtaxf9OpJo0fiosSCMK.jpg",
-      "description": "Karısının ölümünden beri bir türlü teselli bulamayan Karsh, devrim niteliğinde ve tartışmalı bir teknoloji olan GraveTech'i icat eder. Bu teknoloji sayesinde geride kalanlar, kaybettiklerinin cesetlerini kefenleri içinde gözlemleyebileceklerdir. Bir gece, aralarında Karsh'ın eşininkinin de bulunduğu birçok mezar tahrip edilir. Karsh bu eylemin faillerinin izini sürmek için yola koyulur ancak daha büyük, daha sinsi bir komplonun şüphesi de içini kemirmektedir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt6874690",
-      "type": "movie",
-      "name": "The Rule of Jenny Pen",
-      "poster": "https://image.tmdb.org/t/p/w500/5vqK1wbrgmUvqHn6yPt9b6qT9iL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eftVUg9R1lys3wT8kHJqMaK64m7.jpg",
-      "description": "Gözlerden uzak bir huzurevine kapatılan ve felçli bedeninin içinde sıkışıp kalan eski bir yargıç, huzurevinin sakinlerine ölümcül sonuçlar doğuracak şekilde istismarda bulunmak için bir çocuğun kuklasını kullanan yaşlı bir psikopatı durdurmak zorundadır.",
+      "name": "Dörtnala",
+      "poster": "https://image.tmdb.org/t/p/w500/erNSrD16bS43QwMO164Y0lqBiLO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jKMbP0rwEkJYxkNRFQXFkVIIzGP.jpg",
+      "description": "Muriel, Kore Savaşı'ndan dönen kocası Lee ile California'da umut dolu, yeni bir hayata başlar. Ama bu yeni istikrarlı hayatları, Lee'nin karizmatik kardeşi Julius'un gelişiyle altüst olur ve tehlikeli bir aşk üçgeni şekillenir. Julius bir üçkâğıtçının peşine düşünce Muriel de kendi gizli hayatına başlar, at yarışı oynar ve hiç hayal bile edemediği bir aşkı keşfeder.",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.2"
+    },
+    {
+      "id": "tt26677014",
+      "type": "movie",
+      "name": "Penguen Dersleri",
+      "poster": "https://image.tmdb.org/t/p/w500/yo9ZE9od7c6qcyNNtMnCjVefVBK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bNTUgxHYaDmLo1SfRtahcM16XMi.jpg",
+      "description": "Film, 1976'da Arjantin'deki bir okulda çalışmaya giden bir İngiliz'in gerçek hikâyesinden uyarlanmıştır. İşinin kolay olduğunu sanan Tom, karşısında bölünmüş bir ülke ve haylaz öğrenciler bulur. Fakat petrole bulanmış bir sahildeki pengueni kurtardıktan sonra hayatı değişir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt36243564",
+      "type": "movie",
+      "name": "Yabancı",
+      "poster": "https://image.tmdb.org/t/p/w500/e5x1I1eWKhtrgGGRhtejeYAo1Fd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aTjFGxR7K32HPxrdvJOVeXX1UCe.jpg",
+      "description": "Cezayir, 1938. Otuzlu yaşlarının başında, sessiz ve gösterişsiz bir çalışan olan Meursault, annesinin cenazesine tek damla gözyaşı dökmeden katılır. Ertesi gün, iş arkadaşı Marie ile sıradan bir ilişkiye başlar ve kısa sürede alışılmış rutinine geri döner. Ancak günlük yaşamı, onu karanlık işlerine sürükleyen komşusu Raymond Sintès yüzünden altüst olur. Ta ki kavurucu derecede sıcak bir günde, bir plajda trajik bir olay yaşanana kadar…",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt36544524",
@@ -441,56 +408,23 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt32247943",
+      "id": "tt30400277",
       "type": "movie",
-      "name": "Aynalar No.3",
-      "poster": "https://image.tmdb.org/t/p/w500/Jew1JhKri90pMRqIcux4D8KDcW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sBmk1aaiepcBfC3l5NpEsdEoawP.jpg",
-      "description": "Feci bir trafik kazasından yara almadan kurtulan Laura derinden sarsılmıştır; kazaya tanık olan bir kadın, kendini toparlayana kadar Laura’yı yakınlardaki evinde misafir eder. Hayatlarındaki boşlukları doldurmak ve iyileşmek isteyen bu iki sıkıntılı ve yalnız kadına ayrıldığı kocası ve oğlunun da katılımıyla, aile benzeri yeni bir yapı kurulur. Ancak bir noktadan sonra ne geçmişleri ne de sırları artık görmezden gelmek mümkün olmayacaktır.",
+      "name": "Örümcek Kadının Öpücüğü",
+      "poster": "https://image.tmdb.org/t/p/w500/c8zDeDq0Uatjly6Fh4ycmWuoLYy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o2jF7uNrTm29659o7k45lRTHJIH.jpg",
+      "description": "Manuel Puig’in ünlü romanını temel alarak sahnelenen ve Broadway’i kasıp kavuran Kander & Ebb müzikalinin sinema uyarlaması, üç başrol oyuncusunun olağanüstü performanslarıyla dikkat çekiyor: filme adını veren rolde Jennifer Lopez, Diego Luna ve Tonatiuh. Örümcek Kadının Öpücüğü, siyasi mahkûm Valentin ile aynı hücreyi paylaşan, ahlâka aykırı davranıştan hüküm giymiş Molina’nın sıradışı dostluklarını anlatıyor. Molina Valentin’e, bayıldığı film yıldızı Ingrid Luna'nın başrolünü oynadığı şatafatlı bir Hollywood müzikalinin hikâyesini anlatıyor; küçük, karanlık hücreleri böylece ışıl ışıl canlanıyor. Bu sahnelerde Technicolor renk tonları ve muhteşem danslarla izleyicinin gözlerini kamaştıran Örümcek Kadının Öpücüğü, The Greatest Showman ve Chicago gibi hit müzikal filmlerin senaryolarını yazan, Dreamgirls’ün de yönetmenliğini üstlenen Bill Condon tarafından beyazperdeye aktarıldı. Film, Sundance’te prömiyerini yaptı ve Locarno Film Festivali'nin kapanış filmi olarak gösterildi.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.7"
+      "imdbRating": "5.7"
     },
     {
-      "id": "tt32263401",
+      "id": "tt6874690",
       "type": "movie",
-      "name": "Ölü Elmastaki Yansıma",
-      "poster": "https://image.tmdb.org/t/p/w500/5CdRxBu7jRDHjthkAL8vE0GdKUD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AePlQ3osZShJmbNj8tzQ3NoMTQF.jpg",
-      "description": "Yan odadaki gizemli kadın aniden ortadan kaybolduğunda, Côte d'Azur'da inzivaya çekilmiş 70 yaşındaki karizmatik eski bir casus; sinemanın, anıların ve deliliğin iç içe geçtiği sarsıcı bir geçmişin hayaletleri ve tutkularıyla yüzleşmek zorunda kalır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt36631507",
-      "type": "movie",
-      "name": "Ceza",
-      "poster": "https://image.tmdb.org/t/p/w500/8PlBZSSmqMWaRKkwuGhMfzxVRMq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pSvZcHQtgwCmyUrR265AHbmi5x9.jpg",
-      "description": "Mahnaz, 40 yaşında, dul bir hemşiredir. Okuldan uzaklaştırılan asi oğlu Aliyar'la baş etmeye çalışmaktadır. Yeni erkek arkadaşı Hamid'le yapılan nişan töreni sırasında aile içindeki gerilim doruğa ulaşır ve trajik bir kaza yaşanır. Bu olayın ardından Mahnaz, ihanet ve kayıpla yüzleşmek zorunda kalacak ve adalet arayışına çıkacaktır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.4"
-    },
-    {
-      "id": "tt10365912",
-      "type": "movie",
-      "name": "Led Zeppelin Olmak",
-      "poster": "https://image.tmdb.org/t/p/w500/stxwfhyiT3fVrQv2egDFStp3TLb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zjqvYpo7SZ23QI8GO77zRO68kEO.jpg",
-      "description": "LED ZEPPELIN OLMAK ikonik grubun başlangıcını ve her şeye rağmen hızla yükselişini anlatıyor. Büyüleyici, psikedelik, hiç görülmemiş görüntülerle, performanslar ve müziklerle desteklenen Bernard MacMahon’ın deneysel sinematik destanı, Led Zeppelin’in yaratıcı, müzikal ve kişisel başlangıç hikâyesini anlatıyor. Led Zeppelin’in kendi sözleriyle anlatılan hikâye, gruba dair ilk resmî onaylı filmdir.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt26896414",
-      "type": "movie",
-      "name": "Tüm Şeytanlar Burada",
-      "poster": "https://image.tmdb.org/t/p/w500/4GJTUSjbCGynQo4PpTTNzzxYfBM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jiW3TaZtpMQgMfVnMn5Nmciqhdv.jpg",
-      "description": "Bir banka soyguncusu grubu izole bir sığınağa saklanır, ancak paranoya ve karanlık sırlar işleri ölümcül bir oyuna dönüştürür.Barnaby Roper yönetmenliğinde film, Sam Claflin ve Eddie Marsan’ın etkileyici performanslarıyla izleyiciyi gerilim dolu bir yolculuğa çıkarıyor.",
+      "name": "The Rule of Jenny Pen",
+      "poster": "https://image.tmdb.org/t/p/w500/5vqK1wbrgmUvqHn6yPt9b6qT9iL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eftVUg9R1lys3wT8kHJqMaK64m7.jpg",
+      "description": "Gözlerden uzak bir huzurevine kapatılan ve felçli bedeninin içinde sıkışıp kalan eski bir yargıç, huzurevinin sakinlerine ölümcül sonuçlar doğuracak şekilde istismarda bulunmak için bir çocuğun kuklasını kullanan yaşlı bir psikopatı durdurmak zorundadır.",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.2"
@@ -507,15 +441,26 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt20218618",
+      "id": "tt13020386",
       "type": "movie",
-      "name": "June ve John",
-      "poster": "https://image.tmdb.org/t/p/w500/xRa3VBDf9RRz26SYtCTgOu9lQK2.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oXWTWJ1KHwE6BWFdiGcBcfvfypE.jpg",
-      "description": "",
+      "name": "Aşkın Üç Harfi",
+      "poster": "https://image.tmdb.org/t/p/w500/xUOAJF4uankgkcCBtvvQJX1VjuH.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sXpyWx44iMv1spCd3QfnXKYDd7k.jpg",
+      "description": "Nicholas ve Isabel'in kaderinde birlikte olmak var. Ancak ikili, kaderlerindeki bu aşktan habersizdir. Kader ve aşk onları bir araya getirirken hayatın güçleri aşıkları birbirinden ayırmak için çalışır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.0"
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt10329560",
+      "type": "movie",
+      "name": "Atmacanın A'sı",
+      "poster": "https://image.tmdb.org/t/p/w500/eg301AEGyYX4gtc0A8DEXQ0VMhK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2nMCDgLekQA2mumJLXJvGY4RUx0.jpg",
+      "description": "Cambridge akademisyeni Helen'in babası öldüğünde, acı onu uçuruma sürükler. Kaybını sindirme çabası içinde, korkunç bir Kuzey çakır kuşu yetiştirmek için insan dünyasından çekilir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt35500283",
@@ -529,12 +474,23 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt13020386",
+      "id": "tt10365912",
       "type": "movie",
-      "name": "Aşkın Üç Harfi",
-      "poster": "https://image.tmdb.org/t/p/w500/xUOAJF4uankgkcCBtvvQJX1VjuH.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sXpyWx44iMv1spCd3QfnXKYDd7k.jpg",
-      "description": "Nicholas ve Isabel'in kaderinde birlikte olmak var. Ancak ikili, kaderlerindeki bu aşktan habersizdir. Kader ve aşk onları bir araya getirirken hayatın güçleri aşıkları birbirinden ayırmak için çalışır.",
+      "name": "Led Zeppelin Olmak",
+      "poster": "https://image.tmdb.org/t/p/w500/stxwfhyiT3fVrQv2egDFStp3TLb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zjqvYpo7SZ23QI8GO77zRO68kEO.jpg",
+      "description": "LED ZEPPELIN OLMAK ikonik grubun başlangıcını ve her şeye rağmen hızla yükselişini anlatıyor. Büyüleyici, psikedelik, hiç görülmemiş görüntülerle, performanslar ve müziklerle desteklenen Bernard MacMahon’ın deneysel sinematik destanı, Led Zeppelin’in yaratıcı, müzikal ve kişisel başlangıç hikâyesini anlatıyor. Led Zeppelin’in kendi sözleriyle anlatılan hikâye, gruba dair ilk resmî onaylı filmdir.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt20212786",
+      "type": "movie",
+      "name": "Kefenler",
+      "poster": "https://image.tmdb.org/t/p/w500/xXoueIHdllGo5m0ChKvSATJYWBw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kpzMKQyKbtaxf9OpJo0fiosSCMK.jpg",
+      "description": "Karısının ölümünden beri bir türlü teselli bulamayan Karsh, devrim niteliğinde ve tartışmalı bir teknoloji olan GraveTech'i icat eder. Bu teknoloji sayesinde geride kalanlar, kaybettiklerinin cesetlerini kefenleri içinde gözlemleyebileceklerdir. Bir gece, aralarında Karsh'ın eşininkinin de bulunduğu birçok mezar tahrip edilir. Karsh bu eylemin faillerinin izini sürmek için yola koyulur ancak daha büyük, daha sinsi bir komplonun şüphesi de içini kemirmektedir.",
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "5.9"
@@ -549,6 +505,50 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt32247943",
+      "type": "movie",
+      "name": "Aynalar No.3",
+      "poster": "https://image.tmdb.org/t/p/w500/Jew1JhKri90pMRqIcux4D8KDcW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sBmk1aaiepcBfC3l5NpEsdEoawP.jpg",
+      "description": "Feci bir trafik kazasından yara almadan kurtulan Laura derinden sarsılmıştır; kazaya tanık olan bir kadın, kendini toparlayana kadar Laura’yı yakınlardaki evinde misafir eder. Hayatlarındaki boşlukları doldurmak ve iyileşmek isteyen bu iki sıkıntılı ve yalnız kadına ayrıldığı kocası ve oğlunun da katılımıyla, aile benzeri yeni bir yapı kurulur. Ancak bir noktadan sonra ne geçmişleri ne de sırları artık görmezden gelmek mümkün olmayacaktır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt36631507",
+      "type": "movie",
+      "name": "Ceza",
+      "poster": "https://image.tmdb.org/t/p/w500/8PlBZSSmqMWaRKkwuGhMfzxVRMq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pSvZcHQtgwCmyUrR265AHbmi5x9.jpg",
+      "description": "Mahnaz, 40 yaşında, dul bir hemşiredir. Okuldan uzaklaştırılan asi oğlu Aliyar'la baş etmeye çalışmaktadır. Yeni erkek arkadaşı Hamid'le yapılan nişan töreni sırasında aile içindeki gerilim doruğa ulaşır ve trajik bir kaza yaşanır. Bu olayın ardından Mahnaz, ihanet ve kayıpla yüzleşmek zorunda kalacak ve adalet arayışına çıkacaktır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt32792395",
+      "type": "movie",
+      "name": "Yapay Zeka",
+      "poster": "https://image.tmdb.org/t/p/w500/meCZbcUMusqnXay5cCeWS29BPbm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zhBUH1R3QJS6MMIegaL71FW47Bt.jpg",
+      "description": "Yapay Zeka, yazma sürecinde bir yapay zekadan yardım alan bir yazarın hikayesini konu ediyor. Yazar Clarissa, yaratıcı yazarlığı en son teknolojiyle destekleyen bir araştırma merkezine gider. Burada yapay zeka Dalloway'in, yeni kitap projesinde ona yardımcı olması beklenir. Başlangıçta iş birliği umut verici görünse de dijital asistan giderek kendi yolunu bulmaya başlar. Yapay zekanın yazım sürecine giderek daha fazla müdahale etmesiyle ilham ve kontrol arasındaki çizgiler belirsizleşmeye başlar. Clarissa, araştırma merkezinin arkasındaki şirketin kötü niyetli olduğunu anlayınca projenin gerçek amacını keşfetmek için kendi araştırmasına başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt31112509",
+      "type": "movie",
+      "name": "Jane Austen Hayatımı Mahvetti",
+      "poster": "https://image.tmdb.org/t/p/w500/2xxmiejiP664Pyyjdftx8BWzHDS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tS3iQRpGvQOgTuz7xPXqSidi19B.jpg",
+      "description": "Hayal dünyasında kaybolmuş bekar bir kitapçı, aşk hayatını mahvetmemek için yazar olma hayalini gerçekleştirmek zorunda kalır.Paris’te ‘Shakespeare and Company’ isimli kitapçıda çalışan Agathe'in romantik hikayesini anlatan yapıt, prömiyerini Toronto Film Festivali'nde gerçekleştirdi.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.1"
     }
   ]
 }

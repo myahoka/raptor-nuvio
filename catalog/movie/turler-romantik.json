@@ -75,7 +75,18 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.2"
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt32588798",
+      "type": "movie",
+      "name": "Aşkın Büyüsü 2",
+      "poster": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
+      "description": "Sally Owens ve Gillian Owens, ailelerinin geleceğini tehdit eden karanlık bir lanetin ortaya çıkmasıyla yeniden güçlerini birleştirir. Aile bağlarını parçalama tehlikesi taşıyan bu lanet karşısında kardeşler, sevdiklerini korumaya ve karşı karşıya oldukları tehdidin üstesinden gelmeye çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt39316936",
@@ -100,39 +111,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt32588798",
-      "type": "movie",
-      "name": "Aşkın Büyüsü 2",
-      "poster": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg",
-      "description": "Sally Owens ve Gillian Owens, ailelerinin geleceğini tehdit eden karanlık bir lanetin ortaya çıkmasıyla yeniden güçlerini birleştirir. Aile bağlarını parçalama tehlikesi taşıyan bu lanet karşısında kardeşler, sevdiklerini korumaya ve karşı karşıya oldukları tehdidin üstesinden gelmeye çalışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt17055444",
-      "type": "movie",
-      "name": "Hershey",
-      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt22526100",
-      "type": "movie",
-      "name": "Aşk Hipotezi",
-      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "New York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt33296751",
       "type": "movie",
       "name": "Tuner",
@@ -142,17 +120,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Aşk ve Yaşam",
-      "poster": "https://image.tmdb.org/t/p/w500/iJliiWkqzr8sFJ7FHyJI5SeZXcr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "description": "Babalarının ölümünün ardından aile servetinden mahrum kalan Elinor ve Marianne Dashwood, anneleri ve küçük kız kardeşleriyle birlikte daha mütevazı bir yaşam sürmek üzere taşraya yerleşir. Birbirinden farklı karakterlere sahip iki kardeş, yeni çevrelerinde aşk ve evlilik konusunda zorlu seçimlerle karşı karşıya kalır. Duygularını kontrol altında tutmaya çalışan Elinor ile kalbinin sesini dinleyen Marianne, yaşadıkları hayal kırıklıkları ve karşılaştıkları toplumsal baskılar arasında mutluluğu bulmaya çalışır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt32897959",
@@ -177,15 +144,26 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt33320124",
+      "id": "tt22526100",
       "type": "movie",
-      "name": "Halat",
-      "poster": "https://image.tmdb.org/t/p/w500/iKikcpSDeoksPeEk6FUiodXpmBi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg",
-      "description": "",
+      "name": "Aşk Hipotezi",
+      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "description": "New York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Aşk ve Yaşam",
+      "poster": "https://image.tmdb.org/t/p/w500/iJliiWkqzr8sFJ7FHyJI5SeZXcr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "description": "Babalarının ölümünün ardından aile servetinden mahrum kalan Elinor ve Marianne Dashwood, anneleri ve küçük kız kardeşleriyle birlikte daha mütevazı bir yaşam sürmek üzere taşraya yerleşir. Birbirinden farklı karakterlere sahip iki kardeş, yeni çevrelerinde aşk ve evlilik konusunda zorlu seçimlerle karşı karşıya kalır. Duygularını kontrol altında tutmaya çalışan Elinor ile kalbinin sesini dinleyen Marianne, yaşadıkları hayal kırıklıkları ve karşılaştıkları toplumsal baskılar arasında mutluluğu bulmaya çalışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt39328391",
@@ -196,7 +174,18 @@
       "description": "Birinci Dünya Savaşı sırasında savaş alanında kendini kanıtlamak isteyen genç Belçikalı asker Pierre, cephe gerisinde askerlerin morallerini yükseltmekle görevli Francis ile tanışır. Savaş amansızca devam ederken ikili, gerçeklikten kaçmaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt36073210",
@@ -210,15 +199,15 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt50016818",
+      "id": "tt33320124",
       "type": "movie",
-      "name": "Son Yemek",
-      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "description": "Gizli bir görev sırasında yolları kesişen Bekir ve genç piyanist Sebahat’ın kaderleri birbirine bağlanır. Yıllar sonra Sebahat, komşularına ayrılıklar, özlem ve kavuşmalarla dolu, hayata meydan okuyan büyük aşklarını anlatır.",
+      "name": "Halat",
+      "poster": "https://image.tmdb.org/t/p/w500/iKikcpSDeoksPeEk6FUiodXpmBi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "5.8"
     },
     {
       "id": "tt37654096",
@@ -229,7 +218,7 @@
       "description": "Sevilen romandan uyarlanan Son Gün Doğumu, kronik hastalığı olan üniversite öğrencisi Ry'ın, annesiyle Mallorca'ya yaptığı yaz tatilini konu alıyor. Ry, beklenmedik bir şekilde Julián'a âşık olup anı yaşamaya başlasa da kötüleşen durumu ve uzun süredir saklanan aile sırları, yaz bitmeden her şeyi altüst edebilecek bir tehdit oluşturur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt37180686",
@@ -243,15 +232,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt32432654",
+      "id": "tt50016818",
       "type": "movie",
-      "name": "Girls Like Girls",
-      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/f1L2n701wbcjlJ80vx9acAWLRdY.jpg",
-      "description": "Yazar ve yönetmen Hayley Kiyoko'nun aynı adlı hit şarkısı ve çok satan romanından uyarlanan, Kiyoko'nun tamamen yeni şarkılarını da içeren Girls Like Girls, kasabaya yeni gelen Coley'nin kendini kabullenmeyi öğrenirken ilk kez âşık olmasının anlatıldığı, güneşli bir yaz boyunca geçen samimi bir gençlik hikâyesi.",
+      "name": "Son Yemek",
+      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+      "description": "Gizli bir görev sırasında yolları kesişen Bekir ve genç piyanist Sebahat’ın kaderleri birbirine bağlanır. Yıllar sonra Sebahat, komşularına ayrılıklar, özlem ve kavuşmalarla dolu, hayata meydan okuyan büyük aşklarını anlatır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt37853455",
@@ -265,15 +254,15 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt42576213",
+      "id": "tt32432654",
       "type": "movie",
-      "name": "Oyun Dışı 3: Son Oyun",
-      "poster": "https://image.tmdb.org/t/p/w500/aFJ06nRgATIASqUQQU8NROJy7ll.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
-      "description": "USC'nin yıldız oyun kurucusu Drayton Lahey, Amerikan futbolunun en prestijli ödüllerinden Heisman Kupası'nı kazanma umuduyla New York'a gelir. Ancak şehre gelişinin tek nedeni futbol değildir. Bir yerlerde, kariyerinde yeni bir sayfa açmaya, Skyler ile birlikte aşk hayatındaki karmaşaları aşmaya ve hayallerinin peşinden gitmeye çalışan eski lise aşkı Dallas Bryan vardır. Geçmişi geride bırakmaya kararlı olan Dallas'ın aksine Drayton, onu unutamamıştır. Şimdi, hiç uyumayan bu şehirde her şeyini ortaya koyarak yalnızca bir kupanın değil, bir zamanlar kaybettiği aşkının da peşinden koştuğunu kanıtlamak için son bir şansı vardır.",
+      "name": "Girls Like Girls",
+      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/f1L2n701wbcjlJ80vx9acAWLRdY.jpg",
+      "description": "Yazar ve yönetmen Hayley Kiyoko'nun aynı adlı hit şarkısı ve çok satan romanından uyarlanan, Kiyoko'nun tamamen yeni şarkılarını da içeren Girls Like Girls, kasabaya yeni gelen Coley'nin kendini kabullenmeyi öğrenirken ilk kez âşık olmasının anlatıldığı, güneşli bir yaz boyunca geçen samimi bir gençlik hikâyesi.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt39749979",
@@ -287,15 +276,26 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt35518109",
+      "id": "tt39313557",
       "type": "movie",
-      "name": "Les Misérables",
-      "poster": "https://image.tmdb.org/t/p/w500/tHaLkg9OONtRlbUiJHyT7aV0E6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
-      "description": "",
+      "name": "Sadece Noel İçin",
+      "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
+      "description": "Sıkı çalışıp çılgınca eğlenen bir şehir kızı, hayatında bir değişiklik yapmak için evine düşkün kız kardeşiyle Noel'de yer değiştirince bambaşka bir karmaşa yaşanır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt42576213",
+      "type": "movie",
+      "name": "Oyun Dışı 3: Son Oyun",
+      "poster": "https://image.tmdb.org/t/p/w500/aFJ06nRgATIASqUQQU8NROJy7ll.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/504d0Q9TpwPFlCTIa4OY0F2DVX.jpg",
+      "description": "USC'nin yıldız oyun kurucusu Drayton Lahey, Amerikan futbolunun en prestijli ödüllerinden Heisman Kupası'nı kazanma umuduyla New York'a gelir. Ancak şehre gelişinin tek nedeni futbol değildir. Bir yerlerde, kariyerinde yeni bir sayfa açmaya, Skyler ile birlikte aşk hayatındaki karmaşaları aşmaya ve hayallerinin peşinden gitmeye çalışan eski lise aşkı Dallas Bryan vardır. Geçmişi geride bırakmaya kararlı olan Dallas'ın aksine Drayton, onu unutamamıştır. Şimdi, hiç uyumayan bu şehirde her şeyini ortaya koyarak yalnızca bir kupanın değil, bir zamanlar kaybettiği aşkının da peşinden koştuğunu kanıtlamak için son bir şansı vardır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt53142050",
@@ -320,12 +320,34 @@
       "imdbRating": "8.8"
     },
     {
+      "id": "tt35518109",
+      "type": "movie",
+      "name": "Les Misérables",
+      "poster": "https://image.tmdb.org/t/p/w500/tHaLkg9OONtRlbUiJHyT7aV0E6.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt18351090",
       "type": "movie",
       "name": "Kusursuz Yalancılar",
       "poster": "https://image.tmdb.org/t/p/w500/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
       "description": "Jude Derry, gizli bir amaçla seçkin Tagus Üniversitesi'ne gelir: Cash kardeşlerin çevresine sızmak ve abisinin ölümünün ardındaki gerçeği ortaya çıkarmak. İntikam olarak başlayan bu yolculuk, baştan çıkarma, yasak aşk ve yalanlardan oluşan tehlikeli bir üçgen haline dönüşür ve onu, yüzleşmeye henüz hazır olmayabileceği bir gerçeğe doğru sürükler. Alex Mirez'in romanından uyarlanmıştır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "விஸ்வநாத் & சன்ஸ்",
+      "poster": "https://image.tmdb.org/t/p/w500/zhDvRRkBl96ddL9BBmE3fforq3a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
@@ -340,39 +362,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "விஸ்வநாத் & சன்ஸ்",
-      "poster": "https://image.tmdb.org/t/p/w500/zhDvRRkBl96ddL9BBmE3fforq3a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt39313557",
-      "type": "movie",
-      "name": "Sadece Noel İçin",
-      "poster": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
-      "description": "Sıkı çalışıp çılgınca eğlenen bir şehir kızı, hayatında bir değişiklik yapmak için evine düşkün kız kardeşiyle Noel'de yer değiştirince bambaşka bir karmaşa yaşanır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt39107065",
-      "type": "movie",
-      "name": "Çılgın Feminist Sevgilim",
-      "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-      "description": "Bu romantik komedide bir adam, tavizsiz bir feministe dönüşen eski sevgilisiyle aşk ve haklar konusunda çatışır. Çok satan Korece romandan uyarlandı.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt10375624",
@@ -394,29 +383,29 @@
       "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "7.1"
     },
     {
-      "id": "tt36331860",
+      "id": "tt39107065",
       "type": "movie",
-      "name": "Sev Beni Sev Beni",
-      "poster": "https://image.tmdb.org/t/p/w500/zBsgk3toZN24XauAgnqng2reNyk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg",
-      "description": "Kardeşinin ölümünden sonra yeni bir başlangıç için Milano'ya taşınan June, yeni uluslararası okulundaki kusursuz onur öğrencisi Will'de huzur bulur. Ama Will'in gizli MMA dövüşlerine katılan sorunlu arkadaşı James'le başlayan rekabet, hızla karşı konulmaz bir çekime dönüşür. June güvenli olanla istediğini sandığı her şeyi altüst eden aşk arasında seçim yapmak zorundadır.",
+      "name": "Çılgın Feminist Sevgilim",
+      "poster": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pdMyjet825NClkQFC5b6GSp3og5.jpg",
+      "description": "Bu romantik komedide bir adam, tavizsiz bir feministe dönüşen eski sevgilisiyle aşk ve haklar konusunda çatışır. Çok satan Korece romandan uyarlandı.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt37543981",
+      "type": "movie",
+      "name": "Il ministero dell’amore",
+      "poster": "https://image.tmdb.org/t/p/w500/2rd3z10lWBtuyNQfvgprdKMdiz9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt43617372",
-      "type": "movie",
-      "name": "Sen+Ben - Dünyaya Karşı",
-      "poster": "https://image.tmdb.org/t/p/w500/oE2e64SPmGCpQzWruqeeOIV5Ijb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nkEhDomjmPHJSA4Tx8pxv0NlKEy.jpg",
-      "description": "İyi bir aileden gelen genç bir kadın olan Alma Lancaster, hukuk okuduğunu sanan ebeveynlerinden habersiz, film çekme hayalini gerçekleştirmek için kendine bir yıl vermiştir. Pek kimseyle bağı olmayan genç bir adam olan Vadim Arcadi ile çalışmak zorunda kaldığında, aralarında bir çekim kıvılcımlanır. Ama onları ayırmaya ve her şeyi ortaya çıkarmaya kararlı görünmez bir tehdit pusuda beklemektedir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
     },
     {
       "id": "tt36958376",
@@ -430,15 +419,15 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt34384900",
+      "id": "tt36331860",
       "type": "movie",
-      "name": "Hayatının Aşkı",
-      "poster": "https://image.tmdb.org/t/p/w500/j5LxsTlbSgY3Wx44UHSnb3dwp3Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "description": "Tesadüfi bir karşılaşmanın başlattığı tutkulu bir aşkla Maya'nın geleceği altüst olur ve onu yeniden sevmeye ve yaşamaya dair beklenmedik bir yolculuğa çıkarır.",
+      "name": "Sev Beni Sev Beni",
+      "poster": "https://image.tmdb.org/t/p/w500/zBsgk3toZN24XauAgnqng2reNyk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg",
+      "description": "Kardeşinin ölümünden sonra yeni bir başlangıç için Milano'ya taşınan June, yeni uluslararası okulundaki kusursuz onur öğrencisi Will'de huzur bulur. Ama Will'in gizli MMA dövüşlerine katılan sorunlu arkadaşı James'le başlayan rekabet, hızla karşı konulmaz bir çekime dönüşür. June güvenli olanla istediğini sandığı her şeyi altüst eden aşk arasında seçim yapmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.1"
     },
     {
       "id": "tt33714084",
@@ -452,17 +441,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt37543981",
-      "type": "movie",
-      "name": "Il ministero dell’amore",
-      "poster": "https://image.tmdb.org/t/p/w500/2rd3z10lWBtuyNQfvgprdKMdiz9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.0"
-    },
-    {
       "id": "tt33397980",
       "type": "movie",
       "name": "Ofis Aşkı",
@@ -474,15 +452,26 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt27672817",
+      "id": "tt43617372",
       "type": "movie",
-      "name": "Dalgalarda",
-      "poster": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
-      "description": "Los Angeles'ta yaşayan lise öğrencisi AJ, Kristen ile tanışır. Kristen sörfe, AJ ise kaykaya ve çizim yapmaya aşıktır. Birbirine aşık olan ikilinin önünden uzun ve mutlu bir hayat uzanmaktadır. Ancak Kristen'de ortaya çıkan amansız bir hastalık bu geleceğe gölge düşürür. Tüm zorluklarla beraber yüzleşirler, aşklarını yaşarlar ve okyanusa olan tutkularını paylaşırlar.",
+      "name": "Sen+Ben - Dünyaya Karşı",
+      "poster": "https://image.tmdb.org/t/p/w500/oE2e64SPmGCpQzWruqeeOIV5Ijb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nkEhDomjmPHJSA4Tx8pxv0NlKEy.jpg",
+      "description": "İyi bir aileden gelen genç bir kadın olan Alma Lancaster, hukuk okuduğunu sanan ebeveynlerinden habersiz, film çekme hayalini gerçekleştirmek için kendine bir yıl vermiştir. Pek kimseyle bağı olmayan genç bir adam olan Vadim Arcadi ile çalışmak zorunda kaldığında, aralarında bir çekim kıvılcımlanır. Ama onları ayırmaya ve her şeyi ortaya çıkarmaya kararlı görünmez bir tehdit pusuda beklemektedir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt34384900",
+      "type": "movie",
+      "name": "Hayatının Aşkı",
+      "poster": "https://image.tmdb.org/t/p/w500/j5LxsTlbSgY3Wx44UHSnb3dwp3Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
+      "description": "Tesadüfi bir karşılaşmanın başlattığı tutkulu bir aşkla Maya'nın geleceği altüst olur ve onu yeniden sevmeye ve yaşamaya dair beklenmedik bir yolculuğa çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt22740896",
@@ -507,6 +496,17 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt27672817",
+      "type": "movie",
+      "name": "Dalgalarda",
+      "poster": "https://image.tmdb.org/t/p/w500/MdVv2ZgNk6f9g6oU4o2wpZvROV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+      "description": "Los Angeles'ta yaşayan lise öğrencisi AJ, Kristen ile tanışır. Kristen sörfe, AJ ise kaykaya ve çizim yapmaya aşıktır. Birbirine aşık olan ikilinin önünden uzun ve mutlu bir hayat uzanmaktadır. Ancak Kristen'de ortaya çıkan amansız bir hastalık bu geleceğe gölge düşürür. Tüm zorluklarla beraber yüzleşirler, aşklarını yaşarlar ve okyanusa olan tutkularını paylaşırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt37284855",
       "type": "movie",
       "name": "Todo lo que nunca fuimos",
@@ -516,17 +516,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt36935050",
-      "type": "movie",
-      "name": "Kissing Is the Easy Part",
-      "poster": "https://image.tmdb.org/t/p/w500/gPxlb7LLqbsKgjltgVrgYdhfxCZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7yuHdP85F2ZxhKbSoPgCBT9uJT3.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt38897659",
@@ -540,15 +529,26 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt37501035",
+      "id": "tt37535100",
       "type": "movie",
-      "name": "DC",
-      "poster": "https://image.tmdb.org/t/p/w500/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/v7kqufGRDotShPCw53SM7m8t6oc.jpg",
+      "name": "ബെത്‌ലഹേം കുടുംബ യൂണിറ്റ്",
+      "poster": "https://image.tmdb.org/t/p/w500/uaSZiH6yoGaVJcqzKtrfSkqDuHX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zms3m4kVz7RXmobU1B0nhrvUEmP.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt36935050",
+      "type": "movie",
+      "name": "Kissing Is the Easy Part",
+      "poster": "https://image.tmdb.org/t/p/w500/gPxlb7LLqbsKgjltgVrgYdhfxCZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7yuHdP85F2ZxhKbSoPgCBT9uJT3.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
     }
   ]
 }

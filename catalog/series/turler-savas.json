@@ -23,6 +23,17 @@
       "imdbRating": "6.0"
     },
     {
+      "id": "tt40548519",
+      "type": "series",
+      "name": "NIPPON SANGOKU: Kızıl Güneşin Üç Ulusu",
+      "poster": "https://image.tmdb.org/t/p/w500/sM7zYE6xOmaNwC28LR7cEneAtuN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/seKQ4siIyJZAt3Xubijt5iXfjvA.jpg",
+      "description": "Nükleer savaş, doğal afetler ve kötü yönetimle alevlenen bir devrim, Japon toplumunun çöküşüne yol açar. Ülke, hakimiyet için mücadele eden üç ulusa bölünür ve Sangoku dönemi başlar. Eski bir ziraat memuru olan Aoteru Misumi, Japonya'yı yeniden birleştirmeye yemin eder. Sadece bilgisi ve hitabet gücüyle yükselir. Daha sonra dâhi bir stratejist olarak anılacak bir adamın efsanesine tanık olun.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
+    },
+    {
       "id": "tt39281887",
       "type": "series",
       "name": "Jaadugar: Moğolistan'da Bir Cadı",
@@ -31,7 +42,7 @@
       "description": "Annesini ve vatanını kaybeden Sitara'nın umutsuzluğu, bilginin gücüyle kararlılığa dönüşür. Bir âlim ailesi ona kucak açınca önünde yeni kapılar aralanır ve eğitimi derinleşir. Bu sırada Cengiz Han'ın Moğol İmparatorluğu ulusları birer birer fethederek Sitara'nın yeni yuvasına yaklaşmaktadır. İmparatorluğun Dördüncü Prensi onu esir aldığında içinde bir intikam ateşi tutuşur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.2"
+      "imdbRating": "8.1"
     },
     {
       "id": "tt32140872",
@@ -43,17 +54,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt40548519",
-      "type": "series",
-      "name": "NIPPON SANGOKU: Kızıl Güneşin Üç Ulusu",
-      "poster": "https://image.tmdb.org/t/p/w500/sM7zYE6xOmaNwC28LR7cEneAtuN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/seKQ4siIyJZAt3Xubijt5iXfjvA.jpg",
-      "description": "Nükleer savaş, doğal afetler ve kötü yönetimle alevlenen bir devrim, Japon toplumunun çöküşüne yol açar. Ülke, hakimiyet için mücadele eden üç ulusa bölünür ve Sangoku dönemi başlar. Eski bir ziraat memuru olan Aoteru Misumi, Japonya'yı yeniden birleştirmeye yemin eder. Sadece bilgisi ve hitabet gücüyle yükselir. Daha sonra dâhi bir stratejist olarak anılacak bir adamın efsanesine tanık olun.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
     },
     {
       "id": "tt36758636",
@@ -133,26 +133,15 @@
       "imdbRating": "4.8"
     },
     {
-      "id": "tmdb:345162",
+      "id": "tmdb:323994",
       "type": "series",
-      "name": "风景这边独好",
-      "poster": "https://image.tmdb.org/t/p/w500/6HCNWi92y93WmqjfvcQ5B7HsoT8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qC3nQDokmlVcdPmCvaSuSKGjd9c.jpg",
+      "name": "Warum?",
+      "poster": "https://image.tmdb.org/t/p/w500/dMje59rsumj3SryxV4PIVHYfGYJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/5gJ4LnvprSDZgv5EJVt615nqfW0.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
-    },
-    {
-      "id": "tt45390981",
-      "type": "series",
-      "name": "The Wargame",
-      "poster": "https://image.tmdb.org/t/p/w500/hQMau6PTLOHBJ70f8J0GK9rGS12.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3bI9N50lqZsjSqVHL2E3rFP524Y.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
     },
     {
       "id": "tmdb:337067",
@@ -164,6 +153,39 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.7"
+    },
+    {
+      "id": "tmdb:345162",
+      "type": "series",
+      "name": "风景这边独好",
+      "poster": "https://image.tmdb.org/t/p/w500/6HCNWi92y93WmqjfvcQ5B7HsoT8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qC3nQDokmlVcdPmCvaSuSKGjd9c.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tt39370310",
+      "type": "series",
+      "name": "长河落日",
+      "poster": "https://image.tmdb.org/t/p/w500/iWN0qdiMUPuDpPhIdOdKpsucikC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9aludN1SsftAqpw73f7zrpKTB83.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt31501042",
+      "type": "series",
+      "name": "八千里路云和月",
+      "poster": "https://image.tmdb.org/t/p/w500/laY1wUhbktWmzNnWJCIRUn2iaWY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4Sn2oRviYg5ZVqrRtEBVwMmhFR8.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt43691459",
@@ -190,39 +212,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt31501042",
-      "type": "series",
-      "name": "八千里路云和月",
-      "poster": "https://image.tmdb.org/t/p/w500/laY1wUhbktWmzNnWJCIRUn2iaWY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4Sn2oRviYg5ZVqrRtEBVwMmhFR8.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt39370310",
-      "type": "series",
-      "name": "长河落日",
-      "poster": "https://image.tmdb.org/t/p/w500/iWN0qdiMUPuDpPhIdOdKpsucikC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9aludN1SsftAqpw73f7zrpKTB83.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tmdb:323994",
-      "type": "series",
-      "name": "Warum?",
-      "poster": "https://image.tmdb.org/t/p/w500/dMje59rsumj3SryxV4PIVHYfGYJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5gJ4LnvprSDZgv5EJVt615nqfW0.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
       "id": "tmdb:335323",
       "type": "series",
       "name": "Inquisitions",
@@ -234,15 +223,15 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt50666033",
+      "id": "tt45390981",
       "type": "series",
-      "name": "MELANIA the Series",
-      "poster": "https://image.tmdb.org/t/p/w500/75uNmW51SXsljGTFpNuH464eW4r.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ithzPRYsTWy5umOK9rSbTAiDGat.jpg",
+      "name": "The Wargame",
+      "poster": "https://image.tmdb.org/t/p/w500/hQMau6PTLOHBJ70f8J0GK9rGS12.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3bI9N50lqZsjSqVHL2E3rFP524Y.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "1.0"
+      "imdbRating": "6.5"
     },
     {
       "id": "tmdb:301326",
@@ -256,6 +245,28 @@
       "imdbRating": "6.5"
     },
     {
+      "id": "tt50666033",
+      "type": "series",
+      "name": "MELANIA the Series",
+      "poster": "https://image.tmdb.org/t/p/w500/75uNmW51SXsljGTFpNuH464eW4r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ithzPRYsTWy5umOK9rSbTAiDGat.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "1.0"
+    },
+    {
+      "id": "tt37316163",
+      "type": "series",
+      "name": "Call the Midwife: Sisters in Arms",
+      "poster": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
       "id": "tt37319645",
       "type": "series",
       "name": "Mitterrand confidentiel",
@@ -267,17 +278,48 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt37316163",
+      "id": "tmdb:311832",
       "type": "series",
-      "name": "Call the Midwife: Sisters in Arms",
-      "poster": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
-      "description": "🎬 Yakında sinemalarda · Çıkış: 2026-12-25\n",
-      "genres": [
-        "Yakında Sinemalarda"
-      ],
+      "name": "Позывной \"Альфа\"",
+      "poster": "https://image.tmdb.org/t/p/w500/rj9fok18agqH5jrXeaUlkXz7L9a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/zfKtEU4JOa4B10apO7E03uhSHo4.jpg",
+      "description": "",
+      "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
+    },
+    {
+      "id": "tt33440746",
+      "type": "series",
+      "name": "Грачи",
+      "poster": "https://image.tmdb.org/t/p/w500/qoM56xTcKcXf9E79nc1lyXgVdic.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uD3cbSuctyWuSugutWWyhrb2BcY.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:314974",
+      "type": "series",
+      "name": "Putins Agenten",
+      "poster": "https://image.tmdb.org/t/p/w500/5QeDHx5txFXPxGPcvoadmFF91kO.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pOfEw3eX5fEeFIy15OMINJi03g0.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "10.0"
+    },
+    {
+      "id": "tt36413441",
+      "type": "series",
+      "name": "Breendonk",
+      "poster": "https://image.tmdb.org/t/p/w500/dY5xefZsDLpXFzkSCQc1VGzPoAC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ivJNVWqyLh5LmBcdJKQbWBYPdEO.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
     },
     {
       "id": "tmdb:337087",
@@ -291,26 +333,15 @@
       "imdbRating": null
     },
     {
-      "id": "tmdb:328614",
+      "id": "tt42065821",
       "type": "series",
-      "name": "The Zero Point Rite",
-      "poster": "https://image.tmdb.org/t/p/w500/rp7ZCg1NWmsfHyIr48Vq82jqY0h.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eZnJ6SbRhStTALGZHTUlTJzrg6D.jpg",
+      "name": "Заложник",
+      "poster": "https://image.tmdb.org/t/p/w500/tAvdCZLAIBEmnxzDGrpPCvA1N6u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fTCVYgVBBHhcIhfowRV4nGusiwR.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt41902771",
-      "type": "series",
-      "name": "Обратная сторона медали",
-      "poster": "https://image.tmdb.org/t/p/w500/r1oZJQTOFvtLHUvgNWPPHDFXb8i.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ofOrx3MY55rceZKpNPnsJQXYW47.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "1.0"
+      "imdbRating": "5.0"
     },
     {
       "id": "tt43612718",
@@ -324,15 +355,15 @@
       "imdbRating": "4.0"
     },
     {
-      "id": "tmdb:314974",
+      "id": "tmdb:328614",
       "type": "series",
-      "name": "Putins Agenten",
-      "poster": "https://image.tmdb.org/t/p/w500/5QeDHx5txFXPxGPcvoadmFF91kO.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pOfEw3eX5fEeFIy15OMINJi03g0.jpg",
+      "name": "The Zero Point Rite",
+      "poster": "https://image.tmdb.org/t/p/w500/rp7ZCg1NWmsfHyIr48Vq82jqY0h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eZnJ6SbRhStTALGZHTUlTJzrg6D.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "10.0"
+      "imdbRating": "9.0"
     },
     {
       "id": "tt41352318",
@@ -357,12 +388,23 @@
       "imdbRating": null
     },
     {
-      "id": "tmdb:311832",
+      "id": "tt41902771",
       "type": "series",
-      "name": "Позывной \"Альфа\"",
-      "poster": "https://image.tmdb.org/t/p/w500/rj9fok18agqH5jrXeaUlkXz7L9a.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zfKtEU4JOa4B10apO7E03uhSHo4.jpg",
+      "name": "Обратная сторона медали",
+      "poster": "https://image.tmdb.org/t/p/w500/r1oZJQTOFvtLHUvgNWPPHDFXb8i.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ofOrx3MY55rceZKpNPnsJQXYW47.jpg",
       "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "1.0"
+    },
+    {
+      "id": "tt43539972",
+      "type": "series",
+      "name": "Sumud",
+      "poster": "https://image.tmdb.org/t/p/w500/mzxesd7tFSPccrSXZ70oA0fFmyJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/caWugoeZwTQyDkelDxLVBSrSla8.jpg",
+      "description": "ABD'de yaşayan genç doktor Melisa, biyolojik babasını aramak ve onunla yüzleşmek için gittiği İsrail'de kendisini Filistin halkının mücadelesinin merkezinde bulur. Gün geçtikçe Filistinlilerin uğradığı haksızlıklara ve zulme tanık olan Melisa'nın yüreğinde direniş ateşinin filizlenmesi fazla uzun sürmez.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": null
@@ -379,28 +421,6 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt33440746",
-      "type": "series",
-      "name": "Грачи",
-      "poster": "https://image.tmdb.org/t/p/w500/qoM56xTcKcXf9E79nc1lyXgVdic.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uD3cbSuctyWuSugutWWyhrb2BcY.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tt43539972",
-      "type": "series",
-      "name": "Sumud",
-      "poster": "https://image.tmdb.org/t/p/w500/mzxesd7tFSPccrSXZ70oA0fFmyJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/caWugoeZwTQyDkelDxLVBSrSla8.jpg",
-      "description": "ABD'de yaşayan genç doktor Melisa, biyolojik babasını aramak ve onunla yüzleşmek için gittiği İsrail'de kendisini Filistin halkının mücadelesinin merkezinde bulur. Gün geçtikçe Filistinlilerin uğradığı haksızlıklara ve zulme tanık olan Melisa'nın yüreğinde direniş ateşinin filizlenmesi fazla uzun sürmez.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
       "id": "tt41046341",
       "type": "series",
       "name": "Clash of the Super Powers: America v China",
@@ -412,26 +432,26 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt36413441",
+      "id": "tmdb:341310",
       "type": "series",
-      "name": "Breendonk",
-      "poster": "https://image.tmdb.org/t/p/w500/dY5xefZsDLpXFzkSCQc1VGzPoAC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ivJNVWqyLh5LmBcdJKQbWBYPdEO.jpg",
+      "name": "伪装者浓雾之下",
+      "poster": "https://image.tmdb.org/t/p/w500/mzZSqDc4YMLQcHZpWRUugDauwKx.jpg",
+      "background": null,
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "imdbRating": null
     },
     {
-      "id": "tt42065821",
+      "id": "tt43658562",
       "type": "series",
-      "name": "Заложник",
-      "poster": "https://image.tmdb.org/t/p/w500/tAvdCZLAIBEmnxzDGrpPCvA1N6u.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fTCVYgVBBHhcIhfowRV4nGusiwR.jpg",
-      "description": "",
+      "name": "Asırlık Gece",
+      "poster": "https://image.tmdb.org/t/p/w500/gzP0Fvt5jvKJTCRqK8XcVF7UGIa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/h5IOmWn2HknhBpAvxfLeEi2cnyq.jpg",
+      "description": "Hüseyin Aydın'ın aynı adlı eserinden uyarlanan yapım, darbe girişiminin hazırlık sürecini, önemli dönüm noktalarını ve yaşanan olayları belge ve tanıklıklar ışığında ekrana taşıyor. Cumhurbaşkanlığı Külliyesi, Türkiye Büyük Millet Meclisi, köprüler ve TRT binası gibi stratejik noktalarda yaşanan gelişmeleri odağına alan dizi, yakın tarihin en kritik gecelerinden birini farklı yönleriyle ele alıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.0"
+      "imdbRating": "5.5"
     },
     {
       "id": "tt42943500",
@@ -456,55 +476,11 @@
       "imdbRating": null
     },
     {
-      "id": "tt43658562",
-      "type": "series",
-      "name": "Asırlık Gece",
-      "poster": "https://image.tmdb.org/t/p/w500/gzP0Fvt5jvKJTCRqK8XcVF7UGIa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/h5IOmWn2HknhBpAvxfLeEi2cnyq.jpg",
-      "description": "Hüseyin Aydın'ın aynı adlı eserinden uyarlanan yapım, darbe girişiminin hazırlık sürecini, önemli dönüm noktalarını ve yaşanan olayları belge ve tanıklıklar ışığında ekrana taşıyor. Cumhurbaşkanlığı Külliyesi, Türkiye Büyük Millet Meclisi, köprüler ve TRT binası gibi stratejik noktalarda yaşanan gelişmeleri odağına alan dizi, yakın tarihin en kritik gecelerinden birini farklı yönleriyle ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt42058954",
-      "type": "series",
-      "name": "Suez: 24 Hours That Broke the British Empire",
-      "poster": "https://image.tmdb.org/t/p/w500/otu8lBdSzAFVrnwLAtnXJjmvXPl.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cHxX0xp5gN3ii6vODgyJ7hPyW0z.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tmdb:315750",
       "type": "series",
       "name": "Nordkoreas Geheimnisse",
       "poster": "https://image.tmdb.org/t/p/w500/yWXHQ945M7QVkYHYCQdBIuZZRe9.jpg",
       "background": "https://image.tmdb.org/t/p/w780/o9PfRJAXNxc2vKPb0xD18F5nJR8.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:312672",
-      "type": "series",
-      "name": "Frontline: Our Soldiers Facing Putin",
-      "poster": "https://image.tmdb.org/t/p/w500/mfoKaRnLMR7ZZh4lYcIJeMiCyLU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gEncS1UT9KB7ct4NYqpQgtd4yuy.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:341310",
-      "type": "series",
-      "name": "伪装者浓雾之下",
-      "poster": "https://image.tmdb.org/t/p/w500/mzZSqDc4YMLQcHZpWRUugDauwKx.jpg",
-      "background": null,
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
@@ -522,6 +498,39 @@
       "imdbRating": null
     },
     {
+      "id": "tt42058954",
+      "type": "series",
+      "name": "Suez: 24 Hours That Broke the British Empire",
+      "poster": "https://image.tmdb.org/t/p/w500/otu8lBdSzAFVrnwLAtnXJjmvXPl.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cHxX0xp5gN3ii6vODgyJ7hPyW0z.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tmdb:312672",
+      "type": "series",
+      "name": "Frontline: Our Soldiers Facing Putin",
+      "poster": "https://image.tmdb.org/t/p/w500/mfoKaRnLMR7ZZh4lYcIJeMiCyLU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gEncS1UT9KB7ct4NYqpQgtd4yuy.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": null
+    },
+    {
+      "id": "tt48138370",
+      "type": "series",
+      "name": "USA, la révolution conservatrice",
+      "poster": "https://image.tmdb.org/t/p/w500/6N1CiIRT8Ag138xFsunIpJ8frzG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pyXgQdk0oTiqWLJqhufzTQ9soeu.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt51547117",
       "type": "series",
       "name": "Il était une fois Gaza",
@@ -533,26 +542,15 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tmdb:322030",
+      "id": "tmdb:330465",
       "type": "series",
-      "name": "Qara bağ",
-      "poster": null,
-      "background": null,
+      "name": "莫得闲",
+      "poster": "https://image.tmdb.org/t/p/w500/7OX7J0nWydAWu3VNc8EmOmCeF2r.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1EQDFha9u3xoRn8KacG9Js2RDf8.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:333301",
-      "type": "series",
-      "name": "9/​11 - Der lange Schatten des Terrors",
-      "poster": "https://image.tmdb.org/t/p/w500/xB6JWSGr4OYu9LboW7okFU3rYuS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mlyyh30nEvcVjv7ZKXqA6pITRQm.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
+      "imdbRating": "6.3"
     }
   ]
 }

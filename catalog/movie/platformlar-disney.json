@@ -23,6 +23,17 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt29355505",
+      "type": "movie",
+      "name": "Oyuncak Hikayesi 5",
+      "poster": "https://image.tmdb.org/t/p/w500/4LHyUPK4obqICeCt4rjhpQDOhJt.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "description": "Bonnie'nin hediye olarak aldığı bir Lilypad tablete takıntılı hale gelmesiyle birlikte, Buzz, Woody, Jessie ve diğer oyuncaklar için işler iyice karmaşıklaşır; zira artık oyun saatini tehdit eden yepyeni bir tehlikeyle mücadele etmek zorundadırlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt1757678",
       "type": "movie",
       "name": "Avatar: Ateş ve Kül",
@@ -78,6 +89,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt33612209",
+      "type": "movie",
+      "name": "Şeytan Marka Giyer 2",
+      "poster": "https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+      "description": "Moda dünyasının efsanevi hikâyesi kaldığı yerden devam ediyor. Miranda Priestly, dergi yayıncılığının gerilemesiyle kariyerinde yeni bir dönemece girerken karşısında artık güçlü bir rakip vardır: Eski asistanı Emily Charlton. Lüks bir moda grubunun yüksek profilli yöneticisi olan Emily, reklam bütçeleriyle Miranda'nın dergisine hayat verecek güce sahiptir. İki kadın arasındaki bu mücadele, moda endüstrisinin değişen yüzünü ve güç savaşlarını gözler önüne serer.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt36042156",
       "type": "movie",
       "name": "The Punisher: One Last Kill",
@@ -89,17 +111,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt6208148",
-      "type": "movie",
-      "name": "Pamuk Prenses",
-      "poster": "https://image.tmdb.org/t/p/w500/13iAm4aXBvnXBBSxUjtU2USzL6S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tyfO9jHgkhypUFizRVYD0bytPjP.jpg",
-      "description": "Güzel bir kız olan Pamuk Prenses, üvey annesi olan kötü Kraliçe'den saklanmak için ormandaki yedi cücelerin evine sığınır. Kraliçe, Pamuk Prenses'in güzelliğini kıskanır çünkü \"ülkenin en güzeli\" olarak bilinmek ister.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "4.2"
-    },
-    {
       "id": "tt31227572",
       "type": "movie",
       "name": "Predator: Vahşi Topraklar",
@@ -109,17 +120,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt33612209",
-      "type": "movie",
-      "name": "Şeytan Marka Giyer 2",
-      "poster": "https://image.tmdb.org/t/p/w500/hPlQcLyL7J58mPzY8tRmS2wmfbN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-      "description": "Moda dünyasının efsanevi hikâyesi kaldığı yerden devam ediyor. Miranda Priestly, dergi yayıncılığının gerilemesiyle kariyerinde yeni bir dönemece girerken karşısında artık güçlü bir rakip vardır: Eski asistanı Emily Charlton. Lüks bir moda grubunun yüksek profilli yöneticisi olan Emily, reklam bütçeleriyle Miranda'nın dergisine hayat verecek güce sahiptir. İki kadın arasındaki bu mücadele, moda endüstrisinin değişen yüzünü ve güç savaşlarını gözler önüne serer.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt8036976",
@@ -155,6 +155,17 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt6208148",
+      "type": "movie",
+      "name": "Pamuk Prenses",
+      "poster": "https://image.tmdb.org/t/p/w500/13iAm4aXBvnXBBSxUjtU2USzL6S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tyfO9jHgkhypUFizRVYD0bytPjP.jpg",
+      "description": "Güzel bir kız olan Pamuk Prenses, üvey annesi olan kötü Kraliçe'den saklanmak için ormandaki yedi cücelerin evine sığınır. Kraliçe, Pamuk Prenses'in güzelliğini kıskanır çünkü \"ülkenin en güzeli\" olarak bilinmek ister.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "4.2"
+    },
+    {
       "id": "tt11655566",
       "type": "movie",
       "name": "Lilo & Stiç",
@@ -188,15 +199,15 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt37209937",
+      "id": "tt11563598",
       "type": "movie",
-      "name": "Pizza Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
-      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
+      "name": "Bob Dylan: Tam Bir Bilinmez",
+      "poster": "https://image.tmdb.org/t/p/w500/rAQQn7tu55cCAsfmVvWyRDyb5o1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
+      "description": "New York, 1960'ların başları. Canlı müzik sahnesinin ve çalkantılı kültürel değişimin ortasında, Minnesota'dan 19 yaşındaki gizemli bir genç, gitarı ve devrimci yeteneğiyle West Village'a gelir. Amerikan müziğinin akışını sonsuza dek değiştirecektir.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt32654916",
@@ -210,17 +221,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt11563598",
-      "type": "movie",
-      "name": "Bob Dylan: Tam Bir Bilinmez",
-      "poster": "https://image.tmdb.org/t/p/w500/rAQQn7tu55cCAsfmVvWyRDyb5o1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/otugS74HEHdca4aTCtt8HtXvPYV.jpg",
-      "description": "New York, 1960'ların başları. Canlı müzik sahnesinin ve çalkantılı kültürel değişimin ortasında, Minnesota'dan 19 yaşındaki gizemli bir genç, gitarı ve devrimci yeteneğiyle West Village'a gelir. Amerikan müziğinin akışını sonsuza dek değiştirecektir.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt0899043",
       "type": "movie",
       "name": "Amatör",
@@ -230,6 +230,17 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt37209937",
+      "type": "movie",
+      "name": "Pizza Movie",
+      "poster": "https://image.tmdb.org/t/p/w500/3rovbwvxJ5eQrWrQnF1VfJoPcMD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/75UkXLlLedidOGo0VogF0A0NPfC.jpg",
+      "description": "Bir grup üniversite öğrencisi, sipariş ettikleri pizzayı teslim almak için yurt lobisine iner. Tek bir pürüz vardır: Ev yapımı bir uyuşturu yüzünden kafaları o kadar güzeldir ki alt tarafı iki kat merdiven inecekleri bu basit yolculuk, akılalmaz bir maceraya evrilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt8820258",
@@ -243,17 +254,6 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt8503618",
       "type": "movie",
       "name": "Hamilton",
@@ -265,70 +265,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt39308381",
+      "id": "tt39126701",
       "type": "movie",
-      "name": "Disneyland Handcrafted",
-      "poster": "https://image.tmdb.org/t/p/w500/81szv19zvs5fGqXtWau6tXzfC4T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lUUzdpdlQiYno9rFrQ4EJOACQy5.jpg",
-      "description": "",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "description": "Kötü geçen bir kör randevunun ardından yolları Walt Disney World Resort'ta kesişen Lindsey ve Philip, bir Noel dileği sayesinde \"asla olmaz\" dedikleri bir noktadan sonsuz bir aşka yelken açar.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt43677787",
-      "type": "movie",
-      "name": "Family Guy The Peter Clause",
-      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt37232950",
-      "type": "movie",
-      "name": "Dasher",
-      "poster": "https://image.tmdb.org/t/p/w500/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg",
-      "description": "Adını inanılmaz hızından alan Dasher, dünyanın en hızlı ren geyiğidir. Gezgin bir sirkte, sıcak güneşin altında yaşarken hikâyelerde duyduğu soğuk ve karlı Kuzey Kutbu'nun hayalini kurar. Fırtınalı bir gecede kalbinin sesini dinleyip cesurca kaçtığında, Noel'i sonsuza dek değiştirecek ve yuvanın gerçek anlamını keşfedeceği çılgın bir maceraya atılır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt34477910",
-      "type": "movie",
-      "name": "Yeni Nesil: Kötülerin Harikalar Diyarı",
-      "poster": "https://image.tmdb.org/t/p/w500/9UsGxtXU6erxVqQHs4vhTSc8fqN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-      "description": "Bir kötü karakter Kupa Kraliçesi'ni tuzağa düşürdüğünde, Kızıl ve Chloe; onu ve tüm Harikalar Diyarı'nı kurtarmak için beklenmedik müttefiklerden oluşan bir ekip kurmalıdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt36463894",
-      "type": "movie",
-      "name": "Predator: Killer of Killers",
-      "poster": "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
-      "description": "Bu orijinal animasyon antolojisi, insanlık tarihinin en dişli üç savaşçısının izinden gidiyor: Genç oğlunu kanlı bir intikam yolculuğuna gönderen bir Viking akıncısı, feodal Japonya’da Samuray kardeşine karşı acımasız bir taht mücadelesine girişen bir ninja ve dünya dışı bir tehlikeyi araştırmak üzere gökyüzünü mesken tutan bir II. Dünya Savaşı pilotu",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt39389429",
-      "type": "movie",
-      "name": "Hannah Montana 20th Anniversary Special",
-      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w9NnNrq1aOu9hXhhUyMhQMts1oM.jpg",
-      "description": "Miley Cyrus, bir nesli tanımlayan ve popüler kültür fenomeni hâline gelen ikonik dizi Hannah Montana'nın 20. yıl dönümünü kutlamak için eve dönüyor. Miley Cyrus, Alex Cooper'ın sunduğu özel ve detaylı bir röportajda en unutulmaz anlarını tekrar ele alır. İzleyiciler ayrıca Miley'nin arşiv koleksiyonundan parçaları, tanıdık yüzleri, sürpriz konukları ve Miley Cyrus'ın özel müzik performansını izleme fırsatı bulacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
     },
     {
       "id": "tt43589736",
@@ -342,15 +287,26 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt36150957",
+      "id": "tt34477910",
       "type": "movie",
-      "name": "Oasis: Don't Look Back in Anger",
-      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
-      "description": "",
+      "name": "Yeni Nesil: Kötülerin Harikalar Diyarı",
+      "poster": "https://image.tmdb.org/t/p/w500/9UsGxtXU6erxVqQHs4vhTSc8fqN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
+      "description": "Bir kötü karakter Kupa Kraliçesi'ni tuzağa düşürdüğünde, Kızıl ve Chloe; onu ve tüm Harikalar Diyarı'nı kurtarmak için beklenmedik müttefiklerden oluşan bir ekip kurmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt39389429",
+      "type": "movie",
+      "name": "Hannah Montana 20th Anniversary Special",
+      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w9NnNrq1aOu9hXhhUyMhQMts1oM.jpg",
+      "description": "Miley Cyrus, bir nesli tanımlayan ve popüler kültür fenomeni hâline gelen ikonik dizi Hannah Montana'nın 20. yıl dönümünü kutlamak için eve dönüyor. Miley Cyrus, Alex Cooper'ın sunduğu özel ve detaylı bir röportajda en unutulmaz anlarını tekrar ele alır. İzleyiciler ayrıca Miley'nin arşiv koleksiyonundan parçaları, tanıdık yüzleri, sürpriz konukları ve Miley Cyrus'ın özel müzik performansını izleme fırsatı bulacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
     },
     {
       "id": "tt27552099",
@@ -362,6 +318,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.7"
+    },
+    {
+      "id": "tt39308381",
+      "type": "movie",
+      "name": "Disneyland Handcrafted",
+      "poster": "https://image.tmdb.org/t/p/w500/81szv19zvs5fGqXtWau6tXzfC4T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lUUzdpdlQiYno9rFrQ4EJOACQy5.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt14142060",
@@ -386,15 +353,15 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt42373968",
+      "id": "tt36150957",
       "type": "movie",
-      "name": "Gary",
-      "poster": "https://image.tmdb.org/t/p/w500/jtMuKwlOl4IzpB5fWn9RT9uyy6E.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dzoqvi7eiPGODZO0CsXRLPfmVAE.jpg",
-      "description": "The Bear'in bu flashback bölümünde iki dost, Richie ve Mikey, Indiana'ya bir iş gezisine çıkar. Carmy'nin sorunlu aile ilişkileri ve küçük esnaf olmanın zorluklarıyla boğuştuğu günlerden evvel geçen bu bölüm, Richie ile Mikey'nin dostluğuna samimi bir bakış sunarak hayatlarını değiştiren maceralarından birine ışık tutuyor.",
+      "name": "Oasis: Don't Look Back in Anger",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.5"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt31973693",
@@ -405,18 +372,18 @@
       "description": "Ivy ve Theo, başarılı kariyerleri, mutlu evlilikleri ve harika çocuklarıyla ideal bir hayat sürüyor gibi görünmektedirler. Ancak Theo'nun kariyeri düşüşe geçerken Ivy'nin kendi hedefleri yükselişe geçince bu kusursuz görüntünün altında bir fırtına patlak veriyor. Kusursuz görünen çiftin çatırdayan ilişkisinde gizli rekabetler, bastırılmış öfkeler ve komik olduğu kadar keskin çatışmalar gün yüzüne çıkmaya başlar.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
     },
     {
-      "id": "tt44147164",
+      "id": "tt42373968",
       "type": "movie",
-      "name": "Öngörü",
-      "poster": "https://image.tmdb.org/t/p/w500/8JDJWhPU2rfTal8xkESkxnZb5q0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg",
-      "description": "Selen’in rüyaları geleceği haber verir. Yıllarca başkalarının kaderine dokunan bu öngörüler, bir gün onu kendi ölümüne dair bir rüyayla baş başa bırakır. Korkularla dolu bu süreçte, rüyasında onu kurtarmaya çalışan bir adam belirir: Kemal. Hiç tanımadığı bu adamla yolları kesiştiğinde, Selen hem kendi kaderine hem de beklenmedik bir aşka doğru sürüklenir. Ölüm korkusu ile kalp çarpıntısı arasında, bu gizemli bağ hem tehlikeli hem dönüştürücü bir yolculuk haline gelir.",
+      "name": "Gary",
+      "poster": "https://image.tmdb.org/t/p/w500/jtMuKwlOl4IzpB5fWn9RT9uyy6E.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dzoqvi7eiPGODZO0CsXRLPfmVAE.jpg",
+      "description": "The Bear'in bu flashback bölümünde iki dost, Richie ve Mikey, Indiana'ya bir iş gezisine çıkar. Carmy'nin sorunlu aile ilişkileri ve küçük esnaf olmanın zorluklarıyla boğuştuğu günlerden evvel geçen bu bölüm, Richie ile Mikey'nin dostluğuna samimi bir bakış sunarak hayatlarını değiştiren maceralarından birine ışık tutuyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt1764551",
@@ -441,6 +408,17 @@
       "imdbRating": "6.4"
     },
     {
+      "id": "tt44147164",
+      "type": "movie",
+      "name": "Öngörü",
+      "poster": "https://image.tmdb.org/t/p/w500/8JDJWhPU2rfTal8xkESkxnZb5q0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1lN0J2L4j0U2gtwZtfjET5tYbtc.jpg",
+      "description": "Selen’in rüyaları geleceği haber verir. Yıllarca başkalarının kaderine dokunan bu öngörüler, bir gün onu kendi ölümüne dair bir rüyayla baş başa bırakır. Korkularla dolu bu süreçte, rüyasında onu kurtarmaya çalışan bir adam belirir: Kemal. Hiç tanımadığı bu adamla yolları kesiştiğinde, Selen hem kendi kaderine hem de beklenmedik bir aşka doğru sürüklenir. Ölüm korkusu ile kalp çarpıntısı arasında, bu gizemli bağ hem tehlikeli hem dönüştürücü bir yolculuk haline gelir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt34819091",
       "type": "movie",
       "name": "Ann Lee Efsanesi",
@@ -450,39 +428,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.3"
-    },
-    {
-      "id": "tt6341826",
-      "type": "movie",
-      "name": "Göz Açıp Kapayıncaya Kadar",
-      "poster": "https://image.tmdb.org/t/p/w500/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uM5i623wwNfoGD97iwwQWQ7GlZL.jpg",
-      "description": "Binlerce yıla yayılan üç hikaye kesişiyor ve umut, bağ ve yaşam döngüsü üzerine düşünceler sunuyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt31241595",
-      "type": "movie",
-      "name": "Zombiler 4: Vampirlerin Şafağı",
-      "poster": "https://image.tmdb.org/t/p/w500/8Xe2jbhZvaRbukAQEJJqWGDNj9h.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/68TGPnvmZ21NBOoV5IUZ4fQDyvZ.jpg",
-      "description": "Zombiler serisinin bu yeni bölümünde zombi Zed, amigo kız Addison, Eliza ve kurt adam Willa, Rayburn Dağı'nın iki ayrı tarafında yaşayan ve hayatta kalmak istiyorlarsa halkları arasında barışı sağlamayı öğrenmek zorunda olan ezeli düşmanlar Victor ve Nova ile karşılaşıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tmdb:1882756",
-      "type": "movie",
-      "name": "'Around the Room' with the cast of Avengers: Doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/A3rvzpG92k4HZmLjaM6X58q2tSg.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
     },
     {
       "id": "tt37969426",
@@ -496,6 +441,17 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt43679852",
+      "type": "movie",
+      "name": "LEGO Star Wars: The Mandalorian",
+      "poster": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
+      "description": "Mandalorian ve Grogu, kahramanlıklarını kutlamak üzere sıra dışı dostlarıyla görkemli bir partide buluşur. Dostları kalabalığa onların maceralarını anlatırken yaklaşan bir korsan tehdidi belirir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt37751253",
       "type": "movie",
       "name": "Saftirik Greg'in Günlüğü: Türünün Son Örneği",
@@ -504,18 +460,18 @@
       "description": "Umursamaz Greg, babasının abartılı beklentileriyle karşı karşıya kalınca davranışlarını düzeltmesi için iyiden iyiye baskı hissetmeye başlar. Birbirinden komik aksiliklerin ardından Greg'in babası, oğlunu saftirik tavırlarından vazgeçmeye zorlayacak son bir uyarıda bulunur.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.8"
+      "imdbRating": "6.7"
     },
     {
-      "id": "tt43711668",
+      "id": "tt33502160",
       "type": "movie",
-      "name": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
-      "poster": "https://image.tmdb.org/t/p/w500/6BAqdf1uruwlLPm1uu2xkR608V4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dFzorRfICmIi4VJHNDLvA7juI3B.jpg",
-      "description": "",
+      "name": "The Hand That Rocks the Cradle",
+      "poster": "https://image.tmdb.org/t/p/w500/qnLwCl7HPprx3OQCPXHIRZXOfPw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lK1zWi7EpBIFaGJBf0Y7jjemZe2.jpg",
+      "description": "Lüks bir banliyöde yaşayan bir annenin evine yeni bir dadı aldığı, ancak onun iddia ettiği kişi olmadığını fark ettiği klasik filmi yeniden yorumlayan, heyecan dolu ve baş döndürücü bir psikolojik gerilim.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.0"
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt35600079",
@@ -529,26 +485,70 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt13701240",
+      "id": "tt28083456",
       "type": "movie",
-      "name": "Mucizevi Dünya: Tokyo, Yıldız Gücü",
-      "poster": "https://image.tmdb.org/t/p/w500/vFaopnGXRXxRf4z2Z3IgA1QtOyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3kps0wiGFMRVkSXxbebbAUeWrN3.jpg",
-      "description": "Miraculous World: Tokyo – Stellar Force (Türkçe adıyla Mucizevi Tokyo: Yıldız Gücü) animasyon filminde hikâye bu kez Japonya’da geçer ve kahramanlar yeni bir süper kahraman ekibiyle karşılaşır.\r Filmde Marinette ve arkadaşları Tokyo’ya bir kültürel değişim programı için gider. Ancak şehirde gizemli olaylar yaşanmaya başlamıştır. Bu sırada Tokyo’yu koruyan yeni kahraman ekibi Stellar Force ortaya çıkar. Başta iki ekip birbirine güvenmekte zorlanır; çünkü aynı düşmanı durdurmaya çalışırken yöntemleri farklıdır.\r Kısa süre sonra, kötü niyetli bir güç insanların duygularını kullanarak kaos yaratmaya başlar. Bu tehdidi durdurabilmek için Ladybug ve arkadaşları, Tokyo’nun yerel kahramanlarıyla birlikte çalışmak zorunda kalır. Kültürel farklılıklara rağmen kurulan bu ortaklık sayesinde ekipler hem yeni dostluklar kurar hem de Tokyo’yu büyük bir felaketten kurtarmak için güçlerini birleştirir.",
+      "name": "Sesim Geliyor Mu?",
+      "poster": "https://image.tmdb.org/t/p/w500/YD6QzcokTMe3EViM0hLbNCxf4y.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/argJlxQHbXAzyH8fKnjLfoEyDcd.jpg",
+      "description": "Orta yaş bunalımı ve boşanmayla karşı karşıya kalan Alex, New York komedi sahnesinde yeni amacını aramaya başlar. Tess ise aileleri için yaptığı fedakarlıklarla yüzleşirken ortak ebeveynlik, kimlik ve aşkın yeni bir biçim alıp alamayacağı konularında bir yolculuğa çıkar.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "8.4"
+      "imdbRating": "6.6"
     },
     {
-      "id": "tt37850679",
+      "id": "tt31241595",
       "type": "movie",
-      "name": "Spidey and the Avengers: Halloween Team-Up!",
-      "poster": "https://image.tmdb.org/t/p/w500/uYL9evXES3qtsEVJ3SF85krarrc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aIiCdNCo889J2QaaOd8TXaGXoO2.jpg",
-      "description": "",
+      "name": "Zombiler 4: Vampirlerin Şafağı",
+      "poster": "https://image.tmdb.org/t/p/w500/8Xe2jbhZvaRbukAQEJJqWGDNj9h.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/68TGPnvmZ21NBOoV5IUZ4fQDyvZ.jpg",
+      "description": "Zombiler serisinin bu yeni bölümünde zombi Zed, amigo kız Addison, Eliza ve kurt adam Willa, Rayburn Dağı'nın iki ayrı tarafında yaşayan ve hayatta kalmak istiyorlarsa halkları arasında barışı sağlamayı öğrenmek zorunda olan ezeli düşmanlar Victor ve Nova ile karşılaşıyor.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt6341826",
+      "type": "movie",
+      "name": "Göz Açıp Kapayıncaya Kadar",
+      "poster": "https://image.tmdb.org/t/p/w500/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uM5i623wwNfoGD97iwwQWQ7GlZL.jpg",
+      "description": "Binlerce yıla yayılan üç hikaye kesişiyor ve umut, bağ ve yaşam döngüsü üzerine düşünceler sunuyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.4"
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt31923069",
+      "type": "movie",
+      "name": "Springsteen: Hiçlikten Kurtar Beni",
+      "poster": "https://image.tmdb.org/t/p/w500/cqmXgFgL2deBL6zgecQzzM8culf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oOczvrnhpXUmqCbyKYFj4FQExAo.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt15514498",
+      "type": "movie",
+      "name": "Eenie Meanie",
+      "poster": "https://image.tmdb.org/t/p/w500/12Va3oO3oYUdOd75zM57Nx1976a.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xk0ck8qmYmevisTmphWIDm1g43p.jpg",
+      "description": "Genç bir kaçış şoförü, eski işvereninin kendisine kronik olarak güvenilmez eski erkek arkadaşının hayatını kurtarma şansı vermesiyle utanç verici geçmişine geri döner.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt49241977",
+      "type": "movie",
+      "name": "Bertie Gregory Kurtlarla Yüz Yüze",
+      "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
+      "description": "Bertie, en zorlu görevinde Kanada'nın ıssız doğasında: Bir kurt sürüsünün en tehlikeli avları olan sığınlarla mücadelesini görüntülemek. Bu benzersiz davranış sadece çetin kış şartlarında çekilebiliyor. Ancak Bertie için bu görev kişisel; yakından tanıdığı bu sürünün hayatta kalabilmesi için bu kış hayati önem taşıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
     }
   ]
 }

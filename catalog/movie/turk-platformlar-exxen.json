@@ -23,17 +23,6 @@
       "imdbRating": "5.0"
     },
     {
-      "id": "tmdb:843194",
-      "type": "movie",
-      "name": "Bir Başka Şehir",
-      "poster": "https://image.tmdb.org/t/p/w500/aJ6QIEvphIV0pKMiCSRYGVLuPRV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vxc5DgS0wvaMvop45Kah7ZdLXW2.jpg",
-      "description": "Milyonlarca kişinin yaşadığı İstanbul'da herkesin başka bir hikayesi bulunuyor. \"Bir Başka Şehir\" meslekleri, yaşam tarzları ve bakış açılarıyla diğerlerinden çok daha farklı bir hikayeye sahip olan kişilerin yaşamlarına odaklanıyor.",
-      "genres": [],
-      "releaseInfo": "2021",
-      "imdbRating": null
-    },
-    {
       "id": "tmdb:955257",
       "type": "movie",
       "name": "Müslüm Baba Belgeseli",
@@ -56,17 +45,6 @@
       "imdbRating": null
     },
     {
-      "id": "tmdb:843189",
-      "type": "movie",
-      "name": "Son Savaşçı: Midilli",
-      "poster": "https://image.tmdb.org/t/p/w500/zrjPizhReA7yHOm0V2miNSczgD2.jpg",
-      "background": null,
-      "description": "Osmanlı İmparatorluğu’nun satın aldığını açıkladığı Yavuz ve Midilli gemileri fes giyen Alman mürettabatlarıyla Rus limanlarını bombalamış ve Osmanlı İmparatorluğu kendini Dünya Savaşı’nın içerisinde bulmuştu. Peki bu emirleri veren kimdi?",
-      "genres": [],
-      "releaseInfo": "2018",
-      "imdbRating": null
-    },
-    {
       "id": "tt13772698",
       "type": "movie",
       "name": "OHASH",
@@ -75,6 +53,28 @@
       "description": "Henüz 17 yaşında olmasına rağmen rap müzik dünyasında adını duyuran \"OHASH\" bugünlere nasıl geldi? Babasıyla İran'dan Türkiye'ye uzanan yolculuğu ve burada kurdukları hayat onu nasıl etkiledi? Bu bölümde bu soruların ve daha fazlasının cevaplarını bulacaksınız.",
       "genres": [],
       "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:843194",
+      "type": "movie",
+      "name": "Bir Başka Şehir",
+      "poster": "https://image.tmdb.org/t/p/w500/aJ6QIEvphIV0pKMiCSRYGVLuPRV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vxc5DgS0wvaMvop45Kah7ZdLXW2.jpg",
+      "description": "Milyonlarca kişinin yaşadığı İstanbul'da herkesin başka bir hikayesi bulunuyor. \"Bir Başka Şehir\" meslekleri, yaşam tarzları ve bakış açılarıyla diğerlerinden çok daha farklı bir hikayeye sahip olan kişilerin yaşamlarına odaklanıyor.",
+      "genres": [],
+      "releaseInfo": "2021",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:843189",
+      "type": "movie",
+      "name": "Son Savaşçı: Midilli",
+      "poster": "https://image.tmdb.org/t/p/w500/zrjPizhReA7yHOm0V2miNSczgD2.jpg",
+      "background": null,
+      "description": "Osmanlı İmparatorluğu’nun satın aldığını açıkladığı Yavuz ve Midilli gemileri fes giyen Alman mürettabatlarıyla Rus limanlarını bombalamış ve Osmanlı İmparatorluğu kendini Dünya Savaşı’nın içerisinde bulmuştu. Peki bu emirleri veren kimdi?",
+      "genres": [],
+      "releaseInfo": "2018",
       "imdbRating": null
     },
     {

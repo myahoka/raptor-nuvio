@@ -20,7 +20,7 @@
       "description": "Artık acımasız bir İmparator olan Paul; eski müttefikler geri dönerken, dehşet verici yeni tehditler belirirken ve ihanet her gölgede pusuya yatarken saltanatının getirdiği sonuçlarla yüzleşmek zorundadır. İmparatorluğun çöküşüne dair görülerle ve uzun süredir ayrı düştüğü aşkının yeniden belirmesiyle sarsılırken, merkezinde Chani'nin yer aldığı, yavaş yavaş çözülen devasa bir komplonun içine çekilir. İsyan kazanları kaynarken ve düşmanlar çemberi daraltırken, gücün gerçek bedeliyle ve en çok sevdiklerinin kaderiyle hesaplaşmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt22084616",
@@ -100,15 +100,15 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt38354266",
+      "id": "tt27369017",
       "type": "movie",
-      "name": "Çal Kaç 2",
-      "poster": "https://image.tmdb.org/t/p/w500/7LgKBqN05mDZcgRXXq4gh0I4qU4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "description": "Köşeye sıkışıp kaçan usta hırsız Neha, intikam peşindeki düşmanlarının şantajıyla bir yolcu gemisindeki kraliyet tacını çalması için imkânsız gibi görünen bir soyguna zorlanır.",
+      "name": "Hope",
+      "poster": "https://image.tmdb.org/t/p/w500/bwJE5UPzgiANYmux3t1dccYU0yc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+      "description": "Güney Kore’nin gözden ırak sahil kasabası Hope Harbor’da, polis şefi Bum-seok ve memur Sung-ae, kasabayı kaosa sürükleyen gizemli bir yaratığı bulmakla görevlendirilir. Yakındaki ormanda ise, aralarında Sung-ki’nin de bulunduğu bir grup avcı canavarın izini sürmek için harekete geçer; ancak çok geçmeden avcıyken av konumuna düşerler. Fakat hiçbir şey göründüğü gibi değildir ve algılar aldatıcı olabilir. Gafletle ekilen felaket tohumları, insanlar arasındaki çatışmalarla körüklenerek kontrolden çıkacak ve kozmik boyutlarda bir trajediye dönüşecektir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.4"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt16995302",
@@ -122,15 +122,15 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt27369017",
+      "id": "tt38354266",
       "type": "movie",
-      "name": "Hope",
-      "poster": "https://image.tmdb.org/t/p/w500/bwJE5UPzgiANYmux3t1dccYU0yc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "description": "Güney Kore’nin gözden ırak sahil kasabası Hope Harbor’da, polis şefi Bum-seok ve memur Sung-ae, kasabayı kaosa sürükleyen gizemli bir yaratığı bulmakla görevlendirilir. Yakındaki ormanda ise, aralarında Sung-ki’nin de bulunduğu bir grup avcı canavarın izini sürmek için harekete geçer; ancak çok geçmeden avcıyken av konumuna düşerler. Fakat hiçbir şey göründüğü gibi değildir ve algılar aldatıcı olabilir. Gafletle ekilen felaket tohumları, insanlar arasındaki çatışmalarla körüklenerek kontrolden çıkacak ve kozmik boyutlarda bir trajediye dönüşecektir.",
+      "name": "Çal Kaç 2",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "description": "Köşeye sıkışıp kaçan usta hırsız Neha, intikam peşindeki düşmanlarının şantajıyla bir yolcu gemisindeki kraliyet tacını çalması için imkânsız gibi görünen bir soyguna zorlanır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "4.4"
     },
     {
       "id": "tt27419420",
@@ -152,51 +152,7 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt34384661",
-      "type": "movie",
-      "name": "Godzilla Minus Zero",
-      "poster": "https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-      "description": "1949 yılı... Godzilla Minus One’ın kaotik olaylarından iki yıl sonra, Shikishima ailesi için yepyeni bir yıkım kapıda.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt35866986",
-      "type": "movie",
-      "name": "Bir Banka Nasıl Soyulur",
-      "poster": "https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "description": "Sosyal medyayı ustalıkla kullanan bir grup banka soyguncusu, gerçekleştirdikleri planlı soygunları internet üzerinden canlı yayınlamaya başlar. Ancak giderek artan viral şöhretlerinin, onları deneyimli bir FBI ajanı ile yetenekli bir yazılım mühendisinin açık hedefi haline getirdiğinden habersizdirler. Bu beklenmedik ikilinin çemberi giderek daraltmasına rağmen sınırları zorlamaktan vazgeçmeyen suç örgütü hem kendi inançları hem de şimdiye kadarki en iddialı soygunları için her şeyi riske atacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt40657922",
-      "type": "movie",
-      "name": "Omega",
-      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt34515768",
-      "type": "movie",
-      "name": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "poster": "https://image.tmdb.org/t/p/w500/wFySuPy8CsFNWOkpv9EhUeXGQKI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
+      "imdbRating": "8.9"
     },
     {
       "id": "tt32338669",
@@ -210,6 +166,17 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://image.tmdb.org/t/p/w500/itc9L5YQ8bECwMDRvgVcaZ6SbiK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+      "description": "1949 yılı... Godzilla Minus One’ın kaotik olaylarından iki yıl sonra, Shikishima ailesi için yepyeni bir yıkım kapıda.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt18259538",
       "type": "movie",
       "name": "Avatar Aang: Son Hava Bükücü",
@@ -221,6 +188,28 @@
       "imdbRating": "8.9"
     },
     {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "Bir Banka Nasıl Soyulur",
+      "poster": "https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "description": "Sosyal medyayı ustalıkla kullanan bir grup banka soyguncusu, gerçekleştirdikleri planlı soygunları internet üzerinden canlı yayınlamaya başlar. Ancak giderek artan viral şöhretlerinin, onları deneyimli bir FBI ajanı ile yetenekli bir yazılım mühendisinin açık hedefi haline getirdiğinden habersizdirler. Bu beklenmedik ikilinin çemberi giderek daraltmasına rağmen sınırları zorlamaktan vazgeçmeyen suç örgütü hem kendi inançları hem de şimdiye kadarki en iddialı soygunları için her şeyi riske atacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Sınırsız",
@@ -229,7 +218,18 @@
       "description": "Eski bir asker olan Hank, hasta bir çocuğun hayatını kurtarabilecek kritik bir organı zamanında hastaneye ulaştırmak için görevlendirilir. Ancak taşıdığı organı ele geçirmek isteyen acımasız bir suç örgütünün hedefi haline gelince görev basit bir teslimattan ölümcül bir kovalamacaya dönüşür. Hank, karşısına çıkan tehlikeleri aşarak hem hayatta kalmaya hem de küçük çocuğun hayatını kurtaracak teslimatı zamanında tamamlamaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.1"
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt40657922",
+      "type": "movie",
+      "name": "Omega",
+      "poster": "https://image.tmdb.org/t/p/w500/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt33311069",
@@ -243,6 +243,17 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt32080771",
+      "type": "movie",
+      "name": "功夫",
+      "poster": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt8814476",
       "type": "movie",
       "name": "Supergirl",
@@ -252,17 +263,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.6"
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Köpek ve Yıldızlar",
-      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt9601292",
@@ -287,6 +287,17 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "Köpek ve Yıldızlar",
+      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt32432428",
       "type": "movie",
       "name": "Vahşi Gece 2",
@@ -296,17 +307,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Anneniz Anneniz Anneniz",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt39390497",
@@ -342,6 +342,17 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Anneniz Anneniz Anneniz",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -351,6 +362,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0427340",
+      "type": "movie",
+      "name": "Kâinatın Hâkimleri",
+      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt32357218",
@@ -364,17 +386,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt36042156",
-      "type": "movie",
-      "name": "The Punisher: One Last Kill",
-      "poster": "https://image.tmdb.org/t/p/w500/u4pdyUcuIIdglSQqKZiQ8PkNdSm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
-      "description": "Frank Castle intikamın ötesinde bir anlam ararken; beklenmedik bir güç onu yeniden savaşın tam ortasına çekiyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt34385135",
       "type": "movie",
       "name": "Koloni",
@@ -386,15 +397,26 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0427340",
+      "id": "tt31806773",
       "type": "movie",
-      "name": "Kâinatın Hâkimleri",
-      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
-      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
+      "name": "उड़ता तीर",
+      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt36042156",
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "poster": "https://image.tmdb.org/t/p/w500/u4pdyUcuIIdglSQqKZiQ8PkNdSm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
+      "description": "Frank Castle intikamın ötesinde bir anlam ararken; beklenmedik bir güç onu yeniden savaşın tam ortasına çekiyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt37522541",
@@ -430,23 +452,23 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt15940132",
-      "type": "movie",
-      "name": "Katil Makine",
-      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
-      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt27681354",
       "type": "movie",
       "name": "In the Grey",
       "poster": "https://image.tmdb.org/t/p/w500/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
       "background": "https://image.tmdb.org/t/p/w780/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
       "description": "Acımasız bir despot milyar dolarlık serveti çaldığında gizli bir ajan ekibi, onu geri çalmak için görevlendirilir. İmkansız bir soygun olarak başlayan bu görev, işlerin daha da sarpa sarmasıyla strateji, aldatmaca ve hayatta kalma savaşının yaşandığı amansız bir savaşa dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt15940132",
+      "type": "movie",
+      "name": "Katil Makine",
+      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.5"
@@ -471,18 +493,18 @@
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.5"
     },
     {
-      "id": "tt32642706",
+      "id": "tt32268691",
       "type": "movie",
-      "name": "The Rip",
-      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
-      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
+      "name": "Saldırı",
+      "poster": "https://image.tmdb.org/t/p/w500/y2TQRUaG5APH7mtDdxVXQ9QMkcW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "description": "Genetiği değiştirilmiş süper askerlerden oluşan kontrolden çıkmış bir tim çölde serbest kaldığında, çetin bir ordu keskin nişancısı küçük kızını korumak için cehennemi yaşatmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "5.7"
     },
     {
       "id": "tt35309713",
@@ -496,28 +518,6 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt32268691",
-      "type": "movie",
-      "name": "Saldırı",
-      "poster": "https://image.tmdb.org/t/p/w500/y2TQRUaG5APH7mtDdxVXQ9QMkcW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "description": "Genetiği değiştirilmiş süper askerlerden oluşan kontrolden çıkmış bir tim çölde serbest kaldığında, çetin bir ordu keskin nişancısı küçük kızını korumak için cehennemi yaşatmak zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt37971394",
-      "type": "movie",
-      "name": "Blast",
-      "poster": "https://image.tmdb.org/t/p/w500/4jnImZZGJPFidoea6Kq5pm0gDkV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt32273171",
       "type": "movie",
       "name": "Robin Hood'un Ölümü",
@@ -526,7 +526,18 @@
       "description": "Suç ve cinayetlerle dolu bir hayatın ardından geçmişiyle yüzleşen Robin Hood, sonuncusu olacağını düşündüğü bir savaşın ardından ağır şekilde yaralanır. Gizemli bir kadının ellerinde, kendisine kurtuluş için yeni bir şans sunulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32642706",
+      "type": "movie",
+      "name": "The Rip",
+      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt1341338",
@@ -538,17 +549,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.1"
-    },
-    {
-      "id": "tt28498219",
-      "type": "movie",
-      "name": "Matchbox the Movie",
-      "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-      "description": "Bir grup eski çocukluk arkadaşı tekrar bir araya gelir. Ancak tesadüfen tehlikeli, uluslararası bir komployu keşfettiklerinde buluşmaları çılgın bir hâl alır ve dünyayı kurtarmaları gerekir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
     }
   ]
 }

@@ -12,17 +12,6 @@
       "imdbRating": "9.1"
     },
     {
-      "id": "tt24069848",
-      "type": "series",
-      "name": "American Primeval",
-      "poster": "https://image.tmdb.org/t/p/w500/ff0s9OHGNSZL6cVteIb7LNvTnJD.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1FxG2lmDYsCM1svJf7H79HNNwu2.jpg",
-      "description": "Geçmişlerinden kaçan bir anne ve oğul, Amerikan Batı Yakası'nın özgürlük ve zalimlikle harmanlanmış sert coğrafyasında kendilerine bir aile kurarlar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt2431250",
       "type": "series",
       "name": "Küçük Ev",
@@ -34,39 +23,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt28088031",
-      "type": "series",
-      "name": "Ransom Canyon",
-      "poster": "https://image.tmdb.org/t/p/w500/1efzyMfIe3WauOCWk7Gn56gj7sL.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/29P64FqDp0UVa9oJsIl49PHn5tH.jpg",
-      "description": "Küçük bir Teksas kasabasında çiftçilikle uğraşan üç aile; toprakları, mirasları ve sevdikleri insanlar için mücadele verirken tutkular en derinde yaşanır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt37960071",
-      "type": "series",
-      "name": "Crossroad Springs",
-      "poster": "https://image.tmdb.org/t/p/w500/belHwVZS7JYuFynY4t8rw8LjIBV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wRVoXGXJNsIXqu1RpSG1JUBHUQT.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt36269412",
-      "type": "series",
-      "name": "Schwarzes Gold",
-      "poster": "https://image.tmdb.org/t/p/w500/cgzPvqBribqMIJ3pVyx8FQvZyPc.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9jPqDd5oNz6tZaHbTLhEjoHURHJ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.8"
-    },
-    {
       "id": "tt39957390",
       "type": "series",
       "name": "Bass X Machina",
@@ -76,28 +32,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt16280546",
-      "type": "series",
-      "name": "The Abandons",
-      "poster": "https://image.tmdb.org/t/p/w500/rQRzdfc0IlyiwM5HdzHdSYag9FG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dHCr5HgldBavJPzAYFYmM0rEdQo.jpg",
-      "description": "1850'lerde Washington'da biri zengin, diğeri fakir ama sadık iki güçlü kadının liderliğindeki iki aile, kanunsuz sınır kasabasında üstünlük için savaşır.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "5.9"
-    },
-    {
-      "id": "tt28703559",
-      "type": "series",
-      "name": "Territory",
-      "poster": "https://image.tmdb.org/t/p/w500/jPoNveBQWYwwWf2UnK27LEtWiqb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dfRvmXp4sdMd052ZV9jYZkuLpc2.jpg",
-      "description": "Dünyanın en büyük büyükbaş hayvan çiftliğinin vârissiz kalması üzerine yaşanan şiddetli kuşak çatışması ve rakip grupların hamleleri, arazinin geleceğini tehlikeye atar.",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.9"
     },
     {
       "id": "tt33560536",
@@ -122,26 +56,70 @@
       "imdbRating": null
     },
     {
-      "id": "tt31844643",
+      "id": "tmdb:336700",
       "type": "series",
-      "name": "Zorro",
-      "poster": "https://image.tmdb.org/t/p/w500/3okrkJqgljKqHzYb41Ith7cSA03.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7Vln1fwcxUJEbm2GKHyLwDtPCHs.jpg",
+      "name": "Splitz",
+      "poster": "https://image.tmdb.org/t/p/w500/dBOwkTTVbuPI05USnptCUbqphNR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hWm9iactK8VF9aX1x6kbVlb0mvv.jpg",
       "description": "",
       "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": "6.5"
+      "releaseInfo": "2026",
+      "imdbRating": null
     },
     {
-      "id": "tt29470618",
+      "id": "tt24069848",
       "type": "series",
-      "name": "Levi Strauss und der Stoff der Träume",
-      "poster": "https://image.tmdb.org/t/p/w500/afJ8CrUGZ2KbHPKVRMyhbMsfggn.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tcWmJLNrXZoMUiA1b6Wbq2RKkp0.jpg",
+      "name": "American Primeval",
+      "poster": "https://image.tmdb.org/t/p/w500/ff0s9OHGNSZL6cVteIb7LNvTnJD.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1FxG2lmDYsCM1svJf7H79HNNwu2.jpg",
+      "description": "Geçmişlerinden kaçan bir anne ve oğul, Amerikan Batı Yakası'nın özgürlük ve zalimlikle harmanlanmış sert coğrafyasında kendilerine bir aile kurarlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt28088031",
+      "type": "series",
+      "name": "Ransom Canyon",
+      "poster": "https://image.tmdb.org/t/p/w500/1efzyMfIe3WauOCWk7Gn56gj7sL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/29P64FqDp0UVa9oJsIl49PHn5tH.jpg",
+      "description": "Küçük bir Teksas kasabasında çiftçilikle uğraşan üç aile; toprakları, mirasları ve sevdikleri insanlar için mücadele verirken tutkular en derinde yaşanır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt16280546",
+      "type": "series",
+      "name": "The Abandons",
+      "poster": "https://image.tmdb.org/t/p/w500/rQRzdfc0IlyiwM5HdzHdSYag9FG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dHCr5HgldBavJPzAYFYmM0rEdQo.jpg",
+      "description": "1850'lerde Washington'da biri zengin, diğeri fakir ama sadık iki güçlü kadının liderliğindeki iki aile, kanunsuz sınır kasabasında üstünlük için savaşır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt37960071",
+      "type": "series",
+      "name": "Crossroad Springs",
+      "poster": "https://image.tmdb.org/t/p/w500/belHwVZS7JYuFynY4t8rw8LjIBV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wRVoXGXJNsIXqu1RpSG1JUBHUQT.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.5"
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt36269412",
+      "type": "series",
+      "name": "Schwarzes Gold",
+      "poster": "https://image.tmdb.org/t/p/w500/cgzPvqBribqMIJ3pVyx8FQvZyPc.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9jPqDd5oNz6tZaHbTLhEjoHURHJ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "5.8"
     },
     {
       "id": "tt27526655",
@@ -155,6 +133,226 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt29470618",
+      "type": "series",
+      "name": "Levi Strauss und der Stoff der Träume",
+      "poster": "https://image.tmdb.org/t/p/w500/afJ8CrUGZ2KbHPKVRMyhbMsfggn.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tcWmJLNrXZoMUiA1b6Wbq2RKkp0.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tmdb:346612",
+      "type": "series",
+      "name": "The Mayor Chronicles",
+      "poster": "https://image.tmdb.org/t/p/w500/wHbzhbLugcQrPGNFlsuoMsqToiZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vMhVhJoVcJ2GvWmi2xoPWhs3fYD.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:297023",
+      "type": "series",
+      "name": "伊藤政則のＲＯＣＫ ＣＩＴＹ",
+      "poster": "https://image.tmdb.org/t/p/w500/tnMNrXAtVR2Huld9DpC0sfrnOH0.jpg",
+      "background": null,
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": null
+    },
+    {
+      "id": "tt18335752",
+      "type": "series",
+      "name": "1923",
+      "poster": "https://image.tmdb.org/t/p/w500/zgZRJZvZn5cpsWAB0zMUdad3iZd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vIioWssbxRtEkIzgj8r0pCWYkYM.jpg",
+      "description": "Yellowstone’un öncesinde geçen 1923, Amerika Birleşik Devletleri'ndeki Yasak ve Büyük Buhran döneminde yaşayan Dutton ailesinin hikayesini konu ediyor. Aile reisi Jacob ve karısı Cara çiftliklerini yönetirken, tarihi kuraklık, salgın hastalıklar gibi çağın zorluklarıyla yüzleşmek zorunda kalacak.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt14586544",
+      "type": "series",
+      "name": "Billy the Kid",
+      "poster": "https://image.tmdb.org/t/p/w500/hwPPA0sqlU9kGRHDDyl4cVp4Vum.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wk00DBQ4hmAInKSDw4s7eX3jCAj.jpg",
+      "description": "Billy, efsanevi bir kanun kaçağı olmasına rağmen, doğasında mütevazı bir tavır, nezaket ve kısıtlama olan, silah kullandığı eli gözün görebileceğinden daha hızlı hareket eden, etkileyici kesin sonuç veren atışlar yapan, ama günah işlemekten daha çok günah işlediğini hissederek öldürmekten zevk almayan bir adamdır.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt11685912",
+      "type": "series",
+      "name": "Outer Range",
+      "poster": "https://image.tmdb.org/t/p/w500/9leGmIDamsWJELYz0pZkr2EXUFf.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wI4aGtreUx7vFtZGcyiFoOX3qf3.jpg",
+      "description": "Bir çiftlik sahibi olan Royal Abbott, Wyoming’in vahşi doğasının kenarında akıl almaz bir gizemi keşfeder. Bu durumun ardından Royal, hem ailesini hem de topraklarını korumak için büyük bir savaş verir.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt16373746",
+      "type": "series",
+      "name": "Walker Independence",
+      "poster": "https://image.tmdb.org/t/p/w500/n0sgBHsLs0dgC1uYXtxvbZ8eywP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cxEg97JnsXNvNA33zR4cbZ0FJiX.jpg",
+      "description": "Gözlerinin önünde eşi öldürülen Abby Walker intikam peşine düşünce yolu Hoyt Rawlins ile kesişir.Abby ve Hoyt'un yolculuğu onları Teksas'ın küçük bir kasabası olan Independence'a götürür. 1800'lü yılların sonunda geçen \"Walker: Independence\", \"Walker\" dizisinin öncesindeki olayları anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt11771270",
+      "type": "series",
+      "name": "The English",
+      "poster": "https://image.tmdb.org/t/p/w500/aAFAwxj0VzBRyX5biAHUJM73qYG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eenxjEAPwPbkjN6W5ZzTbfLA4GM.jpg",
+      "description": "The English, 1890'ların Amerika'sında oğlunun ölümünden sorumlu tuttuğu adamdan intikam almak için yollara düşen Lady Cornelia Locke adlı aristokrat bir İngiliz kadın ile Eli Whipp adlı eski süvarinin zorlu bir coğrafyayı geçmek için güçlerini birleştirmesini konu ediniyor.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt21158320",
+      "type": "series",
+      "name": "Faraway Downs",
+      "poster": "https://image.tmdb.org/t/p/w500/pk26xg01tf6UiVUO04Az428Ihip.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/it34RMnArwzl38hoAtgXfCkkqpX.jpg",
+      "description": "2008 yapımı “Australia” filminin, silinen sahnelerle birlikte yeniden kurgulanan, dizisini izleyin.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt28703559",
+      "type": "series",
+      "name": "Territory",
+      "poster": "https://image.tmdb.org/t/p/w500/jPoNveBQWYwwWf2UnK27LEtWiqb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dfRvmXp4sdMd052ZV9jYZkuLpc2.jpg",
+      "description": "Dünyanın en büyük büyükbaş hayvan çiftliğinin vârissiz kalması üzerine yaşanan şiddetli kuşak çatışması ve rakip grupların hamleleri, arazinin geleceğini tehlikeye atar.",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt7809420",
+      "type": "series",
+      "name": "That Dirty Black Bag",
+      "poster": "https://image.tmdb.org/t/p/w500/vSk9On9NPZKX9e4zlu7ribuRIMB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qkM8ZnDKpz507I2WGlMVkwYM52g.jpg",
+      "description": "Uzak Batı’nın karanlık tarafı hakkında epik ve romantik bir dizi olarak tanımlanan That Dirty Black Bag, bir şerifle bir ödül avcısı arasındaki 8 güne yayılan çatışmayı konu alıyor. Bir tarafta sorunlu bir geçmişi bulunan rüşvet yemez Arthur McCoy, diğer tarafta ise kurbanlarının kafalarını kirli siyah torbalara koymasıyla ve yalnız çalışmasıyla bilinen ünlü Red Bill.\n\nÖdül avcılarının, haydutların, kan davalarının; inanç, aşk ve intikam gibi büyük tutkuların yönlendirdiği yalnız ruhların olduğu That Dirty Black Bag’in dünyasında kahramanlar yok, hiç kimse görünmez değil ve avcılar da av olabiliyorlar.",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt14084828",
+      "type": "series",
+      "name": "Django",
+      "poster": "https://image.tmdb.org/t/p/w500/eQ4GRmP0EEkxjwlPbZlVn7HLoZp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gXdTX8TojqqBr2DhwdNS0NjdZer.jpg",
+      "description": "Django, 1800’ün sonlarında Teksas’ta, kaybettiğini düşündüğü kızını arayan bitkin bir kovboyu takip ediyor. 8 yıl önce ailesi öldürülen ve bu olayı atlatamayan Django (Matthias Schoenaerts), cinayetten kurtulmuş olabileceğine inandığı kızı Sarah’ı (Lisa Vicari) arıyor. Django, kızının izini sürerken, bir kraterin dibindeki, tüm dışlanmışların hoş karşılandığı ve herkesin eşit ve özgür olduğu bir kasaba olan New Babylon’a gelir.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt31844643",
+      "type": "series",
+      "name": "Zorro",
+      "poster": "https://image.tmdb.org/t/p/w500/3okrkJqgljKqHzYb41Ith7cSA03.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7Vln1fwcxUJEbm2GKHyLwDtPCHs.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt21043326",
+      "type": "series",
+      "name": "Ride",
+      "poster": "https://image.tmdb.org/t/p/w500/t1wyw44AXs8Sw3lRVHPuowk3xsd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/goN7ch7m0InE0mX53rrOeKMqmln.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt15383758",
+      "type": "series",
+      "name": "Joaquín Murrieta'nın Kellesi",
+      "poster": "https://image.tmdb.org/t/p/w500/7cf6kvUhhTUa9GrTU94JTlYXt4d.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Ap1qqXyZmAEaTA8gCMi0qb7xBHd.jpg",
+      "description": "Altın akınından ötürü Kaliforniya’da açgözlülük hakimdi. İnsanlar toprak ve servet peşindeydi. Meksika ve Birleşik Devletler'i ayıran yeni sınırda, hakimiyet için süren, yeni bitmiş savaşın ardından süregelen yerellere karşı oluşmuş nefret sonunda birkaç göçmen birleşip Latinlerin Robin Hood’u olacak efsaneyi doğuracaktı: Juaquin Murrieta.",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tmdb:231098",
+      "type": "series",
+      "name": "Oxventure: Deadlands",
+      "poster": "https://image.tmdb.org/t/p/w500/jof54QOYKB9f0qSkjcbzVGqSv04.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4WT1oP3fGyOq5K1vVZ5wQIN1hEZ.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt32502943",
+      "type": "series",
+      "name": "Billy, le hamster cowboy",
+      "poster": "https://image.tmdb.org/t/p/w500/4nEFGNeawNKeBKi0aJThfpzNYO5.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/tdyL94fEWhSOrOqzc23TCITJnGr.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "10.0"
+    },
+    {
+      "id": "tt28654625",
+      "type": "series",
+      "name": "Outlaws",
+      "poster": "https://image.tmdb.org/t/p/w500/3y7BEZkVBsVfejynQYhWkgxAb4W.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3Q6t17sXP8t5T3Kkfc2J7Za15bM.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt28349833",
+      "type": "series",
+      "name": "Presented in Supercolorisation",
+      "poster": "https://image.tmdb.org/t/p/w500/LEIHVHGplAxIHHZMn8aum6npqm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b0yi3ODm1o5yYAzVJpPniNdQBnI.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": null
+    },
+    {
+      "id": "tt17129114",
+      "type": "series",
+      "name": "Into the Wild Frontier",
+      "poster": "https://image.tmdb.org/t/p/w500/sJtwjem7zJfDDHEP9QEoCb276zQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/Zxgy6K2HyNcc1qDzAcx8umrUo2.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": "5.0"
+    },
+    {
       "id": "tt34851845",
       "type": "series",
       "name": "MOONWARD",
@@ -166,22 +364,33 @@
       "imdbRating": null
     },
     {
+      "id": "tt13609498",
+      "type": "series",
+      "name": "Casa Grande",
+      "poster": "https://image.tmdb.org/t/p/w500/ukPngH4U33SgRKQQQ50yXWvZ8VC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/TIaOfRyG06qZOnSu5pvLz5MCTl.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt21157352",
+      "type": "series",
+      "name": "A Thousand Tomorrows",
+      "poster": "https://image.tmdb.org/t/p/w500/kM0kHzHB0G7rhaZY1a9DQ5ghqNW.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/hdKGOn4lTasuYM6cA4AAOpsc1ER.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt31411189",
       "type": "series",
       "name": "MechWest",
       "poster": "https://image.tmdb.org/t/p/w500/2LBkFYk5qUfQMDcls1pwNp0Z6y1.jpg",
       "background": "https://image.tmdb.org/t/p/w780/91470pSxYLaOR8fxPTW6ePNoxvk.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2024",
-      "imdbRating": null
-    },
-    {
-      "id": "tt21990710",
-      "type": "series",
-      "name": "O Americano",
-      "poster": "https://image.tmdb.org/t/p/w500/jlkJfn1c8URyKav9l7a4cP1l4OS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rZ67hwdBNMNJVuy2kvgwv4kvhn4.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2024",
@@ -199,6 +408,61 @@
       "imdbRating": null
     },
     {
+      "id": "tt21990710",
+      "type": "series",
+      "name": "O Americano",
+      "poster": "https://image.tmdb.org/t/p/w500/jlkJfn1c8URyKav9l7a4cP1l4OS.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rZ67hwdBNMNJVuy2kvgwv4kvhn4.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2024",
+      "imdbRating": null
+    },
+    {
+      "id": "tt16377500",
+      "type": "series",
+      "name": "Bring on the Dancing Horses",
+      "poster": "https://image.tmdb.org/t/p/w500/wnuao7OOVaFAVlDuKx80kaWpS06.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3WYvQzEKnWF2eFHdvYsPqN4B1si.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt29478532",
+      "type": "series",
+      "name": "দুর্গ রহস্য",
+      "poster": "https://image.tmdb.org/t/p/w500/7ZwJTsahIOxog6ibNFM4sM2cv70.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/35MEw2gnxh79UMA0z4yPuzRUB6z.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2023",
+      "imdbRating": null
+    },
+    {
+      "id": "tt23785134",
+      "type": "series",
+      "name": "Mountain Men: Ultimate Marksman",
+      "poster": "https://image.tmdb.org/t/p/w500/1Cy3fDCeUTBP35wdNpIjRVpqhSE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rcu9xfb4GCyi3ljNcN3qlJbP16P.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": null
+    },
+    {
+      "id": "tmdb:324830",
+      "type": "series",
+      "name": "The Revenge",
+      "poster": null,
+      "background": null,
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2022",
+      "imdbRating": null
+    },
+    {
       "id": "tmdb:294065",
       "type": "series",
       "name": "Kent Rollins Cowboy Cooking",
@@ -210,36 +474,14 @@
       "imdbRating": null
     },
     {
-      "id": "tmdb:297023",
+      "id": "tmdb:324904",
       "type": "series",
-      "name": "伊藤政則のＲＯＣＫ ＣＩＴＹ",
-      "poster": "https://image.tmdb.org/t/p/w500/tnMNrXAtVR2Huld9DpC0sfrnOH0.jpg",
+      "name": "The Rebellious Few",
+      "poster": null,
       "background": null,
       "description": "",
       "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:336700",
-      "type": "series",
-      "name": "Splitz",
-      "poster": "https://image.tmdb.org/t/p/w500/dBOwkTTVbuPI05USnptCUbqphNR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hWm9iactK8VF9aX1x6kbVlb0mvv.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tmdb:346612",
-      "type": "series",
-      "name": "The Mayor Chronicles",
-      "poster": "https://image.tmdb.org/t/p/w500/wHbzhbLugcQrPGNFlsuoMsqToiZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vMhVhJoVcJ2GvWmi2xoPWhs3fYD.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
+      "releaseInfo": "2023",
       "imdbRating": null
     },
     {
@@ -307,248 +549,6 @@
       "genres": [],
       "releaseInfo": "1957",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt2874692",
-      "type": "series",
-      "name": "Kalp Çağrısı",
-      "poster": "https://image.tmdb.org/t/p/w500/3d8XxE3qDLzeewtaC4DGamI6Ofa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mTC6WbMEgZ6LLdwRqSDR5NVEslr.jpg",
-      "description": "1900'lerin başında şehirdeki sosyetik hayatını geride bırakıp batıya giden bir kadın, Kanada'nın küçük bir maden kasabasında öğretmenlik yapmaya başlar.",
-      "genres": [],
-      "releaseInfo": "2014",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0071007",
-      "type": "series",
-      "name": "Küçük Ev",
-      "poster": "https://image.tmdb.org/t/p/w500/eVpvlqKZfEVsBOttNFTUyfPoA6K.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jqQznjVIvpQkaKJnlwLEY3hO1to.jpg",
-      "description": "Bonanza'daki Küçük Co Michael Landon büyüyüp Ingalls ailesinin babası olmuştu. Küçük Ev 19. yüzyılda Minnesota'da dağbaşında ilkel bir kasabada yaşayan Laura Ingalls ve ailesinin meceralarını anlatıyor.",
-      "genres": [],
-      "releaseInfo": "1974",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0103405",
-      "type": "series",
-      "name": "Dr. Quinn, Medicine Woman",
-      "poster": "https://image.tmdb.org/t/p/w500/rF32uo83bzezkEUQ8VGarbCJi32.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/tXJf6radpACrCQPYIU0ARFsVV7z.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1993",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0051308",
-      "type": "series",
-      "name": "The Rifleman",
-      "poster": "https://image.tmdb.org/t/p/w500/tYf5Sc83chWG2nBlo5xKdpBBwlI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yNa8wfIwLOSVI0pzkioM4Ll60CI.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1958",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0050037",
-      "type": "series",
-      "name": "Maverick",
-      "poster": "https://image.tmdb.org/t/p/w500/psVbZjMHt9f9X7EIks9IQdCMZke.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o0X11m9s7rmiJULBaV6A11hwxe2.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1957",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0055710",
-      "type": "series",
-      "name": "The Virginian",
-      "poster": "https://image.tmdb.org/t/p/w500/oAbCE44r6wtmAnfzZI2SxyeaBmW.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wqxjNsYAf23SdNHUfQw4As5pIVa.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1962",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0047750",
-      "type": "series",
-      "name": "The Life and Legend of Wyatt Earp",
-      "poster": "https://image.tmdb.org/t/p/w500/sq7meZ5XvxFKZmsTcM54q28IqHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1vtc8g1iTqH6nNM1m9M9yqYLPyj.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1955",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0048916",
-      "type": "series",
-      "name": "Dick Powell's Zane Grey Theatre",
-      "poster": "https://image.tmdb.org/t/p/w500/kY1GfRiVJI6pT5BdJmtJ5jtT6bh.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hdljnb2VUZAkoQ5u07w6nwRFzMt.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1956",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0047720",
-      "type": "series",
-      "name": "Cheyenne",
-      "poster": "https://image.tmdb.org/t/p/w500/osdglTGStAMbThkUsVJ0DRzvwrq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/wvnAIBwDLdDHOj60HZFi9BBtxCZ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1955",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0106168",
-      "type": "series",
-      "name": "Walker, Texas Ranger",
-      "poster": "https://image.tmdb.org/t/p/w500/lldKpGEOlHJXMkb1pi7s7xCExmX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2XFBqLWmMem1nImSPCnPVOXH1MF.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1993",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0058791",
-      "type": "series",
-      "name": "The Big Valley",
-      "poster": "https://image.tmdb.org/t/p/w500/wjDnSS8JTjSg9g61bkEJKkPug1F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kGPdC77DjdRF9J8txKqmD8WMnoj.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1965",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0058855",
-      "type": "series",
-      "name": "The Wild Wild West",
-      "poster": "https://image.tmdb.org/t/p/w500/4LSZNCSxDodwCP8EsKRTgMDUKY4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4iSl4y1gWZwXmjyS3Ho8HqLWXAK.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1965",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0057742",
-      "type": "series",
-      "name": "Daniel Boone",
-      "poster": "https://image.tmdb.org/t/p/w500/lL4XDk4wRELIqciMtjcrD4TQ5m6.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ocGIgjb53YKuPoLykhxO2orKrlc.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1964",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt1836037",
-      "type": "series",
-      "name": "Longmire",
-      "poster": "https://image.tmdb.org/t/p/w500/yrdt5lscyJ5j5GSbhl99x3SRN66.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/rhYgYFWcH13gDUSf523ftltWH72.jpg",
-      "description": "Longmire, Craig Johnson'ın Walt Longmire Mystery isimli kitap serisine dayanarak hazırlanan bir dizi. Karısının ölümünden sonra toparlanmaya çalışan Absaroka County (Wyoming)'in karizmatik, kendisini işine adamış, soğukkanlı şerifi Walt Longmire üzerine odaklanıyor. Dizinin ana karakteri olan Şerif'i The Matrix filmindeki Ajan Taylor rolüyle hatırlayabileceğimiz, Vertical Limit (2000) ve Ned Kelly (2003) gibi filmler ile Avustralya yapımı Satisfaction, Killing Time gibi dizi yapımlarında rol alan Avustralyalı aktör Robert Taylor canlandırıyor.\n\nYaklaşık bir seneden beri dul kalmış bir adam olan Walt Longmire, cesur görünümünün arkasında karısının üzüntüsünü kalbine gömmüştür. Karısının ölümünden bu yana bu acıyla mücadele etmeye çalışan Longmire, kızı Cady'nin de (Freeman) ısrarlarıyla artık hayata yeniden dönüş yapmak zorunda olduğunun farkına varmıştır.",
-      "genres": [],
-      "releaseInfo": "2012",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0052504",
-      "type": "series",
-      "name": "Rawhide",
-      "poster": "https://image.tmdb.org/t/p/w500/lz5B4BoaOxNJuvjGe9LcS3GpBEK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/aiprRusbCwJEkYCnfaxJY5bX7B8.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1959",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0041038",
-      "type": "series",
-      "name": "The Lone Ranger",
-      "poster": "https://image.tmdb.org/t/p/w500/sAQSKgrYC0l5kQbLk8QXINAK6F4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hjYanQ2NcrpEbFLxCkRgBZPPV93.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1949",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0051327",
-      "type": "series",
-      "name": "Wanted: Dead or Alive",
-      "poster": "https://image.tmdb.org/t/p/w500/mYgwFT8JXW6J5YTs8DuzDDOKXlS.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9xyvcN6sA4XvZswc0droVTKSGay.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1958",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0051290",
-      "type": "series",
-      "name": "Lawman",
-      "poster": "https://image.tmdb.org/t/p/w500/18XzHfhbRKw9Cl8cKH7WkV9yjYr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ip8YxqNF5xNg4A8jQP9cBmZ6muv.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1958",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt0209658",
-      "type": "series",
-      "name": "Jerônimo, o Herói do Sertão",
-      "poster": null,
-      "background": null,
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1972",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt0348914",
-      "type": "series",
-      "name": "Deadwood",
-      "poster": "https://image.tmdb.org/t/p/w500/fWwxYAuqY4Na7fKI3Qq2nFWCwG8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/31oYoyp69L8Bo6Vuz2ogB5JoipV.jpg",
-      "description": "Deadwood, Güney Dakota'nın ilk günlerinin öyküsü; ana karakterlerin çoğu gerçek insanlara dayanan gerçek tarihi olayların etrafında örülmüş. Deadwood, bir altın madenciliği kampı olarak başlar ve yavaş yavaş kanunsuz bir vahşi batı topluluğundan organize bir vahşi batı uygar kasabaya dönüşür. Hikaye, gerçek hayattaki karakterler Seth Bullock ve Al Swearengen'e odaklanıyor.",
-      "genres": [],
-      "releaseInfo": "2004",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0052445",
-      "type": "series",
-      "name": "Bat Masterson",
-      "poster": "https://image.tmdb.org/t/p/w500/8OxFU939AMas2yV7fohnYf74dEX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3D4K2LdT3MiRlcgsnKlZT9K6CRB.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "1958",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt1699748",
-      "type": "series",
-      "name": "Hell on Wheels",
-      "poster": "https://image.tmdb.org/t/p/w500/ckC9pL9yeYpOoK5aJ7GbYYWheK7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pXwEO7OYA7LhVPYyGIIqa58wwcF.jpg",
-      "description": "Sadece vahşi batıdan ibaret olmayan bir dönem dizisi. 1865'de Kuzey-Güney savaşından yenş çıkılmış. Ölen karısının intikamını almak için yollara düşen bir adam ve tüm kıtayı dolaşacak bir demiryolu inşaatı.\n\nHell on Wheels bu inşaatta çalışan işçilerin, yöneticilerin ve onların ihtiyaçlarını karşılayan toplumun diğer kesiminden insanların oluşturduğu bir kasaba ama sıradan bir kasaba değil. Raylar ilerledikçe, inşaat sürdükçe kasaba da ilerliyor. İ;şte dizide bu fonda yaşananlara, iç savaşın açtığı yaralara, kölelikten kurtulmalarına rağmen esir muamelesi gören zencilerin hayatına tanık oluyoruz. ",
-      "genres": [],
-      "releaseInfo": "2011",
-      "imdbRating": "7.6"
     }
   ]
 }

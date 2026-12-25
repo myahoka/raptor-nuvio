@@ -34,17 +34,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt34714068",
-      "type": "series",
-      "name": "ワンダンス",
-      "poster": "https://image.tmdb.org/t/p/w500/tb09vxLJ5yf7pMbmWqRvWE6bL5y.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b6ZtSMxji30liJBCDViqqcK3gPD.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -188,39 +177,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt44914967",
-      "type": "series",
-      "name": "தி கோர்ட்",
-      "poster": "https://image.tmdb.org/t/p/w500/iXUtd6fpt15vMZSO6du1uXQjcmv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/g0bUWOiTkDN0qNnBVVudjnQIuNU.jpg",
-      "description": "Kekemeliği olan genç bir avukat, yüksek riskli bir hukuk mücadelesinde ünlü babasıyla karşı karşıya geliyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.6"
-    },
-    {
-      "id": "tmdb:342075",
-      "type": "series",
-      "name": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
-      "poster": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oXzfnl28Bv4ynwRUIO1mCaJVfc9.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tt38937897",
-      "type": "series",
-      "name": "メリーベリーラブ",
-      "poster": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt36303968",
       "type": "series",
       "name": "Furious",
@@ -331,17 +287,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt43720139",
-      "type": "series",
-      "name": "Kyunki Rishton Ke Bhi Roop Badalte Hain",
-      "poster": "https://image.tmdb.org/t/p/w500/yCgOlqr88oNgVXa5YioRAXhYVl0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9d5TkisO272Nth0t2pjwM9DTvxP.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
       "id": "tt33165027",
       "type": "series",
       "name": "Witch Watch",
@@ -364,17 +309,6 @@
       "imdbRating": "9.6"
     },
     {
-      "id": "tt19872918",
-      "type": "series",
-      "name": "RoboGobo",
-      "poster": "https://image.tmdb.org/t/p/w500/nI9JsdCI14oH9w3CqQg58E8UMQv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/a6ixPC7QmBLRp21VsYBi2dxwGra.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "2.3"
-    },
-    {
       "id": "tt35707374",
       "type": "series",
       "name": "Memory of a Killer",
@@ -395,28 +329,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt47657141",
-      "type": "series",
-      "name": "라이어",
-      "poster": "https://image.tmdb.org/t/p/w500/frvRrn3QclVP76RkBBKEmwcXEaV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tmdb:283846",
-      "type": "series",
-      "name": "Į sveikatą!",
-      "poster": "https://image.tmdb.org/t/p/w500/bonSiLZ9ISCx5MwTVPBsAUMlskU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n15ijRKa999R7yQkeBMSjd208VN.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
     },
     {
       "id": "tt29353885",
@@ -496,28 +408,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt50135636",
-      "type": "series",
-      "name": "Mr & Mrs Office",
-      "poster": "https://image.tmdb.org/t/p/w500/demMPIRzA47Px0NaNW0b1F9yxMq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": null
-    },
-    {
-      "id": "tt39182415",
-      "type": "series",
-      "name": "LBW: Love Beyond Wicket",
-      "poster": "https://image.tmdb.org/t/p/w500/tC5K8MkLipwV9bIdJV9SQcCzgUF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/bMxAWOQN8Y0USoCrGSywQ0K2Sfb.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
       "id": "tt29927351",
       "type": "series",
       "name": "Nine Puzzles",
@@ -549,6 +439,116 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.4"
+    },
+    {
+      "id": "tt33086804",
+      "type": "series",
+      "name": "Rooster Fighter",
+      "poster": "https://image.tmdb.org/t/p/w500/iCtbr0sIdaKZjhQH3Wr7hW6A1IU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg",
+      "description": "Gezgin horoz Keiji yeni bir şehre iner ama aniden bir Şeytan ortaya çıkar!",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt43337681",
+      "type": "series",
+      "name": "Star Wars Visions Sunar - The Ninth Jedi",
+      "poster": "https://image.tmdb.org/t/p/w500/AthqHRKJFOIbLa459I3D5yHdrQL.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8ln6DSOJKJUSt1IETsfHkFj6rMY.jpg",
+      "description": "Kara ve Jedi dostları giderek güçlenen bir savaş lorduna karşı savaşacak nitelikli Jedilar bulmak için yola çıkar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt19853270",
+      "type": "series",
+      "name": "Murdaugh: Death in the Family",
+      "poster": "https://image.tmdb.org/t/p/w500/fqNT4hsPdA0999NEMuLVeja4Cm2.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pIbemkVivwk1SKVvmKlo53edMZt.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt39369595",
+      "type": "series",
+      "name": "찬란한 너의 계절에",
+      "poster": "https://image.tmdb.org/t/p/w500/35UAIEtQQsjVl38GVPvbqc00pcJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pHhGVPOi9qI6CVYIrgZ2VWflg0u.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt36210894",
+      "type": "series",
+      "name": "The Drop: A Snowfall Saga",
+      "poster": "https://image.tmdb.org/t/p/w500/naCJhAWRtxBWBfMYdFpM5sPwczI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ycLQYTgWfBq53fIkws0qIQOp62g.jpg",
+      "description": "\"The Drop: A Snowfall Saga\", Wanda Bell ve Leon Simmons'ı 90'ların Los Angeles'ına götürüyor. Crack salgınının küllerinden Batı Yakası rap müziği yükselirken hırs, sadakat ve hayatta kalma mücadelesi çarpışıyor. Kalıcı bir miras uğruna herkes her şeyini riske atmaya hazır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt31449991",
+      "type": "series",
+      "name": "Chad Powers",
+      "poster": "https://image.tmdb.org/t/p/w500/aXetUcD4wfalCj90QmT6kSvwO6D.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r7uH0Wa7rzHyK83XQpxRZVH76u7.jpg",
+      "description": "Gözde oyun kurucu Russ Holliday, affedilmez bir hatayla yıkılan üniversite futbol kariyerinden sekiz yıl sonra, yetenekli ama tuhaf Chad Powers kılığına girerek zor zamanlar geçiren Güney Georgia Catfish takımına katılır ve hayallerini yeniden canlandırmaya çalışır.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt30252752",
+      "type": "series",
+      "name": "Dying for Sex",
+      "poster": "https://image.tmdb.org/t/p/w500/xaKb3cTh8mT6fgLSXuqo4JoS0dU.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/bVgcsQddGZ71kTXGrFJOn1fDEZj.jpg",
+      "description": "Molly Kochan 4. evre meme kanseri teşhisini duyduktan sonra kocasını terk eder ve hayatında ilk defa cinsel arzularını tüm karmaşıklığını keşfe çıkar. Bu macerada en yakın arkadaşı Nikki Boyer sonuna kadar yanında olur.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt35378081",
+      "type": "series",
+      "name": "Hyper Knife",
+      "poster": "https://image.tmdb.org/t/p/w500/hHkiSxa7O8kPjyyTJ9ue2mqYJVx.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gd6er39HiIfVQIDKhZdMz7FVIw.jpg",
+      "description": "Seok, dâhi bir beyin cerrahıdır ve uzun zaman önce hayatını mahveden Profesör Deokhee'yle yine karşılaşır. Bir zamanlar birbirlerini çok önemseyen ikili artık birbirlerine sadece nefret beslemektedirler. Seok, Deokhee'nin geri dönmesinden dolayı öfkelidir ve intikam yemini eder.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt36593026",
+      "type": "series",
+      "name": "信じていた仲間達にダンジョン奥地で殺されかけたがギフト『無限ガチャ』でレベル9999の仲間達を手に入れて元パーティーメンバーと世界に復讐＆『ざまぁ！』します！",
+      "poster": "https://image.tmdb.org/t/p/w500/u5lxlifm9UBan7n6RUUGReIR49S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vnTrREtP0qBSmZHEEZR515FAXXB.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt27543562",
+      "type": "series",
+      "name": "The Shards",
+      "poster": "https://image.tmdb.org/t/p/w500/wP0GdqwVu2g1y3q1KzBXuSrdTvX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AhzF2bkYYybcCT4PnqpoagRGBWJ.jpg",
+      "description": "FX'in \"The Shards\" dizisi, aynı adlı çok satan ve büyük beğeni toplayan romandan uyarlanan, baştan çıkarıcı drama dizisidir. 1980'lerin Los Angeles'ının canlı atmosferinde geçen dizi, seçkin bir hazırlık okulunda okuyan, yazar olma hayali kuran ve gözlemci bir genç olan Bret ile onun göz alıcı sosyal çevresinin kimlik, cinsellik, kıskançlık, saplantı ve Amerikan ergenliğinin altında yatan tehlikelerle boğuşmasını konu alıyor. Zenginlik, güzellik, partiler ve aşırılıklarla dolu ayrıcalıklı dünyaları, gizemli ve çekici yeni öğrenci Robert Mallory'nin gelişiyle çözülmeye başlar. Robert'ın gelişi, şehir genelinde gençleri hedef alan seri katil \"Ağcı\"nın terörüyle aynı zamana denk gelir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
     }
   ]
 }

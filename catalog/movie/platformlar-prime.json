@@ -78,6 +78,17 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt0427340",
+      "type": "movie",
+      "name": "Kâinatın Hâkimleri",
+      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
+      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt31036941",
       "type": "movie",
       "name": "Jurassic World: Yeniden Doğuş",
@@ -87,17 +98,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt32357218",
-      "type": "movie",
-      "name": "Sığınak",
-      "poster": "https://image.tmdb.org/t/p/w500/wKCXmkfBuXiO606YXLxU9Qq14RY.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
-      "description": "Kendi isteğiyle sürgün yaşamaya çekilmiş bir adam, uzak bir adada şiddetli bir fırtınadan genç bir kızı kurtarır; bu olay, onu geçmişiyle bağlantılı düşmanlardan onu korumak için inzivasından çıkmaya zorlayan bir dizi olayı başlatır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
     },
     {
       "id": "tt39316936",
@@ -111,26 +111,15 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt0427340",
+      "id": "tt32357218",
       "type": "movie",
-      "name": "Kâinatın Hâkimleri",
-      "poster": "https://image.tmdb.org/t/p/w500/sj8fmgVdfjldKMTCDFdVaRKvdgF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/piV2OnzTZCyGBP9JCjlHIgKGlfo.jpg",
-      "description": "Yıllar sonra doğup büyüdüğü fantastik gezegene geri götürülen genç bir prens, vatanının acımasız birinin kontrolüne geçtiğini öğrenir. Halkını ve sevdiklerini kurtarmak için kaderiyle yüzleşen prens, efsanevi savaşçı He-Man kimliğine bürünerek tahtı geri almak için bir mücadele başlatır.",
+      "name": "Sığınak",
+      "poster": "https://image.tmdb.org/t/p/w500/wKCXmkfBuXiO606YXLxU9Qq14RY.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
+      "description": "Kendi isteğiyle sürgün yaşamaya çekilmiş bir adam, uzak bir adada şiddetli bir fırtınadan genç bir kızı kurtarır; bu olay, onu geçmişiyle bağlantılı düşmanlardan onu korumak için inzivasından çıkmaya zorlayan bir dizi olayı başlatır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt9150192",
-      "type": "movie",
-      "name": "Ağır İşçi",
-      "poster": "https://image.tmdb.org/t/p/w500/z5DCFQ1TiyiZF1OwAkNUSE3OHEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fTrQsdMS2MUw00RnzH0r3JWHhts.jpg",
-      "description": "Levon Cade, eski bir Kraliyet Deniz Komandosu'dur ve artık inşaat işçisi olarak sakin bir yaşam sürmektedir. Ancak patronunun genç kızı Jenny'nin insan kaçakçıları tarafından kaçırılmasıyla birlikte, Levon eski yeteneklerini kullanmak zorunda kalır. Jenny'yi bulmak için çıktığı bu yolculuk, onu büyük bir yolsuzluk ve hükümet ajanlarının insan kaçakçılığına karıştığı bir komploya götürür.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
+      "imdbRating": "7.7"
     },
     {
       "id": "tt37522541",
@@ -144,26 +133,15 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt7181546",
+      "id": "tt9150192",
       "type": "movie",
-      "name": "Ballerina",
-      "poster": "https://image.tmdb.org/t/p/w500/vUSpLo317QH7uIsxpqSHZpc8Fav.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
-      "description": "John Wick 3: Parabellum olayları sırasında geçen hikâyede Eve Macarro, Ruska Roma'nın suikastçı geleneklerine göre eğitimine başlar.",
+      "name": "Ağır İşçi",
+      "poster": "https://image.tmdb.org/t/p/w500/z5DCFQ1TiyiZF1OwAkNUSE3OHEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fTrQsdMS2MUw00RnzH0r3JWHhts.jpg",
+      "description": "Levon Cade, eski bir Kraliyet Deniz Komandosu'dur ve artık inşaat işçisi olarak sakin bir yaşam sürmektedir. Ancak patronunun genç kızı Jenny'nin insan kaçakçıları tarafından kaçırılmasıyla birlikte, Levon eski yeteneklerini kullanmak zorunda kalır. Jenny'yi bulmak için çıktığı bu yolculuk, onu büyük bir yolsuzluk ve hükümet ajanlarının insan kaçakçılığına karıştığı bir komploya götürür.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt22526100",
-      "type": "movie",
-      "name": "Aşk Hipotezi",
-      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "description": "New York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt32430579",
@@ -188,6 +166,28 @@
       "imdbRating": "7.5"
     },
     {
+      "id": "tt22526100",
+      "type": "movie",
+      "name": "Aşk Hipotezi",
+      "poster": "https://image.tmdb.org/t/p/w500/oQTT50Kl65WdOatg5Zz2aXoXAPd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "description": "New York Times çoksatan romanı Aşk Hipotezi'nden uyarlanan film, doktora öğrencisi Olive'ın, bölümünün en korkulan profesörü Adam Carlsen'ı ani bir dürtüyle öpmesiyle başlayan hikâyesini konu alıyor. İkisinin de ihtiyaç duyduğu sahte ilişki, zamanla kimyalarını sınayan ve belki de aşkın formülünü ortaya çıkarabilecek bir deneye dönüşüyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt7181546",
+      "type": "movie",
+      "name": "Ballerina",
+      "poster": "https://image.tmdb.org/t/p/w500/vUSpLo317QH7uIsxpqSHZpc8Fav.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
+      "description": "John Wick 3: Parabellum olayları sırasında geçen hikâyede Eve Macarro, Ruska Roma'nın suikastçı geleneklerine göre eğitimine başlar.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
       "id": "tt33046197",
       "type": "movie",
       "name": "Yıkım Ekibi",
@@ -210,15 +210,15 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt50016818",
+      "id": "tt14905854",
       "type": "movie",
-      "name": "Son Yemek",
-      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "description": "Gizli bir görev sırasında yolları kesişen Bekir ve genç piyanist Sebahat’ın kaderleri birbirine bağlanır. Yıllar sonra Sebahat, komşularına ayrılıklar, özlem ve kavuşmalarla dolu, hayata meydan okuyan büyük aşklarını anlatır.",
+      "name": "Hamnet",
+      "poster": "https://image.tmdb.org/t/p/w500/5U5jdveEA3zXrM8YSPmCmHgyI5S.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "description": "1700'lerde geçen bu hikayede William Shakespeare ve eşi Agnes’in, oğulları Hamnet’i vebaya kaybeder. Şifacı Agnes, bu büyük acıyla başa çıkıp diğer çocuklarının yanında olmak için elinden geleni yapar.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "releaseInfo": "2025",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt12300742",
@@ -240,7 +240,7 @@
       "description": "Sevilen romandan uyarlanan Son Gün Doğumu, kronik hastalığı olan üniversite öğrencisi Ry'ın, annesiyle Mallorca'ya yaptığı yaz tatilini konu alıyor. Ry, beklenmedik bir şekilde Julián'a âşık olup anı yaşamaya başlasa da kötüleşen durumu ve uzun süredir saklanan aile sırları, yaz bitmeden her şeyi altüst edebilecek bir tehdit oluşturur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt37180686",
@@ -254,48 +254,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt14905854",
+      "id": "tt50016818",
       "type": "movie",
-      "name": "Hamnet",
-      "poster": "https://image.tmdb.org/t/p/w500/5U5jdveEA3zXrM8YSPmCmHgyI5S.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "description": "1700'lerde geçen bu hikayede William Shakespeare ve eşi Agnes’in, oğulları Hamnet’i vebaya kaybeder. Şifacı Agnes, bu büyük acıyla başa çıkıp diğer çocuklarının yanında olmak için elinden geleni yapar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt28996126",
-      "type": "movie",
-      "name": "Önemsiz Biri 2",
-      "poster": "https://image.tmdb.org/t/p/w500/roGKQ15z08A7hiOKRQm6NTPmEHX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/82C04rTiXYZ7c8XZv91Nu53w82Y.jpg",
-      "description": "Rus mafyasıyla istemeden giriştiği olayların üzerinden dört yıl geçmişken Hutch, hala suç örgütüne 30 milyon dolar borçludur ve bu borcu, uluslararası suçlulara karşı aralıksız gerçekleştirdiği suikastlarla ödemektedir. \"İşinin\" aksiyon kısmını oldukça çok sevse de Hutch ve eşi Becca, artık tükenmiş ve birbirlerinden tamamen uzaklaşmış durumdadır. Bu yüzden çocukları ile hep birlikte kısaca bir tatile gitmeye karar verirler.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt40855841",
-      "type": "movie",
-      "name": "Nayyi Navelli",
-      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vodgHodsVp7tUeoyZMhanADnXUy.jpg",
-      "description": "",
+      "name": "Son Yemek",
+      "poster": "https://image.tmdb.org/t/p/w500/5VhfAWFs005xxN9akWJ2VIF5ozJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+      "description": "Gizli bir görev sırasında yolları kesişen Bekir ve genç piyanist Sebahat’ın kaderleri birbirine bağlanır. Yıllar sonra Sebahat, komşularına ayrılıklar, özlem ve kavuşmalarla dolu, hayata meydan okuyan büyük aşklarını anlatır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "4.5"
-    },
-    {
-      "id": "tt31050594",
-      "type": "movie",
-      "name": "Merhamet Yok",
-      "poster": "https://image.tmdb.org/t/p/w500/iWuSPdmKRj6qJWhNGewkbw3zPu7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gIClklFGYBe0uiOoiP2vtocJbss.jpg",
-      "description": "Yakın gelecekte, LAPD cinayet masası dedektifi Chris Raven, kendini bir anda yüksek güvenlikli bir mahkeme salonunda, eşinin cinayetinden yargılanırken bulur. Bu kez karar, \"Mercy\" adı verilen devrim niteliğindeki yeni yargı sistemine aittir. Yargıç Maddox liderliğindeki bu sistem, olay yeri verilerinden dijital kayıtlara kadar her detayı analiz ederek hüküm verir. Chris'in, Mercy mahkemesinin yüksek teknolojili imkanlarını kullanarak masumiyetini kanıtlaması için yalnızca doksan dakikası vardır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt19847976",
@@ -309,6 +276,28 @@
       "imdbRating": "6.6"
     },
     {
+      "id": "tt31050594",
+      "type": "movie",
+      "name": "Merhamet Yok",
+      "poster": "https://image.tmdb.org/t/p/w500/iWuSPdmKRj6qJWhNGewkbw3zPu7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gIClklFGYBe0uiOoiP2vtocJbss.jpg",
+      "description": "Yakın gelecekte, LAPD cinayet masası dedektifi Chris Raven, kendini bir anda yüksek güvenlikli bir mahkeme salonunda, eşinin cinayetinden yargılanırken bulur. Bu kez karar, \"Mercy\" adı verilen devrim niteliğindeki yeni yargı sistemine aittir. Yargıç Maddox liderliğindeki bu sistem, olay yeri verilerinden dijital kayıtlara kadar her detayı analiz ederek hüküm verir. Chris'in, Mercy mahkemesinin yüksek teknolojili imkanlarını kullanarak masumiyetini kanıtlaması için yalnızca doksan dakikası vardır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt28996126",
+      "type": "movie",
+      "name": "Önemsiz Biri 2",
+      "poster": "https://image.tmdb.org/t/p/w500/roGKQ15z08A7hiOKRQm6NTPmEHX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/82C04rTiXYZ7c8XZv91Nu53w82Y.jpg",
+      "description": "Rus mafyasıyla istemeden giriştiği olayların üzerinden dört yıl geçmişken Hutch, hala suç örgütüne 30 milyon dolar borçludur ve bu borcu, uluslararası suçlulara karşı aralıksız gerçekleştirdiği suikastlarla ödemektedir. \"İşinin\" aksiyon kısmını oldukça çok sevse de Hutch ve eşi Becca, artık tükenmiş ve birbirlerinden tamamen uzaklaşmış durumdadır. Bu yüzden çocukları ile hep birlikte kısaca bir tatile gitmeye karar verirler.",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt30017619",
       "type": "movie",
       "name": "Kim Demiş Kötüyüz Diye? 2",
@@ -318,6 +307,17 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt14850054",
+      "type": "movie",
+      "name": "Greenland: Kıyamet",
+      "poster": "https://image.tmdb.org/t/p/w500/AnF3A3TRkFgYyXcC3KO6g6ssfnu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
+      "description": "Dünyayı vuran büyük bir felaketler zincirinden Grönland sığınağına gitmeyi başararak kurtulan John Garrity ve ailesinin, güvenlik gerekçesiyle sığınaktan ayrılarak kendilerine yeni bir yaşam yeri bulmak için zorlu bir yolculuğa çıkarlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
     },
     {
       "id": "tt7068946",
@@ -331,15 +331,15 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt14850054",
+      "id": "tt30274401",
       "type": "movie",
-      "name": "Greenland: Kıyamet",
-      "poster": "https://image.tmdb.org/t/p/w500/AnF3A3TRkFgYyXcC3KO6g6ssfnu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
-      "description": "Dünyayı vuran büyük bir felaketler zincirinden Grönland sığınağına gitmeyi başararak kurtulan John Garrity ve ailesinin, güvenlik gerekçesiyle sığınaktan ayrılarak kendilerine yeni bir yaşam yeri bulmak için zorlu bir yolculuğa çıkarlar.",
+      "name": "Freddy'nin Pizza Dükkanında Beş Gece 2",
+      "poster": "https://image.tmdb.org/t/p/w500/AovrwjfMJSis5Xm3M0ydhhJ8yPz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/laWV5ohHOxYnCkvrJcZf6IDOIDO.jpg",
+      "description": "Freddy Fazbear's Pizza'daki korkunç olayın üzerinden bir yıl geçti. Şimdi bu hikayeler efsaneleşti ve ilk Fazfest düzenlendi. Abby, gerçeği öğrenmeden Freddy ve arkadaşlarıyla bağlantı kurmak için kaçıyor. Bu durum karanlık sırları açığa çıkaracak korkunç olayları başlatıyor.",
       "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt28510079",
@@ -364,26 +364,15 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt30274401",
+      "id": "tt32434379",
       "type": "movie",
-      "name": "Freddy'nin Pizza Dükkanında Beş Gece 2",
-      "poster": "https://image.tmdb.org/t/p/w500/AovrwjfMJSis5Xm3M0ydhhJ8yPz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/laWV5ohHOxYnCkvrJcZf6IDOIDO.jpg",
-      "description": "Freddy Fazbear's Pizza'daki korkunç olayın üzerinden bir yıl geçti. Şimdi bu hikayeler efsaneleşti ve ilk Fazfest düzenlendi. Abby, gerçeği öğrenmeden Freddy ve arkadaşlarıyla bağlantı kurmak için kaçıyor. Bu durum karanlık sırları açığa çıkaracak korkunç olayları başlatıyor.",
+      "name": "Benim Hatam: Londra",
+      "poster": "https://image.tmdb.org/t/p/w500/9tjSCAmJKWVq0olFjkYiwyy1hqA.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uJK0jjJ8QDOQw5lcNBwu059ht4D.jpg",
+      "description": "18 yaşındaki Noah, bir süre önce varlıklı İngiliz iş adamı William'a âşık olan annesiyle birlikte Amerika'dan Londra'ya taşınır. Noah, William'ın serseri oğlu Nick'le tanışır ve çok geçmeden onunla arasında kaçınılmaz bir çekim olduğunu fark eder. Noah yazı yeni hayatına uyum sağlamaya çalışarak geçirirken trajik geçmişi ilk kez âşık olduğu günlerde peşini bırakmayacaktır.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Esas Plan",
-      "poster": "https://image.tmdb.org/t/p/w500/tMRLE86YvvXUkhG15MFUPnnhVFp.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-      "description": "Gözünü Mona Lisa'ya diken efsanevi bir hırsız, kendisine yardım etmeleri için birbirini tanımayan iki genci, İtalyan siber suç uzmanı Chiara ve Fransız patlayıcı uzmanı Jay'i tutar. Ardından ikisinin de babası olduğunu açıklar. Karmaşa dolu bir aile kavuşmasının ortasına düşen bu yeni aile, yüzyılın soygununu gerçekleştirmek için birlikte çalışmayı öğrenmeli ve birbirini öldürmemeye çalışmalıdır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt33311244",
@@ -397,26 +386,15 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt31434639",
+      "id": "tt38672588",
       "type": "movie",
-      "name": "Çatışma",
-      "poster": "https://image.tmdb.org/t/p/w500/9MbQBPceSWvhxZzE1dmY5OD26mm.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/30jbD8Er4aB7FbfUbyZLORMDnJN.jpg",
-      "description": "Gözetim görevleri ters gidince kendilerini büyük bir tehlikenin içinde bulan ABD Özel Kuvvetler müfrezesinin yürek parçalayıcı gerçek hikâyesi. Çatışma, savaşın şiddetini benzeri görülmemiş bir şekilde yansıtıyor ve kardeşlik, fedakarlık ve hayatta kalma konularını çekincesizce ele alıyor.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-      "description": "",
+      "name": "Esas Plan",
+      "poster": "https://image.tmdb.org/t/p/w500/tMRLE86YvvXUkhG15MFUPnnhVFp.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "description": "Gözünü Mona Lisa'ya diken efsanevi bir hırsız, kendisine yardım etmeleri için birbirini tanımayan iki genci, İtalyan siber suç uzmanı Chiara ve Fransız patlayıcı uzmanı Jay'i tutar. Ardından ikisinin de babası olduğunu açıklar. Karmaşa dolu bir aile kavuşmasının ortasına düşen bu yeni aile, yüzyılın soygununu gerçekleştirmek için birlikte çalışmayı öğrenmeli ve birbirini öldürmemeye çalışmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt34378301",
@@ -430,15 +408,37 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt32434379",
+      "id": "tt33095251",
       "type": "movie",
-      "name": "Benim Hatam: Londra",
-      "poster": "https://image.tmdb.org/t/p/w500/9tjSCAmJKWVq0olFjkYiwyy1hqA.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uJK0jjJ8QDOQw5lcNBwu059ht4D.jpg",
-      "description": "18 yaşındaki Noah, bir süre önce varlıklı İngiliz iş adamı William'a âşık olan annesiyle birlikte Amerika'dan Londra'ya taşınır. Noah, William'ın serseri oğlu Nick'le tanışır ve çok geçmeden onunla arasında kaçınılmaz bir çekim olduğunu fark eder. Noah yazı yeni hayatına uyum sağlamaya çalışarak geçirirken trajik geçmişi ilk kez âşık olduğu günlerde peşini bırakmayacaktır.",
+      "name": "Tony",
+      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt37989803",
+      "type": "movie",
+      "name": "İntikam",
+      "poster": "https://image.tmdb.org/t/p/w500/ai4LUPnwRYZys2TwVlcgVr2ZhsC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/xyW8rJO3rwG2EGcTO6eaUEa8b9d.jpg",
+      "description": "Karısı acımasızca öldürülünce, madalyalı bir özel kuvvetler kahramanı olan Carlos Estrada'nın tek bir amacı kalır: intikam. Kaderin beklenmedik bir cilvesiyle milyoner olan Carlos, servetini bir silah cephaneliğine dönüştürür ve en güvendiği askerleriyle birlikte sorumluları bulmak için amansız bir ava çıkar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt31434639",
+      "type": "movie",
+      "name": "Çatışma",
+      "poster": "https://image.tmdb.org/t/p/w500/9MbQBPceSWvhxZzE1dmY5OD26mm.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/30jbD8Er4aB7FbfUbyZLORMDnJN.jpg",
+      "description": "Gözetim görevleri ters gidince kendilerini büyük bir tehlikenin içinde bulan ABD Özel Kuvvetler müfrezesinin yürek parçalayıcı gerçek hikâyesi. Çatışma, savaşın şiddetini benzeri görülmemiş bir şekilde yansıtıyor ve kardeşlik, fedakarlık ve hayatta kalma konularını çekincesizce ele alıyor.",
       "genres": [],
       "releaseInfo": "2025",
-      "imdbRating": "7.4"
+      "imdbRating": "7.0"
     },
     {
       "id": "tt30840798",
@@ -450,28 +450,6 @@
       "genres": [],
       "releaseInfo": "2025",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt42006709",
-      "type": "movie",
-      "name": "Siccîn 9",
-      "poster": "https://image.tmdb.org/t/p/w500/A1dxZt7rY11CAWIa3iELNq6CdqU.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/zRHYYq5BQG4XdRjzSOonbZlmWkl.jpg",
-      "description": "Bir annenin çocuğunu koruma çabasıyla başvurduğu kadim ve yasaklı bir büyü, yıllar önce işlenmiş karanlık bir cinayetin sırlarıyla birleşerek geri dönülemez bir süreci başlatır. Olayın üzerinden uzun yıllar geçmesine rağmen, üzerinin örtüldüğü sanılan bu günah, esrarengiz bir ölümün ardından yeniden gün yüzüne çıkar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "3.2"
-    },
-    {
-      "id": "tt32321803",
-      "type": "movie",
-      "name": "Çıkış Yolu",
-      "poster": "https://image.tmdb.org/t/p/w500/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg",
-      "description": "Bir gece kulübü sahibi, tehlikeli geçmişini arkasında bırakıp kız arkadaşıyla birlikte emekli olmanın eşiğindedir. Maskeli silahlı adamlar tarafından soyulduğunda ve kendisini acımasız kartellerin baskısı altında bulduğunda, mekanı satın almak isteyen gizemli bir yabancı çıkagelir. Tehlike her yanını sararken; kaçışın artık bir seçenek olmayabileceği, aldatmaca, güç ve hayatta kalma mücadelesiyle dolu ölümcül bir ağda yolunu bulmak zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt13357520",
@@ -507,17 +485,6 @@
       "imdbRating": "5.5"
     },
     {
-      "id": "tt29644189",
-      "type": "movie",
-      "name": "Siyah Telefon 2",
-      "poster": "https://image.tmdb.org/t/p/w500/bEqC9b2WjrrC6PjFMPHOmvBY8YK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6zKjoOOb3OZnZuiHtQZn4Kd69Gq.jpg",
-      "description": "Dört yıl önce 13 yaşındaki Finney Shaw, korkunç The Grabber'ı öldürüp onun pençelerinden kurtulan tek kişi oldu. Ama gerçek kötülük ölümü yener ve o siyah telefon yeniden çalmaya başlar. Artık 17 yaşında olan Fin, esaretin travmalarıyla boğuşurken 15 yaşındaki kız kardeşi Gwen, rüyalarında siyah telefondan çağrılar alır ve Alpine Lake kış kampında takip edilen üç çocuğun ürkütücü görüntülerini görür. Gwen, bu gizemi çözmek ve The Grabber'ın intikamını durdurmak için Fin'i kampa gitmeye ikna eder. Karlı bir fırtınada, kardeşler, katilin aileleriyle olan şok edici bağını ortaya çıkarır. Ölümden sonra daha da güçlenen The Grabber ile yüzleşen Fin ve Gwen, hayatta kalmak için her şeylerini ortaya koyar.",
-      "genres": [],
-      "releaseInfo": "2025",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt30988739",
       "type": "movie",
       "name": "Kara Torba Operasyonu",
@@ -529,26 +496,59 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt36331860",
+      "id": "tt32321803",
       "type": "movie",
-      "name": "Sev Beni Sev Beni",
-      "poster": "https://image.tmdb.org/t/p/w500/zBsgk3toZN24XauAgnqng2reNyk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ohUhHOqW8cM59Ay5UjqplLzJbH3.jpg",
-      "description": "Kardeşinin ölümünden sonra yeni bir başlangıç için Milano'ya taşınan June, yeni uluslararası okulundaki kusursuz onur öğrencisi Will'de huzur bulur. Ama Will'in gizli MMA dövüşlerine katılan sorunlu arkadaşı James'le başlayan rekabet, hızla karşı konulmaz bir çekime dönüşür. June güvenli olanla istediğini sandığı her şeyi altüst eden aşk arasında seçim yapmak zorundadır.",
+      "name": "Çıkış Yolu",
+      "poster": "https://image.tmdb.org/t/p/w500/5y3ku1fN3CvuogIUnMszjr9zDRM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg",
+      "description": "Bir gece kulübü sahibi, tehlikeli geçmişini arkasında bırakıp kız arkadaşıyla birlikte emekli olmanın eşiğindedir. Maskeli silahlı adamlar tarafından soyulduğunda ve kendisini acımasız kartellerin baskısı altında bulduğunda, mekanı satın almak isteyen gizemli bir yabancı çıkagelir. Tehlike her yanını sararken; kaçışın artık bir seçenek olmayabileceği, aldatmaca, güç ve hayatta kalma mücadelesiyle dolu ölümcül bir ağda yolunu bulmak zorundadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt34434461",
+      "type": "movie",
+      "name": "Yavaşça Söyle",
+      "poster": "https://image.tmdb.org/t/p/w500/o4nrmtgBSwISUIA14ZvAkzwO2Li.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/rtv6da2U8poERiAZSAbCOePXzql.jpg",
+      "description": "Kamila her şeyi kontrol altında tutar: dersleri, sosyal hayatı, imajı... Yedi yıl aradan sonra komşuları Di Bianco kardeşlerin beklenmedik dönüşü hariç her şeyi. Thiago ilk öpüştüğü kişiydi ve Taylor en iyi arkadaşıydı, ama şimdi onların dönüşü Kami'nin dünyasını alt üst edecektir. Üçü, onları birbirine bağlayan geçmişi aşabilecek mi? Yoksa her şey bir kez daha paramparça mı olacak?",
+      "genres": [],
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt37543981",
+      "type": "movie",
+      "name": "Il ministero dell’amore",
+      "poster": "https://image.tmdb.org/t/p/w500/2rd3z10lWBtuyNQfvgprdKMdiz9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AgoQV31gcHH7GSzCag8OHU6arP4.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.1"
     },
     {
-      "id": "tt43617372",
+      "id": "tt26678938",
       "type": "movie",
-      "name": "Sen+Ben - Dünyaya Karşı",
-      "poster": "https://image.tmdb.org/t/p/w500/oE2e64SPmGCpQzWruqeeOIV5Ijb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nkEhDomjmPHJSA4Tx8pxv0NlKEy.jpg",
-      "description": "İyi bir aileden gelen genç bir kadın olan Alma Lancaster, hukuk okuduğunu sanan ebeveynlerinden habersiz, film çekme hayalini gerçekleştirmek için kendine bir yıl vermiştir. Pek kimseyle bağı olmayan genç bir adam olan Vadim Arcadi ile çalışmak zorunda kaldığında, aralarında bir çekim kıvılcımlanır. Ama onları ayırmaya ve her şeyi ortaya çıkarmaya kararlı görünmez bir tehdit pusuda beklemektedir.",
+      "name": "Ölümcül Zarafet",
+      "poster": "https://image.tmdb.org/t/p/w500/wptTO3soBlISGDoMydMa0AgwzdM.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/z3bzhmC0CPikWeerUkLO73YvGrC.jpg",
+      "description": "Aksiyon dolu bu gerilim filminde beş balerin, dans yarışmasına giderken ıssız bir ormanda mahsur kalıp Devora Kasimer'in işlettiği, yol üzerinde bulunan tekinsiz bir otele sığınır ve hayatta kalmak için eğitimlerini silaha dönüştürmek zorunda kalır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.5"
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt36958376",
+      "type": "movie",
+      "name": "Senin Hatan: Londra",
+      "poster": "https://image.tmdb.org/t/p/w500/iBav680sIufAk0bUN6voI6gLTAg.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/wQOhbCP6H8bO5ddlXDZT207orew.jpg",
+      "description": "Nick ve Noah, aşklarının en büyük sınavıyla karşı karşıya: Noah, Oxford Üniversitesi'ndeki yeni hayatına adım atarken Nick, Londra'da kalıp babasının şirketinde çalışmak zorundadır. Mesafe ve artan baskılarla kuşatılan ikili; kıskançlık, hırs ve onları ayırmaya kararlı güçler karşısında ilişkilerinin her şeye rağmen ayakta kalabileceğini kanıtlamak için her riski göze almak zorundadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.4"
     }
   ]
 }

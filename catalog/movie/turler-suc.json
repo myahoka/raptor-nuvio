@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "description": "Retro fütüristik şehir Metropia'da özel dedektif Raymond Gunn, kendini uzaylılar, cinayet ve Venus Nova adlı bir multimedya yıldızıyla ilgili bir vakanın içinde bulur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Başkaları Adına",
@@ -12,15 +23,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt18270542",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "description": "Retro fütüristik şehir Metropia'da özel dedektif Raymond Gunn, kendini uzaylılar, cinayet ve Venus Nova adlı bir multimedya yıldızıyla ilgili bir vakanın içinde bulur.",
+      "name": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.9"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt34385689",
@@ -45,6 +56,17 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt34515768",
+      "type": "movie",
+      "name": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt35866986",
       "type": "movie",
       "name": "Bir Banka Nasıl Soyulur",
@@ -54,17 +76,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt34515768",
-      "type": "movie",
-      "name": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "poster": "https://image.tmdb.org/t/p/w500/wFySuPy8CsFNWOkpv9EhUeXGQKI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
     },
     {
       "id": "tt33311069",
@@ -78,15 +89,15 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt35856037",
+      "id": "tt39390497",
       "type": "movie",
-      "name": "Anneniz Anneniz Anneniz",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
+      "name": "El Chapo ile Yüz Yüze",
+      "poster": "https://image.tmdb.org/t/p/w500/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+      "description": "Vardiyasının son saatlerindeki iki Meksikalı polis memurunun, rutin bir trafik kontrolünde durdurdukları kişinin dünyaca ünlü kartel lideri Joaquín “El Chapo” Guzmán olduğunu fark etmesiyle kontrolden çıkan gerilim dolu hayatta kalma mücadelesini anlatır",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "8.7"
     },
     {
       "id": "tt34206385",
@@ -100,17 +111,6 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt39390497",
-      "type": "movie",
-      "name": "El Chapo ile Yüz Yüze",
-      "poster": "https://image.tmdb.org/t/p/w500/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
-      "description": "Vardiyasının son saatlerindeki iki Meksikalı polis memurunun, rutin bir trafik kontrolünde durdurdukları kişinin dünyaca ünlü kartel lideri Joaquín “El Chapo” Guzmán olduğunu fark etmesiyle kontrolden çıkan gerilim dolu hayatta kalma mücadelesini anlatır",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt39370926",
       "type": "movie",
       "name": "Asla Teslim Olma",
@@ -120,6 +120,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Anneniz Anneniz Anneniz",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt15799564",
@@ -153,6 +164,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "दृश्यम: आखिरी हिस्सा",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt33296751",
@@ -199,28 +221,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt33046197",
-      "type": "movie",
-      "name": "Yıkım Ekibi",
-      "poster": "https://image.tmdb.org/t/p/w500/qDg6i7uqiq6K3PNHlVQz0MmZSX.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
-      "description": "Küs olan üvey kardeşler Jonny ve James, babalarının gizemli ölümünün ardından yeniden bir araya gelir. Gerçeği ararken, saklanan sırlar ailelerini parçalamakla tehdit eden bir komployu ortaya çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt32642706",
-      "type": "movie",
-      "name": "The Rip",
-      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
-      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt38775487",
       "type": "movie",
       "name": "空枪",
@@ -230,6 +230,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt33046197",
+      "type": "movie",
+      "name": "Yıkım Ekibi",
+      "poster": "https://image.tmdb.org/t/p/w500/qDg6i7uqiq6K3PNHlVQz0MmZSX.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
+      "description": "Küs olan üvey kardeşler Jonny ve James, babalarının gizemli ölümünün ardından yeniden bir araya gelir. Gerçeği ararken, saklanan sırlar ailelerini parçalamakla tehdit eden bir komployu ortaya çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt35309713",
@@ -243,15 +254,15 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt27050858",
+      "id": "tt32642706",
       "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "",
+      "name": "The Rip",
+      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt36948232",
@@ -265,17 +276,6 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt14129116",
-      "type": "movie",
-      "name": "Cinayet Kitabı",
-      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt27530512",
       "type": "movie",
       "name": "Toxic",
@@ -285,6 +285,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt14129116",
+      "type": "movie",
+      "name": "Cinayet Kitabı",
+      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt31050594",
@@ -309,15 +320,15 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt34379051",
+      "id": "tt39139925",
       "type": "movie",
-      "name": "By Any Means",
-      "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
-      "description": "1960’ların Mississippi ’sinde, genç bir Siyah FBI ajanı, bir dizi acımasız sivil haklar cinayetini soruşturmak için kötü şöhretli bir mafya tetikçisiyle ortak çalışmaya mecbur kalır.",
+      "name": "Dava Adamı: İntikam",
+      "poster": "https://image.tmdb.org/t/p/w500/h1NvXVAUpUXIXfgIbHMrhB22vrF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
+      "description": "\"Dava Adamı\"nın devam filminin daha önce yayınlanmamış bu versiyonunda, kişisel bir trajediyle sarsılan Hamza, Pakistan'ın suç dünyasını yerle bir etme hedefine daha da yaklaşıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.9"
+      "imdbRating": "7.3"
     },
     {
       "id": "tt9219630",
@@ -325,17 +336,6 @@
       "name": "November 1963",
       "poster": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
       "background": "https://image.tmdb.org/t/p/w780/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt27706593",
-      "type": "movie",
-      "name": "The Rivals of Amziah King",
-      "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
@@ -353,26 +353,15 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt31195136",
+      "id": "tt34379051",
       "type": "movie",
-      "name": "Normal",
-      "poster": "https://image.tmdb.org/t/p/w500/cIv0OKYpzqloeNCSOdXQGmimGJd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
-      "description": "Küçük bir kasabada geçici olarak şeriflik yapan bir adamın, yerel bir banka soygununun ardından kasabadaki karanlık gizemleri gün yüzüne çıkarmasını konu alıyor.",
+      "name": "By Any Means",
+      "poster": "https://image.tmdb.org/t/p/w500/85CvGoeXAcSSWy6So2DRD8ItJAN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ibinpckYUdPCp4XDo4UfyUBo5kQ.jpg",
+      "description": "1960’ların Mississippi ’sinde, genç bir Siyah FBI ajanı, bir dizi acımasız sivil haklar cinayetini soruşturmak için kötü şöhretli bir mafya tetikçisiyle ortak çalışmaya mecbur kalır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt39139925",
-      "type": "movie",
-      "name": "Dava Adamı: İntikam",
-      "poster": "https://image.tmdb.org/t/p/w500/h1NvXVAUpUXIXfgIbHMrhB22vrF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
-      "description": "\"Dava Adamı\"nın devam filminin daha önce yayınlanmamış bu versiyonunda, kişisel bir trajediyle sarsılan Hamza, Pakistan'ın suç dünyasını yerle bir etme hedefine daha da yaklaşıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt31049299",
@@ -381,6 +370,17 @@
       "poster": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
       "background": "https://image.tmdb.org/t/p/w780/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
       "description": "Los Angeles belediye başkanlığı adayı ve eşi, oğulları kaçırılınca fidye parasını toplamak için mücadele ederken hayatlarını altüst edebilecek kararlar almak zorunda kalır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt4357198",
+      "type": "movie",
+      "name": "Nasıl Katil Olunur?",
+      "poster": "https://image.tmdb.org/t/p/w500/fVPAYiz0hxHMMKE06ffrRpP0rPN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
+      "description": "Son derece zengin ailesi tarafından reddedilen Becket Redfellow, yoluna kaç akrabası çıkarsa çıksın, miras hakkını geri almak için her şeyi yapmaya hazır.",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.8"
@@ -397,15 +397,26 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt4357198",
+      "id": "tt27706593",
       "type": "movie",
-      "name": "Nasıl Katil Olunur?",
-      "poster": "https://image.tmdb.org/t/p/w500/fVPAYiz0hxHMMKE06ffrRpP0rPN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
-      "description": "Son derece zengin ailesi tarafından reddedilen Becket Redfellow, yoluna kaç akrabası çıkarsa çıksın, miras hakkını geri almak için her şeyi yapmaya hazır.",
+      "name": "The Rivals of Amziah King",
+      "poster": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt31195136",
+      "type": "movie",
+      "name": "Normal",
+      "poster": "https://image.tmdb.org/t/p/w500/cIv0OKYpzqloeNCSOdXQGmimGJd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1YU6Hy3x7fUh7dfOzSfjifTp20g.jpg",
+      "description": "Küçük bir kasabada geçici olarak şeriflik yapan bir adamın, yerel bir banka soygununun ardından kasabadaki karanlık gizemleri gün yüzüne çıkarmasını konu alıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt6933238",
@@ -417,39 +428,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.5"
-    },
-    {
-      "id": "tt11561116",
-      "type": "movie",
-      "name": "Fısıltı Adam",
-      "poster": "https://image.tmdb.org/t/p/w500/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
-      "description": "Oğlu ortadan kaybolan dul bir adam, olayla bağlantılı bir seri katili yıllar önce yakalamış olan emekli dedektif babasından yardım ister.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt8820258",
-      "type": "movie",
-      "name": "Süper Polisler 3",
-      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt30827810",
-      "type": "movie",
-      "name": "I Love Boosters",
-      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
-      "description": "Bir grup hırsız, acımasız bir moda tutkununun mağazalarından ürün çalıp daha düşük fiyata yeniden satarak bunu \"moda öncüsü hayırseverlik\" olarak adlandırıyorlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
     },
     {
       "id": "tt2012616",
@@ -474,37 +452,15 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt32321285",
+      "id": "tt11561116",
       "type": "movie",
-      "name": "Josephine",
-      "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-      "description": "",
+      "name": "Fısıltı Adam",
+      "poster": "https://image.tmdb.org/t/p/w500/6UqflU8Qqkz7Dq4swJPqs0ZJjY4.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+      "description": "Oğlu ortadan kaybolan dul bir adam, olayla bağlantılı bir seri katili yıllar önce yakalamış olan emekli dedektif babasından yardım ister.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt32278481",
-      "type": "movie",
-      "name": "Enola Holmes 3",
-      "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
-      "description": "Macera, dünyaevine girmeyi planlayan dedektif Enola'nın peşini Malta'da da bırakmaz. Sherlock ortadan kaybolunca Enola kendini tehlikeli bir vakanın ortasında bulur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt38793125",
-      "type": "movie",
-      "name": "Çarpışma Anı",
-      "poster": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-      "description": "Ekonomik krizin ortasında gelişen bu hikâyede bir grup soyguncu, Madrid'deki bir bankaya baskın yaptığında öngörülemeyen bir dizi olayı tetikler. İlk başta sıradan bir soygun gibi görünen bu girişim, dehşet verici bir aldatma ve hayatta kalma oyununa dönüşür. Her kararın bir önemi, her hareketin ise gizli bir anlamı vardır ve herkes yalnızca hapse düşmekten değil, başka şeylerden de kaçınmaya çalışmaktadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt43515101",
@@ -518,26 +474,59 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt36415524",
+      "id": "tt8820258",
       "type": "movie",
-      "name": "The Gentleman Thief",
-      "poster": "https://image.tmdb.org/t/p/w500/oMutDMODnbCZf46w0dK4wncQmDB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
+      "name": "Süper Polisler 3",
+      "poster": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.1"
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt39631280",
+      "id": "tt32321285",
       "type": "movie",
-      "name": "Acayip Bir Gece",
-      "poster": "https://image.tmdb.org/t/p/w500/bXHGqsnzuAwr2ST24OY1WV3TGCu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
-      "description": "Yaralı bir kadına ister istemez merhamet eden bir polis, üst düzey bir komployu açığa çıkarır ve tek gecelik ölümcül bir oyunun içine sürüklenir",
+      "name": "Josephine",
+      "poster": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.0"
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt38793125",
+      "type": "movie",
+      "name": "Çarpışma Anı",
+      "poster": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+      "description": "Ekonomik krizin ortasında gelişen bu hikâyede bir grup soyguncu, Madrid'deki bir bankaya baskın yaptığında öngörülemeyen bir dizi olayı tetikler. İlk başta sıradan bir soygun gibi görünen bu girişim, dehşet verici bir aldatma ve hayatta kalma oyununa dönüşür. Her kararın bir önemi, her hareketin ise gizli bir anlamı vardır ve herkes yalnızca hapse düşmekten değil, başka şeylerden de kaçınmaya çalışmaktadır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt32278481",
+      "type": "movie",
+      "name": "Enola Holmes 3",
+      "poster": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+      "description": "Macera, dünyaevine girmeyi planlayan dedektif Enola'nın peşini Malta'da da bırakmaz. Sherlock ortadan kaybolunca Enola kendini tehlikeli bir vakanın ortasında bulur.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "poster": "https://image.tmdb.org/t/p/w500/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
+      "description": "Bir grup hırsız, acımasız bir moda tutkununun mağazalarından ürün çalıp daha düşük fiyata yeniden satarak bunu \"moda öncüsü hayırseverlik\" olarak adlandırıyorlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt34339725",
@@ -549,6 +538,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt39631280",
+      "type": "movie",
+      "name": "Acayip Bir Gece",
+      "poster": "https://image.tmdb.org/t/p/w500/bXHGqsnzuAwr2ST24OY1WV3TGCu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
+      "description": "Yaralı bir kadına ister istemez merhamet eden bir polis, üst düzey bir komployu açığa çıkarır ve tek gecelik ölümcül bir oyunun içine sürüklenir",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.0"
     }
   ]
 }

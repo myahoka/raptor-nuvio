@@ -45,39 +45,6 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt39308381",
-      "type": "movie",
-      "name": "Disneyland Handcrafted",
-      "poster": "https://image.tmdb.org/t/p/w500/81szv19zvs5fGqXtWau6tXzfC4T.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/lUUzdpdlQiYno9rFrQ4EJOACQy5.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt39389429",
-      "type": "movie",
-      "name": "Hannah Montana 20th Anniversary Special",
-      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w9NnNrq1aOu9hXhhUyMhQMts1oM.jpg",
-      "description": "Miley Cyrus, bir nesli tanımlayan ve popüler kültür fenomeni hâline gelen ikonik dizi Hannah Montana'nın 20. yıl dönümünü kutlamak için eve dönüyor. Miley Cyrus, Alex Cooper'ın sunduğu özel ve detaylı bir röportajda en unutulmaz anlarını tekrar ele alır. İzleyiciler ayrıca Miley'nin arşiv koleksiyonundan parçaları, tanıdık yüzleri, sürpriz konukları ve Miley Cyrus'ın özel müzik performansını izleme fırsatı bulacaktır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt39150234",
-      "type": "movie",
-      "name": "The History of Concrete",
-      "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8UN41ApS1BxhGLdU36IVfpQ6a4l.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
       "id": "tt39316472",
       "type": "movie",
       "name": "Jackass: Sonuncusu ve En İyisi",
@@ -100,11 +67,44 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt39389429",
+      "type": "movie",
+      "name": "Hannah Montana 20th Anniversary Special",
+      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w9NnNrq1aOu9hXhhUyMhQMts1oM.jpg",
+      "description": "Miley Cyrus, bir nesli tanımlayan ve popüler kültür fenomeni hâline gelen ikonik dizi Hannah Montana'nın 20. yıl dönümünü kutlamak için eve dönüyor. Miley Cyrus, Alex Cooper'ın sunduğu özel ve detaylı bir röportajda en unutulmaz anlarını tekrar ele alır. İzleyiciler ayrıca Miley'nin arşiv koleksiyonundan parçaları, tanıdık yüzleri, sürpriz konukları ve Miley Cyrus'ın özel müzik performansını izleme fırsatı bulacaktır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt39308381",
+      "type": "movie",
+      "name": "Disneyland Handcrafted",
+      "poster": "https://image.tmdb.org/t/p/w500/81szv19zvs5fGqXtWau6tXzfC4T.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/lUUzdpdlQiYno9rFrQ4EJOACQy5.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt27041231",
       "type": "movie",
       "name": "Musk",
       "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
       "background": "https://image.tmdb.org/t/p/w780/1CfHIKczBiAauSRBiNQ90bjLsCM.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt39150234",
+      "type": "movie",
+      "name": "The History of Concrete",
+      "poster": "https://image.tmdb.org/t/p/w500/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8UN41ApS1BxhGLdU36IVfpQ6a4l.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
@@ -144,17 +144,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt43682722",
-      "type": "movie",
-      "name": "14. Madde",
-      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
-      "description": "Oscar adayı Ava DuVernay imzalı bu çarpıcı belgesel, 14. Ek Madde'nin prensiplerini incelerken şu soruyu soruyor: Bu ülkeye ait olanlar kim?",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.9"
-    },
-    {
       "id": "tt39150120",
       "type": "movie",
       "name": "The AI Doc: Or How I Became an Apocaloptimist",
@@ -166,92 +155,15 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt32889884",
+      "id": "tt43682722",
       "type": "movie",
-      "name": "Serbest Düşüş: Boeing İçin Hesap Günü",
-      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
-      "description": "Bu belgeselde muhbirler, endişe verici ifadelerinde Boeing'in kemer sıkma ve örtbas etme kültürünün ölümle sonuçlanan uçuş güvenliği ihmallerine neden olduğunu iddia ediyor.",
+      "name": "14. Madde",
+      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "description": "Oscar adayı Ava DuVernay imzalı bu çarpıcı belgesel, 14. Ek Madde'nin prensiplerini incelerken şu soruyu soruyor: Bu ülkeye ait olanlar kim?",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt36971084",
-      "type": "movie",
-      "name": "The Rise of the Red Hot Chili Peppers: Our Brother, Hillel",
-      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt43676563",
-      "type": "movie",
-      "name": "NOVAK DJOKOVIC: KIŞ KURDU",
-      "poster": "https://image.tmdb.org/t/p/w500/aCx20VHCmrmbjbWU0LNXk7iFFyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1upwdMUTDkEI5vm22d4D09cFWkU.jpg",
-      "description": "Olimpiyat altını dâhil teniste kazanılmadık başarı bırakmadı. Peki Novak Djokovic neden hâlâ kortlarda? KIŞ KURDU, 2025'te Avustralya Açık'a geri dönen tüm zamanların en iyi tenisçisine odaklanırken kanıtlayacak hiçbir şeyi kalmadığında bile sönmeyen o ateşini, hazırlık sürecini ve saplantısını ekrana taşıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt39018643",
-      "type": "movie",
-      "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
-      "poster": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt39792948",
-      "type": "movie",
-      "name": "Louis Theroux: Erkürenin Merkezine Yolculuk",
-      "poster": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/cmpiLnDIdxQNFZLZZFRj1rSo7fW.jpg",
-      "description": "Ünlü belgeselci, giderek büyüyen erkek egemenliği ağını ve bu yapının tartışmalı fenomenlerini, kaynağından aldığı bilgiler ve eşine az rastlanır bir gerçekçilikle ortaya koyuyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt50819963",
-      "type": "movie",
-      "name": "Bankacının Dul Eşini Kim Öldürdü?",
-      "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
-      "description": "Bu belgesel, bir cinayetin nasıl multimilyoner bir İspanyol ailenin mükemmel görünen imajını yıkıp temelindeki rekabetleri ifşa ettiğini araştırıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt33510831",
-      "type": "movie",
-      "name": "Band of Brothers: Legacy",
-      "poster": "https://image.tmdb.org/t/p/w500/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mMLVXM8UOKSxVSxnXcmuBPMiHsC.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt39314348",
-      "type": "movie",
-      "name": "David Attenborough: Bir Goril Hikâyesi",
-      "poster": "https://image.tmdb.org/t/p/w500/9c0yi0NOLtgSDtaLqGOc6YLrUaV.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/r80zWzxQn5pMAPgDHd4CiKIGOyU.jpg",
-      "description": "Deneyimli doğa bilimci Sir David Attenborough, olağanüstü bir goril grubunun hikâyesini 70'lerde onlarla ilk karşılaşmasından günümüze kadar uzanarak anlatıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
+      "imdbRating": "5.9"
     },
     {
       "id": "tt48434154",
@@ -265,15 +177,15 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt40792117",
+      "id": "tt41593493",
       "type": "movie",
-      "name": "Kaza mı Cinayet mi?",
-      "poster": "https://image.tmdb.org/t/p/w500/8T1aEwLiHb97iyGTrwCNF622QxE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2iqLoDsatVBwAvHTEzI71p3qBe9.jpg",
-      "description": "Genç bir kız, arabasıyla bir binaya çarpınca sevgilisi ile onun arkadaşı ölür. Bu belgesel, trajik bir kaza gibi görünen bu olayın bir cinayet soruşturmasına dönüşmesini anlatıyor.",
+      "name": "Avedon",
+      "poster": "https://image.tmdb.org/t/p/w500/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.8"
+      "imdbRating": "6.5"
     },
     {
       "id": "tt39162904",
@@ -287,15 +199,81 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt33565722",
+      "id": "tt39314348",
       "type": "movie",
-      "name": "Annelik Özlemi",
-      "poster": "https://image.tmdb.org/t/p/w500/gCMAe9HBkqs67bJLeBV5q6cUqyZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
-      "description": "Bu şoke edici belgeselde, ailevi ve toplumsal beklentilerin baskısı altında bebek sahibi olmak için çabalayan bir kadın hamilelik numarası yapar ve bir suça karışır.",
+      "name": "David Attenborough: Bir Goril Hikâyesi",
+      "poster": "https://image.tmdb.org/t/p/w500/9c0yi0NOLtgSDtaLqGOc6YLrUaV.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/r80zWzxQn5pMAPgDHd4CiKIGOyU.jpg",
+      "description": "Deneyimli doğa bilimci Sir David Attenborough, olağanüstü bir goril grubunun hikâyesini 70'lerde onlarla ilk karşılaşmasından günümüze kadar uzanarak anlatıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.7"
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt39018643",
+      "type": "movie",
+      "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D)",
+      "poster": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vTk6KQRLomlkMG5xqQIrzvyQB8z.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt36971084",
+      "type": "movie",
+      "name": "The Rise of the Red Hot Chili Peppers: Our Brother, Hillel",
+      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt39792948",
+      "type": "movie",
+      "name": "Louis Theroux: Erkürenin Merkezine Yolculuk",
+      "poster": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/cmpiLnDIdxQNFZLZZFRj1rSo7fW.jpg",
+      "description": "Ünlü belgeselci, giderek büyüyen erkek egemenliği ağını ve bu yapının tartışmalı fenomenlerini, kaynağından aldığı bilgiler ve eşine az rastlanır bir gerçekçilikle ortaya koyuyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32889884",
+      "type": "movie",
+      "name": "Serbest Düşüş: Boeing İçin Hesap Günü",
+      "poster": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dYOH6BTxKmf1LTnQPZR3XxRvLrc.jpg",
+      "description": "Bu belgeselde muhbirler, endişe verici ifadelerinde Boeing'in kemer sıkma ve örtbas etme kültürünün ölümle sonuçlanan uçuş güvenliği ihmallerine neden olduğunu iddia ediyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt33510831",
+      "type": "movie",
+      "name": "Band of Brothers: Legacy",
+      "poster": "https://image.tmdb.org/t/p/w500/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/mMLVXM8UOKSxVSxnXcmuBPMiHsC.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt43676563",
+      "type": "movie",
+      "name": "NOVAK DJOKOVIC: KIŞ KURDU",
+      "poster": "https://image.tmdb.org/t/p/w500/aCx20VHCmrmbjbWU0LNXk7iFFyP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1upwdMUTDkEI5vm22d4D09cFWkU.jpg",
+      "description": "Olimpiyat altını dâhil teniste kazanılmadık başarı bırakmadı. Peki Novak Djokovic neden hâlâ kortlarda? KIŞ KURDU, 2025'te Avustralya Açık'a geri dönen tüm zamanların en iyi tenisçisine odaklanırken kanıtlayacak hiçbir şeyi kalmadığında bile sönmeyen o ateşini, hazırlık sürecini ve saplantısını ekrana taşıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt39149951",
@@ -320,15 +298,26 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt47597255",
+      "id": "tt35003538",
       "type": "movie",
-      "name": "Rob Lowe: Sıra Dışı Bir Kariyer",
-      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
-      "description": "Hollywood'un kalıcı yıldızlarından biri olmayı nasıl başardığını ele alan bu belgeselde Rob Lowe uzun yıllara yayılan şöhretini, önüne çıkan engelleri ve ikinci şansları anlatıyor.",
+      "name": "EPiC: Elvis Presley Konserde",
+      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
+      "description": "Uzmanlar, eleştirmenler ve diğer paydaşlarla yapılan güncel röportajlardan arındırılmış olan film, ünlü sanatçının Las Vegas'taki konser serisinin başlangıcında çekilmiş, yakın zamanda keşfedilen arşiv görüntüleriyle ilerliyor. Başlangıçta otelde birkaç hafta sürmesi planlanan 1969 tarihli konser serisi, şaşırtıcı derecede karlı olmuş ve yedi yıldan fazla sürmüştür. Bir müzikseverin coşkusu ve hassasiyetiyle ustaca derlenmiş olan bu belgesel, Presley'nin neşeli, çalışkan, hatta şapşal olduğu provalar ile güçlü ve görkemli performanslardan aceleci performanslara kadar değişen canlı performanslar arasında ustaca geçiş yapıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.2"
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt50819963",
+      "type": "movie",
+      "name": "Bankacının Dul Eşini Kim Öldürdü?",
+      "poster": "https://image.tmdb.org/t/p/w500/9n7qh21FnsS2mO7dIIHK61Q6vxy.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/iTlVguXADSNReHMrvHuYPXI03Pb.jpg",
+      "description": "Bu belgesel, bir cinayetin nasıl multimilyoner bir İspanyol ailenin mükemmel görünen imajını yıkıp temelindeki rekabetleri ifşa ettiğini araştırıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt43683795",
@@ -342,15 +331,15 @@
       "imdbRating": "5.6"
     },
     {
-      "id": "tt42863533",
+      "id": "tt40792117",
       "type": "movie",
-      "name": "Annelik İçgüdüsü",
-      "poster": "https://image.tmdb.org/t/p/w500/aLpofCe8apcOLszbrQ5cHylj6GZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg",
-      "description": "Polis, yeni doğum yaptığını söyleyen bir kadını durdurur; ama ne bebek ne üzerindeki kan kadına aittir. Bu gerçek suç belgeselinde sapkın yalanlar açığa çıkıyor.",
+      "name": "Kaza mı Cinayet mi?",
+      "poster": "https://image.tmdb.org/t/p/w500/8T1aEwLiHb97iyGTrwCNF622QxE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2iqLoDsatVBwAvHTEzI71p3qBe9.jpg",
+      "description": "Genç bir kız, arabasıyla bir binaya çarpınca sevgilisi ile onun arkadaşı ölür. Bu belgesel, trajik bir kaza gibi görünen bu olayın bir cinayet soruşturmasına dönüşmesini anlatıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
+      "imdbRating": "6.8"
     },
     {
       "id": "tt35919514",
@@ -364,15 +353,15 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt41593493",
+      "id": "tt42863533",
       "type": "movie",
-      "name": "Avedon",
-      "poster": "https://image.tmdb.org/t/p/w500/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
-      "description": "",
+      "name": "Annelik İçgüdüsü",
+      "poster": "https://image.tmdb.org/t/p/w500/aLpofCe8apcOLszbrQ5cHylj6GZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg",
+      "description": "Polis, yeni doğum yaptığını söyleyen bir kadını durdurur; ama ne bebek ne üzerindeki kan kadına aittir. Bu gerçek suç belgeselinde sapkın yalanlar açığa çıkıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.5"
+      "imdbRating": "7.2"
     },
     {
       "id": "tt35291758",
@@ -386,50 +375,6 @@
       "imdbRating": "3.4"
     },
     {
-      "id": "tt35003538",
-      "type": "movie",
-      "name": "EPiC: Elvis Presley Konserde",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "description": "Uzmanlar, eleştirmenler ve diğer paydaşlarla yapılan güncel röportajlardan arındırılmış olan film, ünlü sanatçının Las Vegas'taki konser serisinin başlangıcında çekilmiş, yakın zamanda keşfedilen arşiv görüntüleriyle ilerliyor. Başlangıçta otelde birkaç hafta sürmesi planlanan 1969 tarihli konser serisi, şaşırtıcı derecede karlı olmuş ve yedi yıldan fazla sürmüştür. Bir müzikseverin coşkusu ve hassasiyetiyle ustaca derlenmiş olan bu belgesel, Presley'nin neşeli, çalışkan, hatta şapşal olduğu provalar ile güçlü ve görkemli performanslardan aceleci performanslara kadar değişen canlı performanslar arasında ustaca geçiş yapıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt50817930",
-      "type": "movie",
-      "name": "Suzane von Richthofen: Akılalmaz Bir İhanet",
-      "poster": "https://image.tmdb.org/t/p/w500/rlgUsa37CtX3zHuwXtfGOnHoRkj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4gPxmumqXNcNXTLxbGqqPWR3aCC.jpg",
-      "description": "Suzane von Richthofen, Brezilya'yı sarsan suçların üzerinden yıllar geçtikten sonra anne ve babasının öldürülmesi ve sonrasında yaşananları özel röportajlarla aktarıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.2"
-    },
-    {
-      "id": "tt46000907",
-      "type": "movie",
-      "name": "Rammstein: Live in Mexico City",
-      "poster": "https://image.tmdb.org/t/p/w500/n1j1JrEFcIn4RUh8RmA8Ihj1NXN.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3lmCHJoL2qtohUPEZLC5PdwA558.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.4"
-    },
-    {
-      "id": "tt49241977",
-      "type": "movie",
-      "name": "Bertie Gregory Kurtlarla Yüz Yüze",
-      "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
-      "description": "Bertie, en zorlu görevinde Kanada'nın ıssız doğasında: Bir kurt sürüsünün en tehlikeli avları olan sığınlarla mücadelesini görüntülemek. Bu benzersiz davranış sadece çetin kış şartlarında çekilebiliyor. Ancak Bertie için bu görev kişisel; yakından tanıdığı bu sürünün hayatta kalabilmesi için bu kış hayati önem taşıyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt36163614",
       "type": "movie",
       "name": "Iron Maiden: Burning Ambition",
@@ -439,83 +384,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.6"
-    },
-    {
-      "id": "tt41777258",
-      "type": "movie",
-      "name": "Perde Arkası - Birleşik Krallık: Jamie Vardy",
-      "poster": "https://image.tmdb.org/t/p/w500/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/weFG1yMIwVsjGr5YfdpltxpBh09.jpg",
-      "description": "Yarı zamanlı futbolcuyken Premier Lig efsanesine dönüşen Jamie Vardy'nin eşi benzeri görülmemiş yolculuğunun ve tüm zorluklara rağmen zirveye yükselişinin öyküsüne tanık olun.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt41801280",
-      "type": "movie",
-      "name": "Perde Arkası - Birleşik Krallık: Liverpool'un İstanbul Mucizesi",
-      "poster": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
-      "description": "Liverpool, 2005 Şampiyonlar Ligi finalinin devre arasına 3-0 yenik girmişti. Sonrasında yaşananlar ise oyuncuların bu belgeselde söylediği gibi, futbol tarihine geçti.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt43442522",
-      "type": "movie",
-      "name": "LINKIN PARK: UNSHATTER",
-      "poster": "https://image.tmdb.org/t/p/w500/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uL1HCc4wmcFcSr1zS3kXX3CNUeE.jpg",
-      "description": "Vokalistleri Chester Bennington'ın vefatının ardından yedi yıllık bir sessizliğe bürünen Linkin Park, kadroya katılan yeni üyelerle birlikte yeniden toparlanma sürecine girer. 2022'deki ilk stüdyo denemelerinden From Zero albümünün çıkışına ve dünya turnesine uzanan bu yolculuk; nadir arşiv kayıtları ve samimi röportajlar eşliğinde, grubun dağılmanın eşiğinden dönerek sıfırdan başlama mücadelesini gözler önüne serer.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "9.1"
-    },
-    {
-      "id": "tt43619305",
-      "type": "movie",
-      "name": "Toksik Bir Aşk Hikâyesi",
-      "poster": "https://image.tmdb.org/t/p/w500/9hxgu7n2CdjkXDkoswzz2Mx2QA8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg",
-      "description": "Bu gerçek suç belgeselinde bir dizi tehdit e-postası; yeni evli bir ABD mareşali ve eski kız arkadaşının dâhil olduğu bir intikam planına dönüşüyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt48437216",
-      "type": "movie",
-      "name": "Instadocs: AI Gone Wild",
-      "poster": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/9EfbnudTOAoiPVOEWL0vwhdbdBq.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt43595399",
-      "type": "movie",
-      "name": "Costa Concordia Bir Cruise Gemisi Faciası",
-      "poster": "https://image.tmdb.org/t/p/w500/v7QUXg1wLng3t6NSpt1zgdZxsuK.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg",
-      "description": "Bu sürükleyici belgeselde, daha önce hiç görülmemiş görüntüler ve hayatta kalanların anlatımları, 2012 yılında lüks bir gemi yolculuğu sırasında yaşanan kazayı ve ardından gelen felaketi izliyor.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt44568097",
-      "type": "movie",
-      "name": "Korkunç Dul: Ölüm Bizi Ayırana Dek",
-      "poster": "https://image.tmdb.org/t/p/w500/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/kejOti7YfpTr88Y4fWnd3UVDr8e.jpg",
-      "description": "Bu belgeselde bir gazeteci ve bir dedektif, ardında bıraktığı başarısız evlilikleri ve şüpheli ölümleri cazibesiyle gizleyen bir katille ilgili gerçeği ortaya çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt40224397",
@@ -529,26 +397,158 @@
       "imdbRating": "6.8"
     },
     {
-      "id": "tt18298510",
+      "id": "tt49241977",
       "type": "movie",
-      "name": "Immortals",
-      "poster": "https://image.tmdb.org/t/p/w500/3x9OCN2K5G1MeQFsQc6BBfEpQmC.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/hYthWzjd76CUytrA3nxSkKvStt0.jpg",
-      "description": "",
+      "name": "Bertie Gregory Kurtlarla Yüz Yüze",
+      "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/8uRYkZe2pbQ3m0l7pwb52I2dJyB.jpg",
+      "description": "Bertie, en zorlu görevinde Kanada'nın ıssız doğasında: Bir kurt sürüsünün en tehlikeli avları olan sığınlarla mücadelesini görüntülemek. Bu benzersiz davranış sadece çetin kış şartlarında çekilebiliyor. Ancak Bertie için bu görev kişisel; yakından tanıdığı bu sürünün hayatta kalabilmesi için bu kış hayati önem taşıyor.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.0"
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt33474152",
+      "id": "tt33565722",
       "type": "movie",
-      "name": "Earth, Wind & Fire (To Be Celestial vs. That's the Weight of the World)",
-      "poster": "https://image.tmdb.org/t/p/w500/ihpFaQo5wRfzyTlq43qtYqZyvKZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/yvOFECnrXQKTjmHyfdBKvq6Pb12.jpg",
+      "name": "Annelik Özlemi",
+      "poster": "https://image.tmdb.org/t/p/w500/gCMAe9HBkqs67bJLeBV5q6cUqyZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
+      "description": "Bu şoke edici belgeselde, ailevi ve toplumsal beklentilerin baskısı altında bebek sahibi olmak için çabalayan bir kadın hamilelik numarası yapar ve bir suça karışır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt41777258",
+      "type": "movie",
+      "name": "Perde Arkası - Birleşik Krallık: Jamie Vardy",
+      "poster": "https://image.tmdb.org/t/p/w500/d0pODTh6FOwn87iOeXGb7nKOdNT.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/weFG1yMIwVsjGr5YfdpltxpBh09.jpg",
+      "description": "Yarı zamanlı futbolcuyken Premier Lig efsanesine dönüşen Jamie Vardy'nin eşi benzeri görülmemiş yolculuğunun ve tüm zorluklara rağmen zirveye yükselişinin öyküsüne tanık olun.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt46000907",
+      "type": "movie",
+      "name": "Rammstein: Live in Mexico City",
+      "poster": "https://image.tmdb.org/t/p/w500/n1j1JrEFcIn4RUh8RmA8Ihj1NXN.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3lmCHJoL2qtohUPEZLC5PdwA558.jpg",
       "description": "",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "imdbRating": "9.4"
+    },
+    {
+      "id": "tt48437216",
+      "type": "movie",
+      "name": "Instadocs: AI Gone Wild",
+      "poster": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/9EfbnudTOAoiPVOEWL0vwhdbdBq.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt43619305",
+      "type": "movie",
+      "name": "Toksik Bir Aşk Hikâyesi",
+      "poster": "https://image.tmdb.org/t/p/w500/9hxgu7n2CdjkXDkoswzz2Mx2QA8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/c3hLMqh2QqJd7m1ar6rxw9eio35.jpg",
+      "description": "Bu gerçek suç belgeselinde bir dizi tehdit e-postası; yeni evli bir ABD mareşali ve eski kız arkadaşının dâhil olduğu bir intikam planına dönüşüyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt50817930",
+      "type": "movie",
+      "name": "Suzane von Richthofen: Akılalmaz Bir İhanet",
+      "poster": "https://image.tmdb.org/t/p/w500/rlgUsa37CtX3zHuwXtfGOnHoRkj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4gPxmumqXNcNXTLxbGqqPWR3aCC.jpg",
+      "description": "Suzane von Richthofen, Brezilya'yı sarsan suçların üzerinden yıllar geçtikten sonra anne ve babasının öldürülmesi ve sonrasında yaşananları özel röportajlarla aktarıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.2"
+    },
+    {
+      "id": "tt47597255",
+      "type": "movie",
+      "name": "Rob Lowe: Sıra Dışı Bir Kariyer",
+      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "description": "Hollywood'un kalıcı yıldızlarından biri olmayı nasıl başardığını ele alan bu belgeselde Rob Lowe uzun yıllara yayılan şöhretini, önüne çıkan engelleri ve ikinci şansları anlatıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt43595399",
+      "type": "movie",
+      "name": "Costa Concordia Bir Cruise Gemisi Faciası",
+      "poster": "https://image.tmdb.org/t/p/w500/v7QUXg1wLng3t6NSpt1zgdZxsuK.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/n6TYhOl8NYSoIl8q6dI16IZiodB.jpg",
+      "description": "Bu sürükleyici belgeselde, daha önce hiç görülmemiş görüntüler ve hayatta kalanların anlatımları, 2012 yılında lüks bir gemi yolculuğu sırasında yaşanan kazayı ve ardından gelen felaketi izliyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt36733913",
+      "type": "movie",
+      "name": "Everyone Is Lying to You for Money",
+      "poster": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1zfDdIeGYSwLi7j1sL9HgEEL30V.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt44568097",
+      "type": "movie",
+      "name": "Korkunç Dul: Ölüm Bizi Ayırana Dek",
+      "poster": "https://image.tmdb.org/t/p/w500/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/kejOti7YfpTr88Y4fWnd3UVDr8e.jpg",
+      "description": "Bu belgeselde bir gazeteci ve bir dedektif, ardında bıraktığı başarısız evlilikleri ve şüpheli ölümleri cazibesiyle gizleyen bir katille ilgili gerçeği ortaya çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt43442522",
+      "type": "movie",
+      "name": "LINKIN PARK: UNSHATTER",
+      "poster": "https://image.tmdb.org/t/p/w500/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uL1HCc4wmcFcSr1zS3kXX3CNUeE.jpg",
+      "description": "Vokalistleri Chester Bennington'ın vefatının ardından yedi yıllık bir sessizliğe bürünen Linkin Park, kadroya katılan yeni üyelerle birlikte yeniden toparlanma sürecine girer. 2022'deki ilk stüdyo denemelerinden From Zero albümünün çıkışına ve dünya turnesine uzanan bu yolculuk; nadir arşiv kayıtları ve samimi röportajlar eşliğinde, grubun dağılmanın eşiğinden dönerek sıfırdan başlama mücadelesini gözler önüne serer.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.1"
+    },
+    {
+      "id": "tt5072334",
+      "type": "movie",
+      "name": "Trustor Skandalının İç Yüzü",
+      "poster": "https://image.tmdb.org/t/p/w500/bD44tUZTJwVaIz8UdeMvxVaVuaz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gSC6TjQcc1aqqd7bqpUrhNjDsvX.jpg",
+      "description": "90'larda İsveç'te bir yatırım firmasının yasa dışı satın alımıyla çığ gibi büyüyen finans skandalı ve bunu ifşa eden kişiler, olayın kilit isimleri tarafından yeniden ele alınıyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt39216314",
+      "type": "movie",
+      "name": "Stray Kids: The dominATE Deneyimi",
+      "poster": "https://image.tmdb.org/t/p/w500/8pi8IZ2lqJB0k0XKgh2b89OYqYd.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/sEcWQzk7uTBNMrWnMGD6hfDmrEo.jpg",
+      "description": "Güney Koreli müzik grubu Stray Kids’in dominATE adlı dünya turnesi kapsamındaki konser performanslarını odağına alan yapım, sahne arkası görüntüleri ve grup üyeleriyle yapılan röportajları bir araya getiriyor.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "9.2"
     }
   ]
 }

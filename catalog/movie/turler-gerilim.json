@@ -12,17 +12,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "Cliff Booth'un Başına Gelen Diğer Talihsizlikler",
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "description": "Bir Zamanlar... Hollywood'da yaşanan olayların sekiz yıl ardından Cliff Booth, çehresi değişen Los Angeles'a geri dönüyor. Artık Hollywood stüdyo sisteminin perde arkasında \"sorun çözücü\" olarak çalışan Cliff, kendini sadakat ve hayatta kalmaya dair bildiği her şeyi sınayacak; sırlar, suçlar ve ihanetlerle örülü tehlikeli bir ağın ortasında bulur.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
@@ -43,17 +32,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Kağıttan Kaplan",
-      "poster": "https://image.tmdb.org/t/p/w500/gesJ73HGECrZ676cUI58kUClsuP.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "description": "1986 yılında New York’un Queens bölgesinde yaşayan Irwin Pearl, ailesine daha iyi bir gelecek sunma hayali kurarken ağabeyi Gary’nin önerdiği kazançlı bir iş fırsatına dahil olur. Ancak kardeşlerin Rus mafyasıyla ortaklık kurması, başlangıçta umut vadeden planı kısa sürede tehlikeli bir sürece dönüştürür. Yaşanan bir hata mafyanın dikkatini ailenin üzerine çekerken, giderek artan tehdit ve şiddet iki kardeş arasındaki güveni de sarsmaya başlar. Hayalini kurdukları fırsat, hem ailelerini hem de aralarındaki bağı sınayan bir mücadeleye dönüşür.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
     },
     {
       "id": "tt38686316",
@@ -78,6 +56,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Kağıttan Kaplan",
+      "poster": "https://image.tmdb.org/t/p/w500/gesJ73HGECrZ676cUI58kUClsuP.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "description": "1986 yılında New York’un Queens bölgesinde yaşayan Irwin Pearl, ailesine daha iyi bir gelecek sunma hayali kurarken ağabeyi Gary’nin önerdiği kazançlı bir iş fırsatına dahil olur. Ancak kardeşlerin Rus mafyasıyla ortaklık kurması, başlangıçta umut vadeden planı kısa sürede tehlikeli bir sürece dönüştürür. Yaşanan bir hata mafyanın dikkatini ailenin üzerine çekerken, giderek artan tehdit ve şiddet iki kardeş arasındaki güveni de sarsmaya başlar. Hayalini kurdukları fırsat, hem ailelerini hem de aralarındaki bağı sınayan bir mücadeleye dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
       "id": "tt36482679",
       "type": "movie",
       "name": "Son Yankesici",
@@ -100,15 +89,15 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt35866986",
+      "id": "tt32338669",
       "type": "movie",
-      "name": "Bir Banka Nasıl Soyulur",
-      "poster": "https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "description": "Sosyal medyayı ustalıkla kullanan bir grup banka soyguncusu, gerçekleştirdikleri planlı soygunları internet üzerinden canlı yayınlamaya başlar. Ancak giderek artan viral şöhretlerinin, onları deneyimli bir FBI ajanı ile yetenekli bir yazılım mühendisinin açık hedefi haline getirdiğinden habersizdirler. Bu beklenmedik ikilinin çemberi giderek daraltmasına rağmen sınırları zorlamaktan vazgeçmeyen suç örgütü hem kendi inançları hem de şimdiye kadarki en iddialı soygunları için her şeyi riske atacaktır.",
+      "name": "İsyan",
+      "poster": "https://image.tmdb.org/t/p/w500/2iUs37uU9kKMxme1S08JlJ7RqJw.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
+      "description": "Ünlü iş adamı Tibu'nun ölümünden sorumlu tutulduktan sonra kaçak duruma düşen eski polis Cole Reed, Tibu'nun gerçek katillerini bulmak ve adını temize çıkarmak için tehlikeli bir yolculuğa çıkar. Bir kargo gemisinde illegal işler peşindeki bir şebekeyi ortaya çıkaran Cole, hiç beklemediği bir komployla karşı karşıya gelir. Tibu'nun intikamını almak ve adaleti sağlamak isteyen Cole, hem masumları kurtaracak hem de kendi geçmişiyle yüzleşecektir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt27165187",
@@ -125,7 +114,7 @@
       "id": "tt34515768",
       "type": "movie",
       "name": "ஓ.ம்: ஆபரேஷன் மோல்",
-      "poster": "https://image.tmdb.org/t/p/w500/wFySuPy8CsFNWOkpv9EhUeXGQKI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w780/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
       "description": "",
       "genres": [],
@@ -133,15 +122,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt32338669",
+      "id": "tt35866986",
       "type": "movie",
-      "name": "İsyan",
-      "poster": "https://image.tmdb.org/t/p/w500/2iUs37uU9kKMxme1S08JlJ7RqJw.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/qDa0fqDqIBCovRp975RvtGPcuN3.jpg",
-      "description": "Ünlü iş adamı Tibu'nun ölümünden sorumlu tutulduktan sonra kaçak duruma düşen eski polis Cole Reed, Tibu'nun gerçek katillerini bulmak ve adını temize çıkarmak için tehlikeli bir yolculuğa çıkar. Bir kargo gemisinde illegal işler peşindeki bir şebekeyi ortaya çıkaran Cole, hiç beklemediği bir komployla karşı karşıya gelir. Tibu'nun intikamını almak ve adaleti sağlamak isteyen Cole, hem masumları kurtaracak hem de kendi geçmişiyle yüzleşecektir.",
+      "name": "Bir Banka Nasıl Soyulur",
+      "poster": "https://image.tmdb.org/t/p/w500/weIxIAPibAFqBoqYmJWMNowPQM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "description": "Sosyal medyayı ustalıkla kullanan bir grup banka soyguncusu, gerçekleştirdikleri planlı soygunları internet üzerinden canlı yayınlamaya başlar. Ancak giderek artan viral şöhretlerinin, onları deneyimli bir FBI ajanı ile yetenekli bir yazılım mühendisinin açık hedefi haline getirdiğinden habersizdirler. Bu beklenmedik ikilinin çemberi giderek daraltmasına rağmen sınırları zorlamaktan vazgeçmeyen suç örgütü hem kendi inançları hem de şimdiye kadarki en iddialı soygunları için her şeyi riske atacaktır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "6.7"
     },
     {
       "id": "tt31349844",
@@ -152,18 +141,7 @@
       "description": "Eski bir asker olan Hank, hasta bir çocuğun hayatını kurtarabilecek kritik bir organı zamanında hastaneye ulaştırmak için görevlendirilir. Ancak taşıdığı organı ele geçirmek isteyen acımasız bir suç örgütünün hedefi haline gelince görev basit bir teslimattan ölümcül bir kovalamacaya dönüşür. Hank, karşısına çıkan tehlikeleri aşarak hem hayatta kalmaya hem de küçük çocuğun hayatını kurtaracak teslimatı zamanında tamamlamaya çalışır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt38192494",
-      "type": "movie",
-      "name": "Olay",
-      "poster": "https://image.tmdb.org/t/p/w500/qLlMh80phlLwb2D4LZPnA8fonDb.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "description": "İstifa etmek üzere olan madalyalı bir polis, eski bir seri katil davası yeniden su yüzüne çıkınca işi bırakmaktan vazgeçer ve sıra dışı bir ekipten yardım ister.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "8.0"
     },
     {
       "id": "tt34491649",
@@ -177,70 +155,15 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt28535715",
+      "id": "tt38192494",
       "type": "movie",
-      "name": "Balina Düşüşü",
-      "poster": "https://image.tmdb.org/t/p/w500/uIkjsuUOMnliwh0l7OorEbzCvdz.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "description": "Mitt Gardiner dalış sporları için kaptanlık yapmaktadır. Kansere yakalandığını öğrenince hastalığa yenik düşmeden kendi istediği şekilde ölmeye karar verir ve arkasında ailesi için bir mektup bıraktıktan sonra gemisiyle okyanusa açılır. Vücuduna dalış ağırlıkları bağladıktan sonra kendisini suya bırakır ve o günden beri cansız bedeni bulunamaz.  Babasının ölümünden bir yıl sonra Mitt'in en küçük oğlu Jay üniversiteyi bitirip eve geri döner. Babasının ölümünü kabullenemeyen Jay babasının cenazesini bulup gömmek için okyanusa açılıp dalış yapar. Dalış sırasında Jay dev bir ispermeçet balinası tarafından yutulur. Oksijeni tükenmeden Jay balinadan kurtulmanın ve hayatta kalmanın bir yolunu bulmalıdır.",
+      "name": "Olay",
+      "poster": "https://image.tmdb.org/t/p/w500/qLlMh80phlLwb2D4LZPnA8fonDb.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "description": "İstifa etmek üzere olan madalyalı bir polis, eski bir seri katil davası yeniden su yüzüne çıkınca işi bırakmaktan vazgeçer ve sıra dışı bir ekipten yardım ister.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Sapık",
-      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-      "description": "Sıra dışı genç mürebbiye Winifred Notty ücra bir gotik malikâneye vardığında, bir dizi tedirgin edici olay ev halkının onun iddia ettiği kişi olmadığından şüphelenmesine yol açar, ancak gerçek hayal ettiklerinden çok daha tehlikeli olabilir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt32393988",
-      "type": "movie",
-      "name": "Ruhlar Bölgesi: Aramızdalar",
-      "poster": "https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
-      "description": "Çocukluğunun geçtiği evde kızını büyüten genç bir anne olan Gemma, \"Öte\" olarak bilinen karanlık boyuta geçebildiğini fark eder. Ancak bu tekinsiz alemdeki varlıkları gerçek dünyaya taşıyabildiğini keşfetmesi, hem kendisini hem de kızını büyük bir tehlikenin ortasına atar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt33311069",
-      "type": "movie",
-      "name": "Amansız",
-      "poster": "https://image.tmdb.org/t/p/w500/sTWqYMxpTBWwFYouzpD27XpVTgq.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
-      "description": "Eski bir özel kuvvet askeri, kayıp kızını kurtarmak için kuzey Myanmar'a sızar ve dolandırıcılık çeteleri ile organ kaçakçılarına karşı savaşarak suç patronuyla son bir hesaplaşmaya girer.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Köpek ve Yıldızlar",
-      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt9601292",
-      "type": "movie",
-      "name": "The Fix",
-      "poster": "https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-      "description": "",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.7"
+      "imdbRating": "7.8"
     },
     {
       "id": "tt32261958",
@@ -254,37 +177,81 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt31192372",
+      "id": "tt32393988",
       "type": "movie",
-      "name": "Fall 2: Ölümcül Tırmanış",
-      "poster": "https://image.tmdb.org/t/p/w500/zP0U2J7eyrbRhgmDWa0xcWTqvqR.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
-      "description": "Tayland'ın sarp Kwan Dağı'nda tırmanırken yüzlerce metre yükseklikte mahsur kalan iki dağcı, baş döndürücü bir boşluğun ortasında ölüm kalım savaşı verir. Çaresizliğin ve acımasız doğa koşullarının pençesindeki ikili için her an zamana karşı bir yarışa dönüşür.",
+      "name": "Ruhlar Bölgesi: Aramızdalar",
+      "poster": "https://image.tmdb.org/t/p/w500/iq3bhJULAxVsgW3WtVFguwbsXrZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
+      "description": "Çocukluğunun geçtiği evde kızını büyüten genç bir anne olan Gemma, \"Öte\" olarak bilinen karanlık boyuta geçebildiğini fark eder. Ancak bu tekinsiz alemdeki varlıkları gerçek dünyaya taşıyabildiğini keşfetmesi, hem kendisini hem de kızını büyük bir tehlikenin ortasına atar.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "7.6"
     },
     {
-      "id": "tt35856037",
+      "id": "tt28535715",
       "type": "movie",
-      "name": "Anneniz Anneniz Anneniz",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
+      "name": "Balina Düşüşü",
+      "poster": "https://image.tmdb.org/t/p/w500/uIkjsuUOMnliwh0l7OorEbzCvdz.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "description": "Mitt Gardiner dalış sporları için kaptanlık yapmaktadır. Kansere yakalandığını öğrenince hastalığa yenik düşmeden kendi istediği şekilde ölmeye karar verir ve arkasında ailesi için bir mektup bıraktıktan sonra gemisiyle okyanusa açılır. Vücuduna dalış ağırlıkları bağladıktan sonra kendisini suya bırakır ve o günden beri cansız bedeni bulunamaz.  Babasının ölümünden bir yıl sonra Mitt'in en küçük oğlu Jay üniversiteyi bitirip eve geri döner. Babasının ölümünü kabullenemeyen Jay babasının cenazesini bulup gömmek için okyanusa açılıp dalış yapar. Dalış sırasında Jay dev bir ispermeçet balinası tarafından yutulur. Oksijeni tükenmeden Jay balinadan kurtulmanın ve hayatta kalmanın bir yolunu bulmalıdır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.6"
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt34206385",
+      "id": "tt33311069",
       "type": "movie",
-      "name": "Primetime",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "description": "2006 yılında, \"To Catch a Predator\" programının sunucusu Chris Hansen televizyon tarihine geçmek için yola çıkar. Ahlaki bir mücadele olarak başlayan program, hırs ve reyting takıntısıyla kontrolden çıkan bir güç oyununa dönüşür. Hansen ve ekibi, büyük bir \"av\" peşinde Teksas'a gittiğinde yaşananlar televizyonu sonsuza dek değiştirecektir.",
+      "name": "Amansız",
+      "poster": "https://image.tmdb.org/t/p/w500/sTWqYMxpTBWwFYouzpD27XpVTgq.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+      "description": "Eski bir özel kuvvet askeri, kayıp kızını kurtarmak için kuzey Myanmar'a sızar ve dolandırıcılık çeteleri ile organ kaçakçılarına karşı savaşarak suç patronuyla son bir hesaplaşmaya girer.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt32080771",
+      "type": "movie",
+      "name": "功夫",
+      "poster": "https://image.tmdb.org/t/p/w500/cbb5NiOAbBkc5Qg39BAMyR7CYxZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+      "description": "",
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "6.7"
+    },
+    {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "The Fix",
+      "poster": "https://image.tmdb.org/t/p/w500/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Sapık",
+      "poster": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "description": "Sıra dışı genç mürebbiye Winifred Notty ücra bir gotik malikâneye vardığında, bir dizi tedirgin edici olay ev halkının onun iddia ettiği kişi olmadığından şüphelenmesine yol açar, ancak gerçek hayal ettiklerinden çok daha tehlikeli olabilir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "Köpek ve Yıldızlar",
+      "poster": "https://image.tmdb.org/t/p/w500/1dV4OwPPDjJ34szULABJCSdfnN0.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "description": "Küresel bir salgın sonrası ıssızlaşan dünyada bir adam, Colorado'daki bir hangarda köpeği ve huysuz yoldaşıyla hayata tutunmaya çalışır. Ancak eski uçağıyla havadayken yakaladığı esrarengiz bir yayın, onu sesin kökenini bulmak üzere tehlikeli bir yolculuğa çıkarır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt39390497",
@@ -296,6 +263,28 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "8.7"
+    },
+    {
+      "id": "tt31192372",
+      "type": "movie",
+      "name": "Fall 2: Ölümcül Tırmanış",
+      "poster": "https://image.tmdb.org/t/p/w500/zP0U2J7eyrbRhgmDWa0xcWTqvqR.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+      "description": "Tayland'ın sarp Kwan Dağı'nda tırmanırken yüzlerce metre yükseklikte mahsur kalan iki dağcı, baş döndürücü bir boşluğun ortasında ölüm kalım savaşı verir. Çaresizliğin ve acımasız doğa koşullarının pençesindeki ikili için her an zamana karşı bir yarışa dönüşür.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "description": "2006 yılında, \"To Catch a Predator\" programının sunucusu Chris Hansen televizyon tarihine geçmek için yola çıkar. Ahlaki bir mücadele olarak başlayan program, hırs ve reyting takıntısıyla kontrolden çıkan bir güç oyununa dönüşür. Hansen ve ekibi, büyük bir \"av\" peşinde Teksas'a gittiğinde yaşananlar televizyonu sonsuza dek değiştirecektir.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt39370926",
@@ -331,15 +320,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt37510326",
+      "id": "tt35856037",
       "type": "movie",
-      "name": "Sosyal Hesaplaşma",
-      "poster": "https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
-      "description": "Facebook'ta çalışan genç bir mühendis olan Frances Haugen, Wall Street Journal muhabiri Jeff Horwitz'in yardımını alarak sosyal ağın en iyi korunan sırlarını ifşa edecek tehlikeli bir yolculuğa çıkar. (Türkiye gösterimi 9 Ekim 2026 olarak planlanan filmin gösteriminin 10 Eylül 2026 tarihinde iptal edildiği duyurulmuştur.)",
+      "name": "Anneniz Anneniz Anneniz",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "description": "İnancına sıkı sıkıya bağlı bir kiralık katil olan Latif; mesleği, dini ve babalığı arasında bıçak sırtı bir denge kurmaya çalışır. Eşinin kaybıyla birlikte çocuklarını korumak için Houston sokaklarında amansız bir mücadeleye girişir. Çember etrafında giderek daralırken, Latif yalnızca peşindeki güçlerle değil, iç dünyasında çatırdamaya başlayan inancıyla da yüzleşmek zorunda kalacaktır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt10377864",
@@ -364,6 +353,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt37510326",
+      "type": "movie",
+      "name": "Sosyal Hesaplaşma",
+      "poster": "https://image.tmdb.org/t/p/w500/3Kgw9b8EIexIw11qKiA9XhpfFMa.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+      "description": "Facebook'ta çalışan genç bir mühendis olan Frances Haugen, Wall Street Journal muhabiri Jeff Horwitz'in yardımını alarak sosyal ağın en iyi korunan sırlarını ifşa edecek tehlikeli bir yolculuğa çıkar. (Türkiye gösterimi 9 Ekim 2026 olarak planlanan filmin gösteriminin 10 Eylül 2026 tarihinde iptal edildiği duyurulmuştur.)",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "6.7"
+    },
+    {
       "id": "tt32357218",
       "type": "movie",
       "name": "Sığınak",
@@ -386,6 +386,17 @@
       "imdbRating": "6.1"
     },
     {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "दृश्यम: आखिरी हिस्सा",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
       "id": "tt9213874",
       "type": "movie",
       "name": "Breeder",
@@ -395,6 +406,17 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt27844906",
+      "type": "movie",
+      "name": "Gül Budama",
+      "poster": "https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
+      "description": "İspanya'daki bir villada, Amerikalı kardeşler Jack, Ed, Anna ve Robert, miras yoluyla elde ettikleri servetin ve yalnızlığın içinde yaşamaktadırlar. Jack kız arkadaşıyla birlikte yaşamak isteyince ve Ed annelerinin ölümünün ardındaki gerçeği ortaya çıkarınca, ailenin dokusu çözülmeye başlar.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
     },
     {
       "id": "tt32141377",
@@ -417,28 +439,6 @@
       "genres": [],
       "releaseInfo": "2026",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt15940132",
-      "type": "movie",
-      "name": "Katil Makine",
-      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
-      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt27844906",
-      "type": "movie",
-      "name": "Gül Budama",
-      "poster": "https://image.tmdb.org/t/p/w500/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
-      "description": "İspanya'daki bir villada, Amerikalı kardeşler Jack, Ed, Anna ve Robert, miras yoluyla elde ettikleri servetin ve yalnızlığın içinde yaşamaktadırlar. Jack kız arkadaşıyla birlikte yaşamak isteyince ve Ed annelerinin ölümünün ardındaki gerçeği ortaya çıkarınca, ailenin dokusu çözülmeye başlar.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
     },
     {
       "id": "tt32430579",
@@ -474,37 +474,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt33320124",
+      "id": "tt15940132",
       "type": "movie",
-      "name": "Halat",
-      "poster": "https://image.tmdb.org/t/p/w500/iKikcpSDeoksPeEk6FUiodXpmBi.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg",
-      "description": "",
+      "name": "Katil Makine",
+      "poster": "https://image.tmdb.org/t/p/w500/tn6zYcdEvfoTJeBP0OeNqu3Sl4J.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "description": "ABD Ordusu Komando eğitim tatbikatının zorlu son görevinde bir muharebe istihkâm eri, dünya dışından devasa bir ölüm makinesine karşı savaşta birliğine liderlik etmek zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Fırtınadan Önce",
-      "poster": "https://image.tmdb.org/t/p/w500/zRxrLzNR44bBCHK48SRCoyGem8F.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "description": "Normandiya Çıkarması’ndan 72 saat önce, özgür dünyanın kaderi pamuk ipliğine bağlıdır. General Dwight D. Eisenhower ile Yüzbaşı James Stagg, kritik bir kararın eşiğindedir: Ya tarihin en büyük ve en tehlikeli deniz harekâtını başlatacaklar ya da savaşı kaybetme riskini göze alacaklardır.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt32642706",
-      "type": "movie",
-      "name": "The Rip",
-      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
-      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
-      "genres": [],
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "imdbRating": "7.5"
     },
     {
       "id": "tt36073210",
@@ -518,6 +496,28 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Fırtınadan Önce",
+      "poster": "https://image.tmdb.org/t/p/w500/zRxrLzNR44bBCHK48SRCoyGem8F.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "description": "Normandiya Çıkarması’ndan 72 saat önce, özgür dünyanın kaderi pamuk ipliğine bağlıdır. General Dwight D. Eisenhower ile Yüzbaşı James Stagg, kritik bir kararın eşiğindedir: Ya tarihin en büyük ve en tehlikeli deniz harekâtını başlatacaklar ya da savaşı kaybetme riskini göze alacaklardır.",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt33320124",
+      "type": "movie",
+      "name": "Halat",
+      "poster": "https://image.tmdb.org/t/p/w500/iKikcpSDeoksPeEk6FUiodXpmBi.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/AaKxIOeQycwbjC7Cjz7ZWEAMpQu.jpg",
+      "description": "",
+      "genres": [],
+      "releaseInfo": "2026",
+      "imdbRating": "5.8"
+    },
+    {
       "id": "tt32268691",
       "type": "movie",
       "name": "Saldırı",
@@ -526,24 +526,24 @@
       "description": "Genetiği değiştirilmiş süper askerlerden oluşan kontrolden çıkmış bir tim çölde serbest kaldığında, çetin bir ordu keskin nişancısı küçük kızını korumak için cehennemi yaşatmak zorundadır.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "5.8"
+      "imdbRating": "5.7"
     },
     {
-      "id": "tt27050858",
+      "id": "tt32642706",
       "type": "movie",
-      "name": "दृश्यम: आखिरी हिस्सा",
-      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "background": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "description": "",
+      "name": "The Rip",
+      "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+      "background": "https://image.tmdb.org/t/p/w780/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
+      "description": "Miamili bir polis ekibi harap bir evde milyonlarca dolarlık nakit para bulunca kimsenin kimseye güveni kalmaz; herkes ve her şey şüpheli hâle gelir.",
       "genres": [],
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt37971394",
       "type": "movie",
       "name": "Blast",
-      "poster": "https://image.tmdb.org/t/p/w500/4jnImZZGJPFidoea6Kq5pm0gDkV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mZZBUaAXSeEeO3RovqJssBQyxfK.jpg",
       "background": "https://image.tmdb.org/t/p/w780/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
       "description": "",
       "genres": [],
