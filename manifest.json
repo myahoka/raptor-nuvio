@@ -1,6 +1,6 @@
 {
  "id": "io.github.myahoka.raptor2",
- "version": "1.8.0",
+ "version": "1.8.1",
  "name": "Raptor",
  "description": "Raptor: Türkçe koleksiyon ve rozet düzeni. İçerikler canlı TMDB kataloglarından gelir; sadece katalogdur, izleme kaynağı vermez.",
  "logo": "https://cdn.jsdelivr.net/gh/izlemeli/nuvio@main/collections/x/platformlar-netflix.jpg",
@@ -31,90 +31,42 @@
   {
    "type": "tv",
    "id": "canli-ulusal",
-   "name": "Ulusal",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Ulusal"
   },
   {
    "type": "tv",
    "id": "canli-haber",
-   "name": "Haber",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Haber"
   },
   {
    "type": "tv",
    "id": "canli-spor",
-   "name": "Spor",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Spor"
   },
   {
    "type": "tv",
    "id": "canli-film",
-   "name": "Film",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Film"
   },
   {
    "type": "tv",
    "id": "canli-cocuk",
-   "name": "Çocuk",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Çocuk"
   },
   {
    "type": "tv",
    "id": "canli-belgesel-yasam",
-   "name": "Belgesel & Yaşam",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Belgesel & Yaşam"
   },
   {
    "type": "tv",
    "id": "canli-muzik",
-   "name": "Müzik",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Müzik"
   },
   {
    "type": "tv",
    "id": "canli-tum-kanallar",
-   "name": "Tüm Kanallar",
-   "extra": [
-    {
-     "name": "skip",
-     "isRequired": false
-    }
-   ]
+   "name": "Tüm Kanallar"
   }
  ],
  "behaviorHints": {
